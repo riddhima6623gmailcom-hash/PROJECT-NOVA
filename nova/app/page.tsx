@@ -25,6 +25,7 @@ export default function Home() {
   const [question, setQuestion] = useState("");
   const [answer, setAnswer] = useState("");
   const [loading, setLoading] = useState(false);
+  const [history, setHistory] = useState<{role: "user" | "model"; text: string}[]>([]);
 
   async function askNova() {
     if (!question.trim() || loading) return;
@@ -39,6 +40,7 @@ export default function Home() {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
+          history: history.slice(-10),
           message: `Student level: ${standard}. Board: ${board}. Answer in ${language}. Question: ${question}`,
         }),
       });
@@ -49,7 +51,10 @@ export default function Home() {
         throw new Error(data.error || "NOVA is temporarily unavailable.");
       }
 
-      setAnswer(data.answer || "Please try asking again.");
+      if (typeof data.answer !== "string") throw new Error("No answer received.");
+      setAnswer(data.answer);
+      setHistory(old => [...old, {role: "user", text: question}, {role: "model", text: data.answer}].slice(-10) as typeof old);
+      setQuestion("");
     } catch (error) {
       setAnswer(
         error instanceof Error
@@ -80,8 +85,10 @@ export default function Home() {
 
           {started && (
             <button
+              disabled={loading}
               onClick={() => {
                 setStarted(false);
+                setHistory([]);
                 setActive("");
                 setQuestion("");
                 setAnswer("");
@@ -205,6 +212,7 @@ export default function Home() {
           </section>
         ) : (
           <>
+            {!active && <>
             <section className="rounded-[32px] border border-violet-400/20 bg-gradient-to-r from-[#38205e] to-[#18132c] p-8 mb-8">
 
               <p className="text-violet-300 tracking-widest text-sm">
@@ -232,7 +240,7 @@ export default function Home() {
               {modules.map((m) => (
                 <button
                   key={m.name}
-                  onClick={() => setActive(m.name)}
+                  onClick={() => { setActive(m.name); window.scrollTo(0, 0); }}
                   className="rounded-3xl border border-white/10 bg-[#181326] p-6 text-left transition hover:-translate-y-1 hover:border-violet-400"
                 >
                   <div className="text-4xl mb-5">{m.icon}</div>
@@ -255,21 +263,27 @@ export default function Home() {
               ))}
             </div>
 
+            </>}
             {active && (
               <section className="mt-8 rounded-3xl border border-violet-400/20 bg-[#181326] p-8">
 
+                <button onClick={() => setActive("")} className="mb-6 text-violet-300 underline">← Back to Dashboard</button>
                 <h2 className="text-3xl font-bold">{active}</h2>
 
                 {active === "NOVA Brain" ? (
                   <div className="mt-6 space-y-5">
 
                     <p className="text-slate-300">
-                      Your personal AI tutor. Ask anything you want to learn!
+                      Your personal AI tutor. Ask anything you want to learn! Do not share private information.
                     </p>
 
+                    <button disabled={loading} onClick={() => {setHistory([]); setAnswer(""); setQuestion("");}} className="text-violet-300 underline">New chat</button>
+                    {history.slice(0,-1).map((m,i) => <div key={i} className="rounded-xl bg-white/5 p-4 whitespace-pre-wrap"><strong>{m.role === "user" ? "You" : "NOVA"}</strong><p>{m.text}</p></div>)}
                     <textarea
                       className={field}
                       rows={5}
+                      maxLength={2000}
+                      disabled={loading}
                       placeholder="Ask NOVA anything..."
                       aria-label="Ask NOVA"
                       value={question}
@@ -313,7 +327,7 @@ export default function Home() {
                   onClick={() => setActive("")}
                   className="mt-6 rounded-xl bg-violet-600 px-5 py-3"
                 >
-                  Close
+                  Back to Dashboard
                 </button>
 
               </section>
