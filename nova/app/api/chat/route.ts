@@ -2,9 +2,9 @@ import { NextResponse } from "next/server";
 
 export async function POST(request: Request) {
   try {
-    const { message } = await request.json();
+    const { message, history } = await request.json();
 
-    if (typeof message !== "string" || !message.trim()) {
+    if (typeof message !== "string" || !message.trim() || message.length > 2500) {
       return NextResponse.json(
         { error: "Please enter a question." },
         { status: 400 }
@@ -27,6 +27,7 @@ export async function POST(request: Request) {
       `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
       {
         method: "POST",
+        signal: AbortSignal.timeout(25000),
         headers: {
           "Content-Type": "application/json",
           "x-goog-api-key": apiKey,
@@ -44,11 +45,13 @@ revision, exams and study planning.
 Support English, Hindi, Gujarati and Marathi.
 Encourage understanding instead of memorization.
 Be supportive, accurate and age-appropriate.
-Never invent facts. Admit uncertainty.`
+Never invent facts. Admit uncertainty. Do not solicit personal information. Keep responses suitable for children; encourage trusted adult support for serious safety or wellbeing concerns.`
               }
             ]
           },
+          generationConfig: { maxOutputTokens: 2048 },
           contents: [
+            ...(Array.isArray(history) ? history.slice(-10).filter((m) => m && (m.role === "user" || m.role === "model") && typeof m.text === "string").map((m) => ({role: m.role, parts: [{text: m.text.slice(0, 4000)}]})) : []),
             {
               role: "user",
               parts: [{ text: message }]
@@ -62,7 +65,7 @@ Never invent facts. Admit uncertainty.`
       console.error("Gemini status:", response.status);
 
       return NextResponse.json(
-        { error: "NOVA AI is temporarily unavailable." },
+        { error: response.status === 429 ? "AI usage limit reached. Try again later." : response.status === 404 ? "AI model unavailable. Check GEMINI_MODEL in Vercel." : "NOVA AI is temporarily unavailable." },
         { status: 502 }
       );
     }
