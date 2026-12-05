@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect, useRef } from "react";
 
 const modules = [
   { icon: "📚", name: "NOVA Academy", desc: "Learn every subject", color: "#a78bfa" },
@@ -13,6 +13,18 @@ const modules = [
   { icon: "💡", name: "NOVA Projects", desc: "Turn ideas into reality", color: "#93c5fd" },
   { icon: "🌱", name: "NOVA Wellbeing", desc: "Grow at your own pace", color: "#99f6e4" },
 ];
+
+function FormattedAnswer({ text }: { text: string }) {
+  function inline(line: string) {
+    return line.split(/(\*\*[^*]+\*\*|`[^`]+`)/g).map((part, i) => part.startsWith("**") && part.endsWith("**") ? <strong key={i}>{part.slice(2,-2)}</strong> : part.startsWith("`") && part.endsWith("`") ? <code key={i} className="bg-white/10 rounded px-1">{part.slice(1,-1)}</code> : part);
+  }
+  return <div className="space-y-2 break-words leading-relaxed">{text.split("\n").map((line,i) => {
+    if (/^\s*---+\s*$/.test(line)) return <hr key={i} className="border-white/15 my-4"/>;
+    if (/^#{1,6}\s/.test(line)) return <h3 key={i} className="text-lg font-bold text-violet-200 mt-4">{inline(line.replace(/^#+\s*/,""))}</h3>;
+    if (/^\s*[-*]\s/.test(line)) return <p key={i} className="pl-3">• {inline(line.replace(/^\s*[-*]\s/,""))}</p>;
+    return line.trim() ? <p key={i}>{inline(line)}</p> : <div key={i} className="h-2"/>;
+  })}</div>;
+}
 
 export default function Home() {
   const [name, setName] = useState("");
@@ -26,6 +38,13 @@ export default function Home() {
   const [answer, setAnswer] = useState("");
   const [loading, setLoading] = useState(false);
   const [history, setHistory] = useState<{role: "user" | "model"; text: string}[]>([]);
+
+  const bottom = useRef<HTMLDivElement>(null);
+  const [copied, setCopied] = useState(-1);
+  useEffect(() => { if (active === "NOVA Brain") bottom.current?.scrollIntoView({behavior:"smooth", block:"end"}); }, [history, loading, answer, active]);
+  async function copyAnswer(text: string, index: number) {
+    try { await navigator.clipboard.writeText(text); setCopied(index); } catch { setCopied(-2); }
+  }
 
   async function askNova() {
     if (!question.trim() || loading) return;
@@ -278,7 +297,10 @@ export default function Home() {
                     </p>
 
                     <button disabled={loading} onClick={() => {setHistory([]); setAnswer(""); setQuestion("");}} className="text-violet-300 underline">New chat</button>
-                    {history.slice(0,-1).map((m,i) => <div key={i} className="rounded-xl bg-white/5 p-4 whitespace-pre-wrap"><strong>{m.role === "user" ? "You" : "NOVA"}</strong><p>{m.text}</p></div>)}
+                    {history.map((m,i) => <div key={i} className={m.role === "user" ? "ml-auto max-w-[85%] rounded-2xl bg-violet-900/50 p-4" : "rounded-2xl border border-violet-400/20 bg-[#100d20] p-5"}><strong className="block mb-3 text-violet-300">{m.role === "user" ? "You" : "✦ NOVA AI"}</strong>{m.role === "model" ? <><FormattedAnswer text={m.text}/><button onClick={() => copyAnswer(m.text,i)} className="mt-4 rounded-lg border border-white/20 px-3 py-2 text-sm">{copied === i ? "Copied!" : "Copy answer"}</button></> : <p className="whitespace-pre-wrap break-words">{m.text}</p>}</div>)}
+                    {copied === -2 && <p role="status">Copy unavailable. Select the answer text manually.</p>}
+                    {loading && <p role="status" className="animate-pulse text-violet-300">✦ NOVA is thinking…</p>}
+                    {answer && answer !== history[history.length-1]?.text && <p role="alert" className="text-red-300">{answer}</p>}
                     <textarea
                       className={field}
                       rows={5}
@@ -298,18 +320,7 @@ export default function Home() {
                       {loading ? "NOVA is thinking..." : "✦ Ask NOVA"}
                     </button>
 
-                    {answer && (
-                      <div className="rounded-2xl border border-violet-400/20 bg-[#100d20] p-6">
-
-                        <h3 className="mb-4 font-bold text-violet-300">
-                          ✦ NOVA AI
-                        </h3>
-
-                        <p className="whitespace-pre-wrap leading-relaxed">
-                          {answer}
-                        </p>
-                      </div>
-                    )}
+                    <div ref={bottom}/>
                   </div>
                 ) : (
                   <p className="mt-4 text-slate-300">
