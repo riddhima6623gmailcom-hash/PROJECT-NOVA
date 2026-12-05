@@ -2,7 +2,10 @@ import { NextResponse } from "next/server";
 
 export async function POST(request: Request) {
   try {
-    const { message, history } = await request.json();
+    const { message, history, image } = await request.json();
+    if (image !== undefined && (!image || !["image/jpeg", "image/png", "image/webp"].includes(image.mimeType) || typeof image.data !== "string" || image.data.length > 2796204 || !/^[A-Za-z0-9+/]+={0,2}$/.test(image.data))) {
+      return NextResponse.json({error:"Invalid photo. Use JPG, PNG or WebP up to 2 MB."}, {status:400});
+    }
 
     if (typeof message !== "string" || !message.trim() || message.length > 2500) {
       return NextResponse.json(
@@ -54,7 +57,7 @@ Never invent facts. Admit uncertainty. Do not solicit personal information. Keep
             ...(Array.isArray(history) ? history.slice(-10).filter((m) => m && (m.role === "user" || m.role === "model") && typeof m.text === "string").map((m) => ({role: m.role, parts: [{text: m.text.slice(0, 4000)}]})) : []),
             {
               role: "user",
-              parts: [{ text: message }]
+              parts: [{ text: message }, ...(image ? [{inlineData: {mimeType: image.mimeType, data: image.data}}] : [])]
             }
           ]
         })
