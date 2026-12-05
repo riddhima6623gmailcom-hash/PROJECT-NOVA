@@ -1,0 +1,378 @@
+
+"use client";
+
+import { useState, useEffect, useRef } from "react";
+
+const modules = [
+  { icon: "📚", name: "NOVA Academy", desc: "Learn every subject", color: "#a78bfa" },
+  { icon: "🧠", name: "NOVA Brain", desc: "Your personal AI tutor", color: "#f9a8d4" },
+  { icon: "🔬", name: "NOVA Lab", desc: "Explore science and diagrams", color: "#67e8f9" },
+  { icon: "💻", name: "NOVA Skills", desc: "Build real-world skills", color: "#86efac" },
+  { icon: "🚀", name: "NOVA Career", desc: "Discover your future", color: "#fdba74" },
+  { icon: "📝", name: "Exam Center", desc: "Prepare with confidence", color: "#fde68a" },
+  { icon: "💡", name: "NOVA Projects", desc: "Turn ideas into reality", color: "#93c5fd" },
+  { icon: "🌱", name: "NOVA Wellbeing", desc: "Grow at your own pace", color: "#99f6e4" },
+];
+
+function FormattedAnswer({ text }: { text: string }) {
+  function inline(line: string) {
+    return line.split(/(\*\*[^*]+\*\*|`[^`]+`)/g).map((part, i) => part.startsWith("**") && part.endsWith("**") ? <strong key={i}>{part.slice(2,-2)}</strong> : part.startsWith("`") && part.endsWith("`") ? <code key={i} className="bg-white/10 rounded px-1">{part.slice(1,-1)}</code> : part);
+  }
+  return <div className="space-y-2 break-words leading-relaxed">{text.split("\n").map((line,i) => {
+    if (/^\s*---+\s*$/.test(line)) return <hr key={i} className="border-white/15 my-4"/>;
+    if (/^#{1,6}\s/.test(line)) return <h3 key={i} className="text-lg font-bold text-violet-200 mt-4">{inline(line.replace(/^#+\s*/,""))}</h3>;
+    if (/^\s*[-*]\s/.test(line)) return <p key={i} className="pl-3">• {inline(line.replace(/^\s*[-*]\s/,""))}</p>;
+    return line.trim() ? <p key={i}>{inline(line)}</p> : <div key={i} className="h-2"/>;
+  })}</div>;
+}
+
+export default function Home() {
+  const [name, setName] = useState("");
+  const [gender, setGender] = useState("");
+  const [standard, setStandard] = useState("");
+  const [board, setBoard] = useState("");
+  const [language, setLanguage] = useState("English");
+  const [started, setStarted] = useState(false);
+  const [active, setActive] = useState("");
+  const [image, setImage] = useState<{mimeType:string; data:string; name:string} | null>(null);
+  const [reading, setReading] = useState(false);
+  const [question, setQuestion] = useState("");
+  const [answer, setAnswer] = useState("");
+  const [loading, setLoading] = useState(false);
+  const [history, setHistory] = useState<{role: "user" | "model"; text: string}[]>([]);
+
+  const bottom = useRef<HTMLDivElement>(null);
+  const [copied, setCopied] = useState(-1);
+  useEffect(() => { if (active === "NOVA Brain") bottom.current?.scrollIntoView({behavior:"smooth", block:"end"}); }, [history, loading, answer, active]);
+  async function copyAnswer(text: string, index: number) {
+    try { await navigator.clipboard.writeText(text); setCopied(index); } catch { setCopied(-2); }
+  }
+
+  async function attachPhoto(file?: File) {
+    if (!file) return;
+    setImage(null); setAnswer("");
+    if (! ["image/jpeg", "image/png", "image/webp"].includes(file.type) || file.size > 2 * 1024 * 1024) { setAnswer("Choose a JPG, PNG or WebP image up to 2 MB."); return; }
+    setReading(true);
+    try {
+      const data = await new Promise<string>((resolve, reject) => { const reader = new FileReader(); reader.onload = () => resolve(String(reader.result).split(",")[1]); reader.onerror = reject; reader.readAsDataURL(file); });
+      setImage({mimeType:file.type, data, name:file.name});
+    } catch { setAnswer("Could not read this photo."); } finally { setReading(false); }
+  }
+  async function askNova() {
+    if ((!question.trim() && !image) || loading || reading) return;
+    const prompt = question.trim() || "Explain and solve the question in this photo.";
+
+    setLoading(true);
+    setAnswer("");
+
+    try {
+      const response = await fetch("/api/chat", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          history: history.slice(-10),
+          message: `Student level: ${standard}. Board: ${board}. Answer in ${language}. Question: ${prompt}`,
+          image: image ? {mimeType:image.mimeType, data:image.data} : undefined,
+        }),
+      });
+
+      const data = await response.json();
+
+      if (!response.ok) {
+        throw new Error(data.error || "NOVA is temporarily unavailable.");
+      }
+
+      if (typeof data.answer !== "string") throw new Error("No answer received.");
+      setAnswer(data.answer);
+      setHistory(old => [...old, {role: "user", text: prompt + (image ? " [Photo attached]" : "")}, {role: "model", text: data.answer}].slice(-10) as typeof old);
+      setQuestion(""); setImage(null);
+    } catch (error) {
+      setAnswer(
+        error instanceof Error
+          ? error.message
+          : "Something went wrong. Please try again."
+      );
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  const field =
+    "w-full rounded-2xl border border-white/15 bg-white/5 p-4 text-white outline-none focus:border-violet-400";
+
+  return (
+    <main className="min-h-screen bg-[#0b0818] text-white px-5 py-10 font-sans">
+      <div className="mx-auto max-w-6xl">
+
+        <header className="flex items-center justify-between mb-12">
+          <div>
+            <h1 className="text-3xl font-bold tracking-[0.3em] text-violet-300">
+              ✦ NOVA
+            </h1>
+            <p className="text-xs tracking-widest text-slate-400 mt-2">
+              LEARN. EXPLORE. EVOLVE.
+            </p>
+          </div>
+
+          {started && (
+            <button
+              disabled={loading || reading}
+              onClick={() => {
+                setStarted(false);
+                setHistory([]);
+                setActive("");
+                setQuestion(""); setImage(null);
+                setAnswer("");
+              }}
+              className="rounded-xl border border-white/20 px-4 py-2"
+            >
+              Log out
+            </button>
+          )}
+        </header>
+
+        {!started ? (
+          <section className="mx-auto max-w-lg rounded-[32px] border border-violet-400/20 bg-gradient-to-br from-[#211638] to-[#100d20] p-8 shadow-2xl">
+
+            <div className="text-center mb-8">
+              <div className="text-6xl mb-5">✦</div>
+              <p className="text-violet-300 text-sm tracking-widest">
+                YOUR FUTURE STARTS HERE
+              </p>
+              <h2 className="text-4xl font-bold mt-3">
+                Welcome to NOVA
+              </h2>
+              <p className="text-slate-400 mt-3">
+                A universe of learning, made for you.
+              </p>
+            </div>
+
+            <form
+              className="space-y-4"
+              onSubmit={(e) => {
+                e.preventDefault();
+                if (name.trim() && standard && board) {
+                  setStarted(true);
+                }
+              }}
+            >
+              <input
+                className={field}
+                placeholder="Your name"
+                aria-label="Your name"
+                value={name}
+                onChange={(e) => setName(e.target.value)}
+                required
+              />
+
+              <select
+                className={field}
+                value={gender}
+                aria-label="Gender"
+                onChange={(e) => setGender(e.target.value)}
+              >
+                <option className="bg-[#211638]" value="">
+                  Gender (optional)
+                </option>
+                {["Female", "Male", "Other", "Prefer not to say"].map((g) => (
+                  <option className="bg-[#211638]" key={g}>
+                    {g}
+                  </option>
+                ))}
+              </select>
+
+              <select
+                className={field}
+                value={standard}
+                aria-label="Standard"
+                onChange={(e) => setStandard(e.target.value)}
+                required
+              >
+                <option className="bg-[#211638]" value="">
+                  Select your standard
+                </option>
+
+                {Array.from({ length: 12 }, (_, i) => i + 1).map((n) => (
+                  <option className="bg-[#211638]" key={n} value={n}>
+                    Standard {n}
+                  </option>
+                ))}
+
+                <option className="bg-[#211638]">College</option>
+              </select>
+
+              <select
+                className={field}
+                value={board}
+                aria-label="Education board"
+                onChange={(e) => setBoard(e.target.value)}
+                required
+              >
+                <option className="bg-[#211638]" value="">
+                  Select your board
+                </option>
+
+                {["CBSE", "ICSE", "GSEB", "IB", "IGCSE", "State Board", "Other"].map((b) => (
+                  <option className="bg-[#211638]" key={b}>
+                    {b}
+                  </option>
+                ))}
+              </select>
+
+              <select
+                className={field}
+                value={language}
+                aria-label="Preferred language"
+                onChange={(e) => setLanguage(e.target.value)}
+              >
+                {["English", "Hindi", "Gujarati", "Marathi"].map((l) => (
+                  <option className="bg-[#211638]" key={l}>
+                    {l}
+                  </option>
+                ))}
+              </select>
+
+              <button className="w-full rounded-2xl bg-gradient-to-r from-violet-600 to-fuchsia-600 p-4 font-bold hover:opacity-90">
+                Begin My Journey →
+              </button>
+
+              <p className="text-center text-xs text-slate-400">
+                Learn freely. Dream endlessly.
+              </p>
+            </form>
+          </section>
+        ) : (
+          <>
+            {!active && <>
+            <section className="rounded-[32px] border border-violet-400/20 bg-gradient-to-r from-[#38205e] to-[#18132c] p-8 mb-8">
+
+              <p className="text-violet-300 tracking-widest text-sm">
+                YOUR LEARNING UNIVERSE
+              </p>
+
+              <h2 className="text-4xl font-bold mt-4">
+                Hello, {name}! ✨
+              </h2>
+
+              <p className="text-slate-300 mt-3">
+                {standard === "College" ? "College" : `Standard ${standard}`} · {board} · {language}
+              </p>
+
+              <p className="mt-6 text-lg">
+                Every great discovery begins with curiosity.
+              </p>
+            </section>
+
+            <h2 className="text-2xl font-semibold mb-5">
+              Explore NOVA
+            </h2>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+              {modules.map((m) => (
+                <button
+                  key={m.name}
+                  onClick={() => { setActive(m.name); window.scrollTo(0, 0); }}
+                  className="rounded-3xl border border-white/10 bg-[#181326] p-6 text-left transition hover:-translate-y-1 hover:border-violet-400"
+                >
+                  <div className="text-4xl mb-5">{m.icon}</div>
+
+                  <h3
+                    className="text-xl font-bold"
+                    style={{ color: m.color }}
+                  >
+                    {m.name}
+                  </h3>
+
+                  <p className="text-slate-400 mt-2 text-sm">
+                    {m.desc}
+                  </p>
+
+                  <p className="mt-6 text-violet-300 text-sm">
+                    Explore →
+                  </p>
+                </button>
+              ))}
+            </div>
+
+            </>}
+            {active && (
+              <section className="mt-8 rounded-3xl border border-violet-400/20 bg-[#181326] p-8">
+
+                <button onClick={() => setActive("")} className="mb-6 text-violet-300 underline">← Back to Dashboard</button>
+                <h2 className="text-3xl font-bold">{active}</h2>
+
+                {active === "NOVA Brain" ? (
+                  <div className="mt-6 space-y-5">
+
+                    <p className="text-slate-300">
+                      Your personal AI tutor. Ask anything you want to learn! Do not share private information.
+                    </p>
+
+                    <button disabled={loading || reading} onClick={() => {setHistory([]); setAnswer(""); setQuestion(""); setImage(null);}} className="text-violet-300 underline">New chat</button>
+                    {history.map((m,i) => <div key={i} className={m.role === "user" ? "ml-auto max-w-[85%] rounded-2xl bg-violet-900/50 p-4" : "rounded-2xl border border-violet-400/20 bg-[#100d20] p-5"}><strong className="block mb-3 text-violet-300">{m.role === "user" ? "You" : "✦ NOVA AI"}</strong>{m.role === "model" ? <><FormattedAnswer text={m.text}/><button onClick={() => copyAnswer(m.text,i)} className="mt-4 rounded-lg border border-white/20 px-3 py-2 text-sm">{copied === i ? "Copied!" : "Copy answer"}</button></> : <p className="whitespace-pre-wrap break-words">{m.text}</p>}</div>)}
+                    {copied === -2 && <p role="status">Copy unavailable. Select the answer text manually.</p>}
+                    {loading && <p role="status" className="animate-pulse text-violet-300">✦ NOVA is thinking…</p>}
+                    {answer && answer !== history[history.length-1]?.text && <p role="alert" className="text-red-300">{answer}</p>}
+                    <div className="rounded-xl border border-violet-400/30 p-3 space-y-2">
+                      <label className="block text-violet-300">📷 Attach homework photo (JPG, PNG, WebP; max 2 MB)
+                        <input type="file" accept="image/jpeg,image/png,image/webp" disabled={loading || reading} className="block mt-2 w-full text-sm" onChange={e => {void attachPhoto(e.target.files?.[0]); e.target.value = "";}} />
+                      </label>
+                      <p className="text-xs text-slate-400">Photos are sent to the AI provider. Avoid faces and personal information.</p>
+                      {reading && <p>Reading photo…</p>}
+                      {image && <div><p className="break-all">{image.name}</p><button disabled={loading} onClick={()=>setImage(null)} className="underline">Remove photo</button></div>}
+                    </div>
+                    <textarea
+                      className={field}
+                      rows={5}
+                      maxLength={2000}
+                      disabled={loading || reading}
+                      placeholder="Ask NOVA anything..."
+                      aria-label="Ask NOVA"
+                      value={question}
+                      onChange={(e) => setQuestion(e.target.value)}
+                    />
+
+                    <button
+                      onClick={askNova}
+                      disabled={loading || reading || (!question.trim() && !image)}
+                      className="w-full rounded-2xl bg-gradient-to-r from-violet-600 to-fuchsia-600 p-4 font-bold disabled:opacity-50"
+                    >
+                      {loading ? "NOVA is thinking..." : "✦ Ask NOVA"}
+                    </button>
+
+                    <div ref={bottom}/>
+                  </div>
+                ) : (
+                  <p className="mt-4 text-slate-300">
+                    This learning module is under development.
+                  </p>
+                )}
+
+                {active === "NOVA Lab" && (
+                  <p className="mt-4 text-cyan-300">
+                    Planned daily allowance: 7 free diagrams.
+                  </p>
+                )}
+
+                <button
+                  onClick={() => setActive("")}
+                  className="mt-6 rounded-xl bg-violet-600 px-5 py-3"
+                >
+                  Back to Dashboard
+                </button>
+
+              </section>
+            )}
+          </>
+        )}
+
+        <footer className="text-center text-slate-500 text-sm mt-12">
+          NOVA © 2026 · Education for everyone
+        </footer>
+
+      </div>
+    </main>
+  );
+}
