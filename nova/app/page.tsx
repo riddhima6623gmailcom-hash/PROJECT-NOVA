@@ -34,10 +34,31 @@ export default function Home() {
   const [language, setLanguage] = useState("English");
   const [started, setStarted] = useState(false);
   const [active, setActive] = useState("");
+  const [image, setImage] = useState<{mimeType:string; data:string; name:string} | null>(null);
+  const [reading, setReading] = useState(false);
   const [question, setQuestion] = useState("");
   const [answer, setAnswer] = useState("");
   const [loading, setLoading] = useState(false);
   const [history, setHistory] = useState<{role: "user" | "model"; text: string}[]>([]);
+
+  const [saveChats, setSaveChats] = useState(false);
+  const [notes, setNotes] = useState("");
+  const [storageError, setStorageError] = useState(false);
+  function restoreChats() {
+    try {
+      const saved = JSON.parse(localStorage.getItem("nova-local-chat-v1") || "[]");
+      if (Array.isArray(saved)) setHistory(saved.filter(m => m && (m.role === "user" || m.role === "model") && typeof m.text === "string").slice(-10));
+      setSaveChats(true);
+    } catch { setStorageError(true); }
+  }
+  useEffect(() => {
+    if (!saveChats) return;
+    try { localStorage.setItem("nova-local-chat-v1", JSON.stringify(history)); } catch { /* Storage may be unavailable. */ }
+  }, [history, saveChats]);
+  function clearSavedChats() {
+    try { localStorage.removeItem("nova-local-chat-v1"); } catch { setStorageError(true); }
+    setSaveChats(false); setHistory([]); setAnswer(""); setNotes("");
+  }
 
   const bottom = useRef<HTMLDivElement>(null);
   const [copied, setCopied] = useState(-1);
@@ -46,8 +67,19 @@ export default function Home() {
     try { await navigator.clipboard.writeText(text); setCopied(index); } catch { setCopied(-2); }
   }
 
+  async function attachPhoto(file?: File) {
+    if (!file) return;
+    setImage(null); setAnswer("");
+    if (! ["image/jpeg", "image/png", "image/webp"].includes(file.type) || file.size > 2 * 1024 * 1024) { setAnswer("Choose a JPG, PNG or WebP image up to 2 MB."); return; }
+    setReading(true);
+    try {
+      const data = await new Promise<string>((resolve, reject) => { const reader = new FileReader(); reader.onload = () => resolve(String(reader.result).split(",")[1]); reader.onerror = reject; reader.readAsDataURL(file); });
+      setImage({mimeType:file.type, data, name:file.name});
+    } catch { setAnswer("Could not read this photo."); } finally { setReading(false); }
+  }
   async function askNova() {
-    if (!question.trim() || loading) return;
+    if ((!question.trim() && !image) || loading || reading) return;
+    const prompt = question.trim() || "Explain and solve the question in this photo.";
 
     setLoading(true);
     setAnswer("");
@@ -60,7 +92,8 @@ export default function Home() {
         },
         body: JSON.stringify({
           history: history.slice(-10),
-          message: `Student level: ${standard}. Board: ${board}. Answer in ${language}. Question: ${question}`,
+          message: `Student level: ${standard}. Board: ${board}. Answer in ${language}. Question: ${prompt}`,
+          image: image ? {mimeType:image.mimeType, data:image.data} : undefined,
         }),
       });
 
@@ -72,8 +105,8 @@ export default function Home() {
 
       if (typeof data.answer !== "string") throw new Error("No answer received.");
       setAnswer(data.answer);
-      setHistory(old => [...old, {role: "user", text: question}, {role: "model", text: data.answer}].slice(-10) as typeof old);
-      setQuestion("");
+      setHistory(old => [...old, {role: "user", text: prompt + (image ? " [Photo attached]" : "")}, {role: "model", text: data.answer}].slice(-10) as typeof old);
+      setQuestion(""); setImage(null);
     } catch (error) {
       setAnswer(
         error instanceof Error
@@ -104,12 +137,13 @@ export default function Home() {
 
           {started && (
             <button
-              disabled={loading}
+              disabled={loading || reading}
               onClick={() => {
                 setStarted(false);
+                setSaveChats(false); setNotes("");
                 setHistory([]);
                 setActive("");
-                setQuestion("");
+                setQuestion(""); setImage(null);
                 setAnswer("");
               }}
               className="rounded-xl border border-white/20 px-4 py-2"
@@ -296,16 +330,30 @@ export default function Home() {
                       Your personal AI tutor. Ask anything you want to learn! Do not share private information.
                     </p>
 
-                    <button disabled={loading} onClick={() => {setHistory([]); setAnswer(""); setQuestion("");}} className="text-violet-300 underline">New chat</button>
+                    <div className="rounded-xl border border-white/15 p-3 space-y-2">
+                      <p className="text-sm text-slate-300">Optional local chat storage: saved on this browser only. Avoid using it on shared devices. Photos themselves are not saved.</p>
+                      <button disabled={loading || reading || saveChats} onClick={restoreChats} className="underline text-violet-300">{saveChats ? "Local saving enabled" : "Enable / restore saved chats"}</button>
+                      <button disabled={loading || reading} onClick={clearSavedChats} className="ml-4 underline text-violet-300">Clear saved chats</button>
+                      {storageError && <p role="alert">Browser storage unavailable.</p>}
+                    </div>
+                    <button disabled={loading || reading} onClick={() => {setHistory([]); setAnswer(""); setQuestion(""); setImage(null);}} className="text-violet-300 underline">New chat</button>
                     {history.map((m,i) => <div key={i} className={m.role === "user" ? "ml-auto max-w-[85%] rounded-2xl bg-violet-900/50 p-4" : "rounded-2xl border border-violet-400/20 bg-[#100d20] p-5"}><strong className="block mb-3 text-violet-300">{m.role === "user" ? "You" : "✦ NOVA AI"}</strong>{m.role === "model" ? <><FormattedAnswer text={m.text}/><button onClick={() => copyAnswer(m.text,i)} className="mt-4 rounded-lg border border-white/20 px-3 py-2 text-sm">{copied === i ? "Copied!" : "Copy answer"}</button></> : <p className="whitespace-pre-wrap break-words">{m.text}</p>}</div>)}
                     {copied === -2 && <p role="status">Copy unavailable. Select the answer text manually.</p>}
                     {loading && <p role="status" className="animate-pulse text-violet-300">✦ NOVA is thinking…</p>}
                     {answer && answer !== history[history.length-1]?.text && <p role="alert" className="text-red-300">{answer}</p>}
+                    <div className="rounded-xl border border-violet-400/30 p-3 space-y-2">
+                      <label className="block text-violet-300">📷 Attach homework photo (JPG, PNG, WebP; max 2 MB)
+                        <input type="file" accept="image/jpeg,image/png,image/webp" disabled={loading || reading} className="block mt-2 w-full text-sm" onChange={e => {void attachPhoto(e.target.files?.[0]); e.target.value = "";}} />
+                      </label>
+                      <p className="text-xs text-slate-400">Photos are sent to the AI provider. Avoid faces and personal information.</p>
+                      {reading && <p>Reading photo…</p>}
+                      {image && <div><p className="break-all">{image.name}</p><button disabled={loading} onClick={()=>setImage(null)} className="underline">Remove photo</button></div>}
+                    </div>
                     <textarea
                       className={field}
                       rows={5}
                       maxLength={2000}
-                      disabled={loading}
+                      disabled={loading || reading}
                       placeholder="Ask NOVA anything..."
                       aria-label="Ask NOVA"
                       value={question}
@@ -314,12 +362,19 @@ export default function Home() {
 
                     <button
                       onClick={askNova}
-                      disabled={loading || !question.trim()}
+                      disabled={loading || reading || (!question.trim() && !image)}
                       className="w-full rounded-2xl bg-gradient-to-r from-violet-600 to-fuchsia-600 p-4 font-bold disabled:opacity-50"
                     >
                       {loading ? "NOVA is thinking..." : "✦ Ask NOVA"}
                     </button>
 
+                    <div className="rounded-xl border border-white/15 p-4 space-y-3">
+                      <h3 className="font-bold text-violet-300">Smart revision notes</h3>
+                      <button disabled={loading || reading || !history.length} onClick={() => setQuestion("Create concise revision notes from our previous discussion, with key definitions and 3 practice questions.")} className="rounded-lg bg-violet-700 px-3 py-2">Prepare AI notes prompt</button>
+                      <p className="text-xs text-slate-400">Click Ask NOVA to generate notes, then copy useful points into your notebook below.</p>
+                      <textarea aria-label="Personal notes" className={field} rows={4} value={notes} onChange={e=>setNotes(e.target.value)} placeholder="Your personal revision notes (this session)" />
+                      <button disabled={!notes.trim()} onClick={()=>{const url=URL.createObjectURL(new Blob([notes],{type:"text/plain"})); const a=document.createElement("a"); a.href=url; a.download="NOVA-notes.txt"; a.click(); URL.revokeObjectURL(url);}} className="underline text-violet-300">Download notes</button>
+                    </div>
                     <div ref={bottom}/>
                   </div>
                 ) : (
