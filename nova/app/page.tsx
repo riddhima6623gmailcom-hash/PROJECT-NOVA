@@ -2,6 +2,8 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
+import Image from "next/image";
+import novaWings from "./nova-wings.webp";
 
 const modules = [
   { icon: "📚", name: "NOVA Academy", desc: "Learn every subject", color: "#a78bfa" },
@@ -24,6 +26,40 @@ function FormattedAnswer({ text }: { text: string }) {
     if (/^\s*[-*]\s/.test(line)) return <p key={i} className="pl-3">• {inline(line.replace(/^\s*[-*]\s/,""))}</p>;
     return line.trim() ? <p key={i}>{inline(line)}</p> : <div key={i} className="h-2"/>;
   })}</div>;
+}
+
+function Academy({standard,board,language}:{standard:string;board:string;language:string}) {
+  const [mode,setMode]=useState<'chapter'|'dictionary'>('chapter');
+  const [topic,setTopic]=useState(''); const [book,setBook]=useState(''); const [subject,setSubject]=useState('English');
+  const [lang,setLang]=useState(language); const [custom,setCustom]=useState('');
+  const [result,setResult]=useState(''); const [error,setError]=useState(''); const [busy,setBusy]=useState(false);
+  const [follow,setFollow]=useState(''); const [photo,setPhoto]=useState<{mimeType:string;data:string}|null>(null); const [reading,setReading]=useState(false);
+  const [saved,setSaved]=useState<{title:string;text:string}[]>([]);
+  const [history,setHistory]=useState<{role:'user'|'model';text:string}[]>([]);
+  const field='w-full rounded-xl border border-white/20 bg-[#100d20] p-3 text-white';
+  const btn='rounded-xl border border-violet-400/30 bg-violet-900/40 p-3 text-left disabled:opacity-40';
+  const target=lang==='Other'?custom.trim():lang;
+  function reset(){setResult('');setHistory([]);setError('');}
+  async function run(action:string){
+    if(busy||reading||!topic.trim()||!target)return;
+    setBusy(true);setError('');
+    const prompt=`Academy mode: ${mode}. Class ${standard}; board ${board}; subject ${subject}; book ${book||'not specified'}. Respond in ${target}. Topic or word: ${topic}. Task: ${action}. Use age-appropriate explanations. For a textbook-specific title, do not invent plot, characters, quotations or textbook questions; if unsure ask for book or page photo before giving chapter-specific details. Distinguish general knowledge from textbook content. For dictionary requests give meaning, pronunciation, part of speech, example and translation, and relevant synonyms and antonyms; explain multiple senses if needed. Do not request private information.`;
+    try {const r=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:prompt,history:history.slice(-6),image:photo||undefined})});const d=await r.json();if(!r.ok||typeof d.answer!=='string')throw Error(d.error||'No answer received');setResult(d.answer);setHistory(h=>[...h,{role:'user' as const,text:prompt},{role:'model' as const,text:d.answer}].slice(-6));}catch(e){setError(e instanceof Error?e.message:'Try again');}finally{setBusy(false);}
+  }
+  async function attach(f?:File){if(!f)return;setPhoto(null);if(!['image/jpeg','image/png','image/webp'].includes(f.type)||f.size>2*1024*1024){setError('Choose JPG, PNG or WebP up to 2 MB');return;}setReading(true);try{const data=await new Promise<string>((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(String(r.result).split(',')[1]);r.onerror=reject;r.readAsDataURL(f);});setPhoto({mimeType:f.type,data});reset();}catch{setError('Cannot read photo');}finally{setReading(false);}}
+  const actions=['Full explanation','Chapter summary','Characters and moral (if relevant)','Word meanings','Questions and answers','MCQ practice (hide answers until requested)','Fill in the blanks','True or false','Important exam practice questions','Flashcards (question and answer pairs)','Revision notes','Teach NOVA back: ask me one question at a time'];
+  return <div className="mt-6 space-y-4"><p className="text-violet-200">Your personal classroom • Class {standard} • {board}</p>
+    <div className="grid grid-cols-2 gap-2"><button disabled={busy||reading} className={btn} onClick={()=>{setMode('chapter');setTopic('');setPhoto(null);reset();}}>📚 Smart Chapter</button><button disabled={busy||reading} className={btn} onClick={()=>{setMode('dictionary');setTopic('');setPhoto(null);reset();}}>🔤 Smart Dictionary</button></div>
+    <h3 className="text-xl font-bold">{mode==='chapter'?'Learn any chapter':'Find any word meaning'}</h3>
+    {mode==='chapter'&&<><label>Subject<select disabled={busy} className={field} value={subject} onChange={e=>{setSubject(e.target.value);reset();}}>{['English','Mathematics','Science','EVS','Social Studies','History','Geography','Hindi','Gujarati','Marathi','Computer Science','Economics','Other'].map(s=><option key={s}>{s}</option>)}</select></label><label>Textbook name (optional)<input disabled={busy} maxLength={150} className={field} value={book} onChange={e=>{setBook(e.target.value);reset();}}/></label></>}
+    <label>{mode==='chapter'?'Chapter name':'Word or phrase'}<input disabled={busy} maxLength={200} className={field} value={topic} placeholder={mode==='chapter'?'The Greedy Barber':'Greedy'} onChange={e=>{setTopic(e.target.value);reset();}}/></label>
+    <label>Answer language<select disabled={busy} className={field} value={lang} onChange={e=>{setLang(e.target.value);reset();}}>{['English','Hindi','Gujarati','Marathi','Tamil','Telugu','Bengali','Urdu','Other'].map(s=><option key={s}>{s}</option>)}</select></label>{lang==='Other'&&<input aria-label="Custom language" disabled={busy} className={field} maxLength={50} value={custom} onChange={e=>{setCustom(e.target.value);reset();}}/>}
+    {mode==='chapter'&&<div><label>Textbook photo (optional, max 2 MB)<input disabled={busy||reading} type="file" accept="image/jpeg,image/png,image/webp" className="block w-full" onChange={e=>{void attach(e.target.files?.[0]);e.target.value='';}}/></label><p className="text-xs text-slate-400">Sent to AI provider. Avoid personal information.</p>{photo&&<button disabled={busy} onClick={()=>{setPhoto(null);reset();}}>Remove photo</button>}</div>}
+    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">{(mode==='chapter'?actions:['Meaning and examples','Translate word or sentence','Synonyms and antonyms','Spelling and pronunciation']).map(a=><button key={a} className={btn} disabled={busy||reading||!topic.trim()||!target} onClick={()=>void run(a)}>{a}</button>)}</div>
+    {busy&&<p role="status">✦ NOVA is preparing your lesson…</p>}{error&&<p role="alert" className="text-red-300">{error}</p>}
+    {result&&<div className="rounded-2xl bg-[#100d20] p-4 space-y-3"><FormattedAnswer text={result}/><button className={btn} onClick={()=>setSaved(s=>[...s,{title:topic,text:result}])}>Save to session notebook</button><button className={btn} onClick={()=>{if('speechSynthesis' in window){const u=new SpeechSynthesisUtterance(result.replace(/[*#]/g,''));u.lang=({Hindi:'hi-IN',Gujarati:'gu-IN',Marathi:'mr-IN',English:'en-IN',Tamil:'ta-IN',Telugu:'te-IN',Bengali:'bn-IN',Urdu:'ur-IN'} as Record<string,string>)[target]||'';window.speechSynthesis.cancel();window.speechSynthesis.speak(u);}else setError('Read aloud unavailable on this device');}}>Read aloud</button><button className={btn} onClick={()=>{if('speechSynthesis' in window)window.speechSynthesis.cancel();}}>Stop audio</button><input className={field} aria-label="Follow-up" placeholder="Ask a follow-up question" maxLength={500} value={follow} onChange={e=>setFollow(e.target.value)}/><button className={btn} disabled={busy||!follow.trim()} onClick={()=>{void run(follow);setFollow('');}}>Ask follow-up</button></div>}
+    {saved.length>0&&<div className="space-y-2"><h3>Session notebook ({saved.length})</h3>{saved.map((s,i)=><details key={i}><summary>{s.title}</summary><FormattedAnswer text={s.text}/></details>)}<button className={btn} onClick={()=>{const url=URL.createObjectURL(new Blob([saved.map(s=>s.title+'\n'+s.text).join('\n\n')],{type:'text/plain'}));const a=document.createElement('a');a.href=url;a.download='NOVA-academy-notes.txt';a.click();URL.revokeObjectURL(url);}}>Download notebook</button><button className={btn} onClick={()=>setSaved([])}>Clear notebook</button></div>}
+  </div>;
 }
 
 export default function Home() {
@@ -126,13 +162,16 @@ export default function Home() {
       <div className="mx-auto max-w-6xl">
 
         <header className="flex items-center justify-between mb-12">
-          <div>
-            <h1 className="text-3xl font-bold tracking-[0.3em] text-violet-300">
+          <div className="flex items-center gap-3">
+            <Image src={novaWings} alt="NOVA logo" width={96} height={96} className="rounded-xl shrink-0" priority />
+            <div>
+            <h1 className="text-2xl sm:text-3xl font-bold tracking-[0.15em] text-violet-300">
               ✦ NOVA
             </h1>
             <p className="text-xs tracking-widest text-slate-400 mt-2">
               LEARN. EXPLORE. EVOLVE.
             </p>
+            </div>
           </div>
 
           {started && (
@@ -377,6 +416,8 @@ export default function Home() {
                     </div>
                     <div ref={bottom}/>
                   </div>
+                ) : active === "NOVA Academy" ? (
+                  <Academy standard={standard} board={board} language={language}/>
                 ) : (
                   <p className="mt-4 text-slate-300">
                     This learning module is under development.
