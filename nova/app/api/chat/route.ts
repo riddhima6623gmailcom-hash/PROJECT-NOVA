@@ -1,5 +1,7 @@
 import { NextResponse } from "next/server";
 
+export const maxDuration = 60;
+
 export async function POST(request: Request) {
   try {
     const { message, history, image } = await request.json();
@@ -7,7 +9,7 @@ export async function POST(request: Request) {
       return NextResponse.json({error:"Invalid photo. Use JPG, PNG or WebP up to 2 MB."}, {status:400});
     }
 
-    if (typeof message !== "string" || !message.trim() || message.length > 2500) {
+    if (typeof message !== "string" || !message.trim() || message.length > 6000) {
       return NextResponse.json(
         { error: "Please enter a question." },
         { status: 400 }
@@ -23,14 +25,15 @@ export async function POST(request: Request) {
       );
     }
 
-    const model =
-      process.env.GEMINI_MODEL || "gemini-flash-latest";
-
-    const response = await fetch(
+    const models = [...new Set(["gemini-flash-lite-latest", process.env.GEMINI_MODEL || "gemini-flash-latest"])];
+    let lastStatus = 503;
+    for (const model of [...models, models[0]]) {
+    let response: Response;
+    try { response = await fetch(
       `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
       {
         method: "POST",
-        signal: AbortSignal.timeout(25000),
+        signal: AbortSignal.timeout(15000),
         headers: {
           "Content-Type": "application/json",
           "x-goog-api-key": apiKey,
@@ -62,10 +65,12 @@ Never invent facts. Admit uncertainty. Do not solicit personal information. Keep
           ]
         })
       }
-    );
+    ); } catch { lastStatus = 503; continue; }
 
     if (!response.ok) {
-      console.error("Gemini status:", response.status);
+      console.error("Gemini status:", response.status, "model:", model);
+      lastStatus = response.status;
+      if ([404,429,500,502,503,504].includes(lastStatus)) { await new Promise(r => setTimeout(r, 400)); continue; }
 
       return NextResponse.json(
         { error: response.status === 429 ? "AI usage limit reached. Try again later." : response.status === 404 ? "AI model unavailable. Check GEMINI_MODEL in Vercel." : "NOVA AI is temporarily unavailable." },
@@ -79,9 +84,9 @@ Never invent facts. Admit uncertainty. Do not solicit personal information. Keep
       ?.map((part: { text?: string }) => part.text || "")
       .join("\n");
 
-    return NextResponse.json({
-      answer: answer || "Please try another question."
-    });
+    if (answer) return NextResponse.json({answer});
+    }
+    return NextResponse.json({error: lastStatus === 429 ? "Free AI usage limit reached. Try again later." : "AI provider is busy or unavailable. Please try again shortly."}, {status:503});
 
   } catch {
     return NextResponse.json(
