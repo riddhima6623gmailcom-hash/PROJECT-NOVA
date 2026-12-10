@@ -3,7 +3,8 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import {Brain, AcademyStudio, Lab} from "./studio";
+import {Brain, AcademyStudio} from "./studio";
+import Lab from "./lab";
 import novaWings from "./nova-wings.webp";
 
 const modules = [
