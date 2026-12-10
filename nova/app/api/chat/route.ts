@@ -4,7 +4,9 @@ export const maxDuration = 60;
 
 export async function POST(request: Request) {
   try {
-    const { message, history, image } = await request.json();
+    const { message, history, image, images } = await request.json();
+    const photos = images === undefined ? (image ? [image] : []) : images;
+    if (!Array.isArray(photos) || photos.length > 10 || photos.some(p => !p || !["image/jpeg","image/png","image/webp"].includes(p.mimeType) || typeof p.data !== "string" || p.data.length > 2796204 || !/^[A-Za-z0-9+/]+={0,2}$/.test(p.data)) || photos.reduce((n,p)=>n+p.data.length,0)>3700000) return NextResponse.json({error:"Invalid photos or total upload too large."},{status:400});
     if (image !== undefined && (!image || !["image/jpeg", "image/png", "image/webp"].includes(image.mimeType) || typeof image.data !== "string" || image.data.length > 2796204 || !/^[A-Za-z0-9+/]+={0,2}$/.test(image.data))) {
       return NextResponse.json({error:"Invalid photo. Use JPG, PNG or WebP up to 2 MB."}, {status:400});
     }
@@ -25,7 +27,7 @@ export async function POST(request: Request) {
       );
     }
 
-    const models = [...new Set(["gemini-flash-lite-latest", process.env.GEMINI_MODEL || "gemini-flash-latest"])];
+    const models = [...new Set([process.env.GEMINI_MODEL || "gemini-flash-lite-latest", "gemini-flash-lite-latest"])];
     let lastStatus = 503;
     for (const model of [...models, models[0]]) {
     let response: Response;
@@ -60,7 +62,7 @@ Never invent facts. Admit uncertainty. Do not solicit personal information. Keep
             ...(Array.isArray(history) ? history.slice(-10).filter((m) => m && (m.role === "user" || m.role === "model") && typeof m.text === "string").map((m) => ({role: m.role, parts: [{text: m.text.slice(0, 4000)}]})) : []),
             {
               role: "user",
-              parts: [{ text: message }, ...(image ? [{inlineData: {mimeType: image.mimeType, data: image.data}}] : [])]
+              parts: [{ text: message }, ...photos.map(p => ({inlineData: {mimeType:p.mimeType,data:p.data}}))]
             }
           ]
         })
