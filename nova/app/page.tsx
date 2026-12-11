@@ -5,13 +5,14 @@ import { useState } from "react";
 import Image from "next/image";
 import {Brain, AcademyStudio} from "./studio";
 import Lab from "./lab";
+import Skills from "./skills";
 import novaWings from "./nova-wings.webp";
 
 const modules = [
   { icon: "📚", name: "NOVA Academy", desc: "Learn every subject", color: "#a78bfa" },
   { icon: "🧠", name: "NOVA Brain", desc: "Your personal AI tutor", color: "#f9a8d4" },
   { icon: "🔬", name: "NOVA Lab", desc: "Explore science and diagrams", color: "#67e8f9" },
-  { icon: "💻", name: "NOVA Skills", desc: "Build real-world skills", color: "#86efac" },
+  { icon: "🌟", name: "NOVA Skills", desc: "Build real-world skills", color: "#86efac" },
   { icon: "🚀", name: "NOVA Career", desc: "Discover your future", color: "#fdba74" },
   { icon: "📝", name: "Exam Center", desc: "Prepare with confidence", color: "#fde68a" },
   { icon: "💡", name: "NOVA Projects", desc: "Turn ideas into reality", color: "#93c5fd" },
@@ -229,7 +230,7 @@ export default function Home() {
                 <button onClick={() => setActive("")} className="mb-6 text-violet-300 underline">← Back to Dashboard</button>
                 <h2 className="text-3xl font-bold">{active}</h2>
 
-                {active === "NOVA Brain" ? <Brain standard={standard} board={board} language={language}/> : active === "NOVA Academy" ? <AcademyStudio standard={standard} board={board} language={language}/> : active === "NOVA Lab" ? <Lab standard={standard} board={board} language={language}/> : <p className="mt-4 text-slate-300">This learning module is under development.</p>}
+                {active === "NOVA Brain" ? <Brain standard={standard} board={board} language={language}/> : active === "NOVA Academy" ? <AcademyStudio standard={standard} board={board} language={language}/> : active === "NOVA Lab" ? <Lab standard={standard} board={board} language={language}/> : active === "NOVA Skills" ? <Skills standard={standard} language={language}/> : <p className="mt-4 text-slate-300">This learning module is under development.</p>}
 
                 <button
                   onClick={() => setActive("")}
