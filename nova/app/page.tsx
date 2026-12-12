@@ -33,12 +33,12 @@ export default function Home() {
     "w-full rounded-2xl border border-white/15 bg-white/5 p-4 text-white outline-none focus:border-violet-400";
 
   return (
-    <main className="min-h-screen bg-[#0b0818] text-white px-5 py-10 font-sans">
+    <main className="nova-shell min-h-screen text-white px-3 sm:px-6 py-5 sm:py-10 font-sans">
       <div className="mx-auto max-w-6xl">
 
-        <header className="flex items-center justify-between mb-12">
+        <header className="flex flex-wrap items-center justify-between gap-3 mb-7 sm:mb-12">
           <div className="flex items-center gap-3">
-            <Image src={novaWings} alt="NOVA logo" width={96} height={96} className="rounded-xl shrink-0" priority />
+            <Image src={novaWings} alt="NOVA logo" width={96} height={96} className="rounded-2xl shrink-0 w-14 h-14 sm:w-20 sm:h-20" priority />
             <div>
             <h1 className="text-2xl sm:text-3xl font-bold tracking-[0.15em] text-violet-300">
               ✦ NOVA
@@ -63,14 +63,14 @@ export default function Home() {
         </header>
 
         {!started ? (
-          <section className="mx-auto max-w-lg rounded-[32px] border border-violet-400/20 bg-gradient-to-br from-[#211638] to-[#100d20] p-8 shadow-2xl">
+          <section className="mx-auto max-w-lg rounded-[32px] border border-violet-400/20 bg-gradient-to-br from-[#211638] to-[#100d20] p-5 sm:p-8 shadow-2xl nova-welcome">
 
             <div className="text-center mb-8">
-              <div className="text-6xl mb-5">✦</div>
+              <div className="nova-star text-6xl mb-5">✦</div>
               <p className="text-violet-300 text-sm tracking-widest">
                 YOUR FUTURE STARTS HERE
               </p>
-              <h2 className="text-4xl font-bold mt-3">
+              <h2 className="text-3xl sm:text-4xl font-bold mt-3">
                 Welcome to NOVA
               </h2>
               <p className="text-slate-400 mt-3">
@@ -175,13 +175,13 @@ export default function Home() {
         ) : (
           <>
             {!active && <>
-            <section className="rounded-[32px] border border-violet-400/20 bg-gradient-to-r from-[#38205e] to-[#18132c] p-8 mb-8">
+            <section className="rounded-[32px] border border-violet-400/20 bg-gradient-to-r from-[#38205e] to-[#18132c] p-5 sm:p-8 mb-8 nova-hero">
 
               <p className="text-violet-300 tracking-widest text-sm">
                 YOUR LEARNING UNIVERSE
               </p>
 
-              <h2 className="text-4xl font-bold mt-4">
+              <h2 className="text-3xl sm:text-4xl font-bold mt-4 break-words">
                 Hello, {name}! ✨
               </h2>
 
@@ -198,17 +198,18 @@ export default function Home() {
               Explore NOVA
             </h2>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
               {modules.map((m) => (
                 <button
                   key={m.name}
+                  style={{borderColor:m.color+"55",background:`linear-gradient(145deg, ${m.color}20, #17142d 75%)`}}
                   onClick={() => { setActive(m.name); window.scrollTo(0, 0); }}
-                  className="rounded-3xl border border-white/10 bg-[#181326] p-6 text-left transition hover:-translate-y-1 hover:border-violet-400"
+                  className="nova-module rounded-3xl border p-3 sm:p-6 text-left transition hover:-translate-y-1 min-w-0"
                 >
-                  <div className="text-4xl mb-5">{m.icon}</div>
+                  <div className="nova-module-icon text-3xl sm:text-4xl mb-3">{m.icon}</div>
 
                   <h3
-                    className="text-xl font-bold"
+                    className="text-base sm:text-xl font-bold break-words"
                     style={{ color: m.color }}
                   >
                     {m.name}
@@ -227,10 +228,10 @@ export default function Home() {
 
             </>}
             {active && (
-              <section className="mt-8 rounded-3xl border border-violet-400/20 bg-[#181326] p-8">
+              <section className="nova-content mt-4 rounded-3xl border border-violet-400/20 bg-[#181326] p-3 sm:p-8 min-w-0">
 
                 <button onClick={() => setActive("")} className="mb-6 text-violet-300 underline">← Back to Dashboard</button>
-                <h2 className="text-3xl font-bold">{active}</h2>
+                <h2 className="text-2xl sm:text-3xl font-bold">{active}</h2>
 
                 {active === "NOVA Brain" ? <Brain standard={standard} board={board} language={language}/> : active === "NOVA Academy" ? <AcademyStudio standard={standard} board={board} language={language}/> : active === "NOVA Lab" ? <Lab standard={standard} board={board} language={language}/> : active === "NOVA Skills" ? <Skills standard={standard} language={language}/> : active === "NOVA Career" ? <Career standard={standard} board={board} language={language}/> : active === "Exam Center" ? <Exam standard={standard} board={board} language={language}/> : active === "NOVA Projects" ? <Projects standard={standard} board={board} language={language}/> : active === "NOVA Wellbeing" ? <Wellbeing standard={standard} board={board} language={language}/> : <p className="mt-4 text-slate-300">This learning module is under development.</p>}
 
