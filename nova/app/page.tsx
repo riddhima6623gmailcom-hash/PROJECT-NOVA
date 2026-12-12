@@ -240,7 +240,7 @@ export default function Home() {
         ) : (
           <>
             {!active && <>
-            <PremiumBanner onOpen={()=>{setActive("NOVA Premium");window.scrollTo(0,0);}}/>
+            
             <section className="rounded-[32px] border border-violet-400/20 bg-gradient-to-r from-[#38205e] to-[#18132c] p-5 sm:p-8 mb-8 nova-hero">
 
               <p className="text-violet-300 tracking-widest text-sm">
@@ -262,8 +262,8 @@ export default function Home() {
 
             <div className="mb-5"><p className="nova-eyebrow">YOUR SPACE TO GROW</p><h2 className="text-2xl font-semibold">Explore NOVA</h2><p className="text-slate-400 mt-1">Choose a world to explore today.</p></div>
 
-            <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
-              {modules.filter(m=>m.name!=="NOVA Projects").map((m) => (
+            {[{title:"Study & practice",hi:"पढ़ाई और अभ्यास",gu:"અભ્યાસ અને પ્રેક્ટિસ",names:["NOVA Academy","NOVA Brain","Exam Center"]},{title:"Explore & grow",hi:"खोजें और सीखें",gu:"શોધો અને શીખો",names:["Experiment Book","NOVA Skills","NOVA Career","NOVA Wellbeing"]}].map(group=><section key={group.title} className="mb-7"><h3 className="text-xl font-bold text-amber-100 mb-3">{language==="Hindi"?group.hi:language==="Gujarati"?group.gu:group.title}</h3><div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              {modules.filter(m=>group.names.includes(m.name)).map((m) => (
                 <button
                   key={m.name}
                   style={{borderColor:m.color+"55",background:`linear-gradient(145deg, ${m.color}20, #17142d 75%)`}}
@@ -288,8 +288,8 @@ export default function Home() {
                   </p>
                 </button>
               ))}
-            </div>
-
+            </div></section>)}
+            <PremiumBanner onOpen={()=>{setActive("NOVA Premium");window.scrollTo(0,0);}}/>
             </>}
             {active && (
               <section key={active} className="nova-content mt-4 rounded-3xl border border-violet-400/20 bg-[#181326] p-3 sm:p-8 min-w-0">
