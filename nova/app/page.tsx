@@ -7,6 +7,7 @@ import {Brain, AcademyStudio} from "./studio";
 import Lab from "./lab";
 import Skills from "./skills";
 import {Career, Exam} from "./future";
+import {Projects, Wellbeing} from "./growth";
 import novaWings from "./nova-wings.webp";
 
 const modules = [
@@ -231,7 +232,7 @@ export default function Home() {
                 <button onClick={() => setActive("")} className="mb-6 text-violet-300 underline">← Back to Dashboard</button>
                 <h2 className="text-3xl font-bold">{active}</h2>
 
-                {active === "NOVA Brain" ? <Brain standard={standard} board={board} language={language}/> : active === "NOVA Academy" ? <AcademyStudio standard={standard} board={board} language={language}/> : active === "NOVA Lab" ? <Lab standard={standard} board={board} language={language}/> : active === "NOVA Skills" ? <Skills standard={standard} language={language}/> : active === "NOVA Career" ? <Career standard={standard} board={board} language={language}/> : active === "Exam Center" ? <Exam standard={standard} board={board} language={language}/> : <p className="mt-4 text-slate-300">This learning module is under development.</p>}
+                {active === "NOVA Brain" ? <Brain standard={standard} board={board} language={language}/> : active === "NOVA Academy" ? <AcademyStudio standard={standard} board={board} language={language}/> : active === "NOVA Lab" ? <Lab standard={standard} board={board} language={language}/> : active === "NOVA Skills" ? <Skills standard={standard} language={language}/> : active === "NOVA Career" ? <Career standard={standard} board={board} language={language}/> : active === "Exam Center" ? <Exam standard={standard} board={board} language={language}/> : active === "NOVA Projects" ? <Projects standard={standard} board={board} language={language}/> : active === "NOVA Wellbeing" ? <Wellbeing standard={standard} board={board} language={language}/> : <p className="mt-4 text-slate-300">This learning module is under development.</p>}
 
                 <button
                   onClick={() => setActive("")}
