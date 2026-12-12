@@ -30,6 +30,40 @@ export default function Home() {
   const [started, setStarted] = useState(false);
   const [active, setActive] = useState("");
   const [light, setLight] = useState(false);
+  const [parentName, setParentName] = useState("");
+  const [email, setEmail] = useState("");
+  const [phone, setPhone] = useState("");
+  const [consent, setConsent] = useState(false);
+  const [otp, setOtp] = useState("");
+  const [sent, setSent] = useState(false);
+  const [verified, setVerified] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [notice, setNotice] = useState("");
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
+  async function authRequest(path: string, body: object, token?: string, method = "POST") {
+    if (!url || !key) throw new Error("Login configuration missing.");
+    const res = await fetch(url + path, {method, headers: {apikey: key, "Content-Type": "application/json", ...(token ? {Authorization: `Bearer ${token}`} : {}), ...(path.includes("/rest/") ? {Prefer: "resolution=merge-duplicates,return=minimal"} : {})}, body: JSON.stringify(body)});
+    if (!res.ok) throw new Error("Request failed. Please check your details or try again later.");
+    return res.status === 204 || res.headers.get("content-length") === "0" ? null : await res.text().then(t => t ? JSON.parse(t) : null);
+  }
+  function resetVerification() { setVerified(false); setSent(false); setOtp(""); setNotice(""); }
+  async function sendCode() {
+    if (busy || !consent || !parentName.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {setNotice("Parent name, valid email and consent are required."); return;}
+    setBusy(true); setVerified(false);
+    try { await authRequest("/auth/v1/otp", {email: email.trim(), create_user: true}); setSent(true); setNotice("Check your email for the verification code."); } catch(e) {setNotice(e instanceof Error ? e.message : "Could not send code.");} finally {setBusy(false);}
+  }
+  async function verifyCode() {
+    if (busy || !sent || !consent || !otp.trim()) return;
+    setBusy(true);
+    try {
+      const session = await authRequest("/auth/v1/verify", {email: email.trim(), token: otp.trim(), type: "email"});
+      if (!session?.access_token || !session?.user?.id) throw new Error("Verification failed.");
+      await authRequest("/rest/v1/nova_parents?on_conflict=id", {id: session.user.id, full_name: parentName.trim(), phone: phone.trim() || null, language}, session.access_token);
+      setVerified(true); setNotice("Parent email verified. You can begin your journey."); setOtp("");
+    } catch(e) {setNotice(e instanceof Error ? e.message : "Verification failed.");} finally {setBusy(false);}
+  }
+
   useEffect(() => { try { setLight(localStorage.getItem("nova-theme") === "light"); } catch {} }, []);
   function toggleTheme() { const next = !light; setLight(next); try { localStorage.setItem("nova-theme", next ? "light" : "dark"); } catch {} }
   const field =
@@ -57,7 +91,7 @@ export default function Home() {
           {started && (
             <button
               onClick={() => {
-                setStarted(false);
+                setStarted(false); resetVerification(); setConsent(false); setParentName(""); setEmail(""); setPhone("");
                 setActive("");
               }}
               className="rounded-xl border border-white/20 px-4 py-2"
@@ -88,7 +122,7 @@ export default function Home() {
               className="space-y-4"
               onSubmit={(e) => {
                 e.preventDefault();
-                if (name.trim() && standard && board) {
+                if (name.trim() && standard && board && verified && consent && !busy) {
                   setStarted(true);
                 }
               }}
@@ -160,7 +194,7 @@ export default function Home() {
                 className={field}
                 value={language}
                 aria-label="Preferred language"
-                onChange={(e) => setLanguage(e.target.value)}
+                onChange={(e) => {setLanguage(e.target.value); resetVerification();}}
               >
                 {["English", "Hindi", "Gujarati", "Marathi"].map((l) => (
                   <option className="bg-[#211638]" key={l}>
@@ -169,7 +203,18 @@ export default function Home() {
                 ))}
               </select>
 
-              <button className="w-full rounded-2xl bg-gradient-to-r from-violet-600 to-fuchsia-600 p-4 font-bold hover:opacity-90">
+              <section className="rounded-2xl border border-violet-400/30 p-4 space-y-3">
+                <h3 className="text-xl font-bold text-violet-300">Parent Verification</h3>
+                <p className="text-sm text-slate-300">Setup preview: adult test accounts only. Do not enter real student information. Parent contact details are used for account access, not marketing.</p>
+                <input className={field} aria-label="Parent full name" placeholder="Parent full name" value={parentName} disabled={busy} onChange={e=>{setParentName(e.target.value);resetVerification();}} required />
+                <input className={field} type="email" aria-label="Parent email" placeholder="Parent email" value={email} disabled={busy} onChange={e=>{setEmail(e.target.value);resetVerification();}} required />
+                <input className={field} type="tel" aria-label="Parent phone optional" placeholder="Parent phone (optional)" value={phone} disabled={busy} onChange={e=>{setPhone(e.target.value);resetVerification();}} />
+                <label className="flex gap-2 text-sm"><input type="checkbox" checked={consent} disabled={busy} onChange={e=>{setConsent(e.target.checked);resetVerification();}} required /> I am an adult parent or guardian and agree to this test account and storage of my contact details.</label>
+                {!verified && <button type="button" disabled={busy || !consent} onClick={sendCode} className="w-full rounded-xl bg-violet-700 p-3 disabled:opacity-40">{sent ? "Resend OTP" : "Send OTP"}</button>}
+                {sent && !verified && <><input className={field} inputMode="numeric" autoComplete="one-time-code" aria-label="Email OTP" placeholder="Enter email OTP" value={otp} disabled={busy} onChange={e=>setOtp(e.target.value)} /><button type="button" disabled={busy || !otp.trim()} onClick={verifyCode} className="w-full rounded-xl bg-violet-700 p-3 disabled:opacity-40">Verify OTP</button></>}
+                <p role="status" className="text-sm text-violet-200">{busy ? "Please wait…" : notice}</p>
+              </section>
+              <button disabled={!verified || !consent || busy} className="w-full rounded-2xl bg-gradient-to-r from-violet-600 to-fuchsia-600 p-4 font-bold hover:opacity-90 disabled:opacity-40">
                 Begin My Journey →
               </button>
 
@@ -252,7 +297,7 @@ export default function Home() {
         )}
 
         <footer className="text-center text-slate-500 text-sm mt-12">
-          NOVA © 2026 · Education for everyone<br/><span className="text-xs">Your curiosity. Your journey. Your universe.</span>
+          NOVA © 2026 · Founded by Riddhima Joshi · Education for everyone<br/><span className="text-xs">Your curiosity. Your journey. Your universe.</span>
         </footer>
 
       </div>
