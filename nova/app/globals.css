@@ -2,48 +2,60 @@
 :root { --background:#100d24; --foreground:#f8f7ff; color-scheme:dark; }
 @theme inline { --color-background:var(--background); --color-foreground:var(--foreground); --font-sans:var(--font-geist-sans); --font-mono:var(--font-geist-mono); }
 body { margin:0; background:var(--background); color:var(--foreground); font-family:Arial,Helvetica,sans-serif; }
-.nova-shell { background:radial-gradient(ellipse at 10% 0%,#35215e 0%,transparent 42%),radial-gradient(ellipse at 95% 35%,#15354c 0%,transparent 45%),#100d24; overflow-wrap:anywhere; }
-.nova-welcome,.nova-hero { box-shadow:0 18px 60px #08061770; }
-.nova-hero { background:radial-gradient(circle at 90% 10%,#6152a5,transparent 45%),linear-gradient(120deg,#40256f,#163c54); }
-.nova-star { color:#e8d5ff; text-shadow:0 0 28px #b894ff; }
-.nova-module { box-shadow:0 8px 22px #08061740; }
-.nova-module:hover { box-shadow:0 12px 30px #9475f530; }
-.nova-module-icon { display:grid; place-items:center; width:58px; height:58px; border-radius:18px; background:#ffffff12; }
-.nova-content { box-shadow:0 10px 40px #08061750; }
-.nova-content :where(input,select,textarea,button,svg,img,video,audio) { max-width:100%; }
-.nova-content :where(input,select,textarea) { min-width:0; }
-.nova-content :where(pre) { overflow-x:auto; white-space:pre-wrap; }
-.nova-content :where(.grid,.flex)>* { min-width:0; }
-.nova-photo-box { border:1px dashed #a78bfa; border-radius:16px; padding:14px; background:#a78bfa0d; }
-button:not(:disabled) { cursor:pointer; }
-:where(button,input,select,textarea):focus-visible { outline:2px solid #67e8f9; outline-offset:3px; }
-@media(prefers-reduced-motion:reduce){.nova-shell *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}}
-
-/* V18: presentation-only enhancements; no module logic changed. */
-.nova-shell { --surface:#211a39; --ink:#f8f7ff; --muted:#b9b5d0; min-width:0; }
+.nova-shell { position:relative; isolation:isolate; overflow:hidden; overflow-wrap:anywhere; min-width:0; --surface:#211a39; --ink:#f8f7ff; --muted:#b9b5d0; background:radial-gradient(ellipse at 10% 0%,#35215e 0%,transparent 42%),radial-gradient(ellipse at 95% 35%,#15354c 0%,transparent 45%),#100d24; }
+.nova-shell::before { content:''; position:absolute; inset:0; z-index:-1; pointer-events:none; background-image:radial-gradient(circle,#fff 1px,transparent 1.8px),radial-gradient(circle,#d8b4fe 1.5px,transparent 2.2px),radial-gradient(circle,#93c5fd 1px,transparent 2px); background-size:83px 97px,151px 137px,197px 211px; background-position:12px 20px,45px 70px,91px 13px; animation:stars 7s ease-in-out infinite alternate; }
+@keyframes stars { from{opacity:.24} to{opacity:.7} }
+.nova-shell::after { content:''; position:absolute; z-index:-1; pointer-events:none; top:140px; right:3%; width:clamp(90px,19vw,240px); aspect-ratio:1; border-radius:50%; background:radial-gradient(circle at 28% 25%,#f5c9ff,#a78bfa 24%,#5845a2 55%,#18132c 78%); box-shadow:0 0 70px #a78bfa55; opacity:.55; animation:planet 8s ease-in-out infinite; }
+@keyframes planet { 50%{transform:translate(-12px,28px) rotate(12deg)} }
 .nova-shell header { border-bottom:1px solid #a78bfa30; padding-bottom:20px; }
-.nova-welcome,.nova-hero,.nova-content { animation:nova-enter .35s ease-out both; }
-@keyframes nova-enter { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
-.nova-star { animation:nova-glow 4s ease-in-out infinite; }
-@keyframes nova-glow { 50% { transform:translateY(-5px); text-shadow:0 0 42px #c4b5fd; } }
-.nova-hero { position:relative; isolation:isolate; overflow:hidden; }
-.nova-hero::after { content:'✧  ·  ✦'; position:absolute; right:4%; top:8%; font-size:clamp(32px,8vw,110px); opacity:.15; pointer-events:none; z-index:-1; }
-.nova-module { display:flex; flex-direction:column; align-items:flex-start; min-height:190px; transition:transform .2s,box-shadow .2s; }
+/* Preserve the existing moon image, with an animated orbit and starlight. */
+.nova-shell header > div:first-child { position:relative; }
+.nova-shell header img { border-radius:50%; box-shadow:0 0 12px #f0abfc,0 0 35px #a78bfa80; animation:moonGlow 3s ease-in-out infinite; }
+.nova-shell header > div:first-child::before { content:''; position:absolute; left:-6px; top:50%; width:68px; height:25px; border:2px solid #e9b9ff; border-left-color:transparent; border-bottom-color:#f9a8d4; border-radius:50%; transform:translateY(-50%) rotate(-28deg); animation:orbit 5s linear infinite; pointer-events:none; z-index:1; }
+.nova-shell header > div:first-child::after { content:'✦'; position:absolute; left:49px; top:-5px; color:#fff; text-shadow:0 0 10px #f0abfc; animation:twinkle 2s ease-in-out infinite; pointer-events:none; }
+@media(min-width:640px){.nova-shell header > div:first-child::before{width:92px;height:32px}.nova-shell header > div:first-child::after{left:72px}}
+@keyframes orbit { 0%{transform:translateY(-50%) rotate(-28deg)} 100%{transform:translateY(-50%) rotate(332deg)} }
+@keyframes moonGlow { 50%{box-shadow:0 0 20px #f0abfc,0 0 48px #a78bfa} }
+@keyframes twinkle { 50%{opacity:.3;transform:scale(.6)} }
+.nova-welcome,.nova-hero,.nova-content { box-shadow:0 18px 60px #08061770; animation:nova-enter .65s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes nova-enter { from{opacity:0;transform:translateY(22px) scale(.98)} to{opacity:1;transform:translateY(0) scale(1)} }
+.nova-welcome { border-color:#c4b5fd66; backdrop-filter:blur(12px); }
+.nova-hero { position:relative; isolation:isolate; overflow:hidden; background:radial-gradient(circle at 90% 10%,#6152a5,transparent 45%),linear-gradient(120deg,#40256f,#163c54); }
+.nova-hero::after { content:'✧  ·  ✦'; position:absolute; right:4%; top:8%; font-size:clamp(32px,8vw,110px); opacity:.3; pointer-events:none; z-index:-1; animation:planet 6s ease-in-out infinite; }
+.nova-star { color:#e8d5ff; text-shadow:0 0 28px #b894ff; animation:nova-glow 3s ease-in-out infinite; }
+@keyframes nova-glow { 50%{transform:translateY(-9px) rotate(12deg) scale(1.12);text-shadow:0 0 42px #c4b5fd} }
+.nova-module { position:relative; overflow:hidden; display:flex; flex-direction:column; align-items:flex-start; min-height:190px; box-shadow:0 8px 22px #08061740; transition:transform .25s,box-shadow .25s; animation:nova-enter .6s both; }
+.nova-module:nth-child(2){animation-delay:.07s}.nova-module:nth-child(3){animation-delay:.14s}.nova-module:nth-child(4){animation-delay:.21s}.nova-module:nth-child(5){animation-delay:.28s}.nova-module:nth-child(6){animation-delay:.35s}.nova-module:nth-child(7){animation-delay:.42s}.nova-module:nth-child(8){animation-delay:.49s}
+.nova-module::after { content:''; position:absolute; inset:0; background:linear-gradient(115deg,transparent 35%,#ffffff15 48%,transparent 60%); transform:translateX(-120%); pointer-events:none; }
+.nova-module:hover::after,.nova-module:focus-visible::after { animation:shine .7s ease-out; }
+@keyframes shine { to{transform:translateX(120%)} }
+.nova-module:hover { transform:translateY(-6px); box-shadow:0 12px 30px #9475f560; }
+.nova-module:active { transform:scale(.97); }
 .nova-module > p:last-child { margin-top:auto; padding-top:18px; }
-.nova-module-icon { box-shadow:inset 0 0 0 1px #ffffff18; }
+.nova-module-icon { display:grid; place-items:center; width:58px; height:58px; border-radius:18px; background:#ffffff12; box-shadow:inset 0 0 0 1px #ffffff18; animation:iconFloat 3.5s ease-in-out infinite; }
+.nova-module:nth-child(even) .nova-module-icon{animation-delay:-1.5s}
+@keyframes iconFloat { 50%{transform:translateY(-5px) rotate(-5deg)} }
+.nova-welcome button { box-shadow:0 5px 28px #c026d355; transition:transform .2s,box-shadow .2s; }
+.nova-welcome button:hover { transform:translateY(-2px);box-shadow:0 5px 35px #e879f988; }
 .nova-eyebrow { font-size:10px; letter-spacing:.18em; color:#c4b5fd; font-weight:700; margin-bottom:6px; }
 .nova-module-heading { display:flex; gap:14px; align-items:center; border-bottom:1px solid #a78bfa30; padding-bottom:18px; }
 .nova-module-heading > span { font-size:32px; }
+.nova-content { box-shadow:0 10px 40px #08061750; }
+.nova-content :where(input,select,textarea,button,svg,img,video,audio) { max-width:100%; }
+.nova-content :where(input,select,textarea) { min-width:0; font-size:16px; }
+.nova-content :where(pre) { overflow-x:auto; white-space:pre-wrap; }
+.nova-content :where(.grid,.flex)>* { min-width:0; }
 .nova-content button { min-height:42px; }
 .nova-content button:disabled { cursor:not-allowed; }
-.nova-content :where(input,textarea,select) { font-size:16px; }
 .nova-content :where(img,video) { object-fit:contain; height:auto; }
 .nova-content :where(p,li) { line-height:1.65; }
+.nova-photo-box { border:1px dashed #a78bfa; border-radius:16px; padding:14px; background:#a78bfa0d; }
+button:not(:disabled) { cursor:pointer; }
+:where(button,input,select,textarea):focus-visible { outline:2px solid #67e8f9; outline-offset:3px; }
 .nova-shell[data-theme=light] { color-scheme:light; color:#282044; background:radial-gradient(ellipse at top left,#e5dcff,transparent 55%),radial-gradient(ellipse at right,#d9f5fa,transparent 55%),#f8f7ff; }
-/* Keep module interiors dark to preserve contrast of existing diagrams and controls. */
-.nova-shell[data-theme=light] .nova-welcome,.nova-shell[data-theme=light] .nova-hero,.nova-shell[data-theme=light] .nova-content,.nova-shell[data-theme=light] .nova-module { color:#f8f7ff; }
+.nova-shell[data-theme=light] .nova-welcome,.nova-shell[data-theme=light] .nova-hero,.nova-shell[data-theme=light] .nova-content,.nova-shell[data-theme=light] .nova-module { color:#f8f7ff; color-scheme:dark; }
 .nova-shell[data-theme=light] header :where(h1,p),.nova-shell[data-theme=light] .nova-eyebrow,.nova-shell[data-theme=light] footer { color:#51416f; }
 .nova-shell[data-theme=light] header button { border-color:#9d8bc4; color:#38255f; background:#ffffffa0; }
 .nova-shell[data-theme=light] .nova-eyebrow ~ p { color:#62567b; }
-@media(max-width:480px){.nova-module{min-height:180px;padding:12px}.nova-module-icon{width:46px;height:46px}.nova-content{padding:12px}.nova-shell header{padding-bottom:12px}.nova-content :where(button){white-space:normal;overflow-wrap:anywhere}}
-@media(prefers-reduced-motion:reduce){.nova-shell *{animation:none!important;transition:none!important}}
+@media(max-width:480px){.nova-module{min-height:180px;padding:12px}.nova-module-icon{width:46px;height:46px}.nova-content{padding:12px}.nova-shell header{padding-bottom:12px}.nova-content :where(button){white-space:normal;overflow-wrap:anywhere}.nova-shell::after{opacity:.3}}
+@media(prefers-reduced-motion:reduce){.nova-shell,.nova-shell *,.nova-shell::before,.nova-shell::after,.nova-shell *::before,.nova-shell *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
