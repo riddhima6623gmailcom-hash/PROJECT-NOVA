@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Image from "next/image";
 import {Brain, AcademyStudio} from "./studio";
 import Lab from "./lab";
@@ -29,11 +29,14 @@ export default function Home() {
   const [language, setLanguage] = useState("English");
   const [started, setStarted] = useState(false);
   const [active, setActive] = useState("");
+  const [light, setLight] = useState(false);
+  useEffect(() => { try { setLight(localStorage.getItem("nova-theme") === "light"); } catch {} }, []);
+  function toggleTheme() { const next = !light; setLight(next); try { localStorage.setItem("nova-theme", next ? "light" : "dark"); } catch {} }
   const field =
     "w-full rounded-2xl border border-white/15 bg-white/5 p-4 text-white outline-none focus:border-violet-400";
 
   return (
-    <main className="nova-shell min-h-screen text-white px-3 sm:px-6 py-5 sm:py-10 font-sans">
+    <main data-theme={light ? "light" : "dark"} className="nova-shell min-h-screen text-white px-3 sm:px-6 py-5 sm:py-10 font-sans">
       <div className="mx-auto max-w-6xl">
 
         <header className="flex flex-wrap items-center justify-between gap-3 mb-7 sm:mb-12">
@@ -49,6 +52,8 @@ export default function Home() {
             </div>
           </div>
 
+          <div className="flex flex-wrap items-center gap-2">
+          <button type="button" onClick={toggleTheme} aria-pressed={light} className="nova-theme rounded-xl border border-white/20 px-4 py-2">{light ? "☾ Dark" : "☀ Light"}</button>
           {started && (
             <button
               onClick={() => {
@@ -60,6 +65,7 @@ export default function Home() {
               Log out
             </button>
           )}
+          </div>
         </header>
 
         {!started ? (
@@ -194,9 +200,7 @@ export default function Home() {
               </p>
             </section>
 
-            <h2 className="text-2xl font-semibold mb-5">
-              Explore NOVA
-            </h2>
+            <div className="mb-5"><p className="nova-eyebrow">YOUR SPACE TO GROW</p><h2 className="text-2xl font-semibold">Explore NOVA</h2><p className="text-slate-400 mt-1">Choose a world to explore today.</p></div>
 
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
               {modules.map((m) => (
@@ -228,10 +232,10 @@ export default function Home() {
 
             </>}
             {active && (
-              <section className="nova-content mt-4 rounded-3xl border border-violet-400/20 bg-[#181326] p-3 sm:p-8 min-w-0">
+              <section key={active} className="nova-content mt-4 rounded-3xl border border-violet-400/20 bg-[#181326] p-3 sm:p-8 min-w-0">
 
                 <button onClick={() => setActive("")} className="mb-6 text-violet-300 underline">← Back to Dashboard</button>
-                <h2 className="text-2xl sm:text-3xl font-bold">{active}</h2>
+                <div className="nova-module-heading"><span aria-hidden="true">{modules.find(m => m.name === active)?.icon}</span><div><h2 className="text-2xl sm:text-3xl font-bold">{active}</h2><p className="text-slate-400">{modules.find(m => m.name === active)?.desc}</p></div></div>
 
                 {active === "NOVA Brain" ? <Brain standard={standard} board={board} language={language}/> : active === "NOVA Academy" ? <AcademyStudio standard={standard} board={board} language={language}/> : active === "NOVA Lab" ? <Lab standard={standard} board={board} language={language}/> : active === "NOVA Skills" ? <Skills standard={standard} language={language}/> : active === "NOVA Career" ? <Career standard={standard} board={board} language={language}/> : active === "Exam Center" ? <Exam standard={standard} board={board} language={language}/> : active === "NOVA Projects" ? <Projects standard={standard} board={board} language={language}/> : active === "NOVA Wellbeing" ? <Wellbeing standard={standard} board={board} language={language}/> : <p className="mt-4 text-slate-300">This learning module is under development.</p>}
 
@@ -248,7 +252,7 @@ export default function Home() {
         )}
 
         <footer className="text-center text-slate-500 text-sm mt-12">
-          NOVA © 2026 · Education for everyone
+          NOVA © 2026 · Education for everyone<br/><span className="text-xs">Your curiosity. Your journey. Your universe.</span>
         </footer>
 
       </div>
