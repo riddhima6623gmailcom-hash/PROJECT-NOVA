@@ -5,6 +5,7 @@ import { useState, useEffect } from "react";
 import Image from "next/image";
 import {Brain, AcademyStudio} from "./studio";
 import Lab from "./lab";
+import {PremiumBanner, PremiumPanel} from "./premium";
 import Skills from "./skills";
 import {Career, Exam} from "./future";
 import {Projects, Wellbeing} from "./growth";
@@ -239,6 +240,7 @@ export default function Home() {
         ) : (
           <>
             {!active && <>
+            <PremiumBanner onOpen={()=>{setActive("NOVA Premium");window.scrollTo(0,0);}}/>
             <section className="rounded-[32px] border border-violet-400/20 bg-gradient-to-r from-[#38205e] to-[#18132c] p-5 sm:p-8 mb-8 nova-hero">
 
               <p className="text-violet-300 tracking-widest text-sm">
@@ -261,7 +263,7 @@ export default function Home() {
             <div className="mb-5"><p className="nova-eyebrow">YOUR SPACE TO GROW</p><h2 className="text-2xl font-semibold">Explore NOVA</h2><p className="text-slate-400 mt-1">Choose a world to explore today.</p></div>
 
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
-              {modules.map((m) => (
+              {modules.filter(m=>m.name!=="NOVA Projects").map((m) => (
                 <button
                   key={m.name}
                   style={{borderColor:m.color+"55",background:`linear-gradient(145deg, ${m.color}20, #17142d 75%)`}}
@@ -295,7 +297,7 @@ export default function Home() {
                 <button onClick={() => setActive("")} className="mb-6 text-violet-300 underline">← Back to Dashboard</button>
                 <div className="nova-module-heading"><span aria-hidden="true">{modules.find(m => m.name === active)?.icon}</span><div><h2 className="text-2xl sm:text-3xl font-bold">{active}</h2><p className="text-slate-400">{modules.find(m => m.name === active)?.desc}</p></div></div>
 
-                {active === "NOVA Brain" ? <Brain standard={standard} board={board} language={language}/> : active === "NOVA Academy" ? <AcademyStudio standard={standard} board={board} language={language}/> : active === "Experiment Book" ? <Lab standard={standard} board={board} language={language}/> : active === "NOVA Skills" ? <Skills standard={standard} language={language}/> : active === "NOVA Career" ? <Career standard={standard} board={board} language={language}/> : active === "Exam Center" ? <Exam standard={standard} board={board} language={language}/> : active === "NOVA Projects" ? <Projects standard={standard} board={board} language={language}/> : active === "NOVA Wellbeing" ? <Wellbeing standard={standard} board={board} language={language}/> : <p className="mt-4 text-slate-300">This learning module is under development.</p>}
+                {active === "NOVA Premium" ? <PremiumPanel language={language} onProjects={()=>setActive("NOVA Projects")}/> : active === "NOVA Brain" ? <Brain standard={standard} board={board} language={language}/> : active === "NOVA Academy" ? <AcademyStudio standard={standard} board={board} language={language}/> : active === "Experiment Book" ? <Lab standard={standard} board={board} language={language}/> : active === "NOVA Skills" ? <Skills standard={standard} language={language}/> : active === "NOVA Career" ? <Career standard={standard} board={board} language={language}/> : active === "Exam Center" ? <Exam standard={standard} board={board} language={language}/> : active === "NOVA Projects" ? <Projects standard={standard} board={board} language={language}/> : active === "NOVA Wellbeing" ? <Wellbeing standard={standard} board={board} language={language}/> : <p className="mt-4 text-slate-300">This learning module is under development.</p>}
 
                 <button
                   onClick={() => setActive("")}
