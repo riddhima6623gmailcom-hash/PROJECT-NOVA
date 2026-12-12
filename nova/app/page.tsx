@@ -39,6 +39,18 @@ export default function Home() {
   const [verified, setVerified] = useState(false);
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState("");
+  const [session, setSession] = useState<{access_token:string;user:{id:string}} | null>(null);
+  const [rating,setRating]=useState(0);
+  const [category,setCategory]=useState("review");
+  const [feedback,setFeedback]=useState("");
+  const [feedbackStatus,setFeedbackStatus]=useState("");
+  const [feedbackBusy,setFeedbackBusy]=useState(false);
+  async function submitFeedback(){
+    if(!session || !verified || feedbackBusy || !rating || !feedback.trim()) return;
+    setFeedbackBusy(true); setFeedbackStatus("");
+    try { await authRequest("/rest/v1/nova_feedback",{user_id:session.user.id,rating,category,module:active || null,message:feedback.trim(),language},session.access_token); setFeedback("");setRating(0);setFeedbackStatus("Thank you for helping NOVA grow!"); }
+    catch {setFeedbackStatus("Could not save feedback. Please sign in again and retry.");} finally {setFeedbackBusy(false);}
+  }
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
   async function authRequest(path: string, body: object, token?: string, method = "POST") {
@@ -47,7 +59,7 @@ export default function Home() {
     if (!res.ok) throw new Error("Request failed. Please check your details or try again later.");
     return res.status === 204 || res.headers.get("content-length") === "0" ? null : await res.text().then(t => t ? JSON.parse(t) : null);
   }
-  function resetVerification() { setVerified(false); setSent(false); setOtp(""); setNotice(""); }
+  function resetVerification() { setSession(null); setRating(0); setFeedback(""); setFeedbackStatus(""); setVerified(false); setSent(false); setOtp(""); setNotice(""); }
   async function sendCode() {
     if (busy || !consent || !parentName.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {setNotice("Parent name, valid email and consent are required."); return;}
     setBusy(true); setVerified(false);
@@ -60,7 +72,7 @@ export default function Home() {
       const session = await authRequest("/auth/v1/verify", {email: email.trim(), token: otp.trim(), type: "email"});
       if (!session?.access_token || !session?.user?.id) throw new Error("Verification failed.");
       await authRequest("/rest/v1/nova_parents?on_conflict=id", {id: session.user.id, full_name: parentName.trim(), phone: phone.trim() || null, language}, session.access_token);
-      setVerified(true); setNotice("Parent email verified. You can begin your journey."); setOtp("");
+      setSession(session); setVerified(true); setNotice("Parent email verified. You can begin your journey."); setOtp("");
     } catch(e) {setNotice(e instanceof Error ? e.message : "Verification failed.");} finally {setBusy(false);}
   }
 
@@ -82,12 +94,13 @@ export default function Home() {
             </h1>
             <p className="text-xs tracking-widest text-slate-400 mt-2">
               LEARN. EXPLORE. EVOLVE.
-            </p>
+            </p><p className="font-bold text-violet-300 mt-2">Founded by Riddhima Joshi</p>
             </div>
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
           <button type="button" onClick={toggleTheme} aria-pressed={light} className="nova-theme rounded-xl border border-white/20 px-4 py-2">{light ? "☾ Dark" : "☀ Light"}</button>
+          {started && <a href="#nova-feedback" className="rounded-xl border border-violet-400/40 px-4 py-2">★ Feedback</a>}
           {started && (
             <button
               onClick={() => {
@@ -296,8 +309,9 @@ export default function Home() {
           </>
         )}
 
+        {started && verified && <section id="nova-feedback" className="mt-8 mx-auto max-w-lg rounded-3xl border border-violet-400/30 bg-[#181326] p-5 space-y-4 text-white"><h2 className="text-xl font-bold text-violet-300">Help NOVA Grow</h2><p>Rate your experience. Please do not include personal or sensitive information.</p><div className="flex gap-2">{[1,2,3,4,5].map(n=><button key={n} type="button" aria-label={`${n} stars`} aria-pressed={rating===n} onClick={()=>setRating(n)} className={`text-3xl ${n<=rating?"text-yellow-400":"text-slate-400"}`}>{n<=rating?"★":"☆"}</button>)}</div><select aria-label="Feedback category" className={field+" bg-[#211638]"} value={category} onChange={e=>setCategory(e.target.value)}>{[["review","Review"],["suggestion","Suggestion"],["bug","Report a problem"],["improvement","Upgrade request"]].map(([v,l])=><option className="bg-[#211638]" key={v} value={v}>{l}</option>)}</select><textarea aria-label="Feedback" className={field} maxLength={2000} rows={4} placeholder="Share your ideas..." value={feedback} onChange={e=>setFeedback(e.target.value)}/><button type="button" disabled={feedbackBusy || !rating || !feedback.trim()} onClick={submitFeedback} className="w-full rounded-xl bg-violet-600 p-3 font-bold disabled:opacity-40">Submit Feedback</button><p role="status">{feedbackStatus}</p></section>}
         <footer className="text-center text-slate-500 text-sm mt-12">
-          NOVA © 2026 · Founded by Riddhima Joshi · Education for everyone<br/><span className="text-xs">Your curiosity. Your journey. Your universe.</span>
+          NOVA © 2026 · <strong>Founded by Riddhima Joshi</strong> · Education for everyone<br/><span className="text-xs">Your curiosity. Your journey. Your universe.</span>
         </footer>
 
       </div>
