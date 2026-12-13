@@ -18,7 +18,7 @@ export async function POST(req: Request) {
   for(let attempt=0;attempt<2;attempt++){
    const remaining=deadline-Date.now(); if(remaining<=0)throw new Error('AI_TIMEOUT');
    const r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(model!.replace(/^models\//,''))+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key!},body:JSON.stringify({contents:[{parts:[{text:context+'\n'+prompt}]}],generationConfig:{responseMimeType:'application/json'}}),signal:AbortSignal.timeout(remaining)});
-   if(!r.ok){console.warn('factory upstream',label,r.status);if(attempt===0&&[500,502,503,504].includes(r.status)&&deadline-Date.now()>15000){await new Promise(resolve=>setTimeout(resolve,1000));continue;}throw new Error('AI_HTTP_'+r.status);}
+   if(!r.ok){console.warn('factory upstream',label,r.status);if(attempt===0&&[500,502,503,504].includes(r.status)&&deadline-Date.now()>15000){await new Promise(resolve=>setTimeout(resolve,3000));continue;}throw new Error('AI_HTTP_'+r.status);}
    const d=await r.json(); const raw=d.candidates?.[0]?.content?.parts?.filter((p:{thought?:boolean})=>!p.thought).map((p:{text?:string})=>p.text||'').join('');
    if(!raw)throw new Error('AI_EMPTY');
    try{return JSON.parse(raw.trim().replace(/^```(?:json)?\s*/i,'').replace(/\s*```$/,''));}catch{throw new Error('AI_JSON');}
