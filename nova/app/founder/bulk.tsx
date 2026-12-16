@@ -6,7 +6,6 @@ type Scene={title:string;points:string[];narration:string;visual:string};
 type Storyboard={title:string;scenes:Scene[]};
 type Work={state:"draft"|"rendered"|"published";story:Storyboard;video?:Blob};
 const subjectsByGrade=(grade:number)=>grade<=5?["Mathematics","English","Hindi","EVS","Science","Social Studies"]:grade<=10?["Mathematics","Science","English","Hindi","Social Science"]:["Mathematics","Physics","Chemistry","Biology","English","Hindi","History","Geography","Economics","Political Science","Accountancy","Business Studies","Computer Science"];
-const keyOf=(x:Lesson)=>[x.board,x.grade,x.subject,x.chapter].join("::");
 const defaultRows:Lesson[]=[{id:"class6-science-example",grade:6,board:"NCERT/CBSE",subject:"Science",chapter:"The Wonderful World of Science",topic:"What is Science?",source:"Curiosity, observation, asking questions, experiments, evidence and scientific thinking."}];
 const storageKey="nova-founder-bulk-videos-1-12-v1";
 const field="w-full rounded-xl border border-violet-400/40 bg-[#211638] p-3";
@@ -48,7 +47,7 @@ async function renderLesson(l:Lesson,story:Storyboard,audio:File|undefined,notif
  let source:AudioBufferSourceNode|undefined;
  if(decoded){source=sound.createBufferSource();source.buffer=decoded;source.connect(destination)}
  draw(ctx,l,story.scenes[0],0,story.scenes.length,0);recorder.start(200);source?.start();
- let passed=0;for(let i=0;i<story.scenes.length;i++){notify(`Rendering ${l.chapter}: scene ${i+1}/${story.scenes.length}`);const duration=segments[i],start=performance.now();await new Promise<void>(resolve=>{const frame=()=>{const p=Math.min(1,(performance.now()-start)/(duration*1000));draw(ctx,l,story.scenes[i],i,story.scenes.length,p);if(p<1)animation=requestAnimationFrame(frame);else resolve()};frame()});passed+=duration}
+ for(let i=0;i<story.scenes.length;i++){notify(`Rendering ${l.chapter}: scene ${i+1}/${story.scenes.length}`);const duration=segments[i],start=performance.now();await new Promise<void>(resolve=>{const frame=()=>{const p=Math.min(1,(performance.now()-start)/(duration*1000));draw(ctx,l,story.scenes[i],i,story.scenes.length,p);if(p<1)animation=requestAnimationFrame(frame);else resolve()};frame()});}
  recorder.stop();return await finished;
  }finally{cancelAnimationFrame(animation);if(recorder?.state==="recording")recorder.stop();stream?.getTracks().forEach(t=>t.stop());await sound.close()}
 }
