@@ -1,0 +1,1036 @@
+{
+  "schema": "nova-videos-v1",
+  "rows": [
+    {
+      "id": "class6-science-example",
+      "grade": 6,
+      "board": "NCERT/CBSE",
+      "subject": "Science",
+      "chapter": "The Wonderful World of Science",
+      "topic": "What is Science?",
+      "source": "Curiosity, observation, asking questions, experiments, evidence and scientific thinking."
+    },
+    {
+      "id": "NCERT/CBSE::6::Mathematics::fractions::part1",
+      "grade": 6,
+      "board": "NCERT/CBSE",
+      "subject": "Mathematics",
+      "chapter": "Fractions — Part 1",
+      "topic": "Fractions — Part 1: Equal parts and types",
+      "source": "Explain fractions from basic to advanced using pizza, chocolate, number lines and everyday examples. Explain numerator, denominator, proper fractions, improper fractions, mixed fractions and equivalent fractions. Include step-by-step solved examples, common mistakes and practice questions. Teach in friendly Hindi like a real classroom teacher. Minimum 9 minutes. Use meaningful educational visuals.",
+      "part": 1,
+      "parts": 7
+    },
+    {
+      "id": "NCERT/CBSE::6::Mathematics::fractions::part2",
+      "grade": 6,
+      "board": "NCERT/CBSE",
+      "subject": "Mathematics",
+      "chapter": "Fractions — Part 2",
+      "topic": "Fractions — Part 2: Number line",
+      "source": "Explain fractions from basic to advanced using pizza, chocolate, number lines and everyday examples. Explain numerator, denominator, proper fractions, improper fractions, mixed fractions and equivalent fractions. Include step-by-step solved examples, common mistakes and practice questions. Teach in friendly Hindi like a real classroom teacher. Minimum 9 minutes. Use meaningful educational visuals.",
+      "part": 2,
+      "parts": 7
+    },
+    {
+      "id": "NCERT/CBSE::6::Mathematics::fractions::part3",
+      "grade": 6,
+      "board": "NCERT/CBSE",
+      "subject": "Mathematics",
+      "chapter": "Fractions — Part 3",
+      "topic": "Fractions — Part 3: Equivalent fractions",
+      "source": "Explain fractions from basic to advanced using pizza, chocolate, number lines and everyday examples. Explain numerator, denominator, proper fractions, improper fractions, mixed fractions and equivalent fractions. Include step-by-step solved examples, common mistakes and practice questions. Teach in friendly Hindi like a real classroom teacher. Minimum 9 minutes. Use meaningful educational visuals.",
+      "part": 3,
+      "parts": 7
+    },
+    {
+      "id": "NCERT/CBSE::6::Mathematics::fractions::part4",
+      "grade": 6,
+      "board": "NCERT/CBSE",
+      "subject": "Mathematics",
+      "chapter": "Fractions — Part 4",
+      "topic": "Fractions — Part 4: Comparing fractions",
+      "source": "Explain fractions from basic to advanced using pizza, chocolate, number lines and everyday examples. Explain numerator, denominator, proper fractions, improper fractions, mixed fractions and equivalent fractions. Include step-by-step solved examples, common mistakes and practice questions. Teach in friendly Hindi like a real classroom teacher. Minimum 9 minutes. Use meaningful educational visuals.",
+      "part": 4,
+      "parts": 7
+    },
+    {
+      "id": "NCERT/CBSE::6::Mathematics::fractions::part5",
+      "grade": 6,
+      "board": "NCERT/CBSE",
+      "subject": "Mathematics",
+      "chapter": "Fractions — Part 5",
+      "topic": "Fractions — Part 5: Adding fractions",
+      "source": "Explain fractions from basic to advanced using pizza, chocolate, number lines and everyday examples. Explain numerator, denominator, proper fractions, improper fractions, mixed fractions and equivalent fractions. Include step-by-step solved examples, common mistakes and practice questions. Teach in friendly Hindi like a real classroom teacher. Minimum 9 minutes. Use meaningful educational visuals.",
+      "part": 5,
+      "parts": 7
+    },
+    {
+      "id": "NCERT/CBSE::6::Mathematics::fractions::part6",
+      "grade": 6,
+      "board": "NCERT/CBSE",
+      "subject": "Mathematics",
+      "chapter": "Fractions — Part 6",
+      "topic": "Fractions — Part 6: Subtracting fractions",
+      "source": "Explain fractions from basic to advanced using pizza, chocolate, number lines and everyday examples. Explain numerator, denominator, proper fractions, improper fractions, mixed fractions and equivalent fractions. Include step-by-step solved examples, common mistakes and practice questions. Teach in friendly Hindi like a real classroom teacher. Minimum 9 minutes. Use meaningful educational visuals.",
+      "part": 6,
+      "parts": 7
+    },
+    {
+      "id": "NCERT/CBSE::6::Mathematics::fractions::part7",
+      "grade": 6,
+      "board": "NCERT/CBSE",
+      "subject": "Mathematics",
+      "chapter": "Fractions — Part 7",
+      "topic": "Fractions — Part 7: Mixed practice",
+      "source": "Explain fractions from basic to advanced using pizza, chocolate, number lines and everyday examples. Explain numerator, denominator, proper fractions, improper fractions, mixed fractions and equivalent fractions. Include step-by-step solved examples, common mistakes and practice questions. Teach in friendly Hindi like a real classroom teacher. Minimum 9 minutes. Use meaningful educational visuals.",
+      "part": 7,
+      "parts": 7
+    },
+    {
+      "id": "class6-Mathematics-Patterns in Mathematics",
+      "grade": 6,
+      "subject": "Mathematics",
+      "chapter": "Patterns in Mathematics",
+      "topic": "Patterns in Mathematics",
+      "source": "Class 6 foundational learning topic: Patterns in Mathematics. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Mathematics-Lines and Angles",
+      "grade": 6,
+      "subject": "Mathematics",
+      "chapter": "Lines and Angles",
+      "topic": "Lines and Angles",
+      "source": "Class 6 foundational learning topic: Lines and Angles. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Mathematics-Number Play",
+      "grade": 6,
+      "subject": "Mathematics",
+      "chapter": "Number Play",
+      "topic": "Number Play",
+      "source": "Class 6 foundational learning topic: Number Play. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Mathematics-Data Handling and Presentation",
+      "grade": 6,
+      "subject": "Mathematics",
+      "chapter": "Data Handling and Presentation",
+      "topic": "Data Handling and Presentation",
+      "source": "Class 6 foundational learning topic: Data Handling and Presentation. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Mathematics-Prime Time",
+      "grade": 6,
+      "subject": "Mathematics",
+      "chapter": "Prime Time",
+      "topic": "Prime Time",
+      "source": "Class 6 foundational learning topic: Prime Time. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Mathematics-Perimeter and Area",
+      "grade": 6,
+      "subject": "Mathematics",
+      "chapter": "Perimeter and Area",
+      "topic": "Perimeter and Area",
+      "source": "Class 6 foundational learning topic: Perimeter and Area. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Mathematics-Playing with Constructions",
+      "grade": 6,
+      "subject": "Mathematics",
+      "chapter": "Playing with Constructions",
+      "topic": "Playing with Constructions",
+      "source": "Class 6 foundational learning topic: Playing with Constructions. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Mathematics-Symmetry",
+      "grade": 6,
+      "subject": "Mathematics",
+      "chapter": "Symmetry",
+      "topic": "Symmetry",
+      "source": "Class 6 foundational learning topic: Symmetry. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Mathematics-Integers",
+      "grade": 6,
+      "subject": "Mathematics",
+      "chapter": "Integers",
+      "topic": "Integers",
+      "source": "Class 6 foundational learning topic: Integers. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Science-Diversity in the Living World",
+      "grade": 6,
+      "subject": "Science",
+      "chapter": "Diversity in the Living World",
+      "topic": "Diversity in the Living World",
+      "source": "Class 6 foundational learning topic: Diversity in the Living World. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Science-Mindful Eating",
+      "grade": 6,
+      "subject": "Science",
+      "chapter": "Mindful Eating",
+      "topic": "Mindful Eating",
+      "source": "Class 6 foundational learning topic: Mindful Eating. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Science-Exploring Magnets",
+      "grade": 6,
+      "subject": "Science",
+      "chapter": "Exploring Magnets",
+      "topic": "Exploring Magnets",
+      "source": "Class 6 foundational learning topic: Exploring Magnets. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Science-Measurement of Length and Motion",
+      "grade": 6,
+      "subject": "Science",
+      "chapter": "Measurement of Length and Motion",
+      "topic": "Measurement of Length and Motion",
+      "source": "Class 6 foundational learning topic: Measurement of Length and Motion. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Science-Materials Around Us",
+      "grade": 6,
+      "subject": "Science",
+      "chapter": "Materials Around Us",
+      "topic": "Materials Around Us",
+      "source": "Class 6 foundational learning topic: Materials Around Us. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Science-Temperature and its Measurement",
+      "grade": 6,
+      "subject": "Science",
+      "chapter": "Temperature and its Measurement",
+      "topic": "Temperature and its Measurement",
+      "source": "Class 6 foundational learning topic: Temperature and its Measurement. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Science-A Journey through States of Water",
+      "grade": 6,
+      "subject": "Science",
+      "chapter": "A Journey through States of Water",
+      "topic": "A Journey through States of Water",
+      "source": "Class 6 foundational learning topic: A Journey through States of Water. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Science-Methods of Separation in Everyday Life",
+      "grade": 6,
+      "subject": "Science",
+      "chapter": "Methods of Separation in Everyday Life",
+      "topic": "Methods of Separation in Everyday Life",
+      "source": "Class 6 foundational learning topic: Methods of Separation in Everyday Life. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Science-Living Creatures",
+      "grade": 6,
+      "subject": "Science",
+      "chapter": "Living Creatures",
+      "topic": "Living Creatures",
+      "source": "Class 6 foundational learning topic: Living Creatures. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Science-Nature's Treasures",
+      "grade": 6,
+      "subject": "Science",
+      "chapter": "Nature's Treasures",
+      "topic": "Nature's Treasures",
+      "source": "Class 6 foundational learning topic: Nature's Treasures. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Science-Beyond Earth",
+      "grade": 6,
+      "subject": "Science",
+      "chapter": "Beyond Earth",
+      "topic": "Beyond Earth",
+      "source": "Class 6 foundational learning topic: Beyond Earth. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Social Science-Locating Places on the Earth",
+      "grade": 6,
+      "subject": "Social Science",
+      "chapter": "Locating Places on the Earth",
+      "topic": "Locating Places on the Earth",
+      "source": "Class 6 foundational learning topic: Locating Places on the Earth. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Social Science-Oceans and Continents",
+      "grade": 6,
+      "subject": "Social Science",
+      "chapter": "Oceans and Continents",
+      "topic": "Oceans and Continents",
+      "source": "Class 6 foundational learning topic: Oceans and Continents. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Social Science-Landforms and Life",
+      "grade": 6,
+      "subject": "Social Science",
+      "chapter": "Landforms and Life",
+      "topic": "Landforms and Life",
+      "source": "Class 6 foundational learning topic: Landforms and Life. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Social Science-Timeline and Sources of History",
+      "grade": 6,
+      "subject": "Social Science",
+      "chapter": "Timeline and Sources of History",
+      "topic": "Timeline and Sources of History",
+      "source": "Class 6 foundational learning topic: Timeline and Sources of History. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Social Science-India and its Heritage",
+      "grade": 6,
+      "subject": "Social Science",
+      "chapter": "India and its Heritage",
+      "topic": "India and its Heritage",
+      "source": "Class 6 foundational learning topic: India and its Heritage. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Social Science-Early Civilizations",
+      "grade": 6,
+      "subject": "Social Science",
+      "chapter": "Early Civilizations",
+      "topic": "Early Civilizations",
+      "source": "Class 6 foundational learning topic: Early Civilizations. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Social Science-Cultural Roots and Unity in Diversity",
+      "grade": 6,
+      "subject": "Social Science",
+      "chapter": "Cultural Roots and Unity in Diversity",
+      "topic": "Cultural Roots and Unity in Diversity",
+      "source": "Class 6 foundational learning topic: Cultural Roots and Unity in Diversity. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Social Science-Family and Community",
+      "grade": 6,
+      "subject": "Social Science",
+      "chapter": "Family and Community",
+      "topic": "Family and Community",
+      "source": "Class 6 foundational learning topic: Family and Community. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Social Science-Local Government",
+      "grade": 6,
+      "subject": "Social Science",
+      "chapter": "Local Government",
+      "topic": "Local Government",
+      "source": "Class 6 foundational learning topic: Local Government. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Social Science-Value of Work",
+      "grade": 6,
+      "subject": "Social Science",
+      "chapter": "Value of Work",
+      "topic": "Value of Work",
+      "source": "Class 6 foundational learning topic: Value of Work. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Social Science-Economic Activities",
+      "grade": 6,
+      "subject": "Social Science",
+      "chapter": "Economic Activities",
+      "topic": "Economic Activities",
+      "source": "Class 6 foundational learning topic: Economic Activities. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-English-Reading comprehension",
+      "grade": 6,
+      "subject": "English",
+      "chapter": "Reading comprehension",
+      "topic": "Reading comprehension",
+      "source": "Class 6 foundational learning topic: Reading comprehension. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-English-Nouns and pronouns",
+      "grade": 6,
+      "subject": "English",
+      "chapter": "Nouns and pronouns",
+      "topic": "Nouns and pronouns",
+      "source": "Class 6 foundational learning topic: Nouns and pronouns. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-English-Verbs and tenses",
+      "grade": 6,
+      "subject": "English",
+      "chapter": "Verbs and tenses",
+      "topic": "Verbs and tenses",
+      "source": "Class 6 foundational learning topic: Verbs and tenses. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-English-Adjectives and adverbs",
+      "grade": 6,
+      "subject": "English",
+      "chapter": "Adjectives and adverbs",
+      "topic": "Adjectives and adverbs",
+      "source": "Class 6 foundational learning topic: Adjectives and adverbs. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-English-Sentence structure",
+      "grade": 6,
+      "subject": "English",
+      "chapter": "Sentence structure",
+      "topic": "Sentence structure",
+      "source": "Class 6 foundational learning topic: Sentence structure. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-English-Vocabulary in context",
+      "grade": 6,
+      "subject": "English",
+      "chapter": "Vocabulary in context",
+      "topic": "Vocabulary in context",
+      "source": "Class 6 foundational learning topic: Vocabulary in context. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-English-Poetry appreciation",
+      "grade": 6,
+      "subject": "English",
+      "chapter": "Poetry appreciation",
+      "topic": "Poetry appreciation",
+      "source": "Class 6 foundational learning topic: Poetry appreciation. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-English-Story and character analysis",
+      "grade": 6,
+      "subject": "English",
+      "chapter": "Story and character analysis",
+      "topic": "Story and character analysis",
+      "source": "Class 6 foundational learning topic: Story and character analysis. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-English-Paragraph writing",
+      "grade": 6,
+      "subject": "English",
+      "chapter": "Paragraph writing",
+      "topic": "Paragraph writing",
+      "source": "Class 6 foundational learning topic: Paragraph writing. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-English-Letter writing",
+      "grade": 6,
+      "subject": "English",
+      "chapter": "Letter writing",
+      "topic": "Letter writing",
+      "source": "Class 6 foundational learning topic: Letter writing. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Hindi-पठन और बोध",
+      "grade": 6,
+      "subject": "Hindi",
+      "chapter": "पठन और बोध",
+      "topic": "पठन और बोध",
+      "source": "Class 6 foundational learning topic: पठन और बोध. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Hindi-संज्ञा और सर्वनाम",
+      "grade": 6,
+      "subject": "Hindi",
+      "chapter": "संज्ञा और सर्वनाम",
+      "topic": "संज्ञा और सर्वनाम",
+      "source": "Class 6 foundational learning topic: संज्ञा और सर्वनाम. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Hindi-विशेषण और क्रिया",
+      "grade": 6,
+      "subject": "Hindi",
+      "chapter": "विशेषण और क्रिया",
+      "topic": "विशेषण और क्रिया",
+      "source": "Class 6 foundational learning topic: विशेषण और क्रिया. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Hindi-काल",
+      "grade": 6,
+      "subject": "Hindi",
+      "chapter": "काल",
+      "topic": "काल",
+      "source": "Class 6 foundational learning topic: काल. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Hindi-वचन और लिंग",
+      "grade": 6,
+      "subject": "Hindi",
+      "chapter": "वचन और लिंग",
+      "topic": "वचन और लिंग",
+      "source": "Class 6 foundational learning topic: वचन और लिंग. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Hindi-मुहावरे",
+      "grade": 6,
+      "subject": "Hindi",
+      "chapter": "मुहावरे",
+      "topic": "मुहावरे",
+      "source": "Class 6 foundational learning topic: मुहावरे. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Hindi-कविता की समझ",
+      "grade": 6,
+      "subject": "Hindi",
+      "chapter": "कविता की समझ",
+      "topic": "कविता की समझ",
+      "source": "Class 6 foundational learning topic: कविता की समझ. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Hindi-कहानी की समीक्षा",
+      "grade": 6,
+      "subject": "Hindi",
+      "chapter": "कहानी की समीक्षा",
+      "topic": "कहानी की समीक्षा",
+      "source": "Class 6 foundational learning topic: कहानी की समीक्षा. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Hindi-अनुच्छेद लेखन",
+      "grade": 6,
+      "subject": "Hindi",
+      "chapter": "अनुच्छेद लेखन",
+      "topic": "अनुच्छेद लेखन",
+      "source": "Class 6 foundational learning topic: अनुच्छेद लेखन. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Hindi-पत्र लेखन",
+      "grade": 6,
+      "subject": "Hindi",
+      "chapter": "पत्र लेखन",
+      "topic": "पत्र लेखन",
+      "source": "Class 6 foundational learning topic: पत्र लेखन. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Gujarati-વાંચન અને સમજ",
+      "grade": 6,
+      "subject": "Gujarati",
+      "chapter": "વાંચન અને સમજ",
+      "topic": "વાંચન અને સમજ",
+      "source": "Class 6 foundational learning topic: વાંચન અને સમજ. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Gujarati-નામ અને સર્વનામ",
+      "grade": 6,
+      "subject": "Gujarati",
+      "chapter": "નામ અને સર્વનામ",
+      "topic": "નામ અને સર્વનામ",
+      "source": "Class 6 foundational learning topic: નામ અને સર્વનામ. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Gujarati-ક્રિયાપદ અને વિશેષણ",
+      "grade": 6,
+      "subject": "Gujarati",
+      "chapter": "ક્રિયાપદ અને વિશેષણ",
+      "topic": "ક્રિયાપદ અને વિશેષણ",
+      "source": "Class 6 foundational learning topic: ક્રિયાપદ અને વિશેષણ. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Gujarati-કાળ",
+      "grade": 6,
+      "subject": "Gujarati",
+      "chapter": "કાળ",
+      "topic": "કાળ",
+      "source": "Class 6 foundational learning topic: કાળ. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Gujarati-લિંગ અને વચન",
+      "grade": 6,
+      "subject": "Gujarati",
+      "chapter": "લિંગ અને વચન",
+      "topic": "લિંગ અને વચન",
+      "source": "Class 6 foundational learning topic: લિંગ અને વચન. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Gujarati-કાવ્ય સમજ",
+      "grade": 6,
+      "subject": "Gujarati",
+      "chapter": "કાવ્ય સમજ",
+      "topic": "કાવ્ય સમજ",
+      "source": "Class 6 foundational learning topic: કાવ્ય સમજ. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Gujarati-વાર્તા સમજ",
+      "grade": 6,
+      "subject": "Gujarati",
+      "chapter": "વાર્તા સમજ",
+      "topic": "વાર્તા સમજ",
+      "source": "Class 6 foundational learning topic: વાર્તા સમજ. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Gujarati-અનુચ્છેદ લેખન",
+      "grade": 6,
+      "subject": "Gujarati",
+      "chapter": "અનુચ્છેદ લેખન",
+      "topic": "અનુચ્છેદ લેખન",
+      "source": "Class 6 foundational learning topic: અનુચ્છેદ લેખન. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Sanskrit-वर्णमाला",
+      "grade": 6,
+      "subject": "Sanskrit",
+      "chapter": "वर्णमाला",
+      "topic": "वर्णमाला",
+      "source": "Class 6 foundational learning topic: वर्णमाला. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Sanskrit-संज्ञा और लिंग",
+      "grade": 6,
+      "subject": "Sanskrit",
+      "chapter": "संज्ञा और लिंग",
+      "topic": "संज्ञा और लिंग",
+      "source": "Class 6 foundational learning topic: संज्ञा और लिंग. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Sanskrit-सर्वनाम",
+      "grade": 6,
+      "subject": "Sanskrit",
+      "chapter": "सर्वनाम",
+      "topic": "सर्वनाम",
+      "source": "Class 6 foundational learning topic: सर्वनाम. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Sanskrit-लट् लकार",
+      "grade": 6,
+      "subject": "Sanskrit",
+      "chapter": "लट् लकार",
+      "topic": "लट् लकार",
+      "source": "Class 6 foundational learning topic: लट् लकार. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Sanskrit-विभक्ति परिचय",
+      "grade": 6,
+      "subject": "Sanskrit",
+      "chapter": "विभक्ति परिचय",
+      "topic": "विभक्ति परिचय",
+      "source": "Class 6 foundational learning topic: विभक्ति परिचय. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Sanskrit-सरल वाक्य",
+      "grade": 6,
+      "subject": "Sanskrit",
+      "chapter": "सरल वाक्य",
+      "topic": "सरल वाक्य",
+      "source": "Class 6 foundational learning topic: सरल वाक्य. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Sanskrit-शब्द रूप",
+      "grade": 6,
+      "subject": "Sanskrit",
+      "chapter": "शब्द रूप",
+      "topic": "शब्द रूप",
+      "source": "Class 6 foundational learning topic: शब्द रूप. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Sanskrit-धातु रूप",
+      "grade": 6,
+      "subject": "Sanskrit",
+      "chapter": "धातु रूप",
+      "topic": "धातु रूप",
+      "source": "Class 6 foundational learning topic: धातु रूप. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Computer Science-Computer basics",
+      "grade": 6,
+      "subject": "Computer Science",
+      "chapter": "Computer basics",
+      "topic": "Computer basics",
+      "source": "Class 6 foundational learning topic: Computer basics. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Computer Science-Files and folders",
+      "grade": 6,
+      "subject": "Computer Science",
+      "chapter": "Files and folders",
+      "topic": "Files and folders",
+      "source": "Class 6 foundational learning topic: Files and folders. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Computer Science-Internet safety",
+      "grade": 6,
+      "subject": "Computer Science",
+      "chapter": "Internet safety",
+      "topic": "Internet safety",
+      "source": "Class 6 foundational learning topic: Internet safety. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Computer Science-Algorithms and flowcharts",
+      "grade": 6,
+      "subject": "Computer Science",
+      "chapter": "Algorithms and flowcharts",
+      "topic": "Algorithms and flowcharts",
+      "source": "Class 6 foundational learning topic: Algorithms and flowcharts. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Computer Science-Block coding",
+      "grade": 6,
+      "subject": "Computer Science",
+      "chapter": "Block coding",
+      "topic": "Block coding",
+      "source": "Class 6 foundational learning topic: Block coding. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    },
+    {
+      "id": "class6-Computer Science-Digital presentations",
+      "grade": 6,
+      "subject": "Computer Science",
+      "chapter": "Digital presentations",
+      "topic": "Digital presentations",
+      "source": "Class 6 foundational learning topic: Digital presentations. Create an original age-appropriate explanation. Include definition, worked example, practice question, common misconception, and recap. Use Hindi narration with English academic terms. Draft only; founder verifies against selected textbook.",
+      "board": "Starter curriculum (verify against textbook)"
+    }
+  ],
+  "storyboards": {
+    "NCERT/CBSE::6::Mathematics::fractions::part2": {
+      "state": "draft",
+      "story": {
+        "title": "Understanding Fractions - Part 2: Fractions on the Number Line and Division",
+        "scenes": [
+          {
+            "title": "Recap and The Big Question",
+            "points": [
+              "Pizza aur chocolate se aage",
+              "Continuous numbers ki zaroorat",
+              "Number line par fraction ka matlab"
+            ],
+            "narration": "Namaste bacchon! Part 1 mein humne dekha ki fraction ka matlab hota hai equal parts of a whole, jaise pizza ke slices ya chocolate ke pieces. Lekin kya fraction sirf khane-peene ki cheezon ko batane ke liye hota hai? Bilkul nahi! Real life mein hum scale se length measure karte hain, weight napte hain aur time dekhte hain. Agar do integers jaise 0 aur 1 ke beech koi measurement ho, to use hum kahan show karenge? Uske liye humein seekhna hoga fractions on a number line. Aaj hum dekhenge ki fraction sirf ek geometric shape ka hissa nahi, balki ek actual number hai jiski apni ek specific jagah hoti hai.",
+            "visual": "timeline"
+          },
+          {
+            "title": "Understanding the Number Line",
+            "points": [
+              "Zero se shuru hone wali line",
+              "0 aur 1 ke beech ka unit gap",
+              "Equal spacing ka golden rule"
+            ],
+            "narration": "Chaliye ek seedhi number line draw karte hain. Hum shuruat karte hain point 0 se, aur right side mein equal distance par mark karte hain 1, 2, 3 aur aage. 0 aur 1 ke beech ka jo distance hai, use hum 'unit length' kehte hain. Whole numbers jaise 1, 2, 3 to line par seedhe dikh jate hain. Lekin sochiye, agar aapne aadhi roti khayi, to use line par kahan dikhayenge? Obviously, 0 se zyada aur 1 se kam! Iska matlab proper fractions hamesha 0 aur 1 ke beech mein aate hain. Fraction ko number line par plot karne ka secret rule ye hai ki unit length ko exactly equal parts mein divide karna padta hai.",
+            "visual": "concept"
+          },
+          {
+            "title": "Plotting One-Half (1/2)",
+            "points": [
+              "Unit distance ko 2 parts mein baantein",
+              "Denominator decide karega kitne cuts",
+              "Center point hai 1/2"
+            ],
+            "narration": "Ab sabse simple fraction 1/2 ko plot karte hain. Fraction hai 1 divided by 2. Yahan denominator 2 hai. Denominator humein batata hai ki pure ek unit ko kitne equal parts mein divide karna hai. To 0 aur 1 ke beech ke distance ko theek beech mein se ek cut lagakar 2 equal halves mein divide kar dijiye. Ab 0 se right ki taraf chalte hue pehla part count kijiye. Ye jo center point aaya, yahi represent karta hai 1/2 ko! Agar hum agla part bhi count kar lein, to pahunch jayenge point 1 par, jo ki hota hai 2/2 yaani complete whole. Kitna clear aur simple steps hain na ye?",
+            "visual": "steps"
+          },
+          {
+            "title": "Dividing into Quarters (1/4, 2/4, 3/4)",
+            "points": [
+              "Denominator 4 matlab 4 equal gaps",
+              "0 se shuru karke hops count karein",
+              "Points marking: 1/4, 2/4, 3/4, 4/4"
+            ],
+            "narration": "Ab ek challenge lete hain: 3/4 ko number line par locate karna hai. Pehle denominator dekhiye, jo hai 4. Iska matlab 0 aur 1 ke beech ke gap ko 4 equal segments mein baantna hoga. Chaar equal segments banane ke liye humein beech mein 3 marks lagane honge. Pehla mark hoga 1/4, dusra mark hoga 2/4, aur teesra mark hoga 3/4. Chautha mark 1 par hoga, jo hai 4/4 yaani 1. Agar humein 3/4 dikhana hai, to 0 se start karke 3 jumps lijiye right side ki taraf. Teesri jump par arrow banakar likh dijiye 3/4. Dekha, fraction line par point ban gaya!",
+            "visual": "timeline"
+          },
+          {
+            "title": "The Big Equal Equivalent Spot",
+            "points": [
+              "2/4 aur 1/2 ek hi point par",
+              "Equivalent positions on line",
+              "Value same, bas naam alag"
+            ],
+            "narration": "Dhyan se dekhiye apni number line ko! Pichle step mein humne dekha ki 1/2 theek center mein tha. Aur jab humne unit ko char parts mein baanta, to 2/4 bhi theek usi jagah par aaya jahan 1/2 tha! Aisa kyun hua? Kyunki 2 out of 4 parts ka matlab bhi to half hi hota hai! Jab do fractions number line par exact same position share karte hain, to unhe hum Equivalent Fractions kehte hain. Number line humein aankhon ke samne dikha deti hai ki 1/2 aur 2/4 alag alag dikhne ke bawajood bilkul barabar value rakhte hain. Mathematics ka ye balance dekhkar kitna maza aata hai na!",
+            "visual": "balance"
+          },
+          {
+            "title": "Common Mistake: Lines vs Spaces",
+            "points": [
+              "Marks nahi, segments ginein",
+              "3 cuts se bante hain 4 parts",
+              "Hamesha distance travel count karein"
+            ],
+            "narration": "Bacchon, yahan sabse common mistake hoti hai, jismein bade-bade students bhi fas jate hain. Maan lijiye aapko 5 parts banane hain, to kitni lines draw karenge? Bahut se bacche 5 lines draw kar dete hain, jisse 6 parts ban jate hain! Hamesha yaad rakhiye: denominator humein 'parts' ya 'gaps' batata hai, marks nahi. Agar denominator 5 hai, to 0 aur 1 ke beech sirf 4 cuts lagane honge tab jaakar 5 equal gaps banenge. Kabhi bhi vertical lines mat giniye, balki 0 se shuru karke intervals ya jumps count kijiye. Ye choti si tip aapke exam ke marks bacha legi!",
+            "visual": "concept"
+          },
+          {
+            "title": "Step-by-Step Example: Plot 3/5",
+            "points": [
+              "Step 1: 0 aur 1 mark karein",
+              "Step 2: 5 equal intervals banayein",
+              "Step 3: 0 se 3 hops right jayein"
+            ],
+            "narration": "Chaliye ek real problem solve karte hain: Plot 3/5 on a number line. Step number one: Scale lijiye aur ek clean line draw karke 0 aur 1 mark kijiye. Step number two: Denominator 5 hai, to 0 aur 1 ke beech ke distance ko 5 equal parts mein divide kijiye. Iske liye 4 equal distance par marks banaiye. Ab har gap 1/5 ke barabar hai. Step number three: Numerator 3 hai, iska matlab humein 3 steps aage badhna hai. 0 se pehla jump 1/5, dusra jump 2/5, aur teesra jump 3/5. Teesri line par ek circle banaiye aur likhiye 3/5. Perfect answer!",
+            "visual": "steps"
+          },
+          {
+            "title": "Fraction as Division (a/b = a ÷ b)",
+            "points": [
+              "Fraction ek chhipi hui division hai",
+              "Numerator dividend hai, Denominator divisor",
+              "3 rotis shared among 4 friends"
+            ],
+            "narration": "Ab aate hain fraction ke ek aur shandar meaning par: Fraction as Division! Fraction line ka actual matlab division sign hi hota hai. Jab hum likhte hain a/b, to iska matlab hota hai 'a divided by b'. Ek real-life example sochiye. Aapke paas 3 poori rotis hain, aur khane wale 4 dost hain. Har kisi ko barabar roti kaise milegi? Hum har roti ke 4 tukde karenge aur sabko ek-ek tukda denge. To total har dost ko 3 pieces of 1/4 milenge, yaani 3/4 roti! Iska matlab 3 divided by 4 ko hum directly fraction mein 3/4 likh sakte hain.",
+            "visual": "water"
+          },
+          {
+            "title": "The Meaning of Division Bar",
+            "points": [
+              "Horizontal bar ko Vinculum kehte hain",
+              "Sharing equally ka mathematical form",
+              "Numerator ko Denominator se baanto"
+            ],
+            "narration": "Kya aapko pata hai ki fraction ke beech ki horizontal line ko mathematical terms mein 'Vinculum' ya division bar kehte hain? Division symbol ko dhyan se dekhiye: ek line hoti hai, upar ek dot aur niche ek dot. Wo dots aur kuch nahi, balki numerator aur denominator ko represent karte hain! Jab bhi aap kisi fraction ko dekhein, hamesha sochiye ki upar wali value share ki ja rahi hai, aur niche wali value ye batati hai ki kitne logo mein ya kitne buckets mein barabar distribution ho raha hai. Fraction simply fair sharing yaani equal distribution ka universal rule hai.",
+            "visual": "balance"
+          },
+          {
+            "title": "Fraction of a Set or Collection",
+            "points": [
+              "Single whole ke alawa groups of objects",
+              "Total items bante hain Denominator",
+              "Selected items bante hain Numerator"
+            ],
+            "narration": "Ab tak hum ek single whole piece jaise ek roti ya ek number line segment ki baat kar rahe the. Lekin fraction collections par bhi apply hota hai! Imagine kijiye aapke pass 6 shiny marbles hain. Unme se 2 marbles red hain aur 4 marbles green hain. Agar koi puche ki red marbles ka fraction kya hai? Yahan pura collection ek whole group hai, jisme total 6 marbles hain. To denominator hoga 6. Red marbles 2 hain, to numerator hoga 2. Fraction ban gaya 2/6! Yahan humne ek cheez ko nahi kaata, balki ek group ke members ko count karke fraction banaya.",
+            "visual": "cell"
+          },
+          {
+            "title": "Worked Example: Finding Fraction of a Quantity",
+            "points": [
+              "Question: Find 1/4 of 12 balloons",
+              "Formula: (Total ÷ Denominator) × Numerator",
+              "Step-by-step grouping of objects"
+            ],
+            "narration": "Chaliye ek practical question karte hain jo exams mein zaroor aata hai: Find 1/4 of 12 balloons. Iska practical matlab kya hai? 12 balloons ko 4 equal groups mein baantna hai, aur usme se 1 group lena hai. To Step 1: Total quantity 12 ko denominator 4 se divide kijiye. 12 divided by 4 hota hai 3. Iska matlab har ek group mein 3 balloons aayenge. Step 2: Numerator 1 hai, to hum 1 group lenge, jisme 3 balloons hain. So 1/4 of 12 equals 3! Agar question hota 3/4 of 12, to hum 3 groups lete, yaani 3 times 3 equals 9 balloons. Kitna aasan hai ye calculation!",
+            "visual": "steps"
+          },
+          {
+            "title": "Interactive Check: Test Your Knowledge",
+            "points": [
+              "Question 1: 5/5 number line par kahan hai?",
+              "Question 2: 2/3 of 15 kitna hoga?",
+              "Mind workout aur quick verification"
+            ],
+            "narration": "Ab time hai ek quick classroom check ka! Main aapse do sawal puchta hoon, jaldi se dimag lagaiye. Pehla sawal: Agar hum number line par 5/5 locate karein, to wo kahan aayega? Sochiye! Denominator 5, numerator 5, jab 5 ko 5 se divide karenge to aayega 1! Yani 5/5 theek 1 par baithega. Dusra sawal: 2/3 of 15 kitna hoga? Pehle 15 ko 3 se divide kijiye, mila 5. Ab us 5 ko numerator 2 se multiply kijiye: 5 times 2 is 10! Shabaash, agar aapne ye dono answer sahi soche the, to aap fractions ke master ban rahe hain.",
+            "visual": "concept"
+          },
+          {
+            "title": "Summary and Next Step: Types of Fractions",
+            "points": [
+              "Number line mastery complete",
+              "Fraction as division and collection",
+              "Next: Proper, Improper aur Mixed fractions"
+            ],
+            "narration": "Bahut badiya bacchon! Aaj Part 2 mein humne seekha ki fractions ko number line par kaise accurate gaps banakar represent karte hain, fractions aur division ke beech ka deeply connected relation kya hai, aur kisi collection ka fraction kaise find karte hain. Ab humara foundation bilkul solid ho chuka hai. Lekin sochiye, kya hamesha numerator denominator se chota hi hota hai? Kya ho agar humare paas 5 rotiyaan ho aur 2 logon mein baantni ho? Aise fractions ko kya kehte hain? Ye hum explore karenge next class mein, yaani Part 3: Types of Fractions mein. Tab tak practice karte rahiye!",
+            "visual": "timeline"
+          }
+        ]
+      }
+    },
+    "NCERT/CBSE::6::Mathematics::fractions::part1": {
+      "state": "draft",
+      "story": {
+        "title": "Understanding Fractions - Part 1: The Magic of Equal Sharing",
+        "scenes": [
+          {
+            "title": "A Birthday Pizza & The Need for Fractions",
+            "points": [
+              "Real-life sharing dilemma",
+              "Limitations of whole numbers",
+              "Introduction to fractions"
+            ],
+            "narration": "Namaste bachho! Welcome to our maths class. Socho aaj aapka birthday hai aur aapke paas ek delicious, cheesy pizza aaya hai. Lekin table par aap akele nahi hain, aapke saath aapka best friend bhi baitha hai. Ab agar dono ko barabar pizza khana hai, toh aap kya karenge? Aap us pizza ko bilkul beech se cut karke do tukdon mein baant denge, right? Yeh jo aadha hissa aapne apne dost ko diya, ise maths mein kaise likhenge? Whole numbers jaise 1, 2 ya 3 yahan kaam nahi aate. Yahin se shuru hota hai hamara exciting concept - Fractions! Aaj hum samjhenge ki fractions aakhir hote kya hain aur hamari daily life mein yeh itne zaroori kyun hain.",
+            "visual": "concept"
+          },
+          {
+            "title": "Understanding the 'Whole'",
+            "points": [
+              "What is a whole object?",
+              "Representation by number 1",
+              "From whole to parts"
+            ],
+            "narration": "Sabse pehle ek bohot basic word samajhte hain - 'Whole'. Whole ka matlab hota hai poora, bina toota hua ek complete object ya poora collection. Jaise ek poora apple, ek poori chocolate bar, ya ek poori roti. Maths mein jab tak koi cheez poori hoti hai, use hum whole number 1 se represent karte hain. Lekin sochiye agar us poori chocolate ko tod diya jaaye, toh kya woh poori chocolate bachegi? Bilkul nahi! Woh ban jayegi us poori chocolate ka ek hissa yaani part of a whole. Jab bhi hum kisi ek poori cheez ko tukdon mein divide karte hain, toh har tukda us whole ka ek hissa ban jata hai.",
+            "visual": "cell"
+          },
+          {
+            "title": "Why Whole Numbers Are Not Enough",
+            "points": [
+              "The gap between integers",
+              "Fair distribution problem",
+              "Mathematical need for fractions"
+            ],
+            "narration": "Ab sochiye agar fractions na hote toh kya pareshani hoti? Agar aapke paas sirf ek chapati hai aur khane wale do bachhe hain, toh dono ko kitni chapati milegi? Agar hum sirf counting numbers 1, 2, 3 jante, toh hum kehte ki ya toh kisi ko 1 milegi ya 0 milegi, jo ki bilkul unfair hota! Whole numbers do poori cheezon ke beech ke hisse ko measure nahi kar sakte. Isliye mathematicians ne fractions ka concept introduce kiya, taaki hum ek poori cheez ke tukdon ko bhi exact mathematical numbers mein express kar sakein. Fraction hume batata hai ki kisi whole ka kitna hissa hum share kar rahe hain.",
+            "visual": "balance"
+          },
+          {
+            "title": "The Golden Rule: Equal Parts",
+            "points": [
+              "Concept of fair division",
+              "Why unequal pieces fail",
+              "Equality defines fraction"
+            ],
+            "narration": "Dhyan se suniye bachho, fraction ka sabse bada aur important golden rule hai - 'Equal Parts'. Man lijiye aapne ek watermelon ko do tukdon mein kata, ek tukda bohot bada aur dusra bohot chhota. Kya aap chote tukde ko one-half ya aadha keh sakte hain? Bilkul nahi! Fraction tabhi banta hai jab poori cheez ko bilkul barabar yaani equal parts mein divide kiya gaya ho. Agar parts equal nahi hain, toh woh fraction represent nahi karega. Fair sharing hi fraction ki aatma hai. Isliye jab bhi hum geometry ya real life mein fractions dekhte hain, hum hamesha ensure karte hain ki har part ka size bilkul same ho.",
+            "visual": "balance"
+          },
+          {
+            "title": "Formal Definition of a Fraction",
+            "points": [
+              "Part of a whole unit",
+              "Single items versus groups",
+              "Standard fractional meaning"
+            ],
+            "narration": "Toh ab hum fraction ki formal definition par aate hain. A fraction is a number representing a part of a whole. Yahan 'whole' ek single object bhi ho sakta hai, jaise ek pizza ya ek paper sheet, ya fir group of objects bhi ho sakta hai jaise 10 marbles ka ek box. Fraction hume batata hai ki kisi whole ko kitne barabar hisson mein baanta gaya hai, aur unme se kitne hisse hum le rahe hain ya highlight kar rahe hain. Simple shabdon mein, fraction poore ka ek tukda hai jo mathematical value ke roop mein likha jata hai. Yeh whole se chhota ya bada bhi ho sakta hai.",
+            "visual": "concept"
+          },
+          {
+            "title": "The Chocolate Bar: 4 Equal Pieces",
+            "points": [
+              "Dividing one bar into four",
+              "Eating one piece: 1/4",
+              "Remaining pieces: 3/4"
+            ],
+            "narration": "Aaiye ek yummy chocolate bar ka example lete hain. Socho ek chocolate bar mein chaar bilkul barabar blocks bane hue hain. Yeh poori chocolate hamara 1 whole hai. Ab agar aapne usme se ek block tod kar kha liya, toh aapne poori chocolate ka kitna hissa khaya? Chaar barabar hisson mein se aapne ek hissa khaya, isliye hum isko bolenge one-fourth ya 1 by 4. Aur bacha kitna? Chaar mein se teen hisse abhi bhi bache hain, yaani three-fourths ya 3 by 4! Dekha aapne, kitni aasani se humne chocolate ke tukdon ko numbers mein convert kar diya. Yeh hai fraction ka practical jaadu!",
+            "visual": "steps"
+          },
+          {
+            "title": "Meeting the Denominator",
+            "points": [
+              "Number at the bottom",
+              "Total equal parts created",
+              "Memory trick: D for Down"
+            ],
+            "narration": "Ab aate hain fraction ke do hero characters par! Jab hum fraction likhte hain, jaise 1/4, toh niche ek number likha hota hai. Is niche wale number ko hum kehte hain 'Denominator'. Denominator hamesha hume batata hai ki poore whole ko total kitne equal parts mein divide kiya gaya hai. Yaad rakhne ki ek zabardast trick batau? 'D' for Denominator and 'D' for Down! Jo number line ke Down yaani niche baithta hai, wahi denominator hota hai. Agar aapne ek cake ko 8 barabar pieces mein kata hai, toh denominator automatically 8 ban jayega, chahe aap plate mein kitne bhi piece uthayein!",
+            "visual": "steps"
+          },
+          {
+            "title": "Meeting the Numerator",
+            "points": [
+              "Number at the top",
+              "Selected or shaded parts",
+              "Memory trick: N for North"
+            ],
+            "narration": "Ab baat karte hain upar wale number ki, jise hum kehte hain 'Numerator'. Numerator hume yeh batata hai ki total parts mein se hum kitne parts ki baat kar rahe hain, kitne parts humne select kiye, shade kiye ya khaye hain. Denominator jahan total pieces batata hai, wahin numerator selected pieces batata hai. Jaise agar cake ke 8 pieces mein se aapne 3 pieces apne doston ko de diye, toh numerator hoga 3! 'N' for Numerator and 'N' for North yaani upar. Toh jo number upar hota hai, woh hai numerator, aur yeh hume batata hai ki kitne parts currently consider kiye gaye hain.",
+            "visual": "steps"
+          },
+          {
+            "title": "The Fraction Bar: The Vinculum",
+            "points": [
+              "The dividing horizontal line",
+              "Significance of division",
+              "Writing format: a over b"
+            ],
+            "narration": "Fraction ko likhne ka ek standard tareeka hota hai. Sabse upar numerator likha jata hai, uske niche ek horizontal line banayi jaati hai, aur us line ke niche denominator likha jata hai. Is horizontal line ko maths mein 'fraction bar' ya 'vinculum' kaha jata hai. Yeh line asal mein division ko represent karti hai. Iska matlab hota hai ki numerator ko denominator se divide kiya ja raha hai. Jaise 3/4 ka matlab hai 3 divided by 4. Is line ke bina fraction kabhi poora nahi hota. Yeh line numerator aur denominator ke beech ek boundary aur relation banati hai.",
+            "visual": "concept"
+          },
+          {
+            "title": "Step-by-Step Visualizing: Three-Fourths",
+            "points": [
+              "Step 1 & 2: Whole to 4 cuts",
+              "Step 3: Taking 3 slices",
+              "Step 4: Naming as 3/4"
+            ],
+            "narration": "Chaliye ab ek circular pizza se 3/4 fraction ko step-by-step visualize karte hain. Step number one: Humne ek round pizza liya, yeh hamara 1 whole hai. Step number two: Humne is pizza ko do perpendicular lines se cut karke 4 bilkul equal slices mein baant diya. Yahan total parts 4 hain, toh denominator ban gaya 4. Step number three: Humne isme se 3 slices plate mein nikal li. Yeh selected parts hain, toh numerator ban gaya 3. Step number four: Humne ise likha 3 upon 4, aur padhte hain 'three-fourths'. Kitna simple hai na steps mein fractions ko visual dekhkar samajhna!",
+            "visual": "steps"
+          },
+          {
+            "title": "Mistake Alert: The Unequal Parts Trap",
+            "points": [
+              "Common test trap",
+              "Unequal shapes are invalid",
+              "Always verify identical size"
+            ],
+            "narration": "Bachho, yahan aati hai ek bohot common mistake jo aksar students exam mein karte hain! Dekhiye, agar ek triangle ko do tukdon mein baanta gaya hai, lekin ek tukda bohot chhota hai aur dusra bohot bada, toh kya shaded part ko 1/2 likha ja sakta hai? Aksar bachhe sochte hain, 'Total 2 parts hain aur 1 shaded hai, toh answer 1/2 hoga.' Lekin yeh bilkul galat hai! Kyun galat hai? Kyunki dono parts equal size ke nahi hain! Yaad rakhiye, jab tak parts barabar nahi honge, tab tak hum fraction ka rule apply nahi kar sakte. Equal partition check karna sabse pehla step hona chahiye.",
+            "visual": "balance"
+          },
+          {
+            "title": "Mistake Alert: Flipping Top and Bottom",
+            "points": [
+              "Confusing selected with total",
+              "Why 2/5 is not 5/2",
+              "Denominator stays at the base"
+            ],
+            "narration": "Ek aur common mistake jo bohot se bachhe jaldbazi mein kar dete hain, woh hai numerator aur denominator ko ulta likh dena! Jaise agar 5 chocolates mein se 2 chocolates red wrapper wali hain, toh fraction hona chahiye 2/5. Lekin kuch bachhe total ko upar aur selected ko niche likhkar 5/2 bana dete hain! 5/2 ka matlab ho jayega do parts mein se paanch parts lena, jo ki physically impossible lagta hai! Hamesha yaad rakhiye: Denominator Down rehta hai kyunki woh foundation hai, total parts ka base hai. Selected parts hamesha Numerator ban kar upar aayenge. Is rule ko kabhi mat bhooliye!",
+            "visual": "concept"
+          },
+          {
+            "title": "Interactive Check: Shaded vs Unshaded",
+            "points": [
+              "Rectangle with 6 equal parts",
+              "Shaded fraction: 5/6",
+              "Unshaded fraction: 1/6"
+            ],
+            "narration": "Chaliye ab ek quick check karte hain! Screen par ek rectangle dekhiye jise 6 bilkul barabar boxes mein divide kiya gaya hai. In 6 equal boxes mein se humne 5 boxes ko blue color se shade kar diya hai aur 1 box white chhod diya hai. Ab aapse do sawal hain: Pehla, blue shaded part ka fraction kya hoga? Aur doosra, unshaded part ka fraction kya hoga? Shaded ke liye total parts 6 niche aayenge aur shaded 5 upar, yaani 5/6! Aur unshaded ke liye 1 upar aur 6 niche, yaani 1/6! Dono ko jodenge toh 5/6 + 1/6 ban jayega 6/6 yaani poora 1 whole!",
+            "visual": "cell"
+          },
+          {
+            "title": "Lesson Wrap-Up & What Lies Ahead",
+            "points": [
+              "Recap of Whole, Num, Denom",
+              "Daily life math connection",
+              "Preview of Part 2: Number Line"
+            ],
+            "narration": "Shabaash bachho! Aaj Part 1 mein humne seekha ki fractions ka real matlab kya hai, equal parts ka importance kya hai, aur Numerator aur Denominator ko sahi tareeke se kaise identify karte hain. Fraction sirf kitabon mein nahi, hamari rozana ki zindagi mein har jagah maujood hai. Ab agle part, yaani Part 2 mein, hum ek bohot hi interesting topic seekhenge - Fractions ko Number Line par kaise represent karte hain aur Proper Fractions kya hote hain! Tab tak ke liye in concepts ko apne kitchen aur toys mein dhoondiye aur practice karte rahiye. Milte hain agle class mein!",
+            "visual": "timeline"
+          }
+        ]
+      }
+    }
+  }
+}
