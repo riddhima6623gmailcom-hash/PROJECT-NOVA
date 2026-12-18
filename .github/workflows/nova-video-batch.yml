@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - 'nova/content/build-starter-lessons.py'
+      - 'nova/content/build-grammar-lessons.py'
+      - 'nova/app/founder/grammar-lessons.json'
       - 'nova/scripts/nova-batch-render.py'
       - 'nova/scripts/nova-batch-voice.py'
       - '.github/workflows/nova-video-batch.yml'
@@ -28,8 +30,8 @@ jobs:
       - name: Install offline renderer
         run: |
           python3 -m venv /tmp/nova-venv
-          /tmp/nova-venv/bin/pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 onnxruntime==1.32.0 Pillow==11.2.1
-          if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
+          /tmp/nova-venv/bin/pip install --only-binary=:all: --disable-pip-version-check numpy==2.5.5 onnxruntime==1.32.0 Pillow==11.2.1
+          if ! command -v ffmpeg >/dev/null || ! test -f /usr/share/fonts/truetype/noto/NotoSansGujarati-Regular.ttf; then sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-core; fi
       - name: Download pinned open Hindi voice
         run: |
           mkdir -p /tmp/nova-model/onnx
@@ -48,6 +50,14 @@ jobs:
         working-directory: nova
         run: |
           NOVA_STARTER_OUTPUT=/tmp/nova-work/starter-lessons.json /tmp/nova-venv/bin/python content/build-starter-lessons.py
+          /tmp/nova-venv/bin/python - <<'PYTHON'
+          import json
+          from pathlib import Path
+          p=Path('/tmp/nova-work/starter-lessons.json')
+          base=json.loads(p.read_text())
+          extra=json.loads(Path('app/founder/grammar-lessons.json').read_text())
+          p.write_text(json.dumps(base+extra,ensure_ascii=False))
+          PYTHON
           /tmp/nova-venv/bin/python scripts/nova-batch-render.py /tmp/nova-model /tmp/nova-work
       - name: Commit only successfully verified films
         if: always()
@@ -65,3 +75,4 @@ jobs:
           git fetch origin main
           git rebase origin/main
           git push origin HEAD:main
+

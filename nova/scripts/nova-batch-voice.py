@@ -5,6 +5,8 @@ No network service or credentials. Input restricted to supported Devanagari.
 import pathlib, json, unicodedata, re, wave, time, sys
 import numpy as np
 import onnxruntime as ort
+# The renderer is local; disable optional platform telemetry before loading any model.
+ort.disable_telemetry_events()
 if len(sys.argv)<3: raise SystemExit('Usage: MODEL_DIR OUTPUT_DIR')
 root=pathlib.Path(sys.argv[1]); output=pathlib.Path(sys.argv[2]);output.mkdir(parents=True,exist_ok=True)
 import hashlib
@@ -66,3 +68,4 @@ def save(text,voice,out):
     with wave.open(str(output/out),'wb') as w:
         w.setnchannels(1);w.setsampwidth(2);w.setframerate(24000);w.writeframes((audio*32767).astype('<i2').tobytes())
     print(out,'seconds',round(len(audio)/24000,2),'generation',round(time.monotonic()-t,2),flush=True)
+

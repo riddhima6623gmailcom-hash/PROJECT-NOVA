@@ -26,7 +26,7 @@ export default function BulkFactory({token}:{token:string}){
   const canvas=useRef<HTMLCanvasElement>(null),stop=useRef(false),running=useRef(false);
   const classRows=rows.filter(r=>r.grade===grade&&(grade<11||stream==='All streams'||streamSubjects(stream).includes(r.subject)));
   const subjects=[...new Set(classRows.map(r=>r.subject))].sort();
-  const visible=classRows.filter(r=>(subject==='All subjects'||r.subject===subject)&&(!readyOnly||!!drafts[r.id])&&(!query||[r.topic,r.chapter,r.book,r.subject].join(' ').toLowerCase().includes(query.toLowerCase())));
+  const visible=classRows.filter(r=>(subject==='All subjects'||r.subject===subject)&&(!readyOnly||!!drafts[r.id])&&(!query||[r.topic,r.chapter,r.book,r.subject,r.id.startsWith('grammar-')?'grammar vyakaran vyakran व्याकरण વ્યાકરણ':''].join(' ').toLowerCase().includes(query.toLowerCase())));
   const readyForLength=(row:Row)=>{if(length==='full'&&readyFilms[row.id])return true;const d=drafts[row.id];const built=readyPack(row);return length==='revision'?!!d:!!(d&&likelyFull(d.story)||built&&likelyFull(built));};
   const available=visible.filter(readyForLength);
   const pending=pendingReadyRows(available,drafts);
@@ -173,6 +173,11 @@ export default function BulkFactory({token}:{token:string}){
       <label>Subject<select className={field} disabled={busy} value={subject} onChange={e=>{S(e.target.value);C([]);}}>{['All subjects',...subjects].map(x=><option key={x}>{x}</option>)}</select></label>
     </div>
     {grade>=11&&<label>Stream<select className={field} disabled={busy} value={stream} onChange={e=>{ST(e.target.value);S('All subjects');C([]);}}>{['All streams','Science','Commerce','Humanities','Common'].map(x=><option key={x}>{x}</option>)}</select></label>}
+    <section className="rounded-xl border border-cyan-400/30 bg-[#20243c] p-3 space-y-2">
+      <h3 className="font-bold text-cyan-200">Grammar / Vyakaran</h3>
+      <p className="text-sm text-slate-300">Class {grade}: separate language grammar chapters. Catalog topics are not finished videos; use Watch &amp; review only where a completed MP4 is available.</p>
+      <div className="grid sm:grid-cols-3 gap-2">{[['Hindi','हिंदी व्याकरण'],['Gujarati','ગુજરાતી વ્યાકરણ'],['Sanskrit','संस्कृत व्याकरण']].map(([lang,label])=><button key={lang} className={btn} disabled={busy} onClick={()=>{S(lang);ST('All streams');Q('Vyakaran');RO(false);C([]);}}>{label} <span className="block text-xs">({rows.filter(r=>r.id.startsWith('grammar-')&&r.grade===grade&&r.subject===lang).length} topics)</span></button>)}</div>
+    </section>
     <div className="flex flex-wrap gap-2 items-center"><input aria-label="Search chapters" className={field} disabled={busy} value={query} onChange={e=>{Q(e.target.value);C([]);}} placeholder="Search chapter, book or topic"/><label className="flex gap-2 items-center text-sm"><input type="checkbox" checked={readyOnly} disabled={busy} onChange={e=>{RO(e.target.checked);C([]);}}/> Show ready lessons only</label><span className="text-sm text-cyan-200" >{visible.length} topics · {available.length} {length==='full'?'full-script candidates':'revision scripts'} ready · {finished} videos saved in Class {grade}</span></div>
     <div className="flex flex-wrap gap-2 items-center">
       <button className={btn} disabled={busy||!ready||!visible.length} onClick={()=>C(visible.map(r=>r.id))}>Select all {visible.length}</button>
@@ -188,7 +193,7 @@ export default function BulkFactory({token}:{token:string}){
         return <details key={name} open className="rounded-xl border border-slate-600/50 bg-[#20243c] p-3">
           <summary className="cursor-pointer text-lg font-black text-cyan-200 uppercase">{name} <span className="text-sm font-normal normal-case text-slate-300">({group.length} topics)</span></summary>
           <div className="my-2 text-right"><button className="text-sm text-cyan-200 underline" disabled={busy} onClick={()=>C(old=>[...new Set([...old,...group.map(r=>r.id)])])}>Select all {name}</button></div>
-          <div className="space-y-2">{[...new Set(group.map(row=>row.book||'Custom topics'))].map(book=><div key={book} className="space-y-2"><h4 className="text-sm font-bold text-violet-200 pt-2">{book}</h4>{group.filter(row=>(row.book||'Custom topics')===book).map(row=>{const d=drafts[row.id];return <div key={row.id} className="flex flex-wrap items-center justify-between gap-2 rounded-lg bg-[#292e48] p-3"><label className="flex gap-2 items-start"><input type="checkbox" checked={chosen.includes(row.id)} disabled={busy} onChange={()=>toggle(row.id)}/><span>{row.topic}<small className="block text-slate-300">{d?.published?'Published':d?.approved?'Approved':d?.video?'Rendered':readyFilms[row.id]?'Full MP4 ready':originalScripts[row.id]?'Original guided lesson prepared':d?.story?(likelyFull(d.story)?'Full script candidate':'Short revision draft'):'Script needed'}</small></span></label><button className="text-cyan-200 underline" disabled={busy||!d} onClick={()=>readyFilms[row.id]?void openCompleted(row):view(row)}>Review</button></div>;})}</div>)}</div>
+          <div className="space-y-2">{[...new Set(group.map(row=>row.book||'Custom topics'))].map(book=><div key={book} className="space-y-2"><h4 className="text-sm font-bold text-violet-200 pt-2">{book}</h4>{group.filter(row=>(row.book||'Custom topics')===book).map(row=>{const d=drafts[row.id];return <div key={row.id} className="flex flex-wrap items-center justify-between gap-2 rounded-lg bg-[#292e48] p-3"><label className="flex gap-2 items-start"><input type="checkbox" checked={chosen.includes(row.id)} disabled={busy} onChange={()=>toggle(row.id)}/><span>{row.topic}<small className="block text-slate-300">{d?.published?'Published':d?.approved?'Approved':d?.video?'Rendered':readyFilms[row.id]?'Full MP4 ready':originalScripts[row.id]?(row.id.startsWith('grammar-')?'Grammar script & notes ready':'Original guided lesson prepared'):d?.story?(likelyFull(d.story)?'Full script candidate':'Short revision draft'):'Script needed'}</small></span></label><button className="text-cyan-200 underline" disabled={busy||!d} onClick={()=>readyFilms[row.id]?void openCompleted(row):view(row)}>Review</button></div>;})}</div>)}</div>
           <SubjectNotes grade={grade} subject={name}
             entries={classRows.filter(r=>r.subject===name&&drafts[r.id]).map(r=>({id:r.id,title:drafts[r.id].story.title,notes:notesFor(drafts[r.id].story)}))}
             missing={classRows.filter(r=>r.subject===name&&!drafts[r.id]).map(r=>r.topic)}/>
@@ -221,4 +226,5 @@ export default function BulkFactory({token}:{token:string}){
     <p className="text-xs text-slate-300">Keep this tab open while generating. Compatibility mode also requires the tab to remain visible. Full export checks actual narration duration (7–8 minutes); short revision export is separate. Drafts/cache stay on this browser. Publishing needs the supplied founder-only database policies.</p>
   </section>;
 }
+
 

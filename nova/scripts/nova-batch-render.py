@@ -14,11 +14,16 @@ SR=24000; FPS=15; W,H=1280,720
 VOICE_REVISION='hinglish-female-v3'
 accent='#6ff2cb'; muted='#b6cce5'; yellow='#ffd580'
 def sha(b):return hashlib.sha256(b).hexdigest()
-def font(size,bold=False):return ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans'+('-Bold' if bold else '')+'.ttf',size)
+def font(size,bold=False,text=''):
+ suffix='Bold' if bold else 'Regular'
+ if any('\u0a80'<=c<='\u0aff' for c in text):path='/usr/share/fonts/truetype/noto/NotoSansGujarati-'+suffix+'.ttf'
+ elif any('\u0900'<=c<='\u097f' for c in text):path='/usr/share/fonts/truetype/noto/NotoSansDevanagari-'+suffix+'.ttf'
+ else:path='/usr/share/fonts/truetype/dejavu/DejaVuSans'+('-Bold' if bold else '')+'.ttf'
+ return ImageFont.truetype(path,size)
 def center(d,xy,text,size=30,color='white',bold=False):
- f=font(size,bold);d.text(xy,str(text),anchor='mm',font=f,fill=color)
+ f=font(size,bold,str(text));d.text(xy,str(text),anchor='mm',font=f,fill=color)
 def wrap(d,s,x,y,width,size=36,color='white',bold=False):
- f=font(size,bold); lines=[]
+ f=font(size,bold,s); lines=[]
  for para in s.split('\n'):
   line=''
   for word in para.split():
@@ -29,7 +34,7 @@ def wrap(d,s,x,y,width,size=36,color='white',bold=False):
  for line in lines:d.text((x,y),line,font=f,fill=color);y+=size+12
  return y
 def fitcenter(d,s,x,y,width,size=44,color='white'):
- while d.textlength(s,font=font(size,True))>width and size>20:size-=2
+ while d.textlength(s,font=font(size,True,s))>width and size>20:size-=2
  center(d,(x,y),s,size,color,True)
 base=Image.new('RGB',(W,H)); bd=ImageDraw.Draw(base)
 for y in range(H):
@@ -116,7 +121,7 @@ def slide(l,s,i,phase,sec=None):
   text=s['exercise']['answer'] if phase=='answer' else s['points'][0]
   d.rounded_rectangle((75,574,1205,642),13,fill='#233a52')
   fitcenter(d,text,640,607,1080,32,'white')
- d.text((75,651),f'{l["topic"]}  •  Scene {i+1}/{len(l["story"]["scenes"])}',font=font(17),fill=muted)
+ d.text((75,651),f'{l["topic"]}  •  Scene {i+1}/{len(l["story"]["scenes"])}',font=font(17,False,l['topic']),fill=muted)
  d.rounded_rectangle((75,674,1205,679),2,fill='#354961')
  d.rounded_rectangle((75,674,75+1130*(i+1)/len(l['story']['scenes']),679),2,fill=accent)
  return im
@@ -188,3 +193,4 @@ for lesson in json.loads((staged if staged.exists() else lessons_path).read_text
  except Exception as e:failures.append((lesson['grade'],str(e)));print('FAILED',failures[-1],flush=True)
 print('Completed',len(man),'Failures',failures,flush=True)
 if failures:sys.exit(1)
+
