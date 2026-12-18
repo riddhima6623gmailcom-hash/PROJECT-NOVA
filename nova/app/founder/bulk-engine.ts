@@ -1,9 +1,10 @@
+import { conceptVisual } from './lesson-visuals.ts';
 export type Scene = { title: string; points: string[]; narration: string; visual?: string };
 export type StudyNotes = {summary:string; sections:{title:string;body:string}[]; practice:{question:string;answer:string}[]};
 export type Story = { title: string; scenes: Scene[]; study?:StudyNotes };
 export type VoiceMode = 'neural'|'basic'|'ai';
-export type Row = { id: string; grade: number; subject: string; chapter: string; topic: string; source: string; board?: string };
-export type Draft = { story: Story; video?: Blob; approved?: boolean; published?: boolean; error?: string; voiceMode?:VoiceMode };
+export type Row = { id: string; grade: number; subject: string; chapter: string; topic: string; source: string; board?: string; book?:string; order?:number };
+export type Draft = { story: Story; video?: Blob; approved?: boolean; published?: boolean; error?: string; voiceMode?:VoiceMode; durationSeconds?:number };
 export const DB = 'nova-bulk-factory-v1';
 
 export function validateStory(value: unknown): Story {
@@ -38,6 +39,15 @@ export async function getLocal<T>(key: string): Promise<T | undefined> {
     const r=d.transaction('records','readonly').objectStore('records').get(key);
     r.onsuccess=()=>resolve(r.result as T | undefined); r.onerror=()=>reject(r.error);
   }); } finally { d.close(); }
+}
+export async function readAllDrafts():Promise<Record<string,Draft>> {
+  const d=await db();
+  try{return await new Promise((resolve,reject)=>{
+    const output:Record<string,Draft>={};
+    const cursor=d.transaction('records','readonly').objectStore('records').openCursor(IDBKeyRange.bound('draft:','draft:\uffff'));
+    cursor.onsuccess=()=>{const c=cursor.result;if(!c){resolve(output);return;}output[String(c.key)]=c.value as Draft;c.continue();};
+    cursor.onerror=()=>reject(cursor.error);
+  });}finally{d.close();}
 }
 export async function putLocal(key: string, value: unknown): Promise<void> {
   const d=await db();
@@ -79,14 +89,14 @@ export function drawScene(canvas: HTMLCanvasElement, row: Row, story: Story, i: 
   });c.globalAlpha=1;
   const title=(s.title+' '+s.visual).toLowerCase();
   const pulse=(Math.sin(progress*Math.PI*6)+1)/2;
-  if(!/number line|timeline/.test(title)&&(/fraction|pizza|chocolate|half|quarter|numerator|denominator|equivalent/.test(title)||/\d+\s*\/\s*\d+/.test(title))) {
+  if(s.visual&&conceptVisual(c,s.visual,progress,s.title)){ /* Explicit concept diagram. */ } else if(!/number line|timeline/.test(title)&&(/fraction|pizza|chocolate|half|quarter|numerator|denominator|equivalent/.test(title)||/\d+\s*\/\s*\d+/.test(title))) {
     const match=s.title.match(/(\d+)\s*\/\s*(\d+)/);const den=match?Number(match[2]):4;const num=match?Number(match[1]):1;
     if(den>=1&&den<=20&&num<=den&&num>=0) {
       const cx=995,cy=394,r=115+3*pulse;
       for(let k=0;k<den;k++){c.beginPath();c.moveTo(cx,cy);c.arc(cx,cy,r,-Math.PI/2+k*Math.PI*2/den,-Math.PI/2+(k+1)*Math.PI*2/den);c.closePath();c.fillStyle=k<num?'#71e7bd':'#4f6280';c.fill();c.strokeStyle='#192c45';c.lineWidth=4;c.stroke();}
       c.fillStyle='#fff';c.font='bold 36px Arial';c.textAlign='center';c.fillText((match?'':'Example: ')+num+'/'+den,cx,560);c.textAlign='start';
     } else {c.fillStyle='#9ee8e0';c.font='bold 34px Arial';lines(c,'Each whole is divided into equal parts.',800,380,390,42,3);}
-  } else if(/number line|timeline/.test(title)){
+  } else if(/number line/.test(title)){
     c.strokeStyle='#c2fff0';c.lineWidth=5;c.beginPath();c.moveTo(810,410);c.lineTo(1180,410);c.stroke();
     for(let k=0;k<=4;k++){const x=810+92.5*k;c.beginPath();c.moveTo(x,390);c.lineTo(x,430);c.stroke();c.fillStyle='#fff';c.font='24px Arial';c.fillText(k===0?'0':k===4?'1':k+'/4',x-14,475);}
     c.fillStyle='#f7cb75';c.beginPath();c.arc(810+370*progress,410,13,0,Math.PI*2);c.fill();
@@ -119,7 +129,7 @@ export async function voiceBytes(text:string, note:(s:string)=>void,token:string
   }
   return bytes;
 }
-export async function renderStory(canvas: HTMLCanvasElement,row: Row,story: Story,ctx: AudioContext,note: (s:string)=>void,stop:()=>boolean,token:string,mode:VoiceMode='neural'): Promise<Blob> {
+export async function renderStory(canvas: HTMLCanvasElement,row: Row,story: Story,ctx: AudioContext,note: (s:string)=>void,stop:()=>boolean,token:string,mode:VoiceMode='neural'): Promise<{video:Blob;durationSeconds:number}> {
   if (typeof MediaRecorder==='undefined' || typeof canvas.captureStream!=='function') throw Error('Video recording requires a supported desktop browser (Chrome/Edge).');
   const audio: AudioBuffer[]=[];
   for(let i=0;i<story.scenes.length;i++){
@@ -148,7 +158,7 @@ export async function renderStory(canvas: HTMLCanvasElement,row: Row,story: Stor
     }
     if(stop())throw Error('Queue paused.');recorder.stop();const video=await done;
     if(!video.size)throw Error('Empty video render');
-    return video;
+    return {video,durationSeconds:audio.reduce((sum,buffer)=>sum+buffer.duration,0)};
   } finally {cancelAnimationFrame(raf);try{source?.stop();}catch{}if(recorder.state!=='inactive')recorder.stop();stream.getTracks().forEach(t=>t.stop());dest.disconnect();}
 }
 
