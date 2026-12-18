@@ -8,10 +8,10 @@ import {prepareVisuals} from './space-visuals';
 import {loadFilm} from './prebuilt-film';
 import {readyFilms,originalScripts} from './starter-library';
 import hinglishSpace from './hinglish-beyond-earth.json' with {type:'json'};
-const SPACE_ID='class6-Science-Beyond Earth';
 import { type Row,type Story,type Draft,type VoiceMode,type RenderMode,voiceBytes,mergeRows,validateStory,getLocal,readAllDrafts,putLocal,generateStory,drawScene,renderStory } from './bulk-engine';
 import { notesFor,notesHtml } from './study-notes';
 import SubjectNotes from './subject-notes';
+const SPACE_ID='class6-Science-Beyond Earth';
 const field='w-full p-3 rounded-xl bg-[#211638] border border-violet-400/40 text-white';
 const btn='bg-violet-700 rounded-xl px-4 py-3 font-bold disabled:opacity-40';
 const seeds=catalog.storyboards as Record<string,{story:Story}>;
@@ -93,6 +93,7 @@ export default function BulkFactory({token}:{token:string}){
           // Preserve a prior rendered/published/approved draft until a replacement succeeds.
           if(!old?.video)await save(row,draft);
         }
+        if(!draft){N('Missing lesson draft.');continue;}
         if(stop.current)break;
         if(canvas.current)drawScene(canvas.current,row,draft.story,0,0);
         if(mode==='videos'&&(!draft.video||replace)){
