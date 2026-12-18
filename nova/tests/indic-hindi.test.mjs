@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {hindiSegments,encodeTokens,vocosWave,wavPCM} from '../app/founder/indic-hindi.ts';
-import {checkLength,likelyFull,isFullDuration,LessonLengthError,spokenWords} from '../app/founder/lesson-length.ts';
+import {checkLength,likelyFull,isFullDuration,LessonLengthError,spokenWords,pendingReadyRows} from '../app/founder/lesson-length.ts';
 import story from '../app/founder/full-beyond-earth.json' with {type:'json'};
 import {validateStory} from '../app/founder/bulk-engine.ts';
 test('Native Hindi input preserves words and punctuation, rejects untranslated numbers and Roman characters',()=>{
@@ -46,4 +46,13 @@ test('Completed 7–8 minute movie reassembles exactly from verified parts',()=>
  const b=Buffer.concat(pieces);assert.equal(b.length,manifest.bytes);
  assert.equal(createHash('sha256').update(b).digest('hex'),manifest.sha256);
  assert.equal(b.subarray(4,8).toString(),'ftyp');assert.ok(isFullDuration(manifest.durationSeconds));
+});
+
+
+test('Initial signed-in factory render accepts a ready prebuilt lesson without a local draft',()=>{
+ const row={id:'class6-Science-Beyond Earth',grade:6,subject:'Science',chapter:'Beyond Earth',topic:'Beyond Earth',source:''};
+ assert.ok(likelyFull(story)); // catalog includes this full script before IndexedDB opens
+ assert.deepEqual(pendingReadyRows([row],{}),[row]);
+ assert.deepEqual(pendingReadyRows([row],{[row.id]:{story}}),[row]);
+ assert.deepEqual(pendingReadyRows([row],{[row.id]:{story,video:new Blob(['film'])}}),[]);
 });

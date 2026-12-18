@@ -3,7 +3,7 @@ import { useEffect,useRef,useState } from 'react';
 import catalog from './bulk-catalog.json';
 import { builtInRows,restoreRows,streamSubjects,scope } from './syllabus';
 import { readyPack } from './lesson-packs';
-import {likelyFull,isFullDuration,durationLabel,spokenWords,LessonLengthError,type LessonLength} from './lesson-length';
+import {likelyFull,isFullDuration,durationLabel,spokenWords,pendingReadyRows,LessonLengthError,type LessonLength} from './lesson-length';
 import {prepareVisuals} from './space-visuals';
 import {fullFilmDuration,loadFullFilm} from './prebuilt-film';
 import { type Row,type Story,type Draft,type VoiceMode,type RenderMode,voiceBytes,mergeRows,validateStory,getLocal,readAllDrafts,putLocal,generateStory,drawScene,renderStory } from './bulk-engine';
@@ -27,7 +27,7 @@ export default function BulkFactory({token}:{token:string}){
   const visible=classRows.filter(r=>(subject==='All subjects'||r.subject===subject)&&(!readyOnly||!!drafts[r.id])&&(!query||[r.topic,r.chapter,r.book,r.subject].join(' ').toLowerCase().includes(query.toLowerCase())));
   const readyForLength=(row:Row)=>{const d=drafts[row.id];const built=readyPack(row);return length==='revision'?!!d:!!(d&&likelyFull(d.story)||built&&likelyFull(built));};
   const available=visible.filter(readyForLength);
-  const pending=available.filter(r=>!drafts[r.id].video);
+  const pending=pendingReadyRows(available,drafts);
   const finished=rows.filter(r=>r.grade===grade&&!!drafts[r.id]?.video).length;
   useEffect(()=>{let live=true;async function restore(){try{
     const all=restoreRows(await getLocal<Row[]>('catalog')||[]);const record:Record<string,Draft>={};const saved=await readAllDrafts();
