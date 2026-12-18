@@ -3,7 +3,7 @@ import { useEffect,useRef,useState } from 'react';
 import catalog from './bulk-catalog.json';
 import { builtInRows,restoreRows,streamSubjects,scope } from './syllabus';
 import { readyPack } from './lesson-packs';
-import { type Row,type Story,type Draft,type VoiceMode,voiceBytes,mergeRows,validateStory,getLocal,readAllDrafts,putLocal,generateStory,drawScene,renderStory } from './bulk-engine';
+import { type Row,type Story,type Draft,type VoiceMode,type RenderMode,voiceBytes,mergeRows,validateStory,getLocal,readAllDrafts,putLocal,generateStory,drawScene,renderStory } from './bulk-engine';
 import { notesFor,notesHtml } from './study-notes';
 const field='w-full p-3 rounded-xl bg-[#211638] border border-violet-400/40 text-white';
 const btn='bg-violet-700 rounded-xl px-4 py-3 font-bold disabled:opacity-40';
@@ -15,12 +15,14 @@ function rowKey(row:Row){return 'draft:'+row.id.toLowerCase();}
 function download(name:string,blob:Blob){const u=URL.createObjectURL(blob);const a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),3000);}
 function auth(token:string){if(!api||!key)throw Error('Existing Supabase configuration missing.');return {apikey:key,Authorization:'Bearer '+token};}
 export default function BulkFactory({token}:{token:string}){
-  const [rows,setRows]=useState<Row[]>(initial),[grade,G]=useState(6),[subject,S]=useState('All subjects'),[chosen,C]=useState<string[]>([]),[drafts,D]=useState<Record<string,Draft>>({}),[busy,B]=useState(false),[ready,R]=useState(false),[status,N]=useState(''),[current,U]=useState<Row|null>(null),[preview,P]=useState(''),[free,F]=useState(false),[voiceMode,VM]=useState<VoiceMode>('neural'),[voicePreview,VP]=useState(''),[topic,T]=useState(''),[newSubject,NS]=useState('Mathematics'),[stream,ST]=useState('All streams'),[query,Q]=useState(''),[readyOnly,RO]=useState(false);
+  const [rows,setRows]=useState<Row[]>(initial),[grade,G]=useState(6),[subject,S]=useState('All subjects'),[chosen,C]=useState<string[]>([]),[drafts,D]=useState<Record<string,Draft>>({}),[busy,B]=useState(false),[ready,R]=useState(false),[status,N]=useState(''),[current,U]=useState<Row|null>(null),[preview,P]=useState(''),[free,F]=useState(false),[voiceMode,VM]=useState<VoiceMode>('neural'),[voicePreview,VP]=useState(''),[topic,T]=useState(''),[newSubject,NS]=useState('Mathematics'),[stream,ST]=useState('All streams'),[query,Q]=useState(''),[readyOnly,RO]=useState(false),[renderMode,RM]=useState<RenderMode>('fast');
   const canvas=useRef<HTMLCanvasElement>(null),stop=useRef(false),running=useRef(false);
   const classRows=rows.filter(r=>r.grade===grade&&(grade<11||stream==='All streams'||streamSubjects(stream).includes(r.subject)));
   const subjects=[...new Set(classRows.map(r=>r.subject))].sort();
   const visible=classRows.filter(r=>(subject==='All subjects'||r.subject===subject)&&(!readyOnly||!!drafts[r.id])&&(!query||[r.topic,r.chapter,r.book,r.subject].join(' ').toLowerCase().includes(query.toLowerCase())));
   const available=visible.filter(r=>!!drafts[r.id]);
+  const pending=available.filter(r=>!drafts[r.id].video);
+  const finished=rows.filter(r=>r.grade===grade&&!!drafts[r.id]?.video).length;
   useEffect(()=>{let live=true;async function restore(){try{
     const all=restoreRows(await getLocal<Row[]>('catalog')||[]);const record:Record<string,Draft>={};const saved=await readAllDrafts();
     for(const row of all){const stored=saved[rowKey(row)];if(stored){const seed=seeds[row.id]?.story;const legacy=seed&&stored.story.scenes.length===seed.scenes.length&&stored.story.scenes.every((scene,i)=>scene.title===seed.scenes[i].title)&&!stored.story.scenes.some(scene=>/[\u0900-\u097f]/.test(scene.narration));record[row.id]=legacy?{...stored,story:validateStory(seed)}:stored;if(legacy)await putLocal(rowKey(row),record[row.id]);}else if(seeds[row.id])record[row.id]={story:validateStory(seeds[row.id].story)};else {const local=readyPack(row);if(local)record[row.id]={story:validateStory(local)};}}
@@ -36,7 +38,8 @@ export default function BulkFactory({token}:{token:string}){
     if(running.current||!ready)return;
     const selected=only?[only]:visible.filter(r=>chosen.includes(r.id));if(!selected.length){N('Select at least one lesson.');return;}
     if(!free&&mode==='videos'&&voiceMode==='ai'){N('Choose a free local teacher voice first.');return;}
-    const work=free?selected:selected.filter(row=>!!drafts[row.id]);const skipped=selected.length-work.length;
+    const eligible=free?selected:selected.filter(row=>!!drafts[row.id]);const skipped=selected.length-eligible.length;const work=mode==='videos'&&!replace?eligible.filter(row=>!drafts[row.id]?.video):eligible;
+    if(!work.length&&eligible.length){N('All selected videos are already saved. Use Review to watch or download them.');return;}
     if(!work.length){N('No ready scripts in this selection. Use Select ready lessons, or enable the existing provider only if free quota is available. No charge was triggered.');return;}
     running.current=true;stop.current=false;B(true);let ctx:AudioContext|undefined;
     try {
@@ -48,7 +51,7 @@ export default function BulkFactory({token}:{token:string}){
         if(stop.current)break;
         if(canvas.current)drawScene(canvas.current,row,draft.story,0,0);
         if(mode==='videos'&&(!draft.video||replace)){
-          try{const {video,durationSeconds}=await renderStory(canvas.current!,row,draft.story,ctx!,message=>N(row.topic+' · '+message),()=>stop.current,token,voiceMode);
+          try{const {video,durationSeconds}=await renderStory(canvas.current!,row,draft.story,ctx!,message=>N('Video '+(i+1)+' / '+work.length+' · '+row.topic+' · '+message),()=>stop.current,token,voiceMode,renderMode);
             draft={story:draft.story,video,voiceMode,durationSeconds};await save(row,draft);
           }catch(e){await save(row,{...draft,error:e instanceof Error?e.message:String(e)});throw e;}
         }
@@ -99,10 +102,11 @@ export default function BulkFactory({token}:{token:string}){
       <label>Subject<select className={field} disabled={busy} value={subject} onChange={e=>{S(e.target.value);C([]);}}>{['All subjects',...subjects].map(x=><option key={x}>{x}</option>)}</select></label>
     </div>
     {grade>=11&&<label>Stream<select className={field} disabled={busy} value={stream} onChange={e=>{ST(e.target.value);S('All subjects');C([]);}}>{['All streams','Science','Commerce','Humanities','Common'].map(x=><option key={x}>{x}</option>)}</select></label>}
-    <div className="flex flex-wrap gap-2 items-center"><input aria-label="Search chapters" className={field} disabled={busy} value={query} onChange={e=>{Q(e.target.value);C([]);}} placeholder="Search chapter, book or topic"/><label className="flex gap-2 items-center text-sm"><input type="checkbox" checked={readyOnly} disabled={busy} onChange={e=>{RO(e.target.checked);C([]);}}/> Show ready lessons only</label><span className="text-sm text-cyan-200">{visible.length} topics · {available.length} ready</span></div>
+    <div className="flex flex-wrap gap-2 items-center"><input aria-label="Search chapters" className={field} disabled={busy} value={query} onChange={e=>{Q(e.target.value);C([]);}} placeholder="Search chapter, book or topic"/><label className="flex gap-2 items-center text-sm"><input type="checkbox" checked={readyOnly} disabled={busy} onChange={e=>{RO(e.target.checked);C([]);}}/> Show ready lessons only</label><span className="text-sm text-cyan-200" >{visible.length} topics · {available.length} ready · {finished} videos saved in Class {grade}</span></div>
     <div className="flex flex-wrap gap-2 items-center">
       <button className={btn} disabled={busy||!ready||!visible.length} onClick={()=>C(visible.map(r=>r.id))}>Select all {visible.length}</button>
       <button className={btn} disabled={busy||!ready||!available.length} onClick={()=>C(available.map(r=>r.id))}>Select ready lessons ({available.length})</button>
+      <button className={btn} disabled={busy||!ready||!pending.length} onClick={()=>C(pending.map(r=>r.id))}>Resume unfinished ({pending.length})</button>
       <button className={btn} disabled={busy} onClick={()=>C([])}>Clear selection</button><span>{chosen.length} selected</span>
       <label className="rounded-xl border border-cyan-400/40 p-3 cursor-pointer">Import syllabus JSON<input className="block max-w-full" type="file" accept=".json,application/json" disabled={busy||!ready} onChange={async e=>{const f=e.target.files?.[0];e.target.value='';if(!f)return;try{const data=JSON.parse(await f.text());const next=mergeRows(rows,data.rows);await add(next);for(const row of next){const story=data.storyboards?.[row.id]?.story;if(story&&!drafts[row.id])await save(row,{story:validateStory(story)});}N('Imported '+next.length+' total topics.');}catch(e){N(String(e));}}}/></label>
     </div>
@@ -119,8 +123,10 @@ export default function BulkFactory({token}:{token:string}){
     </div>
     <label className="flex items-start gap-2 text-sm"><input type="checkbox" checked={free} disabled={busy} onChange={e=>F(e.target.checked)}/> Optional: use the existing AI provider for missing scripts or AI voice only if you have confirmed free quota. Without this option, only ready scripts render. No paid plan is activated.</label>
     <label className="block font-bold">Teacher voice<select className={field} value={voiceMode} disabled={busy} onChange={e=>{VM(e.target.value as VoiceMode);VP('');}}><option value="neural">Enhanced free neural Hindi (female)</option><option value="basic">Basic synthetic Hindi (robotic, fallback)</option><option value="ai" disabled={!free}>Existing AI voice (requires free provider quota)</option></select></label>
-    <p className="text-sm text-slate-300">Enhanced voice downloads a neural model on first use and speaks locally without paid TTS. Preview first; no need to render a full lesson just to check the sound.</p>
+    <p className="text-sm text-slate-300">Enhanced voice stays at natural playback speed. Uncached narration is generated locally using GPU if supported, or CPU; cached audio is reused. No paid TTS.</p>
     <div className="flex flex-wrap gap-2"><button className={btn} disabled={busy||!ready||(voiceMode==='ai'&&!free)} onClick={async()=>{B(true);N('Preparing a short Hindi voice preview…');VP('');try{const bytes=await voiceBytes('नमस्ते बच्चों! आज हम भिन्न सीखेंगे। जब हम किसी पूरी चीज़ को बराबर भागों में बाँटते हैं, तब उसके प्रत्येक भाग को भिन्न कहते हैं।',N,token,voiceMode);VP(URL.createObjectURL(new Blob([bytes],{type:'audio/wav'})));N('Voice preview ready. Play it before rendering the entire lesson.');}catch(e){N(String(e));}finally{B(false);}}}>Preview Hindi voice</button></div>{voicePreview&&<audio controls src={voicePreview} className="w-full"/>}
+    <label className="block font-bold">Rendering speed<select className={field} value={renderMode} disabled={busy} onChange={e=>RM(e.target.value as RenderMode)}><option value="fast">Fast export · recommended (Chrome / Edge)</option><option value="realtime">Compatibility mode · real-time recording</option></select></label>
+    <p className="text-sm text-slate-300">Fast export encodes 720p teaching diagrams at 6 frames per second, without real-time recording. It keeps the full narration. Compatibility mode records smoother motion. Generation speed depends on your device; leave this tab open.</p>
     <div className="flex flex-wrap gap-2"><button className={btn} disabled={busy||!ready||!chosen.length} onClick={()=>void run('scripts')}>Prepare selected scripts</button><button className={btn} disabled={busy||!ready||!chosen.length} onClick={()=>void run('videos')}>Generate & render selected videos</button><button className={btn} disabled={!busy} onClick={()=>{stop.current=true;N('Pausing after current scene/request…');}}>Pause queue</button></div>
     <p role="status" aria-live="polite" className="text-cyan-100">{status}</p><canvas ref={canvas} width={1280} height={720} className="w-full rounded-xl bg-[#101827]" aria-label="Animated video preview"/>
     {current&&drafts[current.id]&&(()=>{const d=drafts[current.id],notes=notesFor(d.story);return <div className="space-y-3"><h3 className="font-bold text-xl">{d.story.title}</h3>{d.error&&<p className="text-yellow-200">{d.error}</p>}{preview&&<video controls className="w-full" src={preview}/>} {typeof d.durationSeconds==='number'&&<p className="text-sm text-cyan-200">Narration duration: {Math.floor(d.durationSeconds/60)}m {Math.round(d.durationSeconds%60)}s {d.durationSeconds<480?' · Short lesson (not an 8-minute full chapter)':''}</p>}
@@ -137,7 +143,7 @@ export default function BulkFactory({token}:{token:string}){
     </div>;})()}
     <a className="underline text-cyan-200" href="/video-academy">Open Student Video Academy</a>
     <details className="text-xs text-slate-300"><summary>Curriculum coverage and sources</summary><p>{scope}</p><a className="underline" href="https://ncert.nic.in/textbook.php" target="_blank" rel="noreferrer">NCERT textbooks</a> · <a className="underline" href="https://cbseacademic.nic.in/curriculum_2027.html" target="_blank" rel="noreferrer">CBSE 2026–27 curriculum</a></details>
-    <p className="text-xs text-slate-300">Keep this tab open while recording. Videos use actual narration duration, which can differ from the 8–9 minute target. Drafts/cache stay on this browser. Publishing needs the supplied founder-only database policies.</p>
+    <p className="text-xs text-slate-300">Keep this tab open while generating. Compatibility mode also requires the tab to remain visible. Videos use actual narration duration, which can differ from the 8–9 minute target. Drafts/cache stay on this browser. Publishing needs the supplied founder-only database policies.</p>
   </section>;
 }
 

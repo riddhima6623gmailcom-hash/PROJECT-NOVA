@@ -3,8 +3,9 @@ import type { StyleTextToSpeech2Model, PreTrainedTokenizer } from '@huggingface/
 const modelId = 'onnx-community/Kokoro-82M-v1.0-ONNX';
 const rate = 24000;
 type Progress = (text: string) => void;
-type Loaded = {model: StyleTextToSpeech2Model; tokenizer: PreTrainedTokenizer; voice: Float32Array; runtime: typeof import('@huggingface/transformers')};
+type Loaded = {model: StyleTextToSpeech2Model; tokenizer: PreTrainedTokenizer; voice: Float32Array; runtime: typeof import('@huggingface/transformers'); device: 'webgpu' | 'wasm'};
 let cached: Promise<Loaded> | undefined;
+let gpuFailed = false;
 let report: Progress = () => {};
 async function load(note: Progress): Promise<Loaded> {
   report = note;
@@ -14,15 +15,20 @@ async function load(note: Progress): Promise<Loaded> {
       const runtime = await import('@huggingface/transformers');
       runtime.env.allowLocalModels = false;
       runtime.env.useBrowserCache = true;
-      if(runtime.env.backends.onnx.wasm) runtime.env.backends.onnx.wasm.numThreads = 1;
+      if(runtime.env.backends.onnx.wasm) {
+        runtime.env.backends.onnx.wasm.numThreads = globalThis.crossOriginIsolated ? Math.min(4,Math.max(1,navigator.hardwareConcurrency||2)) : 1;
+      }
+      const gpu=(navigator as Navigator & {gpu?:{requestAdapter:()=>Promise<unknown>}}).gpu;
+      let device: 'webgpu'|'wasm' = !gpuFailed && gpu && await gpu.requestAdapter().catch(()=>null) ? 'webgpu' : 'wasm';
+      async function getModel() {
+        const options = {device, dtype:'q8' as const, progress_callback: (p: import('@huggingface/transformers').ProgressInfo) => {
+          if(p.status==='progress')report('Downloading free neural voice model · '+Math.round(p.progress)+'% · '+p.file);
+        }};
+        try{return await runtime.StyleTextToSpeech2Model.from_pretrained(modelId,options);}
+        catch(error){if(device==='wasm')throw error;gpuFailed=true;device='wasm';report('GPU unavailable for this model; using local CPU.');return runtime.StyleTextToSpeech2Model.from_pretrained(modelId,{...options,device});}
+      }
       const [model, tokenizer, voice] = await Promise.all([
-        runtime.StyleTextToSpeech2Model.from_pretrained(modelId, {
-          device: 'wasm', dtype: 'q8',
-          progress_callback: p => {
-            if (p.status === 'progress') report('Downloading free neural voice model · ' + Math.round(p.progress) + '% · ' + p.file);
-            else if (p.status === 'ready') report('Neural voice model ready.');
-          },
-        }),
+        getModel(),
         runtime.AutoTokenizer.from_pretrained(modelId),
         fetch('https://huggingface.co/' + modelId + '/resolve/main/voices/hf_alpha.bin').then(async r=>{
           if(!r.ok) throw Error('Hindi voice model download failed ('+r.status+').');
@@ -30,7 +36,8 @@ async function load(note: Progress): Promise<Loaded> {
           return new Float32Array(b);
         }),
       ]);
-      return { model, tokenizer, voice, runtime };
+      report('Neural voice ready · '+(device==='webgpu'?'GPU':'CPU'));
+      return { model, tokenizer, voice, runtime, device };
     })().catch(error=>{cached=undefined;throw error;});
   }
   return cached;
@@ -56,19 +63,30 @@ export async function neuralHindi(text:string,token:string,note:Progress):Promis
   if(!reply.ok)throw Error('Hindi pronunciation preparation failed ('+reply.status+').');
   const {phonemes}=await reply.json() as {phonemes:string};
   if(!phonemes?.trim())throw Error('No Hindi pronunciation was prepared.');
-  const {model,tokenizer,voice,runtime}=await load(note);
-  const chunks=splitPhonemes(phonemes),parts:Float32Array[]=[];
-  for(let i=0;i<chunks.length;i++){
-    note('Synthesizing neural Hindi sentence '+(i+1)+' / '+chunks.length);
-    const {input_ids}=tokenizer(chunks[i],{truncation:false});
-    const count=input_ids.dims.at(-1)!-2;
-    if(count<1||count>509)throw Error('Hindi pronunciation segment is too long.');
-    const style=voice.slice(count*256,(count+1)*256);
-    const {waveform}=await model({input_ids,style:new runtime.Tensor('float32',style,[1,256]),speed:new runtime.Tensor('float32',[.96],[1])});
-    const samples=Float32Array.from(waveform.data as Float32Array);
-    if(!samples.length)throw Error('Neural voice returned empty audio.');
-    parts.push(samples);
+  const chunks=splitPhonemes(phonemes);
+  async function synthesize(loaded:Loaded) {
+    const {model,tokenizer,voice,runtime,device}=loaded,parts:Float32Array[]=[];
+    for(let i=0;i<chunks.length;i++){
+      note('Synthesizing Hindi on '+(device==='webgpu'?'GPU':'CPU')+' · sentence '+(i+1)+' / '+chunks.length);
+      const {input_ids}=tokenizer(chunks[i],{truncation:false});
+      const count=input_ids.dims.at(-1)!-2;
+      if(count<1||count>509)throw Error('Hindi pronunciation segment is too long.');
+      const style=voice.slice(count*256,(count+1)*256);
+      const {waveform}=await model({input_ids,style:new runtime.Tensor('float32',style,[1,256]),speed:new runtime.Tensor('float32',[.96],[1])});
+      const samples=Float32Array.from(waveform.data as Float32Array);
+      if(!samples.length)throw Error('Neural voice returned empty audio.');
+      parts.push(samples);
+    }
+    if(!parts.length)throw Error('No neural audio generated.');
+    return wav(parts);
   }
-  if(!parts.length)throw Error('No neural audio generated.');
-  return wav(parts);
+  const loaded=await load(note);
+  try{return await synthesize(loaded);}
+  catch(error){
+    if(loaded.device==='wasm')throw error;
+    gpuFailed=true;cached=undefined;
+    await loaded.model.dispose().catch(()=>{});
+    note('GPU could not generate this voice. Retrying on local CPU.');
+    return synthesize(await load(note));
+  }
 }

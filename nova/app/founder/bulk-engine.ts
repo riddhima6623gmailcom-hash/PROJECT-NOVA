@@ -3,6 +3,7 @@ export type Scene = { title: string; points: string[]; narration: string; visual
 export type StudyNotes = {summary:string; sections:{title:string;body:string}[]; practice:{question:string;answer:string}[]};
 export type Story = { title: string; scenes: Scene[]; study?:StudyNotes };
 export type VoiceMode = 'neural'|'basic'|'ai';
+export type RenderMode = 'fast'|'realtime';
 export type Row = { id: string; grade: number; subject: string; chapter: string; topic: string; source: string; board?: string; book?:string; order?:number };
 export type Draft = { story: Story; video?: Blob; approved?: boolean; published?: boolean; error?: string; voiceMode?:VoiceMode; durationSeconds?:number };
 export const DB = 'nova-bulk-factory-v1';
@@ -129,8 +130,11 @@ export async function voiceBytes(text:string, note:(s:string)=>void,token:string
   }
   return bytes;
 }
-export async function renderStory(canvas: HTMLCanvasElement,row: Row,story: Story,ctx: AudioContext,note: (s:string)=>void,stop:()=>boolean,token:string,mode:VoiceMode='neural'): Promise<{video:Blob;durationSeconds:number}> {
-  if (typeof MediaRecorder==='undefined' || typeof canvas.captureStream!=='function') throw Error('Video recording requires a supported desktop browser (Chrome/Edge).');
+export async function renderStory(canvas: HTMLCanvasElement,row: Row,story: Story,ctx: AudioContext,note: (s:string)=>void,stop:()=>boolean,token:string,mode:VoiceMode='neural',renderMode:RenderMode='fast'): Promise<{video:Blob;durationSeconds:number}> {
+  if(renderMode==='fast'){
+    const {fastSupport}=await import('./fast-render');
+    if(!await fastSupport(canvas.width,canvas.height))throw Error('Fast export is not supported in this browser. Use updated desktop Chrome or Edge, or select compatibility mode.');
+  }
   const audio: AudioBuffer[]=[];
   for(let i=0;i<story.scenes.length;i++){
     if(stop()) throw Error('Queue paused.');
@@ -139,6 +143,19 @@ export async function renderStory(canvas: HTMLCanvasElement,row: Row,story: Stor
     audio.push(await ctx.decodeAudioData(bytes.slice(0)));
   }
   if(stop()) throw Error('Queue paused.');
+  const durationSeconds=audio.reduce((sum,buffer)=>sum+buffer.duration,0);
+  if(renderMode==='fast'){
+    const {fastSupport,fastRender}=await import('./fast-render');
+    if(await fastSupport(canvas.width,canvas.height)){
+      note('Fast rendering — narration ready, encoding frames directly…');
+      try{
+        const video=await fastRender(canvas,audio,(scene,progress)=>drawScene(canvas,row,story,scene,progress),note,stop);
+        return {video,durationSeconds};
+      }catch(e){if(stop())throw Error('Queue paused.');throw Error('Fast export failed. Narration is cached. Choose compatibility mode to retry without regenerating it: '+(e instanceof Error?e.message:String(e)));}
+    }
+    throw Error('Fast export is not supported on this browser. Narration is cached. Use updated desktop Chrome or Edge, or choose compatibility mode.');
+  }
+  if (typeof MediaRecorder==='undefined' || typeof canvas.captureStream!=='function') throw Error('Compatibility recording requires desktop Chrome or Edge.');
   await ctx.resume();const dest=ctx.createMediaStreamDestination();const stream=canvas.captureStream(24);
   dest.stream.getAudioTracks().forEach(t=>stream.addTrack(t));
   const mime=['video/webm;codecs=vp8,opus','video/webm','video/mp4'].find(m=>MediaRecorder.isTypeSupported(m));
@@ -149,7 +166,7 @@ export async function renderStory(canvas: HTMLCanvasElement,row: Row,story: Stor
     drawScene(canvas,row,story,0,0);recorder.start(1000);
     for(let i=0;i<audio.length;i++){
       if(stop())throw Error('Queue paused.');
-      note('Rendering scene '+(i+1)+' / '+audio.length+' — keep tab open');
+      note('Compatibility recording scene '+(i+1)+' / '+audio.length+' — keep tab visible');
       source=ctx.createBufferSource();source.buffer=audio[i];source.connect(dest);
       const start=ctx.currentTime,duration=audio[i].duration;
       const animate=()=>{drawScene(canvas,row,story,i,Math.max(0,Math.min(1,(ctx.currentTime-start)/duration)));if(!stop())raf=requestAnimationFrame(animate);};
@@ -158,7 +175,7 @@ export async function renderStory(canvas: HTMLCanvasElement,row: Row,story: Stor
     }
     if(stop())throw Error('Queue paused.');recorder.stop();const video=await done;
     if(!video.size)throw Error('Empty video render');
-    return {video,durationSeconds:audio.reduce((sum,buffer)=>sum+buffer.duration,0)};
+    return {video,durationSeconds};
   } finally {cancelAnimationFrame(raf);try{source?.stop();}catch{}if(recorder.state!=='inactive')recorder.stop();stream.getTracks().forEach(t=>t.stop());dest.disconnect();}
 }
 
