@@ -1,7 +1,7 @@
 import type { Row, Story } from './bulk-engine';
 
 export const cinematicPilotRow:Row={
- id:'nova-cinematic-demo-6-beyond-earth',grade:6,subject:'Science',book:'NOVA Cinematic Preview',chapter:'Beyond Earth',topic:'Beyond Earth — journey into space (cinematic preview)',board:'NOVA supplementary',order:1000,
+ id:'nova-cinematic-demo-6-beyond-earth-native',grade:6,subject:'Science',book:'NOVA Cinematic Preview',chapter:'Beyond Earth',topic:'Beyond Earth — cinematic preview (Hindi voice v2)',board:'NOVA supplementary',order:1000,
  source:'Original short sample of a documentary-style lesson, not the complete NCERT chapter.',
 };
 export const cinematicPilotStory:Story={
@@ -17,5 +17,7 @@ export const cinematicPilotStory:Story={
  ],
  practice:[{question:'Which object is a star: Earth or the Sun?',answer:'The Sun.'},{question:'What does Earth orbit?',answer:'The Sun.'},{question:'What does sunlight give us?',answer:'Light and heat.'}]},
 };
-export const cinematicPilotUrl='/cinema/beyond-earth-preview.mp4';
+export const cinematicPilotUrl='/cinema/beyond-earth-preview-native.mp4';
+export const cinematicOriginalUrl='/cinema/beyond-earth-preview.mp4';
+export const cinematicVoiceSamples={female:'/cinema/voice-female-hi.mp3',male:'/cinema/voice-male-hi.mp3'};
 export const cinematicPilotPoster='/cinema/beyond-earth-poster.webp';

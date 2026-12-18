@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 const audioDir=process.argv[2];if(!audioDir)throw Error('Provide directory containing scene-0.wav and scene-1.wav.');
-const asset='public/cinema/beyond-earth-atlas.webp',out='public/cinema/beyond-earth-preview.mp4';
+const asset='public/cinema/beyond-earth-atlas.webp',out=process.argv[3]||'public/cinema/beyond-earth-preview.mp4';
 const temp=path.resolve(audioDir,'renders');fs.mkdirSync(temp,{recursive:true});
 const font='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',bold='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf';
 const fps=15;

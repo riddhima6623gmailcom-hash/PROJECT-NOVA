@@ -6,7 +6,7 @@ import { readyPack } from './lesson-packs';
 import { type Row,type Story,type Draft,type VoiceMode,type RenderMode,voiceBytes,mergeRows,validateStory,getLocal,readAllDrafts,putLocal,generateStory,drawScene,renderStory } from './bulk-engine';
 import { notesFor,notesHtml } from './study-notes';
 import SubjectNotes from './subject-notes';
-import {cinematicPilotRow, cinematicPilotStory,cinematicPilotUrl,cinematicPilotPoster} from './cinematic-pilot';
+import {cinematicPilotRow, cinematicPilotStory,cinematicPilotUrl,cinematicPilotPoster,cinematicOriginalUrl,cinematicVoiceSamples} from './cinematic-pilot';
 const field='w-full p-3 rounded-xl bg-[#211638] border border-violet-400/40 text-white';
 const btn='bg-violet-700 rounded-xl px-4 py-3 font-bold disabled:opacity-40';
 const seeds=catalog.storyboards as Record<string,{story:Story}>;
@@ -103,8 +103,14 @@ export default function BulkFactory({token}:{token:string}){
       <div className="p-4 space-y-2">
         <h3 className="text-xl font-bold text-cyan-200">NOVA Cinematic Studio</h3>
         <p className="font-semibold">Class 6 Science · Beyond Earth</p>
-        <p className="text-sm text-slate-300">Ready-to-play original documentary-style preview. Hindi neural narration, animated camera shots and revision recap. No browser rendering needed. This short pilot is not the full chapter.</p>
+        <p className="text-sm text-slate-300">Updated Hindi-specific female narration, animated camera shots and revision recap. Ready to play without rendering. This short pilot is not the full chapter.</p>
         <video controls playsInline preload="metadata" poster={cinematicPilotPoster} src={cinematicPilotUrl} className="w-full rounded-xl bg-black" aria-label="Beyond Earth cinematic preview"/>
+        <div className="grid sm:grid-cols-2 gap-3 mt-3">
+          <label className="block rounded-xl bg-[#20243c] p-3 font-semibold">Voice A · Hindi female<audio controls preload="none" src={cinematicVoiceSamples.female} className="w-full mt-2"/></label>
+          <label className="block rounded-xl bg-[#20243c] p-3 font-semibold">Voice B · Hindi male<audio controls preload="none" src={cinematicVoiceSamples.male} className="w-full mt-2"/></label>
+        </div>
+        <p className="text-xs text-slate-300">Compare these two samples before choosing a voice for future chapters. New samples use <a className="underline" href="https://huggingface.co/sulabhkatiyar/indic-tiny-tts-hindi" target="_blank" rel="noreferrer">Indic Tiny TTS: Hindi</a> by Sulabh Katiyar, trained from <a className="underline" href="https://huggingface.co/datasets/ai4bharat/Rasa" target="_blank" rel="noreferrer">AI4Bharat Rasa</a> (CC BY 4.0); Vocos (MIT). The existing bulk voice selector is unchanged for now.</p>
+        <a href={cinematicOriginalUrl} target="_blank" rel="noreferrer" className="text-sm text-cyan-200 underline">Compare original voice video</a>
         <div className="flex flex-wrap gap-2">
           <a href={cinematicPilotUrl} download="NOVA-Beyond-Earth-Cinematic-Preview.mp4" className={btn}>Download preview video</a>
           <button className={btn} onClick={()=>download('NOVA-Class-6-Beyond-Earth-Preview-Notes.html',new Blob([notesHtml(cinematicPilotRow,cinematicPilotStory)],{type:'text/html;charset=utf-8'}))}>Download preview notes</button>
@@ -116,7 +122,7 @@ export default function BulkFactory({token}:{token:string}){
               const reply=await fetch(cinematicPilotUrl);if(!reply.ok)throw Error('Preview video could not be downloaded.');
               const bytes=await reply.arrayBuffer();if(!bytes.byteLength)throw Error('Preview video is empty.');
               await add(mergeRows(rows,[cinematicPilotRow]));
-              const video=new Blob([bytes],{type:'video/mp4'});await save(cinematicPilotRow,{story:cinematicPilotStory,video,voiceMode:'neural',durationSeconds:42.333333});
+              const video=new Blob([bytes],{type:'video/mp4'});await save(cinematicPilotRow,{story:cinematicPilotStory,video,voiceMode:'neural',durationSeconds:31.733333});
               G(6);S('Science');ST('All streams');Q('');C([]);U(cinematicPilotRow);P(URL.createObjectURL(video));N('Preview saved. Review and approve below if you want to publish it. No new rendering was needed.');
             }catch(e){N(String(e));}finally{B(false);}
           }}> {drafts[cinematicPilotRow.id]?.video?'Review saved preview':'Save preview for founder review'}</button>
@@ -168,7 +174,7 @@ export default function BulkFactory({token}:{token:string}){
         <button className={btn} onClick={()=>download('NOVA-notes-'+current.grade+'-'+current.topic.replace(/[^\p{L}\p{N}-]+/gu,'-')+'.html',new Blob([notesHtml(current,d.story)],{type:'text/html;charset=utf-8'}))}>Download printable notes (PDF via Print)</button>
       </section>
       <label className="block rounded-xl border border-violet-400/40 p-3">Replace or upload your own lesson video (MP4 / WebM, up to 45 MiB)<input className="block max-w-full mt-2" type="file" accept="video/mp4,video/webm" disabled={busy||d.published} onChange={async e=>{const file=e.target.files?.[0];e.target.value='';if(!file)return;if(!['video/mp4','video/webm'].includes(file.type)||file.size>45*1024*1024||!file.size){N('Choose a valid MP4 or WebM file up to 45 MiB.');return;}try{await save(current,{story:d.story,video:file});P(URL.createObjectURL(file));N('Uploaded locally. Review and approve before publishing.');}catch(err){N(String(err));}}}/></label>
-      <div className="flex flex-wrap gap-2"><button className={btn} onClick={()=>download('NOVA-storyboard.json',new Blob([JSON.stringify({row:current,story:d.story},null,2)],{type:'application/json'}))}>Download storyboard</button>{d.video&&<>{current.id!==cinematicPilotRow.id&&<button className={btn} disabled={busy||!ready||d.published} onClick={()=>void run('videos',current,true)}>Re-render with selected voice</button>}<button className={btn} onClick={()=>download('NOVA-'+current.grade+'-'+current.topic.replace(/[^\p{L}\p{N}-]+/gu,'-')+(d.video!.type.includes('mp4')?'.mp4':'.webm'),d.video!)}>Download video</button><button className={btn} disabled={busy||d.approved} onClick={async()=>{try{await save(current,{...d,approved:true});N('Approved on this device. Ready to publish.');}catch(e){N(String(e));}}}>{d.approved?'Approved':'Approve reviewed video'}</button><button className={btn} disabled={busy||!d.approved||d.published} onClick={()=>void publish(current,d)}>{d.published?'Published':'Publish for students'}</button>{d.published&&<button className={btn} disabled={busy} onClick={()=>void unpublish(current,d)}>Unpublish</button>}</>}</div>
+      <div className="flex flex-wrap gap-2"><button className={btn} onClick={()=>download('NOVA-storyboard.json',new Blob([JSON.stringify({row:current,story:d.story},null,2)],{type:'application/json'}))}>Download storyboard</button>{d.video&&<>{!current.id.startsWith('nova-cinematic-demo-6-beyond-earth')&&<button className={btn} disabled={busy||!ready||d.published} onClick={()=>void run('videos',current,true)}>Re-render with selected voice</button>}<button className={btn} onClick={()=>download('NOVA-'+current.grade+'-'+current.topic.replace(/[^\p{L}\p{N}-]+/gu,'-')+(d.video!.type.includes('mp4')?'.mp4':'.webm'),d.video!)}>Download video</button><button className={btn} disabled={busy||d.approved} onClick={async()=>{try{await save(current,{...d,approved:true});N('Approved on this device. Ready to publish.');}catch(e){N(String(e));}}}>{d.approved?'Approved':'Approve reviewed video'}</button><button className={btn} disabled={busy||!d.approved||d.published} onClick={()=>void publish(current,d)}>{d.published?'Published':'Publish for students'}</button>{d.published&&<button className={btn} disabled={busy} onClick={()=>void unpublish(current,d)}>Unpublish</button>}</>}</div>
     </div>;})()}
     <a className="underline text-cyan-200" href="/video-academy">Open Student Video Academy</a>
     <details className="text-xs text-slate-300"><summary>Curriculum coverage and sources</summary><p>{scope}</p><a className="underline" href="https://ncert.nic.in/textbook.php" target="_blank" rel="noreferrer">NCERT textbooks</a> · <a className="underline" href="https://cbseacademic.nic.in/curriculum_2027.html" target="_blank" rel="noreferrer">CBSE 2026–27 curriculum</a></details>
