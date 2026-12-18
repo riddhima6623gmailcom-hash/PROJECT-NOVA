@@ -20,5 +20,215 @@
         "sha256": "e598f35f1c914b049489a673c187125914b17d95ecc8a39b787e4e5519b6562a"
       }
     ]
+  },
+  "nova-2-Mathematics-Joyful Mathematics-Grouping and Sharing": {
+    "durationSeconds": 446.5,
+    "bytes": 3367796,
+    "sha256": "6602363e2a7ee1d365d0180b2b754371e8fb140ccbd02546f1c7b1d1a4638908",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g02/film-00.part",
+        "bytes": 1572864,
+        "sha256": "d1d8aea705efbd55395dfbcc4312d654b79fa9a10f70f660f2f323b9a8352516"
+      },
+      {
+        "path": "/cinema/grade-packs/g02/film-01.part",
+        "bytes": 1572864,
+        "sha256": "7aedaa0f823fa8abba5f3e147405cc8541091ef89e5d705d1753dc7df9f00a2d"
+      },
+      {
+        "path": "/cinema/grade-packs/g02/film-02.part",
+        "bytes": 222068,
+        "sha256": "6a04cca5f587afcd181ef6fa6990d727720bf27eba3582dd2c885d466b4d8f52"
+      }
+    ]
+  },
+  "nova-3-Mathematics-Maths Mela-House of Hundreds – I": {
+    "durationSeconds": 446.583333,
+    "bytes": 3143438,
+    "sha256": "9926beddefa7f2203f45637f861cbef5a0863da0f2447d59fd90ce61a6952fe1",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03/film-00.part",
+        "bytes": 1572864,
+        "sha256": "3a5eb7c02ef7849220f604bfef4e3e7aaa85975f8fe5aed8c85044bf64f294df"
+      },
+      {
+        "path": "/cinema/grade-packs/g03/film-01.part",
+        "bytes": 1570574,
+        "sha256": "80d43fd2b3a9e2648fe9206f21eb8211ed76cccf091d44f6e16e1a30bb9e8ac9"
+      }
+    ]
+  },
+  "nova-4-Mathematics-Maths Mela-Measuring Length": {
+    "durationSeconds": 446.333333,
+    "bytes": 3215015,
+    "sha256": "25034d4a9fccd5a7fa16de63e956833318df58c9d63b4c514f058c35c30a2b25",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g04/film-00.part",
+        "bytes": 1572864,
+        "sha256": "21dd08719a8db2e0cdcf8df45cc93ada2ec390ac33499c58e90ec5702abcc8ef"
+      },
+      {
+        "path": "/cinema/grade-packs/g04/film-01.part",
+        "bytes": 1572864,
+        "sha256": "f56d1396898f80d4fac98cbee546aef724ded0e4203e0910c80855e830b416ce"
+      },
+      {
+        "path": "/cinema/grade-packs/g04/film-02.part",
+        "bytes": 69287,
+        "sha256": "73fc2c53db6bc240e681a3c032dc9097c72a615263a0183088224883d6bf5196"
+      }
+    ]
+  },
+  "nova-5-Mathematics-Maths Mela-Angles as Turns": {
+    "durationSeconds": 446.417,
+    "bytes": 3118183,
+    "sha256": "d83777136592f23d349e5de0916c3f538beffb08e9a4cb53e8596b69e70fee53",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g05/film-00.part",
+        "bytes": 1572864,
+        "sha256": "5721b202f0f91b6a37f72f8f8f8589008f5c0b84e1ed35647262a7b5de2e5e06"
+      },
+      {
+        "path": "/cinema/grade-packs/g05/film-01.part",
+        "bytes": 1545319,
+        "sha256": "d001238aaf611e652f33539d74ec6eca459d6014fb3dac6c5ac5c8b2d08d397d"
+      }
+    ]
+  },
+  "nova-7-Mathematics-Ganita Prakash (Part 2)-Finding the Unknown": {
+    "durationSeconds": 446.25,
+    "bytes": 3183648,
+    "sha256": "3d445611a53a2d5e17dd1e26345237f019e9a2a503c33ef866f61919514c7c43",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g07/film-00.part",
+        "bytes": 1572864,
+        "sha256": "a6fe507c275dbe70c3453b4d61b1199ab9ea98ce5cafb4771c2ef003d6eb9346"
+      },
+      {
+        "path": "/cinema/grade-packs/g07/film-01.part",
+        "bytes": 1572864,
+        "sha256": "1ac183861edd39e63ed17d95cd9fe3d5bcab3e13a5153b89c250dcfe886bcfc7"
+      },
+      {
+        "path": "/cinema/grade-packs/g07/film-02.part",
+        "bytes": 37920,
+        "sha256": "c1c776c3eee2fa3167cc17a548f0e9e86b4c7d6f096cf6d83f0584d24a63dcab"
+      }
+    ]
+  },
+  "nova-8-Mathematics-Ganita Prakash (Part 1)-A Square and A Cube": {
+    "durationSeconds": 446.75,
+    "bytes": 3247058,
+    "sha256": "8aabb2fffdfb5ba86938126745a0207827f121696b67585256703530aecaf8e9",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g08/film-00.part",
+        "bytes": 1572864,
+        "sha256": "3e6e871c0c3b7848ff244d2486570ad1b67c7752107ed339d7de2a69985140f1"
+      },
+      {
+        "path": "/cinema/grade-packs/g08/film-01.part",
+        "bytes": 1572864,
+        "sha256": "edbd90958c6c8c742f5249d475d234ccbb471a5ff06689e63c7d21564708e26c"
+      },
+      {
+        "path": "/cinema/grade-packs/g08/film-02.part",
+        "bytes": 101330,
+        "sha256": "0323ce57c090c073c24c0aff4bf6f57efdd417bbc0e76af0519252908278bd1e"
+      }
+    ]
+  },
+  "nova-9-Mathematics-Ganita Manjari Part 1-Orienting Yourself: The Use of Coordinates": {
+    "durationSeconds": 446.5,
+    "bytes": 3222087,
+    "sha256": "618963e82ab06eb5fd0f8a015e5bc227a0046ffdf2a80f6d80abe67e65dffcec",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g09/film-00.part",
+        "bytes": 1572864,
+        "sha256": "46c8217c0c0692bcf4d270113a4ba6c4e3e74d59eeb550700c118968e914b9ea"
+      },
+      {
+        "path": "/cinema/grade-packs/g09/film-01.part",
+        "bytes": 1572864,
+        "sha256": "2ef021bbf44e29c295edeb1657061be78063a4005a21136f6bec629b3291ad19"
+      },
+      {
+        "path": "/cinema/grade-packs/g09/film-02.part",
+        "bytes": 76359,
+        "sha256": "67ae08b619908069d6b445cdf4bc9da04db63c3c4f5e6485c1a6096c21c999e0"
+      }
+    ]
+  },
+  "nova-10-Mathematics-Mathematics (Basic / Standard)-Real Numbers": {
+    "durationSeconds": 446.75,
+    "bytes": 3379606,
+    "sha256": "c0c78a7845a2f8cce6c262304222f3fa1e098ebae31e6f3d4551054de5e34f17",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g10/film-00.part",
+        "bytes": 1572864,
+        "sha256": "2fc6fd719038ed2e467f9be139374302a9d0b00f34b2e6a038ce1953e347636b"
+      },
+      {
+        "path": "/cinema/grade-packs/g10/film-01.part",
+        "bytes": 1572864,
+        "sha256": "3e1b3f30d41304d0602f5e0e69ff67481a762f314b46e58182ec6e8523691f5a"
+      },
+      {
+        "path": "/cinema/grade-packs/g10/film-02.part",
+        "bytes": 233878,
+        "sha256": "e1bc01798c2e341dcee2792a86c73f6ca916665c75522fce289871414c58178f"
+      }
+    ]
+  },
+  "nova-11-Mathematics-Mathematics-Sets": {
+    "durationSeconds": 446.417,
+    "bytes": 3403656,
+    "sha256": "08b2305310329e4ff1cba9b91b26a75f985383a1e14e1ae1a081a4ece0865c41",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g11/film-00.part",
+        "bytes": 1572864,
+        "sha256": "aa27c7e2cdaba934d98242f30aae8542b32b072b4d49793880a8de09b7a42ebf"
+      },
+      {
+        "path": "/cinema/grade-packs/g11/film-01.part",
+        "bytes": 1572864,
+        "sha256": "ee9d42ab0055d1368f803599b2a47ae8b48c3e18d530a69dbaa618b987317f8b"
+      },
+      {
+        "path": "/cinema/grade-packs/g11/film-02.part",
+        "bytes": 257928,
+        "sha256": "c771274852173e3769defbe3e4d2164b197446ea53bbf3d9618b4b8a906f4790"
+      }
+    ]
+  },
+  "nova-12-Mathematics-Mathematics-Matrices": {
+    "durationSeconds": 446.167,
+    "bytes": 3211453,
+    "sha256": "7b62045274d6a4034343d3acb0566f3019a219ba6ce58717ecae7bd1342ce4d0",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g12/film-00.part",
+        "bytes": 1572864,
+        "sha256": "bcd976e98793e96eec77cc7a09992906f9a4a961b379629996891c55081cf285"
+      },
+      {
+        "path": "/cinema/grade-packs/g12/film-01.part",
+        "bytes": 1572864,
+        "sha256": "efc4f388abad060b97a0c691a952d381bb44cd5c29f835df5fea163fbe0e25a3"
+      },
+      {
+        "path": "/cinema/grade-packs/g12/film-02.part",
+        "bytes": 65725,
+        "sha256": "60ef4f34a07a7a462ce815a2fa66d965459689219a59dd1319ad09a3acb25df2"
+      }
+    ]
   }
 }
