@@ -10,7 +10,7 @@ MODEL=Path(sys.argv[1]); WORK=Path(sys.argv[2]); WORK.mkdir(parents=True,exist_o
 grades=set(map(int,sys.argv[3].split(','))) if len(sys.argv)>3 else set(range(1,13))
 spec=importlib.util.spec_from_file_location('voice',ROOT/'scripts/nova-batch-voice.py')
 voice=importlib.util.module_from_spec(spec);spec.loader.exec_module(voice)
-SR=24000; FPS=12; W,H=1280,720
+SR=24000; FPS=15; W,H=1280,720
 accent='#6ff2cb'; muted='#b6cce5'; yellow='#ffd580'
 def sha(b):return hashlib.sha256(b).hexdigest()
 def font(size,bold=False):return ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans'+('-Bold' if bold else '')+'.ttf',size)
@@ -158,7 +158,7 @@ def render(l):
  y=np.concatenate(wav);y=y*min(1.,.85/max(float(np.max(np.abs(y))),1e-8))
  with wave.open(str(out/'voice.wav'),'wb') as w:w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((y*32767).astype('<i2').tobytes())
  movie=out/'film.mp4';duration=len(y)/SR
- subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-f','concat','-safe','0','-i',str(out/'slides.txt'),'-i',str(out/'voice.wav'),'-vf','fps=12,format=yuv420p','-c:v','libx264','-threads','2','-preset','veryfast','-crf','26','-maxrate','150k','-bufsize','300k','-c:a','aac','-b:a','56k','-af','highpass=f=65,lowpass=f=10500','-movflags','+faststart','-t',f'{duration:.6f}',str(movie)],check=True)
+ subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-f','concat','-safe','0','-i',str(out/'slides.txt'),'-i',str(out/'voice.wav'),'-vf',f'fps={FPS},format=yuv420p','-c:v','libx264','-threads','2','-preset','medium','-crf','23','-maxrate','125k','-bufsize','250k','-c:a','aac','-b:a','64k','-af','highpass=f=65,lowpass=f=10500,acompressor=threshold=0.125:ratio=2:attack=15:release=150','-movflags','+faststart','-t',f'{duration:.6f}',str(movie)],check=True)
  probe=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_format','-show_streams','-of','json',str(movie)]));dur=float(probe['format']['duration'])
  if not 420<=dur<=480 or {s['codec_type'] for s in probe['streams']}!={'audio','video'}:raise ValueError('Bad output duration or streams')
  subprocess.run(['ffmpeg','-v','error','-xerror','-i',str(movie),'-f','null','-'],check=True)
