@@ -758,7 +758,7 @@
               "Continuous numbers ki zaroorat",
               "Number line par fraction ka matlab"
             ],
-            "narration": "Namaste bacchon! Part 1 mein humne dekha ki fraction ka matlab hota hai equal parts of a whole, jaise pizza ke slices ya chocolate ke pieces. Lekin kya fraction sirf khane-peene ki cheezon ko batane ke liye hota hai? Bilkul nahi! Real life mein hum scale se length measure karte hain, weight napte hain aur time dekhte hain. Agar do integers jaise 0 aur 1 ke beech koi measurement ho, to use hum kahan show karenge? Uske liye humein seekhna hoga fractions on a number line. Aaj hum dekhenge ki fraction sirf ek geometric shape ka hissa nahi, balki ek actual number hai jiski apni ek specific jagah hoti hai.",
+            "narration": "नमस्ते बच्चों! पिछले पाठ में हमने सीखा था कि किसी पूरे के बराबर हिस्सों को भिन्न कहते हैं। आज हम उसी विचार को संख्या रेखा पर समझेंगे। आपने पैमाने पर सेंटीमीटर के बीच छोटे निशान देखे होंगे। ये केवल सजावट नहीं हैं, बल्कि छोटी मात्राएँ दिखाते हैं। भिन्न भी संख्या होते हैं। इन्हें हम शून्य, एक और अन्य संख्याओं के बीच सही स्थान पर रख सकते हैं। आज हम संख्या रेखा, भिन्न के रूप में विभाजन, और किसी वस्तु समूह का भिन्न समझेंगे।",
             "visual": "timeline"
           },
           {
@@ -768,7 +768,7 @@
               "0 aur 1 ke beech ka unit gap",
               "Equal spacing ka golden rule"
             ],
-            "narration": "Chaliye ek seedhi number line draw karte hain. Hum shuruat karte hain point 0 se, aur right side mein equal distance par mark karte hain 1, 2, 3 aur aage. 0 aur 1 ke beech ka jo distance hai, use hum 'unit length' kehte hain. Whole numbers jaise 1, 2, 3 to line par seedhe dikh jate hain. Lekin sochiye, agar aapne aadhi roti khayi, to use line par kahan dikhayenge? Obviously, 0 se zyada aur 1 se kam! Iska matlab proper fractions hamesha 0 aur 1 ke beech mein aate hain. Fraction ko number line par plot karne ka secret rule ye hai ki unit length ko exactly equal parts mein divide karna padta hai.",
+            "narration": "अपनी कॉपी में एक सीधी क्षैतिज रेखा खींचिए। बाईं तरफ शून्य और कुछ दूरी पर एक लिखिए। शून्य से एक तक की दूरी हमारी एक इकाई है। अगला निशान उसी दूरी पर दो होगा। याद रखिए कि एक इकाई की लंबाई हर जगह समान रहेगी। यदि हमें शून्य और एक के बीच भिन्न दिखाना हो, तो इस इकाई को बराबर अंतरालों में बाँटेंगे। निशान केवल सीमा बताते हैं; हिस्से निशानों के बीच की दूरी हैं। यही संख्या रेखा की सबसे महत्वपूर्ण बात है।",
             "visual": "concept"
           },
           {
@@ -778,7 +778,7 @@
               "Denominator decide karega kitne cuts",
               "Center point hai 1/2"
             ],
-            "narration": "Ab sabse simple fraction 1/2 ko plot karte hain. Fraction hai 1 divided by 2. Yahan denominator 2 hai. Denominator humein batata hai ki pure ek unit ko kitne equal parts mein divide karna hai. To 0 aur 1 ke beech ke distance ko theek beech mein se ek cut lagakar 2 equal halves mein divide kar dijiye. Ab 0 se right ki taraf chalte hue pehla part count kijiye. Ye jo center point aaya, yahi represent karta hai 1/2 ko! Agar hum agla part bhi count kar lein, to pahunch jayenge point 1 par, jo ki hota hai 2/2 yaani complete whole. Kitna clear aur simple steps hain na ye?",
+            "narration": "अब एक बटा दो, यानी आधा, दिखाते हैं। शून्य और एक के बीच की दूरी को ठीक दो बराबर हिस्सों में बाँट दीजिए। दोनों हिस्सों की सीमा पर एक निशान बनाइए। शून्य से दाईं ओर एक बराबर कदम चलने पर हम आधे तक पहुँचेंगे। इसलिए एक बटा दो ठीक शून्य और एक के बीच होता है। एक और कदम चलने पर हम दो बटा दो, यानी एक, पर पहुँच जाएँगे। इसी तरीके से हम दूसरे भिन्न भी लगा सकते हैं।",
             "visual": "steps"
           },
           {
@@ -788,7 +788,7 @@
               "0 se shuru karke hops count karein",
               "Points marking: 1/4, 2/4, 3/4, 4/4"
             ],
-            "narration": "Ab ek challenge lete hain: 3/4 ko number line par locate karna hai. Pehle denominator dekhiye, jo hai 4. Iska matlab 0 aur 1 ke beech ke gap ko 4 equal segments mein baantna hoga. Chaar equal segments banane ke liye humein beech mein 3 marks lagane honge. Pehla mark hoga 1/4, dusra mark hoga 2/4, aur teesra mark hoga 3/4. Chautha mark 1 par hoga, jo hai 4/4 yaani 1. Agar humein 3/4 dikhana hai, to 0 se start karke 3 jumps lijiye right side ki taraf. Teesri jump par arrow banakar likh dijiye 3/4. Dekha, fraction line par point ban gaya!",
+            "narration": "इस बार शून्य से एक तक की दूरी को चार बराबर अंतरालों में बाँटते हैं। शून्य से पहला कदम एक बटा चार है, दूसरा दो बटा चार, तीसरा तीन बटा चार और चौथा चार बटा चार है। चौथा निशान वही एक है। अंश हमें बताता है कि शून्य से कितने कदम आगे जाना है। हर बताता है कि एक इकाई को कितने बराबर हिस्सों में बाँटना है। चार बराबर अंतराल बनाने के लिए पाँच सीमा निशान होते हैं, जिनमें शून्य और एक भी शामिल हैं।",
             "visual": "timeline"
           },
           {
@@ -798,7 +798,7 @@
               "Equivalent positions on line",
               "Value same, bas naam alag"
             ],
-            "narration": "Dhyan se dekhiye apni number line ko! Pichle step mein humne dekha ki 1/2 theek center mein tha. Aur jab humne unit ko char parts mein baanta, to 2/4 bhi theek usi jagah par aaya jahan 1/2 tha! Aisa kyun hua? Kyunki 2 out of 4 parts ka matlab bhi to half hi hota hai! Jab do fractions number line par exact same position share karte hain, to unhe hum Equivalent Fractions kehte hain. Number line humein aankhon ke samne dikha deti hai ki 1/2 aur 2/4 alag alag dikhne ke bawajood bilkul barabar value rakhte hain. Mathematics ka ye balance dekhkar kitna maza aata hai na!",
+            "narration": "ध्यान दीजिए कि दो बटा चार उसी स्थान पर है जहाँ एक बटा दो था। ऐसा क्यों? क्योंकि चार बराबर हिस्सों में से दो लेना पूरी इकाई का आधा ही है। इन दोनों भिन्नों को समतुल्य भिन्न कहते हैं। लिखने का तरीका अलग है लेकिन मूल्य समान है। यदि हम इकाई को आठ हिस्सों में बाँटें तो चार बटा आठ भी उसी आधे वाले स्थान पर मिलेगा। संख्या रेखा पर दो भिन्न एक ही स्थान पर हों, तो उनके मूल्य समान होते हैं।",
             "visual": "balance"
           },
           {
@@ -808,7 +808,7 @@
               "3 cuts se bante hain 4 parts",
               "Hamesha distance travel count karein"
             ],
-            "narration": "Bacchon, yahan sabse common mistake hoti hai, jismein bade-bade students bhi fas jate hain. Maan lijiye aapko 5 parts banane hain, to kitni lines draw karenge? Bahut se bacche 5 lines draw kar dete hain, jisse 6 parts ban jate hain! Hamesha yaad rakhiye: denominator humein 'parts' ya 'gaps' batata hai, marks nahi. Agar denominator 5 hai, to 0 aur 1 ke beech sirf 4 cuts lagane honge tab jaakar 5 equal gaps banenge. Kabhi bhi vertical lines mat giniye, balki 0 se shuru karke intervals ya jumps count kijiye. Ye choti si tip aapke exam ke marks bacha legi!",
+            "narration": "बहुत से बच्चे निशानों को गिनते हैं और गलत उत्तर तक पहुँच जाते हैं। याद रखिए, हमें निशानों के बीच बने अंतराल गिनने हैं। शून्य और एक को मिलाकर देखिए। यदि बीच में तीन निशान हैं, तो चार बराबर अंतराल बनते हैं। अब शून्य से तीन अंतराल चलें, तो तीन बटा चार मिलेगा। यदि आप शून्य को पहला कदम मानेंगे, तो उत्तर एक कदम पीछे हो जाएगा। इसलिए हमेशा शून्य से शुरू करें और बराबर अंतरालों की यात्रा गिनें।",
             "visual": "concept"
           },
           {
@@ -818,7 +818,7 @@
               "Step 2: 5 equal intervals banayein",
               "Step 3: 0 se 3 hops right jayein"
             ],
-            "narration": "Chaliye ek real problem solve karte hain: Plot 3/5 on a number line. Step number one: Scale lijiye aur ek clean line draw karke 0 aur 1 mark kijiye. Step number two: Denominator 5 hai, to 0 aur 1 ke beech ke distance ko 5 equal parts mein divide kijiye. Iske liye 4 equal distance par marks banaiye. Ab har gap 1/5 ke barabar hai. Step number three: Numerator 3 hai, iska matlab humein 3 steps aage badhna hai. 0 se pehla jump 1/5, dusra jump 2/5, aur teesra jump 3/5. Teesri line par ek circle banaiye aur likhiye 3/5. Perfect answer!",
+            "narration": "चलिए तीन बटा पाँच को संख्या रेखा पर लगाते हैं। पहला कदम, शून्य और एक को लिखिए। दूसरा कदम, उस दूरी को पाँच बराबर भागों में बाँटिए क्योंकि हर पाँच है। तीसरा कदम, शून्य से दाईं ओर तीन अंतराल चलिए क्योंकि अंश तीन है। जिस जगह हम पहुँचे, वहाँ तीन बटा पाँच लिखिए। यदि चार अंतराल चलते तो चार बटा पाँच मिलता। पाँच चलते तो पाँच बटा पाँच, यानी एक मिलता। अपनी कॉपी में इस रेखा को बनाकर निशानों की जाँच कीजिए।",
             "visual": "steps"
           },
           {
@@ -828,7 +828,7 @@
               "Numerator dividend hai, Denominator divisor",
               "3 rotis shared among 4 friends"
             ],
-            "narration": "Ab aate hain fraction ke ek aur shandar meaning par: Fraction as Division! Fraction line ka actual matlab division sign hi hota hai. Jab hum likhte hain a/b, to iska matlab hota hai 'a divided by b'. Ek real-life example sochiye. Aapke paas 3 poori rotis hain, aur khane wale 4 dost hain. Har kisi ko barabar roti kaise milegi? Hum har roti ke 4 tukde karenge aur sabko ek-ek tukda denge. To total har dost ko 3 pieces of 1/4 milenge, yaani 3/4 roti! Iska matlab 3 divided by 4 ko hum directly fraction mein 3/4 likh sakte hain.",
+            "narration": "भिन्न को विभाजन की तरह भी पढ़ सकते हैं। तीन बटा चार का अर्थ तीन को चार से भाग देना है। सोचिए तीन समान रोटियाँ चार दोस्तों में बराबर बाँटनी हैं। हर रोटी को चार समान हिस्सों में काटें। हर दोस्त को प्रत्येक रोटी से एक हिस्सा दें। कुल तीन हिस्से मिलने से हर दोस्त को तीन चौथाई रोटी मिली। यहाँ अंश बाँटी जा रही मात्रा है, और हर बराबर हिस्सों या लोगों की संख्या है। भिन्न हमें इस बाँटने का परिणाम सटीक तरीके से लिखने देता है।",
             "visual": "water"
           },
           {
@@ -838,7 +838,7 @@
               "Sharing equally ka mathematical form",
               "Numerator ko Denominator se baanto"
             ],
-            "narration": "Kya aapko pata hai ki fraction ke beech ki horizontal line ko mathematical terms mein 'Vinculum' ya division bar kehte hain? Division symbol ko dhyan se dekhiye: ek line hoti hai, upar ek dot aur niche ek dot. Wo dots aur kuch nahi, balki numerator aur denominator ko represent karte hain! Jab bhi aap kisi fraction ko dekhein, hamesha sochiye ki upar wali value share ki ja rahi hai, aur niche wali value ye batati hai ki kitne logo mein ya kitne buckets mein barabar distribution ho raha hai. Fraction simply fair sharing yaani equal distribution ka universal rule hai.",
+            "narration": "अंश और हर के बीच की रेखा को भिन्न रेखा कहते हैं। जब आप पाँच बटा दो देखते हैं, तो यह पाँच को दो से विभाजित करने का गणितीय रूप है। नीचे की संख्या शून्य नहीं हो सकती। ऊपर का अंश शून्य हो, तो भिन्न का मान शून्य होता है, जब तक हर शून्य न हो। संख्या रेखा और विभाजन दोनों एक ही गणितीय संख्या को समझने के अलग तरीके हैं। इसलिए भिन्न को केवल पीज़ा का टुकड़ा न समझें, यह एक संख्या भी है।",
             "visual": "balance"
           },
           {
@@ -848,7 +848,7 @@
               "Total items bante hain Denominator",
               "Selected items bante hain Numerator"
             ],
-            "narration": "Ab tak hum ek single whole piece jaise ek roti ya ek number line segment ki baat kar rahe the. Lekin fraction collections par bhi apply hota hai! Imagine kijiye aapke pass 6 shiny marbles hain. Unme se 2 marbles red hain aur 4 marbles green hain. Agar koi puche ki red marbles ka fraction kya hai? Yahan pura collection ek whole group hai, jisme total 6 marbles hain. To denominator hoga 6. Red marbles 2 hain, to numerator hoga 2. Fraction ban gaya 2/6! Yahan humne ek cheez ko nahi kaata, balki ek group ke members ko count karke fraction banaya.",
+            "narration": "भिन्न का उपयोग समूह की वस्तुओं पर भी कर सकते हैं। यदि एक टोकरी में आठ समान श्रेणी के फल हों और उनमें से तीन सेब हों, तो सेबों का भिन्न तीन बटा आठ है। यहाँ पूरी इकाई आठ फलों का समूह है। अंश चुने गए तीन सेब बताता है और हर कुल आठ फल। जब हम किसी संग्रह में से कुछ वस्तुएँ चुनते हैं, तो पहले कुल वस्तुओं की संख्या पहचानते हैं। फिर पूछे गए प्रकार की वस्तुओं को गिनकर सही भिन्न बनाते हैं।",
             "visual": "cell"
           },
           {
@@ -858,7 +858,7 @@
               "Formula: (Total ÷ Denominator) × Numerator",
               "Step-by-step grouping of objects"
             ],
-            "narration": "Chaliye ek practical question karte hain jo exams mein zaroor aata hai: Find 1/4 of 12 balloons. Iska practical matlab kya hai? 12 balloons ko 4 equal groups mein baantna hai, aur usme se 1 group lena hai. To Step 1: Total quantity 12 ko denominator 4 se divide kijiye. 12 divided by 4 hota hai 3. Iska matlab har ek group mein 3 balloons aayenge. Step 2: Numerator 1 hai, to hum 1 group lenge, jisme 3 balloons hain. So 1/4 of 12 equals 3! Agar question hota 3/4 of 12, to hum 3 groups lete, yaani 3 times 3 equals 9 balloons. Kitna aasan hai ye calculation!",
+            "narration": "अब हल किया हुआ उदाहरण देखते हैं। बारह गुब्बारों का एक चौथाई कितना होगा? बारह को चार बराबर समूहों में बाँटते हैं। हर समूह में तीन गुब्बारे हैं। इसलिए बारह का एक चौथाई तीन है। यदि तीन चौथाई पूछा जाए, तो ऐसे तीन समूह चुनेंगे, यानी नौ गुब्बारे। नियम है कुल मात्रा को हर से भाग देना, और प्राप्त उत्तर को अंश से गुणा करना। यह अभ्यास फल, पेंसिल और समय जैसी वास्तविक मात्राओं में भी काम आता है।",
             "visual": "steps"
           },
           {
@@ -868,7 +868,7 @@
               "Question 2: 2/3 of 15 kitna hoga?",
               "Mind workout aur quick verification"
             ],
-            "narration": "Ab time hai ek quick classroom check ka! Main aapse do sawal puchta hoon, jaldi se dimag lagaiye. Pehla sawal: Agar hum number line par 5/5 locate karein, to wo kahan aayega? Sochiye! Denominator 5, numerator 5, jab 5 ko 5 se divide karenge to aayega 1! Yani 5/5 theek 1 par baithega. Dusra sawal: 2/3 of 15 kitna hoga? Pehle 15 ko 3 se divide kijiye, mila 5. Ab us 5 ko numerator 2 se multiply kijiye: 5 times 2 is 10! Shabaash, agar aapne ye dono answer sahi soche the, to aap fractions ke master ban rahe hain.",
+            "narration": "आपकी बारी है। पहला सवाल, पाँच बटा पाँच संख्या रेखा पर कहाँ होगा? हर और अंश दोनों पाँच हैं, इसलिए पाँच बराबर कदम चलकर हम एक पर पहुँचेंगे। दूसरा सवाल, पंद्रह का दो तिहाई कितना है? पंद्रह को तीन से भाग देने पर पाँच मिलता है। अब पाँच को दो से गुणा करते हैं। उत्तर दस है। दोनों सवाल अपनी कॉपी में हल कीजिए। संख्या रेखा वाले सवाल में बराबर अंतराल बनाना और संग्रह वाले सवाल में पहले हर से विभाजन करना याद रखिए।",
             "visual": "concept"
           },
           {
@@ -878,10 +878,53 @@
               "Fraction as division and collection",
               "Next: Proper, Improper aur Mixed fractions"
             ],
-            "narration": "Bahut badiya bacchon! Aaj Part 2 mein humne seekha ki fractions ko number line par kaise accurate gaps banakar represent karte hain, fractions aur division ke beech ka deeply connected relation kya hai, aur kisi collection ka fraction kaise find karte hain. Ab humara foundation bilkul solid ho chuka hai. Lekin sochiye, kya hamesha numerator denominator se chota hi hota hai? Kya ho agar humare paas 5 rotiyaan ho aur 2 logon mein baantni ho? Aise fractions ko kya kehte hain? Ye hum explore karenge next class mein, yaani Part 3: Types of Fractions mein. Tab tak practice karte rahiye!",
+            "narration": "आज आपने भिन्न को संख्या रेखा में सही स्थान पर दिखाना, समतुल्य भिन्न पहचानना, और विभाजन के रूप में समझना सीखा। आपने यह भी देखा कि किसी समूह का भिन्न कैसे निकालते हैं। घर पर चौबीस पेंसिल या किसी काल्पनिक समूह का एक तिहाई निकालिए। चौबीस को तीन से भाग देने पर आठ मिलता है। फिर उसी समूह के दो तिहाई निकालिए। उत्तर सोलह होगा। अगले पाठ में हम भिन्नों के अलग-अलग प्रकार और उनकी तुलना अधिक विस्तार से समझेंगे।",
             "visual": "timeline"
           }
-        ]
+        ],
+        "study": {
+          "summary": "Fractions are numbers that can be plotted on a number line and understood as division and parts of collections.",
+          "sections": [
+            {
+              "title": "Number line procedure",
+              "body": "Mark 0 and 1. Split the unit into b equal intervals. For a/b, move a intervals from zero. Count intervals rather than marks."
+            },
+            {
+              "title": "Equivalent positions",
+              "body": "1/2, 2/4 and 4/8 occupy the same point. All represent the same value."
+            },
+            {
+              "title": "Fraction as division",
+              "body": "a/b = a ÷ b, where b ≠ 0. Sharing 3 rotis equally among 4 people gives each 3/4 of a roti."
+            },
+            {
+              "title": "Fraction of a collection",
+              "body": "To find a/b of a quantity, divide the quantity by b, then multiply by a. Example: 1/4 of 12 = 3; 3/4 of 12 = 9."
+            },
+            {
+              "title": "Mistake to avoid",
+              "body": "Five marks including endpoints can define four gaps. Do not count zero as a hop. A fraction with equal nonzero numerator and denominator equals 1."
+            }
+          ],
+          "practice": [
+            {
+              "question": "Where is 5/5 on a number line?",
+              "answer": "At 1."
+            },
+            {
+              "question": "Calculate 2/3 of 15.",
+              "answer": "15 ÷ 3 × 2 = 10."
+            },
+            {
+              "question": "What fraction is located at the same point as 2/4?",
+              "answer": "1/2."
+            },
+            {
+              "question": "Find 3/4 of 24.",
+              "answer": "18."
+            }
+          ]
+        }
       }
     },
     "NCERT/CBSE::6::Mathematics::fractions::part1": {
@@ -896,7 +939,7 @@
               "Limitations of whole numbers",
               "Introduction to fractions"
             ],
-            "narration": "Namaste bachho! Welcome to our maths class. Socho aaj aapka birthday hai aur aapke paas ek delicious, cheesy pizza aaya hai. Lekin table par aap akele nahi hain, aapke saath aapka best friend bhi baitha hai. Ab agar dono ko barabar pizza khana hai, toh aap kya karenge? Aap us pizza ko bilkul beech se cut karke do tukdon mein baant denge, right? Yeh jo aadha hissa aapne apne dost ko diya, ise maths mein kaise likhenge? Whole numbers jaise 1, 2 ya 3 yahan kaam nahi aate. Yahin se shuru hota hai hamara exciting concept - Fractions! Aaj hum samjhenge ki fractions aakhir hote kya hain aur hamari daily life mein yeh itne zaroori kyun hain.",
+            "narration": "नमस्ते बच्चों! आज हम गणित की एक बहुत मज़ेदार दुनिया में कदम रखेंगे। सोचिए, आपके जन्मदिन की पार्टी में एक गोल पीज़ा आया है और चार दोस्त उसे बाँटना चाहते हैं। अगर एक दोस्त पूरा पीज़ा ले जाए, तो क्या बाकी दोस्तों के साथ न्याय होगा? बिल्कुल नहीं। हम पीज़ा के चार बराबर टुकड़े बनाएँगे। हर दोस्त को एक टुकड़ा मिलेगा। उस एक टुकड़े को हम एक चौथाई कहते हैं। इसी तरह किसी पूरी चीज़ के एक हिस्से को बताने के लिए भिन्न, यानी फ्रैक्शन, का इस्तेमाल होता है।",
             "visual": "concept"
           },
           {
@@ -906,7 +949,7 @@
               "Representation by number 1",
               "From whole to parts"
             ],
-            "narration": "Sabse pehle ek bohot basic word samajhte hain - 'Whole'. Whole ka matlab hota hai poora, bina toota hua ek complete object ya poora collection. Jaise ek poora apple, ek poori chocolate bar, ya ek poori roti. Maths mein jab tak koi cheez poori hoti hai, use hum whole number 1 se represent karte hain. Lekin sochiye agar us poori chocolate ko tod diya jaaye, toh kya woh poori chocolate bachegi? Bilkul nahi! Woh ban jayegi us poori chocolate ka ek hissa yaani part of a whole. Jab bhi hum kisi ek poori cheez ko tukdon mein divide karte hain, toh har tukda us whole ka ek hissa ban jata hai.",
+            "narration": "सबसे पहले पूरी चीज़, यानी होल, को समझते हैं। आपकी मेज़ पर एक पूरा सेब है। गणित में हम उसे एक इकाई या एक पूरा मानते हैं। यदि सेब को काटकर दो समान हिस्से बनाएँ, तो दोनों हिस्सों को मिलाने पर वही पूरा सेब मिलेगा। एक हिस्सा आधा है। ध्यान रखिए, पूरा किस चीज़ को माना गया है, यह हमेशा स्पष्ट होना चाहिए। एक पूरा केक और एक पूरा बिस्कुट आकार में अलग हैं, फिर भी अपनी अपनी इकाई के रूप में दोनों को एक कहा जा सकता है।",
             "visual": "cell"
           },
           {
@@ -916,7 +959,7 @@
               "Fair distribution problem",
               "Mathematical need for fractions"
             ],
-            "narration": "Ab sochiye agar fractions na hote toh kya pareshani hoti? Agar aapke paas sirf ek chapati hai aur khane wale do bachhe hain, toh dono ko kitni chapati milegi? Agar hum sirf counting numbers 1, 2, 3 jante, toh hum kehte ki ya toh kisi ko 1 milegi ya 0 milegi, jo ki bilkul unfair hota! Whole numbers do poori cheezon ke beech ke hisse ko measure nahi kar sakte. Isliye mathematicians ne fractions ka concept introduce kiya, taaki hum ek poori cheez ke tukdon ko bhi exact mathematical numbers mein express kar sakein. Fraction hume batata hai ki kisi whole ka kitna hissa hum share kar rahe hain.",
+            "narration": "हम पहले शून्य, एक, दो और तीन जैसी पूर्ण संख्याएँ सीख चुके हैं। लेकिन क्या इनसे हर मात्रा बताई जा सकती है? मान लीजिए दो बच्चे एक चॉकलेट बाँट रहे हैं। हर बच्चे को न तो शून्य चॉकलेट मिली, न पूरी एक चॉकलेट। दोनों को आधी चॉकलेट मिली। आधा शून्य और एक के बीच की संख्या है। इसी तरह आधा लीटर दूध, पौना घंटा और डेढ़ मीटर कपड़ा बताने के लिए भी केवल पूर्ण संख्याएँ पर्याप्त नहीं हैं। इसलिए हमें भिन्नों की ज़रूरत पड़ती है।",
             "visual": "balance"
           },
           {
@@ -926,7 +969,7 @@
               "Why unequal pieces fail",
               "Equality defines fraction"
             ],
-            "narration": "Dhyan se suniye bachho, fraction ka sabse bada aur important golden rule hai - 'Equal Parts'. Man lijiye aapne ek watermelon ko do tukdon mein kata, ek tukda bohot bada aur dusra bohot chhota. Kya aap chote tukde ko one-half ya aadha keh sakte hain? Bilkul nahi! Fraction tabhi banta hai jab poori cheez ko bilkul barabar yaani equal parts mein divide kiya gaya ho. Agar parts equal nahi hain, toh woh fraction represent nahi karega. Fair sharing hi fraction ki aatma hai. Isliye jab bhi hum geometry ya real life mein fractions dekhte hain, hum hamesha ensure karte hain ki har part ka size bilkul same ho.",
+            "narration": "अब भिन्न का सबसे ज़रूरी नियम सीखिए। जब हम किसी एक पूरी वस्तु को हिस्सों में बाँटते हैं, तो सभी हिस्से बराबर आकार या बराबर मात्रा के होने चाहिए। चित्र में यदि केक का एक टुकड़ा बड़ा और दूसरा छोटा है, तो केवल दो टुकड़े होने के कारण दोनों को आधा नहीं कह सकते। बराबर हिस्से होने पर ही हर हिस्से का मूल्य बराबर होता है। परीक्षा में चित्र देखकर पहले जाँचिए कि हिस्सों का क्षेत्रफल समान है या नहीं। बराबर हिस्से बनाना भिन्न को सही समझने की पहली सीढ़ी है।",
             "visual": "balance"
           },
           {
@@ -936,7 +979,7 @@
               "Single items versus groups",
               "Standard fractional meaning"
             ],
-            "narration": "Toh ab hum fraction ki formal definition par aate hain. A fraction is a number representing a part of a whole. Yahan 'whole' ek single object bhi ho sakta hai, jaise ek pizza ya ek paper sheet, ya fir group of objects bhi ho sakta hai jaise 10 marbles ka ek box. Fraction hume batata hai ki kisi whole ko kitne barabar hisson mein baanta gaya hai, aur unme se kitne hisse hum le rahe hain ya highlight kar rahe hain. Simple shabdon mein, fraction poore ka ek tukda hai jo mathematical value ke roop mein likha jata hai. Yeh whole se chhota ya bada bhi ho sakta hai.",
+            "narration": "अब हम भिन्न की औपचारिक परिभाषा सीखते हैं। जब किसी पूरी इकाई को बराबर हिस्सों में बाँटा जाए, उनमें से चुने गए हिस्सों की संख्या को भिन्न द्वारा दर्शाते हैं। उदाहरण के लिए एक गोल आकृति के चार समान हिस्से हैं और एक हिस्सा हरा है। उसे एक बटा चार, यानी एक चौथाई लिखेंगे। अगर उसी आकृति के तीन हिस्से हरे हों, तो भिन्न होगा तीन बटा चार। भिन्न केवल आकृति पर लागू नहीं होता; वस्तुओं के किसी समूह में से चुने हुए हिस्से भी इसके द्वारा दर्शाए जा सकते हैं।",
             "visual": "concept"
           },
           {
@@ -946,7 +989,7 @@
               "Eating one piece: 1/4",
               "Remaining pieces: 3/4"
             ],
-            "narration": "Aaiye ek yummy chocolate bar ka example lete hain. Socho ek chocolate bar mein chaar bilkul barabar blocks bane hue hain. Yeh poori chocolate hamara 1 whole hai. Ab agar aapne usme se ek block tod kar kha liya, toh aapne poori chocolate ka kitna hissa khaya? Chaar barabar hisson mein se aapne ek hissa khaya, isliye hum isko bolenge one-fourth ya 1 by 4. Aur bacha kitna? Chaar mein se teen hisse abhi bhi bache hain, yaani three-fourths ya 3 by 4! Dekha aapne, kitni aasani se humne chocolate ke tukdon ko numbers mein convert kar diya. Yeh hai fraction ka practical jaadu!",
+            "narration": "देखिए, हमारे पास चॉकलेट की एक पूरी पट्टी है। उसे चार समान खानों में बाँटा गया है। आपने एक खाना खाया। खाया हुआ भाग एक बटा चार है, यानी एक चौथाई। अब तीन खाने बच गए हैं, इसलिए बचा हुआ भाग तीन बटा चार है। दोनों को जोड़ने पर चार बटा चार, यानी पूरी एक चॉकलेट मिलती है। खुद सोचिए, अगर आप दो खाने खा लेते तो कितना भाग खाते? दो बटा चार, जिसे आधा भी कहते हैं। बराबर खानों को गिनना भिन्न सीखने का आसान तरीका है।",
             "visual": "steps"
           },
           {
@@ -956,7 +999,7 @@
               "Total equal parts created",
               "Memory trick: D for Down"
             ],
-            "narration": "Ab aate hain fraction ke do hero characters par! Jab hum fraction likhte hain, jaise 1/4, toh niche ek number likha hota hai. Is niche wale number ko hum kehte hain 'Denominator'. Denominator hamesha hume batata hai ki poore whole ko total kitne equal parts mein divide kiya gaya hai. Yaad rakhne ki ek zabardast trick batau? 'D' for Denominator and 'D' for Down! Jo number line ke Down yaani niche baithta hai, wahi denominator hota hai. Agar aapne ek cake ko 8 barabar pieces mein kata hai, toh denominator automatically 8 ban jayega, chahe aap plate mein kitne bhi piece uthayein!",
+            "narration": "भिन्न के नीचे लिखी संख्या को हर, या डिनॉमिनेटर, कहते हैं। यह हमें बताती है कि पूरी इकाई को कुल कितने बराबर हिस्सों में बाँटा गया है। एक बटा चार में चार हर है। यदि किसी आकृति को आठ समान हिस्सों में बाँटें, तो उसका हर आठ होगा, चाहे हम कोई भी हिस्सा चुनें। याद रखने की एक तरकीब है: डिनॉमिनेटर यानी नीचे की संख्या। हर कभी शून्य नहीं हो सकता, क्योंकि किसी पूरी चीज़ को शून्य हिस्सों में बाँटना संभव नहीं है।",
             "visual": "steps"
           },
           {
@@ -966,7 +1009,7 @@
               "Selected or shaded parts",
               "Memory trick: N for North"
             ],
-            "narration": "Ab baat karte hain upar wale number ki, jise hum kehte hain 'Numerator'. Numerator hume yeh batata hai ki total parts mein se hum kitne parts ki baat kar rahe hain, kitne parts humne select kiye, shade kiye ya khaye hain. Denominator jahan total pieces batata hai, wahin numerator selected pieces batata hai. Jaise agar cake ke 8 pieces mein se aapne 3 pieces apne doston ko de diye, toh numerator hoga 3! 'N' for Numerator and 'N' for North yaani upar. Toh jo number upar hota hai, woh hai numerator, aur yeh hume batata hai ki kitne parts currently consider kiye gaye hain.",
+            "narration": "अब भिन्न की ऊपर वाली संख्या को समझते हैं। इसे अंश, या न्यूमरेटर, कहते हैं। अंश बताता है कि कुल बराबर हिस्सों में से कितने हिस्से चुने गए हैं। मान लीजिए सात समान खानों में पाँच रंगीन हैं। रंगीन हिस्से का अंश पाँच और हर सात है, इसलिए भिन्न पाँच बटा सात होगा। जब आप चित्र देखें, पहले कुल बराबर हिस्से गिनकर हर लिखें। फिर रंगीन या पूछे गए हिस्से गिनकर अंश लिखें। इस क्रम से अक्सर होने वाली गलतियाँ कम हो जाती हैं।",
             "visual": "steps"
           },
           {
@@ -976,7 +1019,7 @@
               "Significance of division",
               "Writing format: a over b"
             ],
-            "narration": "Fraction ko likhne ka ek standard tareeka hota hai. Sabse upar numerator likha jata hai, uske niche ek horizontal line banayi jaati hai, aur us line ke niche denominator likha jata hai. Is horizontal line ko maths mein 'fraction bar' ya 'vinculum' kaha jata hai. Yeh line asal mein division ko represent karti hai. Iska matlab hota hai ki numerator ko denominator se divide kiya ja raha hai. Jaise 3/4 ka matlab hai 3 divided by 4. Is line ke bina fraction kabhi poora nahi hota. Yeh line numerator aur denominator ke beech ek boundary aur relation banati hai.",
+            "narration": "अंश और हर के बीच में छोटी क्षैतिज रेखा होती है, जिसे भिन्न रेखा कहते हैं। यह विभाजन का संकेत भी है। तीन बटा चार का एक अर्थ है तीन को चार बराबर भागों में बाँटना। हम गणित में अंश को ऊपर और हर को नीचे लिखते हैं। बोलते समय पहले अंश और फिर हर कहते हैं। उदाहरण के लिए दो बटा पाँच, सात बटा दस और एक बटा दो। याद रखिए कि इस रेखा के दोनों तरफ की संख्याओं का अपना अलग काम है, इसलिए उनका स्थान बदलना ठीक नहीं है।",
             "visual": "concept"
           },
           {
@@ -986,7 +1029,7 @@
               "Step 3: Taking 3 slices",
               "Step 4: Naming as 3/4"
             ],
-            "narration": "Chaliye ab ek circular pizza se 3/4 fraction ko step-by-step visualize karte hain. Step number one: Humne ek round pizza liya, yeh hamara 1 whole hai. Step number two: Humne is pizza ko do perpendicular lines se cut karke 4 bilkul equal slices mein baant diya. Yahan total parts 4 hain, toh denominator ban gaya 4. Step number three: Humne isme se 3 slices plate mein nikal li. Yeh selected parts hain, toh numerator ban gaya 3. Step number four: Humne ise likha 3 upon 4, aur padhte hain 'three-fourths'. Kitna simple hai na steps mein fractions ko visual dekhkar samajhna!",
+            "narration": "चलिए अब तीन चौथाई को चित्र में बनाते हैं। सबसे पहले एक पूरा वर्ग बनाएँ। उसके चार बराबर छोटे वर्ग बनाएँ। अब उन चार में से किसी तीन को रंग दें। कुल हिस्सों की संख्या चार है, इसलिए हर चार। रंगीन हिस्सों की संख्या तीन है, इसलिए अंश तीन। हमें तीन बटा चार मिला। एक हिस्सा खाली बचा है, वह एक बटा चार होगा। रंगीन और खाली दोनों हिस्सों को मिलाकर पूरी आकृति मिलती है। आप अपनी कॉपी में यही अभ्यास एक वृत्त या आयत से भी कर सकते हैं।",
             "visual": "steps"
           },
           {
@@ -996,7 +1039,7 @@
               "Unequal shapes are invalid",
               "Always verify identical size"
             ],
-            "narration": "Bachho, yahan aati hai ek bohot common mistake jo aksar students exam mein karte hain! Dekhiye, agar ek triangle ko do tukdon mein baanta gaya hai, lekin ek tukda bohot chhota hai aur dusra bohot bada, toh kya shaded part ko 1/2 likha ja sakta hai? Aksar bachhe sochte hain, 'Total 2 parts hain aur 1 shaded hai, toh answer 1/2 hoga.' Lekin yeh bilkul galat hai! Kyun galat hai? Kyunki dono parts equal size ke nahi hain! Yaad rakhiye, jab tak parts barabar nahi honge, tab tak hum fraction ka rule apply nahi kar sakte. Equal partition check karna sabse pehla step hona chahiye.",
+            "narration": "एक सामान्य गलती पर ध्यान दीजिए। यदि किसी आकृति में पाँच हिस्से दिखाई देते हैं, लेकिन उनमें से कुछ बड़े और कुछ छोटे हैं, तो हर को केवल पाँच मानकर बराबर हिस्सों वाला भिन्न नहीं लिख सकते। उदाहरण के लिए एक आयत को असमान आकार के दो भागों में काट देने से दोनों आधे नहीं बन जाते। हमें हिस्सों की समान मात्रा देखनी होती है। इसलिए सवाल हल करने से पहले चित्र की बनावट जाँचिए, और फिर कुल व चुने हुए हिस्से गिनिए। यह आदत परीक्षा में बहुत मदद करेगी।",
             "visual": "balance"
           },
           {
@@ -1006,7 +1049,7 @@
               "Why 2/5 is not 5/2",
               "Denominator stays at the base"
             ],
-            "narration": "Ek aur common mistake jo bohot se bachhe jaldbazi mein kar dete hain, woh hai numerator aur denominator ko ulta likh dena! Jaise agar 5 chocolates mein se 2 chocolates red wrapper wali hain, toh fraction hona chahiye 2/5. Lekin kuch bachhe total ko upar aur selected ko niche likhkar 5/2 bana dete hain! 5/2 ka matlab ho jayega do parts mein se paanch parts lena, jo ki physically impossible lagta hai! Hamesha yaad rakhiye: Denominator Down rehta hai kyunki woh foundation hai, total parts ka base hai. Selected parts hamesha Numerator ban kar upar aayenge. Is rule ko kabhi mat bhooliye!",
+            "narration": "दूसरी सामान्य गलती है अंश और हर को उल्टा लिख देना। एक चॉकलेट के पाँच बराबर हिस्सों में से दो खाए गए हैं। सही भिन्न दो बटा पाँच है। यदि आप पाँच बटा दो लिखें, तो उसका अर्थ बदल जाता है और वह एक से अधिक मात्रा बन जाती है। याद रखिए: ऊपर चुने गए हिस्से और नीचे पूरी इकाई के बराबर हिस्से। खुद से एक सवाल पूछिए, मैंने कुल कितने हिस्से बनाए और उनमें से कितने चुने? इन दो उत्तरों को सही जगह लिखने से भिन्न सही मिलेगा।",
             "visual": "concept"
           },
           {
@@ -1016,7 +1059,7 @@
               "Shaded fraction: 5/6",
               "Unshaded fraction: 1/6"
             ],
-            "narration": "Chaliye ab ek quick check karte hain! Screen par ek rectangle dekhiye jise 6 bilkul barabar boxes mein divide kiya gaya hai. In 6 equal boxes mein se humne 5 boxes ko blue color se shade kar diya hai aur 1 box white chhod diya hai. Ab aapse do sawal hain: Pehla, blue shaded part ka fraction kya hoga? Aur doosra, unshaded part ka fraction kya hoga? Shaded ke liye total parts 6 niche aayenge aur shaded 5 upar, yaani 5/6! Aur unshaded ke liye 1 upar aur 6 niche, yaani 1/6! Dono ko jodenge toh 5/6 + 1/6 ban jayega 6/6 yaani poora 1 whole!",
+            "narration": "अब आपकी बारी है। कल्पना कीजिए एक आयत छह बराबर खानों में बँटा हुआ है। उनमें से पाँच खाने रंगीन हैं और एक खाली है। थोड़ा सोचिए: रंगीन हिस्से का भिन्न क्या होगा? सही उत्तर पाँच बटा छह है। खाली हिस्से का भिन्न एक बटा छह है। यदि केवल दो खाने रंगीन होते, तो उत्तर दो बटा छह होता। आप चार बराबर हिस्सों वाली आकृति बनाकर किसी एक दोस्त से उसका रंगीन भिन्न पूछ सकते हैं। अभ्यास में हमेशा बराबर हिस्सों की जाँच पहले कीजिए।",
             "visual": "cell"
           },
           {
@@ -1026,10 +1069,53 @@
               "Daily life math connection",
               "Preview of Part 2: Number Line"
             ],
-            "narration": "Shabaash bachho! Aaj Part 1 mein humne seekha ki fractions ka real matlab kya hai, equal parts ka importance kya hai, aur Numerator aur Denominator ko sahi tareeke se kaise identify karte hain. Fraction sirf kitabon mein nahi, hamari rozana ki zindagi mein har jagah maujood hai. Ab agle part, yaani Part 2 mein, hum ek bohot hi interesting topic seekhenge - Fractions ko Number Line par kaise represent karte hain aur Proper Fractions kya hote hain! Tab tak ke liye in concepts ko apne kitchen aur toys mein dhoondiye aur practice karte rahiye. Milte hain agle class mein!",
+            "narration": "बहुत बढ़िया बच्चों! आज हमने सीखा कि भिन्न किसी पूरी इकाई के बराबर हिस्सों को दर्शाता है। अंश ऊपर होता है और चुने गए हिस्से बताता है। हर नीचे होता है और कुल बराबर हिस्से बताता है। दोनों के बीच भिन्न रेखा होती है। घर में पीज़ा, संतरे, चॉकलेट और समय में भी आप भिन्न पहचान सकते हैं। अपनी कॉपी में एक आकृति को आठ समान हिस्सों में बाँटिए और तीन हिस्से रंगिए। उसका भिन्न तीन बटा आठ होगा। अगले पाठ में हम संख्या रेखा पर भिन्न दिखाना सीखेंगे।",
             "visual": "timeline"
           }
-        ]
+        ],
+        "study": {
+          "summary": "A fraction describes selected equal parts of a whole or group. किसी पूरी इकाई को बराबर भागों में बाँटकर चुने गए भागों को भिन्न कहते हैं।",
+          "sections": [
+            {
+              "title": "Whole and equal parts",
+              "body": "A whole is one complete unit. Equal parts must have the same share of the whole; counting unequal pieces does not give valid equal-part fractions."
+            },
+            {
+              "title": "Numerator and denominator",
+              "body": "Numerator (अंश): selected parts, written above the bar. Denominator (हर): total equal parts, written below the bar. Denominator cannot be zero."
+            },
+            {
+              "title": "Fraction bar and meaning",
+              "body": "In a/b, a is the numerator, b is the denominator, and the bar represents division. If a whole has 4 equal pieces and 3 are chosen, the fraction is 3/4."
+            },
+            {
+              "title": "Worked examples",
+              "body": "4 equal pieces, 1 eaten → 1/4 eaten and 3/4 remaining. 7 equal pieces, 5 shaded → 5/7 shaded. 6 equal pieces, 5 shaded → 5/6 shaded and 1/6 unshaded."
+            },
+            {
+              "title": "Common mistakes",
+              "body": "Check that all parts are equal. Never swap the numerator and denominator: 2/5 and 5/2 are different. Count all equal pieces for the denominator."
+            }
+          ],
+          "practice": [
+            {
+              "question": "A cake has 8 equal slices and 3 are eaten. What fraction is eaten?",
+              "answer": "3/8"
+            },
+            {
+              "question": "A rectangle has 6 equal parts, 5 shaded. What fraction is unshaded?",
+              "answer": "1/6"
+            },
+            {
+              "question": "Can two unequal pieces each be called one-half?",
+              "answer": "No; halves must be equal."
+            },
+            {
+              "question": "Identify numerator and denominator in 2/7.",
+              "answer": "Numerator 2; denominator 7."
+            }
+          ]
+        }
       }
     }
   }

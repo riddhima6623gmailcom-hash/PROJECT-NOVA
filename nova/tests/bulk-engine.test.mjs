@@ -20,3 +20,12 @@ test('Grade 1 to 12 imports are accepted but malformed data rejected',()=>{
  assert.throws(()=>mergeRows([], [{...row,grade:13}]));
  assert.throws(()=>validateStory({title:'x',scenes:[{title:'x',points:[],narration:''}]}));
 });
+
+test('Updated Fractions scripts have Devanagari narration and structured study notes',()=>{
+ for(const entry of Object.values(catalog.storyboards)){
+  const s=validateStory(entry.story);
+  assert.ok(s.scenes.every(scene=>/[\u0900-\u097f]/.test(scene.narration)));
+  assert.ok(s.study.sections.length>=4);
+  assert.ok(s.study.practice.length>=3);
+ }
+});

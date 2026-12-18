@@ -1,7 +1,9 @@
 export type Scene = { title: string; points: string[]; narration: string; visual?: string };
-export type Story = { title: string; scenes: Scene[] };
+export type StudyNotes = {summary:string; sections:{title:string;body:string}[]; practice:{question:string;answer:string}[]};
+export type Story = { title: string; scenes: Scene[]; study?:StudyNotes };
+export type VoiceMode = 'neural'|'basic'|'ai';
 export type Row = { id: string; grade: number; subject: string; chapter: string; topic: string; source: string; board?: string };
-export type Draft = { story: Story; video?: Blob; approved?: boolean; published?: boolean; error?: string };
+export type Draft = { story: Story; video?: Blob; approved?: boolean; published?: boolean; error?: string; voiceMode?:VoiceMode };
 export const DB = 'nova-bulk-factory-v1';
 
 export function validateStory(value: unknown): Story {
@@ -96,33 +98,41 @@ export function drawScene(canvas: HTMLCanvasElement, row: Row, story: Story, i: 
   c.fillStyle='#bde9ec';c.font='20px Arial';c.fillText('Riddhima Joshi  •  NOVA Video Academy',42,695);c.textAlign='right';c.fillText('Scene '+(i+1)+' / '+story.scenes.length,1238,695);c.restore();
 }
 const pause=(ms:number)=>new Promise<void>(r=>setTimeout(r,ms));
-async function voice(text: string, ctx: AudioContext, note: (s:string)=>void, token:string, aiVoice:boolean): Promise<AudioBuffer> {
-  const k='audio:'+(aiVoice?'ai':'free-hi-v1')+':'+text;
+export async function voiceBytes(text:string, note:(s:string)=>void,token:string,mode:VoiceMode):Promise<ArrayBuffer>{
+  const aiVoice=mode==='ai';
+  const k='audio:'+mode+'-hi-v2:'+text;
   let bytes=await getLocal<ArrayBuffer>(k);
   if(!bytes) {
+    if(mode==='neural'){
+      const {neuralHindi}=await import('./neural-voice');
+      bytes=await neuralHindi(text,token,note);
+      await putLocal(k,bytes);
+      return bytes;
+    }
     const last=Number(await getLocal<number>('lastVoice')||0);
     const wait=aiVoice?Math.max(0,25000-(Date.now()-last)):0;
     if(wait){note('Waiting for existing voice API quota…');await pause(wait);}
     if(aiVoice)await putLocal('lastVoice',Date.now());
     const r=await fetch(aiVoice?'/api/voice':'/api/factory/free-voice',{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+token},body:JSON.stringify({text}),signal:AbortSignal.timeout(85000)});
     if(!r.ok) throw Error('Voice service HTTP '+r.status+'. Queue paused; prepared audio has been saved. Retry when free quota/service is available.');
-    bytes=await r.arrayBuffer(); await ctx.decodeAudioData(bytes.slice(0));await putLocal(k,bytes);
+    bytes=await r.arrayBuffer(); await putLocal(k,bytes);
   }
-  return ctx.decodeAudioData(bytes.slice(0));
+  return bytes;
 }
-export async function renderStory(canvas: HTMLCanvasElement,row: Row,story: Story,ctx: AudioContext,note: (s:string)=>void,stop:()=>boolean,token:string,aiVoice=false): Promise<Blob> {
+export async function renderStory(canvas: HTMLCanvasElement,row: Row,story: Story,ctx: AudioContext,note: (s:string)=>void,stop:()=>boolean,token:string,mode:VoiceMode='neural'): Promise<Blob> {
   if (typeof MediaRecorder==='undefined' || typeof canvas.captureStream!=='function') throw Error('Video recording requires a supported desktop browser (Chrome/Edge).');
   const audio: AudioBuffer[]=[];
   for(let i=0;i<story.scenes.length;i++){
     if(stop()) throw Error('Queue paused.');
     note('Preparing Hindi narration '+(i+1)+' / '+story.scenes.length);
-    audio.push(await voice(story.scenes[i].narration,ctx,note,token,aiVoice));
+    const bytes=await voiceBytes(story.scenes[i].narration,note,token,mode);
+    audio.push(await ctx.decodeAudioData(bytes.slice(0)));
   }
   if(stop()) throw Error('Queue paused.');
   await ctx.resume();const dest=ctx.createMediaStreamDestination();const stream=canvas.captureStream(24);
   dest.stream.getAudioTracks().forEach(t=>stream.addTrack(t));
   const mime=['video/webm;codecs=vp8,opus','video/webm','video/mp4'].find(m=>MediaRecorder.isTypeSupported(m));
-  const recorder=new MediaRecorder(stream,{...(mime?{mimeType:mime}:{}),videoBitsPerSecond:450000,audioBitsPerSecond:64000});
+  const recorder=new MediaRecorder(stream,{...(mime?{mimeType:mime}:{}),videoBitsPerSecond:450000,audioBitsPerSecond:96000});
   const chunks:Blob[]=[];let raf=0;let source:AudioBufferSourceNode|undefined;
   const done=new Promise<Blob>((resolve,reject)=>{recorder.ondataavailable=e=>{if(e.data.size)chunks.push(e.data);};recorder.onstop=()=>resolve(new Blob(chunks,{type:recorder.mimeType}));recorder.onerror=()=>reject(Error('Browser recorder failed'));});
   try {
@@ -141,3 +151,4 @@ export async function renderStory(canvas: HTMLCanvasElement,row: Row,story: Stor
     return video;
   } finally {cancelAnimationFrame(raf);try{source?.stop();}catch{}if(recorder.state!=='inactive')recorder.stop();stream.getTracks().forEach(t=>t.stop());dest.disconnect();}
 }
+

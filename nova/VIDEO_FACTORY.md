@@ -14,3 +14,8 @@ A migration is provided at `supabase/migrations/20261218_nova_video_academy.sql`
 
 ## Verification
 `npm ci`, `npm run build`, and tests with Node 22+ via `node --test tests/bulk-engine.test.mjs`. A production build and catalog validation tests were run. Live deployment, real founder authorization, voice quota and Supabase RLS/publishing remain environment-specific checks.
+
+
+## Enhanced Hindi teacher voice and lesson notes
+The default bulk voice is now an experimental browser-local neural Hindi voice (Kokoro-82M-v1.0 ONNX, Apache 2.0; model source: https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX). The existing authenticated free-voice endpoint prepares Hindi phonemes; the downloaded neural model creates audio in the browser. The first download requires internet and may take several minutes, and synthesis is device-dependent. No paid TTS service is used. The basic robotic voice and existing optional AI provider remain available. Preview the voice before rendering; if an existing video is unsatisfactory, review it and select Re-render with selected voice. A successful replacement invalidates the local approval; a failed replacement retains the old video.
+The two saved Fractions scripts now use Devanagari Hindi and have original, structured study notes and practice questions. New draft generation requests matching notes and questions in the same response; older drafts without a structured study object show a storyboard-derived revision outline. The founder can download printable HTML notes and save as PDF using the browser print dialog. Student-facing note publication still requires the existing NOVA database integration to be configured and verified. Subject headings group topics, with per-subject selection.
