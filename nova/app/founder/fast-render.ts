@@ -1,11 +1,11 @@
 import {muxWebM,type Packet} from './webm.ts';
-const FPS=6, SAMPLE_RATE=48000, PCM_BLOCK=960;
+const FPS=12, SAMPLE_RATE=48000, PCM_BLOCK=960;
 const yieldUI=()=>new Promise<void>(r=>setTimeout(r,0));
 const checkStop=(stop:()=>boolean)=>{if(stop())throw Error('Queue paused.');};
 export async function fastSupport(width:number,height:number){
  if(typeof VideoEncoder==='undefined'||typeof VideoFrame==='undefined'||typeof AudioEncoder==='undefined'||typeof AudioData==='undefined')return false;
  try{
-  const [v,a]=await Promise.all([VideoEncoder.isConfigSupported({codec:'vp8',width,height,bitrate:500000,framerate:FPS,latencyMode:'quality'}),AudioEncoder.isConfigSupported({codec:'opus',sampleRate:SAMPLE_RATE,numberOfChannels:1,bitrate:64000})]);
+  const [v,a]=await Promise.all([VideoEncoder.isConfigSupported({codec:'vp8',width,height,bitrate:600000,framerate:FPS,latencyMode:'quality'}),AudioEncoder.isConfigSupported({codec:'opus',sampleRate:SAMPLE_RATE,numberOfChannels:1,bitrate:72000})]);
   return !!(v.supported&&a.supported);
  }catch{return false;}
 }
@@ -15,6 +15,7 @@ export function monoPCM(audio:AudioBuffer[],rate=SAMPLE_RATE){
  const data=new Float32Array(counts.reduce((a,b)=>a+b,0));let offset=0;
  audio.forEach((a,i)=>{
   const channels=Array.from({length:a.numberOfChannels},(_,c)=>a.getChannelData(c));
+  if(a.sampleRate===rate&&a.numberOfChannels===1&&counts[i]===a.length){data.set(channels[0],offset);offset+=counts[i];return;}
   for(let n=0;n<counts[i];n++){const pos=n*a.sampleRate/rate;const left=Math.min(a.length-1,Math.floor(pos));const right=Math.min(a.length-1,left+1);const f=pos-left;let value=0;for(const samples of channels)value+=samples[left]+(samples[right]-samples[left])*f;data[offset+n]=value/channels.length;}
   offset+=counts[i];
  });
@@ -32,8 +33,8 @@ export async function fastRender(canvas:HTMLCanvasElement,audio:AudioBuffer[],dr
  },error});
  async function guard(){checkStop(stop);if(failure)throw failure;}
  try{
-  video.configure({codec:'vp8',width:canvas.width,height:canvas.height,bitrate:500000,framerate:FPS,latencyMode:'quality'});
-  voice.configure({codec:'opus',sampleRate:SAMPLE_RATE,numberOfChannels:1,bitrate:64000});
+  video.configure({codec:'vp8',width:canvas.width,height:canvas.height,bitrate:600000,framerate:FPS,latencyMode:'quality'});
+  voice.configure({codec:'opus',sampleRate:SAMPLE_RATE,numberOfChannels:1,bitrate:72000});
   note('Fast export: encoding narration…');
   // AudioEncoder works on explicit timestamps; no real-time playback required.
   for(let i=0;i<data.length;i+=PCM_BLOCK){
@@ -55,7 +56,7 @@ export async function fastRender(canvas:HTMLCanvasElement,audio:AudioBuffer[],dr
    const timestamp=Math.round(i*1e6/FPS);
    const frame=new VideoFrame(canvas,{timestamp,duration:Math.max(1,Math.round(Math.min(1/FPS,duration-t)*1e6))});
    try{video.encode(frame,{keyFrame:newScene||i%(FPS*4)===0});}finally{frame.close();}
-   if(video.encodeQueueSize>18)await video.flush();
+   if(video.encodeQueueSize>32)await video.flush();
    if(i%FPS===0){note('Fast export: '+Math.floor(100*i/frames)+'% · scene '+(scene+1)+' / '+counts.length);await yieldUI();}
   }
   await video.flush();await guard();note('Finalising video…');

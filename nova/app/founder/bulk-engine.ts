@@ -1,11 +1,14 @@
 import { conceptVisual } from './lesson-visuals.ts';
+import { drawSpace,prepareVisuals } from './space-visuals.ts';
+import { checkLength,type LessonLength } from './lesson-length.ts';
+import { prebuiltHindi } from './prebuilt-hindi.ts';
 export type Scene = { title: string; points: string[]; narration: string; visual?: string };
 export type StudyNotes = {summary:string; sections:{title:string;body:string}[]; practice:{question:string;answer:string}[]};
 export type Story = { title: string; scenes: Scene[]; study?:StudyNotes };
-export type VoiceMode = 'neural'|'basic'|'ai';
+export type VoiceMode = 'indic'|'neural'|'basic'|'ai';
 export type RenderMode = 'fast'|'realtime';
 export type Row = { id: string; grade: number; subject: string; chapter: string; topic: string; source: string; board?: string; book?:string; order?:number };
-export type Draft = { story: Story; video?: Blob; approved?: boolean; published?: boolean; error?: string; voiceMode?:VoiceMode; durationSeconds?:number };
+export type Draft = { story: Story; video?: Blob; approved?: boolean; published?: boolean; error?: string; voiceMode?:VoiceMode; durationSeconds?:number; measuredNarrationSeconds?:number };
 export const DB = 'nova-bulk-factory-v1';
 
 export function validateStory(value: unknown): Story {
@@ -57,9 +60,9 @@ export async function putLocal(key: string, value: unknown): Promise<void> {
     tx.oncomplete=()=>resolve(); tx.onerror=()=>reject(tx.error); tx.onabort=()=>reject(tx.error);
   }); } finally { d.close(); }
 }
-export async function generateStory(row: Row, token: string): Promise<Story> {
+export async function generateStory(row: Row, token: string, length:LessonLength='full',targetWords?:number): Promise<Story> {
   const r=await fetch('/api/factory',{method:'POST',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},
-    body:JSON.stringify({grade:String(row.grade),subject:row.subject,topic:row.topic,source:row.source,bulk:true}),signal:AbortSignal.timeout(125000)});
+    body:JSON.stringify({grade:String(row.grade),subject:row.subject,topic:row.topic,source:row.source,bulk:true,length,targetWords}),signal:AbortSignal.timeout(125000)});
   const data=await r.json();
   if(!r.ok) throw Error(data.error||'Lesson generation failed');
   return validateStory(data);
@@ -79,14 +82,21 @@ export function drawScene(canvas: HTMLCanvasElement, row: Row, story: Story, i: 
   const c=canvas.getContext('2d'); if(!c) throw Error('Canvas not supported');
   const s=story.scenes[i]; const w=canvas.width,h=canvas.height;
   c.save(); c.scale(w/1280,h/720);
-  const g=c.createLinearGradient(0,0,1280,720);g.addColorStop(0,'#171338');g.addColorStop(1,'#10394d');c.fillStyle=g;c.fillRect(0,0,1280,720);
-  c.fillStyle='#9ee8e0';c.font='600 22px Arial';c.fillText('NOVA  /  CLASS '+row.grade+'  /  '+row.subject.toUpperCase(),42,50,1195);
-  c.fillStyle='#fff';c.font='bold 44px Arial';lines(c,s.title,42,110,1180,50,2);
-  c.fillStyle='#ffffff12';c.fillRect(42,205,690,400);c.fillStyle='#ffffff12';c.fillRect(755,205,483,400);
+  if(drawSpace(c,row,story,i,progress)){c.restore();return;}
+  const palette=/math|physics|chemistry|science|biology/i.test(row.subject)?['#06182e','#153e52','#71e7bd']:/history|geography|political|social/i.test(row.subject)?['#271b2c','#553b38','#f7cb75']:['#1c1840','#42285b','#b6a5ff'];
+  const g=c.createLinearGradient(0,0,1280,720);g.addColorStop(0,palette[0]);g.addColorStop(1,palette[1]);c.fillStyle=g;c.fillRect(0,0,1280,720);
+  c.fillStyle='#ffffff0b';c.beginPath();c.arc(1150,20,320,0,2*Math.PI);c.fill();
+  c.fillStyle=palette[2];c.font='bold 20px Arial';c.fillText('NOVA  /  CLASS '+row.grade+'  /  '+row.subject.toUpperCase(),42,50,1195);
+  c.fillRect(42,72,100,4);
+  c.fillStyle='#fff';c.font='bold 46px Arial';lines(c,s.title,42,127,1180,53,2);
+  c.fillStyle='#ffffff0e';c.beginPath();c.roundRect(42,205,690,400,20);c.fill();c.beginPath();c.roundRect(755,205,483,400,20);c.fill();
+  c.strokeStyle='#ffffff1a';c.lineWidth=1;c.stroke();
+  c.font='600 18px Arial';c.fillStyle=palette[2];c.fillText('KEY IDEAS',66,235);
+  c.fillText('VISUAL EXPLORATION',780,235);
   s.points.slice(0,4).forEach((p,j)=>{
-    const delay=j*.08;const a=Math.max(0,Math.min(1,(progress-delay)*10));
-    c.globalAlpha=.45+.55*a;c.fillStyle='#70e4c1';c.beginPath();c.arc(71,253+j*84,7,0,Math.PI*2);c.fill();
-    c.fillStyle='#fff';c.font='29px Arial';lines(c,p,93,264+j*84,610,34,2);
+    const delay=j*.12;const a=Math.max(0,Math.min(1,(progress-delay)*12));
+    c.globalAlpha=.35+.65*a;c.fillStyle=palette[2];c.beginPath();c.arc(72,273+j*84,7,0,Math.PI*2);c.fill();
+    c.fillStyle='#fff';c.font='28px Arial';lines(c,p,93+10*(1-a),284+j*84,610,33,2);
   });c.globalAlpha=1;
   const title=(s.title+' '+s.visual).toLowerCase();
   const pulse=(Math.sin(progress*Math.PI*6)+1)/2;
@@ -109,11 +119,17 @@ export function drawScene(canvas: HTMLCanvasElement, row: Row, story: Story, i: 
   c.fillStyle='#bde9ec';c.font='20px Arial';c.fillText('Riddhima Joshi  •  NOVA Video Academy',42,695);c.textAlign='right';c.fillText('Scene '+(i+1)+' / '+story.scenes.length,1238,695);c.restore();
 }
 const pause=(ms:number)=>new Promise<void>(r=>setTimeout(r,ms));
-export async function voiceBytes(text:string, note:(s:string)=>void,token:string,mode:VoiceMode):Promise<ArrayBuffer>{
+export async function voiceBytes(text:string, note:(s:string)=>void,token:string,mode:VoiceMode,stop=()=>false):Promise<ArrayBuffer>{
   const aiVoice=mode==='ai';
   const k='audio:'+mode+'-hi-v2:'+text;
   let bytes=await getLocal<ArrayBuffer>(k);
   if(!bytes) {
+    if(mode==='indic'){
+      const baked=await prebuiltHindi(text);
+      if(baked){note('Using pre-generated female Hindi narration');bytes=baked;}
+      else {const {indicHindi}=await import('./indic-hindi');bytes=await indicHindi(text,note,stop);}
+      await putLocal(k,bytes);return bytes;
+    }
     if(mode==='neural'){
       const {neuralHindi}=await import('./neural-voice');
       bytes=await neuralHindi(text,token,note);
@@ -130,20 +146,22 @@ export async function voiceBytes(text:string, note:(s:string)=>void,token:string
   }
   return bytes;
 }
-export async function renderStory(canvas: HTMLCanvasElement,row: Row,story: Story,ctx: AudioContext,note: (s:string)=>void,stop:()=>boolean,token:string,mode:VoiceMode='neural',renderMode:RenderMode='fast'): Promise<{video:Blob;durationSeconds:number}> {
+export async function renderStory(canvas: HTMLCanvasElement,row: Row,story: Story,ctx: AudioContext,note: (s:string)=>void,stop:()=>boolean,token:string,mode:VoiceMode='indic',renderMode:RenderMode='fast',length:LessonLength='revision'): Promise<{video:Blob;durationSeconds:number}> {
   if(renderMode==='fast'){
     const {fastSupport}=await import('./fast-render');
     if(!await fastSupport(canvas.width,canvas.height))throw Error('Fast export is not supported in this browser. Use updated desktop Chrome or Edge, or select compatibility mode.');
   }
+  await prepareVisuals(story);
   const audio: AudioBuffer[]=[];
   for(let i=0;i<story.scenes.length;i++){
     if(stop()) throw Error('Queue paused.');
     note('Preparing Hindi narration '+(i+1)+' / '+story.scenes.length);
-    const bytes=await voiceBytes(story.scenes[i].narration,note,token,mode);
+    const bytes=await voiceBytes(story.scenes[i].narration,note,token,mode,stop);
     audio.push(await ctx.decodeAudioData(bytes.slice(0)));
   }
   if(stop()) throw Error('Queue paused.');
   const durationSeconds=audio.reduce((sum,buffer)=>sum+buffer.duration,0);
+  checkLength(durationSeconds,length);
   if(renderMode==='fast'){
     const {fastSupport,fastRender}=await import('./fast-render');
     if(await fastSupport(canvas.width,canvas.height)){

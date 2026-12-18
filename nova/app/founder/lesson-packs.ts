@@ -1,4 +1,5 @@
 import type { Row, Story, Scene } from './bulk-engine';
+import fullBeyondEarth from './full-beyond-earth.json' with {type:'json'};
 type Pack={title:string;concepts:[string,string,string,string?][];practice:[string,string][]};
 const packs:Record<string,Pack>={};
 // The text below is original NOVA instructional material, not textbook excerpts.
@@ -161,6 +162,7 @@ pack(6,'Fractions — Part 7: Mixed practice','Fractions — mixed problems',[
 ['Word problem','3/4 L − 1/4 L = 1/2 L','बोतल में तीन चौथाई लीटर पानी था। एक चौथाई लीटर उपयोग किया। दो चौथाई, यानी आधा लीटर बाकी है। जवाब के साथ लीटर का मात्रक लिखना मत भूलो।']
 ],[['Convert 3 1/2 to improper fraction.','7/2.'],['2/3 + 1/6','5/6.'],['7/8 − 3/8','1/2.']]);
 export function readyPack(row:Row):Story|undefined {
+  if(row.id==='class6-Science-Beyond Earth')return fullBeyondEarth;
   const p=packs[row.grade+'|'+row.topic];if(!p||!['Mathematics','Science'].includes(row.subject))return;
   const scenes:Scene[]=p.concepts.map(([title,point,narration,visual])=>({title,points:[point],narration,visual:visual||'concept'}));
   // Content-specific self-test, not empty padding. Narration is kept as Hindi.

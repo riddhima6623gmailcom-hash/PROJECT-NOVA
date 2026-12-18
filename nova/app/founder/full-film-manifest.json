@@ -1,0 +1,47 @@
+{
+  "durationSeconds": 428.012288,
+  "bytes": 11350374,
+  "sha256": "0642ca36cb1566303088a3ff5ad85874a5501c77dd4143b9f0e5c79c5e456e7c",
+  "parts": [
+    {
+      "path": "/cinema/full-beyond-earth/film-00.part",
+      "bytes": 1572864,
+      "sha256": "aa30cf88af5c34d49631c1ece37ffa68acac0d92e1492f57fcf32e6c7891245b"
+    },
+    {
+      "path": "/cinema/full-beyond-earth/film-01.part",
+      "bytes": 1572864,
+      "sha256": "56503a08a822845c4a4b5916f49defc77d72bbc7645253cff0944a58466efde2"
+    },
+    {
+      "path": "/cinema/full-beyond-earth/film-02.part",
+      "bytes": 1572864,
+      "sha256": "db3a73c7c7fed832a37609decac21c0f1053d569e408237d26a6dbbd38bf623b"
+    },
+    {
+      "path": "/cinema/full-beyond-earth/film-03.part",
+      "bytes": 1572864,
+      "sha256": "9f930e258e077bcf65fb28c910bb7102d938c8fcca6a55192399e275a850ac39"
+    },
+    {
+      "path": "/cinema/full-beyond-earth/film-04.part",
+      "bytes": 1572864,
+      "sha256": "65ce4b3be8662429f997344674a73c2e84b91d94533d292bef5d01dc52c43333"
+    },
+    {
+      "path": "/cinema/full-beyond-earth/film-05.part",
+      "bytes": 1572864,
+      "sha256": "44576df3973b842ff94ff3a7df14963677907a891a45278c034afc9a49e8a762"
+    },
+    {
+      "path": "/cinema/full-beyond-earth/film-06.part",
+      "bytes": 1572864,
+      "sha256": "695baa005ae5fd1c03d73c0e3aeaa2cb1e121da4d0ba6b18d7edd13aa1e7e5ec"
+    },
+    {
+      "path": "/cinema/full-beyond-earth/film-07.part",
+      "bytes": 340326,
+      "sha256": "61a11634c9afd5e5333f55a8d13716a4010fb49aa49e442bd99b66c364b8ab67"
+    }
+  ]
+}

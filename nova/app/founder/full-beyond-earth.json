@@ -1,0 +1,170 @@
+{
+  "title": "Beyond Earth — A Space Explorer’s Mission",
+  "scenes": [
+    {
+      "title": "Look up: the mystery of the night sky",
+      "visual": "space:roof",
+      "points": [
+        "Stars, planets and the Moon appear in our sky.",
+        "Look carefully: not every bright object is a star.",
+        "Make a sky journal."
+      ],
+      "narration": "कल्पना करो, तुम रात में खुले मैदान में खड़े हो। सिर उठाते ही आसमान में कितने सारे चमकते बिंदु दिखाई देते हैं। अगर मैं कहूँ कि इनमें से हर चमकता बिंदु तारा नहीं है, तो तुम क्या सोचोगे? कुछ ग्रह हैं, कुछ मनुष्य के बनाए उपग्रह भी हो सकते हैं। चंद्रमा भी दिखाई दे सकता है। आज हम एक अंतरिक्ष यात्रा पर निकलेंगे। सबसे पहले एक छोटी डायरी बनाओ। उसमें चंद्रमा की आकृति और चमकीले बिंदुओं की स्थिति दर्ज करो। तुम्हें क्या फर्क दिखा? यही सवाल विज्ञान की शुरुआत है।"
+    },
+    {
+      "title": "Our closest star: the Sun",
+      "visual": "space:sun",
+      "points": [
+        "A star produces its own light.",
+        "The Sun is our nearest star.",
+        "Never look directly at the Sun."
+      ],
+      "narration": "हमारी यात्रा का पहला पड़ाव है सूर्य। एक बल्ब और गेंद की कल्पना करो। बल्ब खुद रोशनी देता है, लेकिन गेंद बल्ब की रोशनी से चमकती है। ठीक इसी तरह सूर्य एक तारा है। वह अपनी रोशनी और गर्मी पैदा करता है। उसका प्रकाश पृथ्वी तक आने में करीब आठ मिनट लेता है। रात में दिखाई देने वाले कई तारे सूर्य से भी बड़े हो सकते हैं, लेकिन वे बहुत दूर हैं। सूर्य को कभी सीधे आँखों से या दूरबीन से मत देखना। आँखों को नुकसान हो सकता है।"
+    },
+    {
+      "title": "Earth: a planet in motion",
+      "visual": "space:earth",
+      "points": [
+        "Earth rotates on its axis: day and night.",
+        "Earth orbits the Sun: about one year.",
+        "A planet reflects light."
+      ],
+      "narration": "अब अंतरिक्ष से अपने घर को देखो। पृथ्वी एक ग्रह है, तारा नहीं। यह अपनी रोशनी नहीं बनाती। सूर्य जिस हिस्से को रोशन करता है वहाँ दिन होता है, जबकि दूसरी तरफ रात होती है। घर में टॉर्च और गेंद से इसे समझ सकते हो। टॉर्च को एक जगह रखो और गेंद को धीरे धीरे घुमाओ। पृथ्वी अपने अक्ष पर लगभग चौबीस घंटे में एक चक्कर लगाती है। इसके साथ वह सूर्य के चारों ओर भी घूमती है। सूर्य की एक पूरी परिक्रमा करने में लगभग एक साल लगता है। "
+    },
+    {
+      "title": "Eight planets, one solar system",
+      "visual": "space:planets",
+      "points": [
+        "Mercury • Venus • Earth • Mars",
+        "Jupiter • Saturn • Uranus • Neptune",
+        "Planets orbit the Sun; diagram not to scale."
+      ],
+      "narration": "अब एक नक्शे में हमारा सौर मंडल देखते हैं। बीच में सूर्य है। उसके चारों ओर आठ ग्रह अलग अलग कक्षाओं में घूमते हैं। सूर्य के सबसे करीब बुध है। फिर शुक्र, पृथ्वी और मंगल आते हैं। इनके बाद बृहस्पति, शनि, अरुण और वरुण हैं। पहले चार ग्रह अपेक्षाकृत छोटे और चट्टानी हैं। बाहर के चार ग्रह बहुत बड़े हैं। यह चित्र उनके असली आकार या दूरी के अनुपात में नहीं है। अब अपनी डायरी बंद करके सोचो, पृथ्वी के ठीक पहले और ठीक बाद कौन से ग्रह आते हैं? शुक्र और मंगल।"
+    },
+    {
+      "title": "Rocky worlds: Mercury to Mars",
+      "visual": "space:rocky",
+      "points": [
+        "Mercury: closest to the Sun.",
+        "Venus: very hot, thick atmosphere.",
+        "Earth: liquid surface water; Mars: red, rocky world."
+      ],
+      "narration": "चलो चार नजदीकी ग्रहों से दोस्ती करें। बुध सूर्य के सबसे पास और आठ ग्रहों में सबसे छोटा है। शुक्र की मोटी वायुमंडलीय परत गर्मी रोकती है, इसलिए वह सबसे गर्म ग्रह है, भले ही बुध सूर्य के ज्यादा पास है। पृथ्वी पर वातावरण, तरल जल और जीवन पाया जाता है। मंगल की मिट्टी में लोहे के ऑक्साइड की वजह से वह लाल दिखाई देता है। एक सवाल, अगर कोई कहे कि सबसे नजदीकी ग्रह ही सबसे गर्म होना चाहिए, क्या वह हमेशा सही है? नहीं, शुक्र बताता है कि वातावरण भी तापमान पर असर डालता है।"
+    },
+    {
+      "title": "The giant planets",
+      "visual": "space:giants",
+      "points": [
+        "Jupiter: largest planet.",
+        "Saturn: famous rings.",
+        "Uranus and Neptune: ice giants."
+      ],
+      "narration": "बृहस्पति सबसे बड़ा ग्रह है। शनि के सुंदर छल्ले उसे पहचानने में आसान बनाते हैं। ये कोई ठोस गोल चूड़ियाँ नहीं हैं, बल्कि बर्फ और चट्टानों के असंख्य छोटे बड़े कणों से बने हैं। अरुण और वरुण को बर्फीले दानव ग्रह कहते हैं। इनकी रचना बृहस्पति और शनि से अलग है। वरुण सूर्य से सबसे दूर स्थित ग्रह है। सभी ग्रह एक जैसी गति से नहीं घूमते, और दूर वाले ग्रहों को सामान्यतः सूर्य की परिक्रमा पूरी करने में अधिक समय लगता है। "
+    },
+    {
+      "title": "The Moon and its phases",
+      "visual": "space:moon",
+      "points": [
+        "The Moon is Earth’s natural satellite.",
+        "Moonlight is reflected sunlight.",
+        "We see different portions of its illuminated half."
+      ],
+      "narration": "हमारे सबसे पास के प्राकृतिक साथी का नाम है चंद्रमा। चंद्रमा पृथ्वी की परिक्रमा करता है। वह अपनी रोशनी पैदा नहीं करता, बल्कि सूर्य के प्रकाश को परावर्तित करता है। कभी वह पूरा गोल दिखता है, कभी आधा, और कभी एक पतली सी चाँदी की नाव जैसा। क्या चंद्रमा का आकार बदल जाता है? बिल्कुल नहीं। सूर्य हमेशा चंद्रमा के लगभग आधे हिस्से को रोशन करता है। चंद्रमा पृथ्वी के चारों ओर चलता है, इसलिए हमारी नजर से रोशन हिस्से का अलग अलग भाग दिखाई देता है। इन्हें चंद्रमा की कलाएँ कहते हैं। अमावस्या से पूर्णिमा और फिर वापस अमावस्या तक का चक्र लगभग साढ़े उनतीस दिनों का होता है।"
+    },
+    {
+      "title": "Asteroids, comets and shooting stars",
+      "visual": "space:comet",
+      "points": [
+        "Asteroids: mostly rocky or metallic objects.",
+        "Comets: ice, dust and rock; tails form near the Sun.",
+        "A meteor is a streak of light in the atmosphere."
+      ],
+      "narration": "क्षुद्रग्रह चट्टान या धातु से बने पिंड होते हैं। धूमकेतु में बर्फ, धूल और चट्टानी पदार्थ होते हैं। जब वह सूर्य के पास आता है, तो गर्मी के कारण गैस और धूल निकलती है। सूर्य की रोशनी और सौर पवन उसकी पूँछ को सूर्य से दूर की ओर फैलाती हैं। कभी रात में एक तेज चमकती लकीर दिखाई देती है। लोग उसे टूटता तारा कहते हैं, लेकिन वह असली तारा नहीं होता। अंतरिक्ष का कोई छोटा कण पृथ्वी के वातावरण में तेजी से प्रवेश करता है तो उल्का की चमक दिख सकती है।"
+    },
+    {
+      "title": "Find patterns in the stars",
+      "visual": "space:stars",
+      "points": [
+        "A constellation is a recognised region or star pattern.",
+        "The stars in a pattern may be far apart in space.",
+        "The pole star helps locate north in the northern hemisphere."
+      ],
+      "narration": "प्राचीन समय से इंसान आसमान में चमकते तारों को जोड़कर आकृतियाँ बनाता आया है। इनसे तारामंडलों की पहचान करने में मदद मिलती है। सप्तर्षि एक जाना पहचाना सात चमकीले तारों का समूह है। उत्तरी गोलार्ध में ध्रुव तारा उत्तर दिशा की पहचान करने में मदद करता है। वह आकाश में लगभग एक ही स्थान पर दिखाई देता है, जबकि कई अन्य तारे रात भर चलते हुए लगते हैं। याद रखो कि आसमान में पास दिखने वाले तारे सचमुच अंतरिक्ष में बहुत दूर दूर हो सकते हैं। "
+    },
+    {
+      "title": "Our galaxy and the universe",
+      "visual": "space:galaxy",
+      "points": [
+        "The Milky Way is our galaxy.",
+        "A galaxy contains many stars, gas and dust.",
+        "The universe includes galaxies beyond our own."
+      ],
+      "narration": "अगर हम अपनी कल्पना में सौर मंडल से भी बहुत दूर चले जाएँ, तो क्या मिलेगा? असंख्य तारे। हमारी आकाशगंगा मिल्की वे कहलाती है। यह असंख्य तारों, गैस और धूल का विशाल समूह है। सूर्य भी इसी आकाशगंगा का एक तारा है। हमारी आकाशगंगा अकेली नहीं है, ब्रह्मांड में बहुत सी अन्य आकाशगंगाएँ भी हैं। वैज्ञानिक दूरबीनों और अंतरिक्ष यानों की मदद से इनके बारे में जानकारी इकट्ठा करते हैं। यही विज्ञान को रोमांचक बनाता है।"
+    },
+    {
+      "title": "Explorer challenge: check your discoveries",
+      "visual": "space:quiz",
+      "points": [
+        "What makes a star different from a planet?",
+        "Why does the Moon appear to change shape?",
+        "Name the largest planet and our galaxy."
+      ],
+      "narration": "अब तुम्हारी बारी है। पहला सवाल, तारे और ग्रह में क्या अंतर है? सोचो। तारा अपना प्रकाश पैदा करता है, जबकि ग्रह मुख्य रूप से तारे की रोशनी से चमकता है। दूसरा सवाल, चंद्रमा का आकार बदलता है या हमारा देखने का कोण? सही जवाब है कि हमें उसके प्रकाशित हिस्से का अलग अलग भाग दिखता है। तीसरा सवाल, कौन सा ग्रह सबसे बड़ा है? बृहस्पति। हमारी आकाशगंगा का नाम क्या है? मिल्की वे। अब एक चित्र बनाओ जिसमें सूर्य और सभी आठ ग्रह सही क्रम में हों। अगले पाठ में फिर मिलेंगे, तब तक सवाल पूछते रहो।"
+    }
+  ],
+  "study": {
+    "summary": "Explore the night sky, Sun, Earth, eight planets, the Moon, small Solar System objects, star patterns and our galaxy. These are original concept notes; compare prescribed chapter coverage before approval.",
+    "sections": [
+      {
+        "title": "Star vs planet",
+        "body": "A star emits its own light. A planet orbits a star and mainly reflects its light. The Sun is Earth's nearest star. Never look directly at the Sun."
+      },
+      {
+        "title": "Earth and the Sun",
+        "body": "Rotation around Earth's axis causes day and night (about 24 hours). Revolution around the Sun takes about one year. Rotation and revolution are different motions."
+      },
+      {
+        "title": "The Solar System",
+        "body": "In order: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. The inner four are rocky; Jupiter and Saturn are gas giants; Uranus and Neptune are ice giants. Venus is the hottest planet; Jupiter is the largest."
+      },
+      {
+        "title": "The Moon",
+        "body": "Earth's natural satellite reflects sunlight. Changing viewing geometry shows different portions of its lit half. The cycle of lunar phases is about 29.5 days."
+      },
+      {
+        "title": "Small objects",
+        "body": "Asteroids are mostly rocky or metallic; comets contain ice, dust and rock. Comet tails point generally away from the Sun. A meteor is the visible streak created when a small object enters the atmosphere."
+      },
+      {
+        "title": "Stars and galaxies",
+        "body": "Star patterns help locate regions of the sky. The Pole Star is useful for finding north in the Northern Hemisphere. The Sun belongs to the Milky Way galaxy."
+      }
+    ],
+    "practice": [
+      {
+        "question": "Why does the Moon shine?",
+        "answer": "It reflects sunlight."
+      },
+      {
+        "question": "Which planet is hottest, and why?",
+        "answer": "Venus, because its thick atmosphere traps heat."
+      },
+      {
+        "question": "Which movement produces day and night?",
+        "answer": "Earth's rotation on its axis."
+      },
+      {
+        "question": "Name the four inner planets in order.",
+        "answer": "Mercury, Venus, Earth and Mars."
+      },
+      {
+        "question": "What is a comet's tail made of?",
+        "answer": "Gas and dust released as the comet approaches the Sun."
+      },
+      {
+        "question": "Which galaxy contains our Solar System?",
+        "answer": "The Milky Way."
+      }
+    ]
+  }
+}
