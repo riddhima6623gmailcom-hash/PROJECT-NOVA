@@ -5,6 +5,8 @@ import { builtInRows,restoreRows,streamSubjects,scope } from './syllabus';
 import { readyPack } from './lesson-packs';
 import { type Row,type Story,type Draft,type VoiceMode,type RenderMode,voiceBytes,mergeRows,validateStory,getLocal,readAllDrafts,putLocal,generateStory,drawScene,renderStory } from './bulk-engine';
 import { notesFor,notesHtml } from './study-notes';
+import SubjectNotes from './subject-notes';
+import {cinematicPilotRow, cinematicPilotStory,cinematicPilotUrl,cinematicPilotPoster} from './cinematic-pilot';
 const field='w-full p-3 rounded-xl bg-[#211638] border border-violet-400/40 text-white';
 const btn='bg-violet-700 rounded-xl px-4 py-3 font-bold disabled:opacity-40';
 const seeds=catalog.storyboards as Record<string,{story:Story}>;
@@ -97,6 +99,30 @@ export default function BulkFactory({token}:{token:string}){
     <h2 className="text-2xl font-bold text-cyan-200">NOVA Automatic Bulk Video Factory</h2>
     <p>Classes 1–12 · {rows.length} catalog entries · {Object.keys(drafts).length} ready scripts on this device.</p>
     <p className="text-sm text-slate-300">NCERT/CBSE 2026–27 core books and common senior electives, plus NOVA enrichment. Check prescribed books/electives before approval. Ready revision lessons are shorter than full 8–9 minute lessons.</p>
+    <section className="rounded-2xl border border-cyan-400/40 bg-[#11172b] overflow-hidden">
+      <div className="p-4 space-y-2">
+        <h3 className="text-xl font-bold text-cyan-200">NOVA Cinematic Studio</h3>
+        <p className="font-semibold">Class 6 Science · Beyond Earth</p>
+        <p className="text-sm text-slate-300">Ready-to-play original documentary-style preview. Hindi neural narration, animated camera shots and revision recap. No browser rendering needed. This short pilot is not the full chapter.</p>
+        <video controls playsInline preload="metadata" poster={cinematicPilotPoster} src={cinematicPilotUrl} className="w-full rounded-xl bg-black" aria-label="Beyond Earth cinematic preview"/>
+        <div className="flex flex-wrap gap-2">
+          <a href={cinematicPilotUrl} download="NOVA-Beyond-Earth-Cinematic-Preview.mp4" className={btn}>Download preview video</a>
+          <button className={btn} onClick={()=>download('NOVA-Class-6-Beyond-Earth-Preview-Notes.html',new Blob([notesHtml(cinematicPilotRow,cinematicPilotStory)],{type:'text/html;charset=utf-8'}))}>Download preview notes</button>
+          <button className={btn} disabled={busy||!ready} onClick={async()=>{
+            try{
+              const existing=drafts[cinematicPilotRow.id];
+              if(existing?.video){G(6);S('Science');ST('All streams');Q('');view(cinematicPilotRow);N('Existing cinematic draft opened below.');return;}
+              B(true);N('Saving the already-rendered cinematic preview…');
+              const reply=await fetch(cinematicPilotUrl);if(!reply.ok)throw Error('Preview video could not be downloaded.');
+              const bytes=await reply.arrayBuffer();if(!bytes.byteLength)throw Error('Preview video is empty.');
+              await add(mergeRows(rows,[cinematicPilotRow]));
+              const video=new Blob([bytes],{type:'video/mp4'});await save(cinematicPilotRow,{story:cinematicPilotStory,video,voiceMode:'neural',durationSeconds:42.333333});
+              G(6);S('Science');ST('All streams');Q('');C([]);U(cinematicPilotRow);P(URL.createObjectURL(video));N('Preview saved. Review and approve below if you want to publish it. No new rendering was needed.');
+            }catch(e){N(String(e));}finally{B(false);}
+          }}> {drafts[cinematicPilotRow.id]?.video?'Review saved preview':'Save preview for founder review'}</button>
+        </div>
+      </div>
+    </section>
     <div className="grid sm:grid-cols-2 gap-2">
       <label>Class<select className={field} disabled={busy} value={grade} onChange={e=>{G(Number(e.target.value));S('All subjects');ST('All streams');C([]);Q('');}}>{Array.from({length:12},(_,i)=><option key={i+1} value={i+1}>{i+1}</option>)}</select></label>
       <label>Subject<select className={field} disabled={busy} value={subject} onChange={e=>{S(e.target.value);C([]);}}>{['All subjects',...subjects].map(x=><option key={x}>{x}</option>)}</select></label>
@@ -118,6 +144,9 @@ export default function BulkFactory({token}:{token:string}){
           <summary className="cursor-pointer text-lg font-black text-cyan-200 uppercase">{name} <span className="text-sm font-normal normal-case text-slate-300">({group.length} topics)</span></summary>
           <div className="my-2 text-right"><button className="text-sm text-cyan-200 underline" disabled={busy} onClick={()=>C(old=>[...new Set([...old,...group.map(r=>r.id)])])}>Select all {name}</button></div>
           <div className="space-y-2">{[...new Set(group.map(row=>row.book||'Custom topics'))].map(book=><div key={book} className="space-y-2"><h4 className="text-sm font-bold text-violet-200 pt-2">{book}</h4>{group.filter(row=>(row.book||'Custom topics')===book).map(row=>{const d=drafts[row.id];return <div key={row.id} className="flex flex-wrap items-center justify-between gap-2 rounded-lg bg-[#292e48] p-3"><label className="flex gap-2 items-start"><input type="checkbox" checked={chosen.includes(row.id)} disabled={busy} onChange={()=>toggle(row.id)}/><span>{row.topic}<small className="block text-slate-300">{d?.published?'Published':d?.approved?'Approved':d?.video?'Rendered':d?.story?(readyPack(row)?.title===d.story.title&&!seeds[row.id]?'Free revision draft':'Draft ready'):'Script needed'}</small></span></label><button className="text-cyan-200 underline" disabled={busy||!d} onClick={()=>view(row)}>Review</button></div>;})}</div>)}</div>
+          <SubjectNotes grade={grade} subject={name}
+            entries={classRows.filter(r=>r.subject===name&&drafts[r.id]).map(r=>({id:r.id,title:drafts[r.id].story.title,notes:notesFor(drafts[r.id].story)}))}
+            missing={classRows.filter(r=>r.subject===name&&!drafts[r.id]).map(r=>r.topic)}/>
         </details>;
       }):<p className="text-slate-300">No topics match this filter. Clear search or change subject.</p>}
     </div>
@@ -129,7 +158,7 @@ export default function BulkFactory({token}:{token:string}){
     <p className="text-sm text-slate-300">Fast export encodes 720p teaching diagrams at 6 frames per second, without real-time recording. It keeps the full narration. Compatibility mode records smoother motion. Generation speed depends on your device; leave this tab open.</p>
     <div className="flex flex-wrap gap-2"><button className={btn} disabled={busy||!ready||!chosen.length} onClick={()=>void run('scripts')}>Prepare selected scripts</button><button className={btn} disabled={busy||!ready||!chosen.length} onClick={()=>void run('videos')}>Generate & render selected videos</button><button className={btn} disabled={!busy} onClick={()=>{stop.current=true;N('Pausing after current scene/request…');}}>Pause queue</button></div>
     <p role="status" aria-live="polite" className="text-cyan-100">{status}</p><canvas ref={canvas} width={1280} height={720} className="w-full rounded-xl bg-[#101827]" aria-label="Animated video preview"/>
-    {current&&drafts[current.id]&&(()=>{const d=drafts[current.id],notes=notesFor(d.story);return <div className="space-y-3"><h3 className="font-bold text-xl">{d.story.title}</h3>{d.error&&<p className="text-yellow-200">{d.error}</p>}{preview&&<video controls className="w-full" src={preview}/>} {typeof d.durationSeconds==='number'&&<p className="text-sm text-cyan-200">Narration duration: {Math.floor(d.durationSeconds/60)}m {Math.round(d.durationSeconds%60)}s {d.durationSeconds<480?' · Short lesson (not an 8-minute full chapter)':''}</p>}
+    {current&&drafts[current.id]&&(()=>{const d=drafts[current.id],notes=notesFor(d.story);return <div className="space-y-3"><h3 className="font-bold text-xl">{d.story.title}</h3>{d.error&&<p className="text-yellow-200">{d.error}</p>}{preview&&<video controls className="w-full" src={preview}/>} {typeof d.durationSeconds==='number'&&<p className="text-sm text-cyan-200">Video duration: {Math.floor(d.durationSeconds/60)}m {Math.round(d.durationSeconds%60)}s {d.durationSeconds<480?' · Short lesson (not an 8-minute full chapter)':''}</p>}
       <details><summary>Review narration and chapter points ({d.story.scenes.length} scenes)</summary>{d.story.scenes.map((s,i)=><article key={i} className="p-2 border-b border-slate-600"><strong>{i+1}. {s.title}</strong><p>{s.points.join(' · ')}</p><p>{s.narration}</p></article>)}</details>
       <section className="rounded-xl border border-cyan-400/30 p-4 space-y-3">
         <h3 className="text-xl font-bold text-cyan-200">Lesson notes & practice</h3>
@@ -139,7 +168,7 @@ export default function BulkFactory({token}:{token:string}){
         <button className={btn} onClick={()=>download('NOVA-notes-'+current.grade+'-'+current.topic.replace(/[^\p{L}\p{N}-]+/gu,'-')+'.html',new Blob([notesHtml(current,d.story)],{type:'text/html;charset=utf-8'}))}>Download printable notes (PDF via Print)</button>
       </section>
       <label className="block rounded-xl border border-violet-400/40 p-3">Replace or upload your own lesson video (MP4 / WebM, up to 45 MiB)<input className="block max-w-full mt-2" type="file" accept="video/mp4,video/webm" disabled={busy||d.published} onChange={async e=>{const file=e.target.files?.[0];e.target.value='';if(!file)return;if(!['video/mp4','video/webm'].includes(file.type)||file.size>45*1024*1024||!file.size){N('Choose a valid MP4 or WebM file up to 45 MiB.');return;}try{await save(current,{story:d.story,video:file});P(URL.createObjectURL(file));N('Uploaded locally. Review and approve before publishing.');}catch(err){N(String(err));}}}/></label>
-      <div className="flex flex-wrap gap-2"><button className={btn} onClick={()=>download('NOVA-storyboard.json',new Blob([JSON.stringify({row:current,story:d.story},null,2)],{type:'application/json'}))}>Download storyboard</button>{d.video&&<><button className={btn} disabled={busy||!ready||d.published} onClick={()=>void run('videos',current,true)}>Re-render with selected voice</button><button className={btn} onClick={()=>download('NOVA-'+current.grade+'-'+current.topic.replace(/[^\p{L}\p{N}-]+/gu,'-')+(d.video!.type.includes('mp4')?'.mp4':'.webm'),d.video!)}>Download video</button><button className={btn} disabled={busy||d.approved} onClick={async()=>{try{await save(current,{...d,approved:true});N('Approved on this device. Ready to publish.');}catch(e){N(String(e));}}}>{d.approved?'Approved':'Approve reviewed video'}</button><button className={btn} disabled={busy||!d.approved||d.published} onClick={()=>void publish(current,d)}>{d.published?'Published':'Publish for students'}</button>{d.published&&<button className={btn} disabled={busy} onClick={()=>void unpublish(current,d)}>Unpublish</button>}</>}</div>
+      <div className="flex flex-wrap gap-2"><button className={btn} onClick={()=>download('NOVA-storyboard.json',new Blob([JSON.stringify({row:current,story:d.story},null,2)],{type:'application/json'}))}>Download storyboard</button>{d.video&&<>{current.id!==cinematicPilotRow.id&&<button className={btn} disabled={busy||!ready||d.published} onClick={()=>void run('videos',current,true)}>Re-render with selected voice</button>}<button className={btn} onClick={()=>download('NOVA-'+current.grade+'-'+current.topic.replace(/[^\p{L}\p{N}-]+/gu,'-')+(d.video!.type.includes('mp4')?'.mp4':'.webm'),d.video!)}>Download video</button><button className={btn} disabled={busy||d.approved} onClick={async()=>{try{await save(current,{...d,approved:true});N('Approved on this device. Ready to publish.');}catch(e){N(String(e));}}}>{d.approved?'Approved':'Approve reviewed video'}</button><button className={btn} disabled={busy||!d.approved||d.published} onClick={()=>void publish(current,d)}>{d.published?'Published':'Publish for students'}</button>{d.published&&<button className={btn} disabled={busy} onClick={()=>void unpublish(current,d)}>Unpublish</button>}</>}</div>
     </div>;})()}
     <a className="underline text-cyan-200" href="/video-academy">Open Student Video Academy</a>
     <details className="text-xs text-slate-300"><summary>Curriculum coverage and sources</summary><p>{scope}</p><a className="underline" href="https://ncert.nic.in/textbook.php" target="_blank" rel="noreferrer">NCERT textbooks</a> · <a className="underline" href="https://cbseacademic.nic.in/curriculum_2027.html" target="_blank" rel="noreferrer">CBSE 2026–27 curriculum</a></details>
