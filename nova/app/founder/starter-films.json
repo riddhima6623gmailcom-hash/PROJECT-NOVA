@@ -251,5 +251,74 @@
         "sha256": "1ff322eefdc042b26e6360519c7c6d00cee03237592239e64d3a827329e18e5e"
       }
     ]
+  },
+  "grammar-hi-06-01": {
+    "revision": "hinglish-female-v3",
+    "durationSeconds": 446.133333,
+    "bytes": 4384299,
+    "sha256": "2353cfd333e690cd8e4aed675d2c65dd1b530c5037993218e93d485573599d5e",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/grammar-hi-06-01/film-00.part",
+        "bytes": 1572864,
+        "sha256": "35f4f18e3da5c1dbe9167acfd6537984fd81b133e675779aabc60a7900709a77"
+      },
+      {
+        "path": "/cinema/grade-packs/grammar-hi-06-01/film-01.part",
+        "bytes": 1572864,
+        "sha256": "b352c49d3bcfef244a6878d76e2d806003520c44ec20ffbc6c15e71b0c0b18ee"
+      },
+      {
+        "path": "/cinema/grade-packs/grammar-hi-06-01/film-02.part",
+        "bytes": 1238571,
+        "sha256": "31dcb3e32fc3bc67b27d413a383827a8370ae2b814726a107c4d513d3178c944"
+      }
+    ]
+  },
+  "grammar-gu-06-01": {
+    "revision": "hinglish-female-v3",
+    "durationSeconds": 445.667,
+    "bytes": 4393339,
+    "sha256": "ce2c303e387af65faeeef169395086b0b1bb4860b2cf484b145234b04b0c97e2",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/grammar-gu-06-01/film-00.part",
+        "bytes": 1572864,
+        "sha256": "cfbeb2a72c56532281d02da59f064753dc89fed043551804ee69a31ba66eadb5"
+      },
+      {
+        "path": "/cinema/grade-packs/grammar-gu-06-01/film-01.part",
+        "bytes": 1572864,
+        "sha256": "4d132569eb13bc212989cfda969956db56f97f0006aa6372b91c845901554e6e"
+      },
+      {
+        "path": "/cinema/grade-packs/grammar-gu-06-01/film-02.part",
+        "bytes": 1247611,
+        "sha256": "cf77721b7f72d38de7076d75515bebd355c103d6320285c6274cc1470ffbd63f"
+      }
+    ]
+  },
+  "grammar-sa-06-01": {
+    "revision": "hinglish-female-v3",
+    "durationSeconds": 446.0,
+    "bytes": 4099010,
+    "sha256": "2b067c194d5e8231e6828ec27ff0e804042a501dd34d4b8eb46e55f680545599",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/grammar-sa-06-01/film-00.part",
+        "bytes": 1572864,
+        "sha256": "101000babbb7a0865a490258d55b9f886ed7d07e6ca6ff86a7a099d180feff31"
+      },
+      {
+        "path": "/cinema/grade-packs/grammar-sa-06-01/film-01.part",
+        "bytes": 1572864,
+        "sha256": "7bc52c4b51117304e1d56329497acfc49dbe8f53c1d44d6a0ca1e48c94cf63aa"
+      },
+      {
+        "path": "/cinema/grade-packs/grammar-sa-06-01/film-02.part",
+        "bytes": 953282,
+        "sha256": "82a02eb5facd34b187b4499761c8785f3c8bec3baab5b4c54990e0477dfe7c1d"
+      }
+    ]
   }
 }
