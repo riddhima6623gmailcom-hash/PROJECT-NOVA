@@ -1,0 +1,62 @@
+name: NOVA free full lesson batch
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'nova/content/build-starter-lessons.py'
+      - 'nova/scripts/nova-batch-render.py'
+      - '.github/workflows/nova-video-batch.yml'
+permissions:
+  contents: write
+concurrency:
+  group: nova-free-film-batch
+  cancel-in-progress: false
+jobs:
+  render:
+    # Public repository + standard GitHub-hosted Linux only. No paid runners or artifacts.
+    if: github.event.repository.private == false && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Install offline renderer
+        run: |
+          python3 -m venv /tmp/nova-venv
+          /tmp/nova-venv/bin/pip install --disable-pip-version-check numpy==2.2.6 onnxruntime==1.32.0 Pillow==11.2.1
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
+      - name: Download pinned open Hindi voice
+        run: |
+          mkdir -p /tmp/nova-model/onnx
+          cd /tmp/nova-model
+          base=https://huggingface.co/sulabhkatiyar/indic-tiny-tts-hindi/resolve/0ec944736087f6815201c3efc6403e58b24ae091
+          for file in config.json onnx/onnx_manifest.json onnx/text_encoder.onnx onnx/flow_decoder.onnx onnx/vocoder.onnx; do
+            curl --fail --retry 3 --max-time 600 -L "$base/$file" -o "$file"
+          done
+          sha256sum -c <<'HASHES'
+          7c0710fd9fa97e61c89459616dc3d7168fc051e3ba766497b201ac1a109e077f  config.json
+          38df505ea822800d91a13bdc4a670f81ee964e9e0fe24a705590859fe7cfd08f  onnx/text_encoder.onnx
+          923a0472ec4d4c05c43bfc8ea512f8f762cf447b9f6ce1f01043144e1f6d1252  onnx/flow_decoder.onnx
+          44d36238a761750447038895ab194e2378f6f4ba2c2d089a4766fa52810ef353  onnx/vocoder.onnx
+          HASHES
+      - name: Render and verify original grade starter lessons
+        working-directory: nova
+        run: |
+          /tmp/nova-venv/bin/python content/build-starter-lessons.py
+          /tmp/nova-venv/bin/python scripts/nova-batch-render.py /tmp/nova-model /tmp/nova-work
+      - name: Commit only successfully verified films
+        if: always()
+        run: |
+          test -f nova/app/founder/starter-films.json || exit 0
+          git add nova/app/founder/starter-films.json
+          if [ -d nova/public/cinema/grade-packs ]; then
+            test "$(du -sb nova/public/cinema/grade-packs | cut -f1)" -lt 120000000
+            git add nova/public/cinema/grade-packs
+          fi
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Add verified NOVA grade starter films"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main

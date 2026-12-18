@@ -1,0 +1,24 @@
+{
+  "nova-1-Mathematics-Joyful Mathematics-Making 10": {
+    "durationSeconds": 446.0,
+    "bytes": 3579861,
+    "sha256": "0a7f2900c415c16d2858d9bc7593a033c7a94a69040015d2f9cb344a268cf5f6",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g01/film-00.part",
+        "bytes": 1572864,
+        "sha256": "174d1f0b9acd215df77db05e0d4af8eb68b8f17f033a7e045bbc5f64175e661e"
+      },
+      {
+        "path": "/cinema/grade-packs/g01/film-01.part",
+        "bytes": 1572864,
+        "sha256": "0d3de4b89ab177ac1586fb10751c95cead7da5fc1d55635cbc2a8f9454cd1c90"
+      },
+      {
+        "path": "/cinema/grade-packs/g01/film-02.part",
+        "bytes": 434133,
+        "sha256": "e598f35f1c914b049489a673c187125914b17d95ecc8a39b787e4e5519b6562a"
+      }
+    ]
+  }
+}

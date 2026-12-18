@@ -51,3 +51,27 @@ The default bulk voice is now the Hindi-specific Indic Tiny TTS female voice app
 Full mode checks actual decoded voice duration at 420–480 seconds before encoding. The script API's bulk-only full prompt targets about 1,040 spoken words and can adjust target words on retry based on measured duration if the founder explicitly enables existing free quota. A short concept revision is separately selectable; it is not advertised as a whole chapter. Existing short scripts are not automatically padded or silently converted. Other missing full scripts require verified teaching content or opted-in existing free provider quota. The 1–12 catalog is not 1,495 finished movies.
    
 Class 6 Science Beyond Earth includes a completed original **7 min 8 sec** supplementary lesson using the approved female model, 11 scenes, original astronomy artwork with a slow camera push, educational diagrams and original recap/practice/notes. The 720p H.264/AAC 12 fps MP4 was rendered offline, and is stored as byte chunks solely for repository transport. Founder Studio verifies/reassembles the exact MP4 in the browser without re-encoding and saves it under the existing chapter identifier if no old video exists. Existing videos are preserved; explicit review and publishing remain mandatory. The 11 pre-generated scene MP3 files can also be reused for custom export without running speech synthesis. Rebuild offline using `scripts/build-beyond-earth-full.py` from the corresponding WAV files. Fast browser export now uses 12 fps, a slightly higher target video/audio bitrate, and subject-themed visual treatments; device/browser-dependent timing and free storage limits still apply. Only Beyond Earth has the complete pre-rendered cinematic lesson; other topics use original animated concept diagrams and structured teaching scenes. Founder publishing and subject notes remain unchanged.
+
+## Completed library and offline production
+The founder dashboard now shows actual completed MP4s in a single class-wise library;
+the production catalog is collapsed by default. The old duplicate manual creator
+is no longer mounted; its source and local drafts are retained. Existing published
+videos are never silently replaced. Review, notes download, upload, approve, and
+student publishing remain founder-only. Student publishing still requires the
+existing Supabase policies and available storage.
+
+The authored grade starter pack is **one original mathematics lesson per grade
+except grade 6 (the existing full Beyond Earth science lesson)**, not the complete
+1,495-entry syllabus. The factory never describes scripts or catalog entries
+as completed movies. Guide questions have real thinking time and worked answers;
+the renderer checks the actual 7–8 minute duration, audio/video streams, full
+decode, checksums and per-film budget. The rendered math format consists of
+topic-specific teaching diagrams, guided examples, countdowns and answer reveals,
+not the space film's photographic animation.
+
+The bounded GitHub Actions job uses a standard public-repository Linux runner;
+no API bill, paid runner, external storage or artifacts are enabled. Successful
+movies are committed as checked parts; any failed lesson is not marked complete.
+Manual reruns skip films already verified. Only founder approval publishes to
+the student catalog. Source: original NOVA authored lessons; native Hindi voice
+model attribution in scripts/INDIC-HINDI-NOTICE.md.

@@ -3,7 +3,7 @@ export const fullFilmDuration=manifest.durationSeconds;
 /** Split only for repository transport; rejoin the byte-identical, already encoded MP4.
  * There is no re-render, transcoding or voice generation when opening this movie.
  */
-export async function loadFullFilm(note:(s:string)=>void,stop=()=>false):Promise<Blob>{
+export async function loadFilm(manifest:import('./starter-library').FilmManifest,note:(s:string)=>void,stop=()=>false):Promise<Blob>{
  let done=0;
  const digest=async(b:ArrayBuffer)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('');
  const parts=await Promise.all(manifest.parts.map(async part=>{
@@ -20,3 +20,5 @@ export async function loadFullFilm(note:(s:string)=>void,stop=()=>false):Promise
  if(blob.size!==manifest.bytes||await digest(await blob.arrayBuffer())!==manifest.sha256)throw Error('Incomplete film download.');
  return blob;
 }
+
+export function loadFullFilm(note:(s:string)=>void,stop=()=>false){return loadFilm(manifest,note,stop);}
