@@ -8,7 +8,7 @@ export type Story = { title: string; scenes: Scene[]; study?:StudyNotes };
 export type VoiceMode = 'indic'|'neural'|'basic'|'ai';
 export type RenderMode = 'fast'|'realtime';
 export type Row = { id: string; grade: number; subject: string; chapter: string; topic: string; source: string; board?: string; book?:string; order?:number };
-export type Draft = { story: Story; video?: Blob; approved?: boolean; published?: boolean; error?: string; voiceMode?:VoiceMode; durationSeconds?:number; measuredNarrationSeconds?:number };
+export type Draft = { story: Story; video?: Blob; approved?: boolean; published?: boolean; error?: string; voiceMode?:VoiceMode; durationSeconds?:number; measuredNarrationSeconds?:number; filmSha256?:string; voiceRevision?:string };
 export const DB = 'nova-bulk-factory-v1';
 
 export function validateStory(value: unknown): Story {
@@ -121,7 +121,7 @@ export function drawScene(canvas: HTMLCanvasElement, row: Row, story: Story, i: 
 const pause=(ms:number)=>new Promise<void>(r=>setTimeout(r,ms));
 export async function voiceBytes(text:string, note:(s:string)=>void,token:string,mode:VoiceMode,stop=()=>false):Promise<ArrayBuffer>{
   const aiVoice=mode==='ai';
-  const k='audio:'+mode+'-hi-v2:'+text;
+  const k='audio:'+mode+'-hi-v3:'+text;
   let bytes=await getLocal<ArrayBuffer>(k);
   if(!bytes) {
     if(mode==='indic'){

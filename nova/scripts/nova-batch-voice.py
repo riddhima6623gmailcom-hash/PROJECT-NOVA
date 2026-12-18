@@ -16,11 +16,11 @@ cfg=json.loads((root/'config.json').read_text())
 vocab={s[2:]:i for i,s in enumerate(cfg['vocab']['symbols']) if s.startswith('c:')}
 so=ort.SessionOptions();so.intra_op_num_threads=2;so.inter_op_num_threads=1
 models={x:ort.InferenceSession(str(root/'onnx'/f'{x}.onnx'),sess_options=so,providers=['CPUExecutionProvider']) for x in ['text_encoder','flow_decoder','vocoder']}
-rng=np.random.default_rng(17)
 def generate(text,voice):
     text=unicodedata.normalize('NFC',text)
     pieces=[]
-    for chunk in re.findall(r'[^।!?\.]+[।!?\.]?',text):
+    chunks=[s.strip() for s in re.findall(r'[^।!?\.]+[।!?\.]?',text) if s.strip()]
+    for index,chunk in enumerate(chunks):
         chunk=chunk.strip()
         if not chunk:continue
         ids=[0]
@@ -34,10 +34,12 @@ def generate(text,voice):
         if n<2 or n>5000:raise ValueError(f'Unexpected mel length {n}')
         m=np.zeros((1,100,pad),dtype=np.float32);m[0,:,:n]=np.repeat(mu[0],durations,axis=1)
         mask=np.zeros((1,1,pad),dtype=np.float32);mask[:,:,:n]=1
+        rng=np.random.default_rng(int.from_bytes(hashlib.sha256(chunk.encode()).digest()[:4],'little'))
         x=rng.standard_normal(m.shape,dtype=np.float32)*np.float32(.667)
-        for step in range(4):
-            v=models['flow_decoder'].run(None,{'x':x,'mask':mask,'mu':m,'t':np.asarray([step/4],dtype=np.float32),'cond':cond})[0]
-            x=x+np.float32(.25)*v
+        steps=6
+        for step in range(steps):
+            v=models['flow_decoder'].run(None,{'x':x,'mask':mask,'mu':m,'t':np.asarray([step/steps],dtype=np.float32),'cond':cond})[0]
+            x=x+np.float32(1/steps)*v
         mel=x[:,:,:n]*np.float32(cfg['mel_stats'][1])+np.float32(cfg['mel_stats'][0])
         real,imag=models['vocoder'].run(None,{'mel':mel})
         spec=real[0].astype(np.float64)+1j*imag[0].astype(np.float64)
@@ -47,8 +49,16 @@ def generate(text,voice):
         for j,frame in enumerate(frames):
             y[j*256:j*256+1024]+=frame;env[j*256:j*256+1024]+=window**2
         y=(y[512:-512]/np.maximum(env[512:-512],1e-11)).astype(np.float32)
-        pieces.extend([y,np.zeros(3600,dtype=np.float32)])
-    return np.concatenate(pieces)
+        fade=min(120,len(y)//2)
+        if fade:
+            ramp=np.linspace(0,1,fade,dtype=np.float32);y[:fade]*=ramp;y[-fade:]*=ramp[::-1]
+        gap=2400 if index==len(chunks)-1 else 6720 if chunk.endswith('?') else 4800 if chunk.endswith('!') else 4080
+        pieces.extend([y,np.zeros(gap,dtype=np.float32)])
+    if not pieces:raise ValueError('No narration')
+    y=np.concatenate(pieces);active=y[np.abs(y)>.008]
+    rms=float(np.sqrt(np.mean(active**2))) if active.size else 0.
+    peak=float(np.max(np.abs(y)))
+    return y*min(2.,.84/max(peak,1e-8),.12/max(rms,1e-8))
 def save(text,voice,out):
     t=time.monotonic();audio=generate(text,voice)
     # Leave headroom, avoid aggressive limiter or forced pitch shifts.

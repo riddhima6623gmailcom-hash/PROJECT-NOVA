@@ -11,6 +11,7 @@ grades=set(map(int,sys.argv[3].split(','))) if len(sys.argv)>3 else set(range(1,
 spec=importlib.util.spec_from_file_location('voice',ROOT/'scripts/nova-batch-voice.py')
 voice=importlib.util.module_from_spec(spec);spec.loader.exec_module(voice)
 SR=24000; FPS=15; W,H=1280,720
+VOICE_REVISION='hinglish-female-v3'
 accent='#6ff2cb'; muted='#b6cce5'; yellow='#ffd580'
 def sha(b):return hashlib.sha256(b).hexdigest()
 def font(size,bold=False):return ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans'+('-Bold' if bold else '')+'.ttf',size)
@@ -124,12 +125,12 @@ def speech(s):
  s=s.replace('।','।').replace('–',' ').replace('—',' ').replace(';','।').replace('’','').replace('“','').replace('”','')
  return voice.generate(s,'female')
 def render(l):
- key=l['key']; story=l['story']; out=WORK/key;out.mkdir(exist_ok=True)
+ key=l['key']; story=l['story']; out=WORK/(key+'-'+VOICE_REVISION);out.mkdir(exist_ok=True)
  audio=[]
  for i,s in enumerate(story['scenes']):
   entry={}
   for field,t in ([('q',s['exercise']['questionHindi']),('a',s['exercise']['answerHindi'])] if 'exercise' in s else [('a',s['narration'])]):
-   p=out/f'{i:02}-{field}.npy'
+   p=out/f'{i:02}-{field}-{sha(t.encode())[:12]}.npy'
    if p.exists():v=np.load(p,allow_pickle=False)
    else:
     v=speech(t);np.save(p,v)
@@ -169,15 +170,21 @@ def render(l):
  parts=[]
  for i in range(0,len(data),1572864):
   part=data[i:i+1572864];p=target/f'film-{i//1572864:02}.part';p.write_bytes(part);parts.append({'path':'/'+str(p.relative_to(ROOT/'public')),'bytes':len(part),'sha256':sha(part)})
- manifest={'durationSeconds':dur,'bytes':len(data),'sha256':sha(data),'parts':parts}
+ manifest={'revision':VOICE_REVISION,'durationSeconds':dur,'bytes':len(data),'sha256':sha(data),'parts':parts}
  print(key,'verified',dur,len(data),flush=True)
  return manifest
 p=ROOT/'app/founder/starter-films.json';man=json.loads(p.read_text()) if p.exists() else {}
 failures=[]
-for lesson in json.loads((ROOT/'app/founder/starter-lessons.json').read_text()):
- if lesson['grade'] not in grades or lesson['id'] in man:continue
+lessons_path=ROOT/'app/founder/starter-lessons.json'
+existing={l['id']:l for l in json.loads(lessons_path.read_text())}
+staged=WORK/'starter-lessons.json'
+for lesson in json.loads((staged if staged.exists() else lessons_path).read_text()):
+ if lesson['grade'] not in grades or man.get(lesson['id'],{}).get('revision')==VOICE_REVISION:continue
  try:
-  man[lesson['id']]=render(lesson);p.write_text(json.dumps(man,ensure_ascii=False,indent=2)+'\n')
+  man[lesson['id']]=render(lesson)
+  existing[lesson['id']]=lesson
+  lessons_path.write_text(json.dumps(list(existing.values()),ensure_ascii=False,indent=2)+'\n')
+  p.write_text(json.dumps(man,ensure_ascii=False,indent=2)+'\n')
  except Exception as e:failures.append((lesson['grade'],str(e)));print('FAILED',failures[-1],flush=True)
 print('Completed',len(man),'Failures',failures,flush=True)
 if failures:sys.exit(1)

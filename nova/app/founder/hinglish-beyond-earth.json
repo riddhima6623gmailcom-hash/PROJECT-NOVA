@@ -1,0 +1,170 @@
+{
+  "title": "Beyond Earth — A Space Explorer’s Mission",
+  "scenes": [
+    {
+      "title": "Look up: the mystery of the night sky",
+      "visual": "space:roof",
+      "points": [
+        "Stars, planets and the Moon appear in our sky.",
+        "Look carefully: not every bright object is a star.",
+        "Make a sky journal."
+      ],
+      "narration": "सोचो, तुम रात में टेरेस पर खड़े हो और ऊपर देखते ही आसमान में ढेर सारी चमकती लाइट्स दिखती हैं। लेकिन क्या सारी लाइट्स स्टार्स हैं? बिल्कुल नहीं! कुछ प्लैनेट्स हो सकते हैं, कुछ इंसानों के बनाए सैटेलाइट्स, और हमारा मून भी। आज हम स्पेस एक्सप्लोरर बनने वाले हैं। एक छोटी स्काई जर्नल बनाओ। आज मून कैसा दिख रहा है, और बाकी चमकती चीजें कहाँ हैं, नोट करो। कुछ दिनों बाद फिर चेक करना। क्या कुछ चेंज हुआ? यही ऑब्जर्वेशन साइंस का पहला स्टेप है।"
+    },
+    {
+      "title": "Our closest star: the Sun",
+      "visual": "space:sun",
+      "points": [
+        "A star produces its own light.",
+        "The Sun is our nearest star.",
+        "Never look directly at the Sun."
+      ],
+      "narration": "हमारा पहला स्टॉप है सन। एक बल्ब और एक बॉल सोचो। बल्ब खुद लाइट देता है, लेकिन बॉल तभी चमकती है जब बल्ब की लाइट उस पर पड़ती है। सन एक स्टार है, यानी वह खुद लाइट और हीट बनाता है। सनलाइट को अर्थ तक आने में करीब आठ मिनट लगते हैं। आसमान में दिखने वाले कई स्टार्स सन से भी बड़े हैं, फिर भी छोटे दिखते हैं क्योंकि वे बहुत दूर हैं। एक जरूरी सेफ्टी रूल। सन को कभी सीधे आँखों से या टेलिस्कोप से मत देखना, आँखों को नुकसान हो सकता है।"
+    },
+    {
+      "title": "Earth: a planet in motion",
+      "visual": "space:earth",
+      "points": [
+        "Earth rotates on its axis: day and night.",
+        "Earth orbits the Sun: about one year.",
+        "A planet reflects light."
+      ],
+      "narration": "अब स्पेस से अपने होम प्लैनेट को देखते हैं। अर्थ एक प्लैनेट है, स्टार नहीं। ये अपनी लाइट नहीं बनाता। जिस साइड पर सनलाइट पड़ती है वहाँ दिन होता है, दूसरी साइड पर रात। घर में एक टॉर्च और बॉल से इसे समझो। टॉर्च को एक जगह रखकर बॉल को धीरे घुमाओ। अर्थ अपने ऐक्सिस पर करीब चौबीस घंटे में एक रोटेशन पूरा करता है। इसी समय वह सन के चारों ओर भी घूमता रहता है। सन के चारों ओर एक पूरा चक्कर यानी एक रिवॉल्यूशन, करीब एक साल में पूरा होता है।"
+    },
+    {
+      "title": "Eight planets, one solar system",
+      "visual": "space:planets",
+      "points": [
+        "Mercury • Venus • Earth • Mars",
+        "Jupiter • Saturn • Uranus • Neptune",
+        "Planets orbit the Sun; diagram not to scale."
+      ],
+      "narration": "अब स्क्रीन पर हमारा सोलर सिस्टम देखो। बीच में सन है और उसके चारों ओर आठ प्लैनेट्स अपनी अपनी ऑर्बिट में घूमते हैं। सन के सबसे पास मर्करी, फिर वीनस, अर्थ और मार्स। उसके बाद जूपिटर, सैटर्न, यूरेनस और नेपच्यून आते हैं। पहले चार रॉकी प्लैनेट्स हैं। अगले चार काफी बड़े हैं। याद रखना, इस डायग्राम में प्लैनेट्स की असली साइज और दूरी स्केल पर नहीं दिखाई गई है। अब स्क्रीन से नजर हटाओ और सोचो, अर्थ के ठीक पहले और ठीक बाद कौन सा प्लैनेट है? वीनस और मार्स।"
+    },
+    {
+      "title": "Rocky worlds: Mercury to Mars",
+      "visual": "space:rocky",
+      "points": [
+        "Mercury: closest to the Sun.",
+        "Venus: very hot, thick atmosphere.",
+        "Earth: liquid surface water; Mars: red, rocky world."
+      ],
+      "narration": "अब इनर प्लैनेट्स को थोड़ा क्लोज से देखते हैं। मर्करी सन के सबसे पास है और आठों में सबसे छोटा प्लैनेट है। लेकिन सबसे हॉट प्लैनेट वीनस है! ऐसा क्यों? उसका बहुत घना एटमॉस्फियर हीट को ट्रैप करता है। हमारी अर्थ पर एटमॉस्फियर, लिक्विड वॉटर और लाइफ मिलती है। मार्स की मिट्टी में आयरन ऑक्साइड है, इसलिए वह लाल दिखता है। इसे रेड प्लैनेट भी कहते हैं। क्विक क्वेश्चन। क्या सन के सबसे पास होने से कोई प्लैनेट हमेशा सबसे ज्यादा गर्म होगा? नहीं, एटमॉस्फियर भी टेम्परेचर पर असर करता है।"
+    },
+    {
+      "title": "The giant planets",
+      "visual": "space:giants",
+      "points": [
+        "Jupiter: largest planet.",
+        "Saturn: famous rings.",
+        "Uranus and Neptune: ice giants."
+      ],
+      "narration": "अब आउटर प्लैनेट्स की बारी है। जूपिटर सबसे बड़ा प्लैनेट है। सैटर्न को उसके खूबसूरत रिंग्स से पहचान सकते हो। लेकिन रिंग्स कोई ठोस गोल प्लेट नहीं हैं। वे बर्फ और चट्टानों के ढेर सारे छोटे बड़े टुकड़ों से बने हैं। यूरेनस और नेपच्यून को आइस जायंट्स कहते हैं। इनकी बनावट जूपिटर और सैटर्न से अलग है। नेपच्यून सन से सबसे दूर वाला प्लैनेट है। सभी प्लैनेट्स एक ही स्पीड से ऑर्बिट नहीं करते। आम तौर पर दूर वाले प्लैनेट्स को सन का एक पूरा चक्कर लगाने में ज्यादा समय लगता है।"
+    },
+    {
+      "title": "The Moon and its phases",
+      "visual": "space:moon",
+      "points": [
+        "The Moon is Earth’s natural satellite.",
+        "Moonlight is reflected sunlight.",
+        "We see different portions of its illuminated half."
+      ],
+      "narration": "हमारे अपने मून की बात करते हैं। मून अर्थ का नैचुरल सैटेलाइट है, यानी वह अर्थ की ऑर्बिट में घूमता है। वह खुद लाइट नहीं बनाता। सनलाइट मून से रिफ्लेक्ट होकर हमारी आँखों तक आती है। कभी फुल मून, कभी हाफ मून, कभी पतला सा क्रेसेंट दिखता है। क्या मून की साइज सच में बदल जाती है? नहीं! सन हमेशा मून के लगभग आधे हिस्से पर लाइट डालता है। जैसे मून अर्थ के चारों ओर घूमता है, हमें उसका अलग अलग रोशन हिस्सा दिखता है। इन्हें मून फेजेज कहते हैं। न्यू मून से अगले न्यू मून तक करीब साढ़े उनतीस दिन लगते हैं।"
+    },
+    {
+      "title": "Asteroids, comets and shooting stars",
+      "visual": "space:comet",
+      "points": [
+        "Asteroids: mostly rocky or metallic objects.",
+        "Comets: ice, dust and rock; tails form near the Sun.",
+        "A meteor is a streak of light in the atmosphere."
+      ],
+      "narration": "स्पेस में सिर्फ स्टार्स और प्लैनेट्स नहीं हैं। ऐस्टरॉइड्स चट्टानों या मेटल से बने छोटे स्पेस ऑब्जेक्ट्स हैं। कॉमेट्स में बर्फ, धूल और चट्टानें होती हैं। जब कॉमेट सन के पास आता है, हीट की वजह से गैस और धूल निकलती हैं। सनलाइट और सोलर विंड उसकी टेल को सन से दूर की ओर फैलाते हैं। तुमने कभी शूटिंग स्टार देखा है? वह असली स्टार नहीं है। जब स्पेस का कोई छोटा कण अर्थ के एटमॉस्फियर में तेजी से आता है, तो चमकीली लकीर दिख सकती है। इसे मीटिऑर कहते हैं।"
+    },
+    {
+      "title": "Find patterns in the stars",
+      "visual": "space:stars",
+      "points": [
+        "A constellation is a recognised region or star pattern.",
+        "The stars in a pattern may be far apart in space.",
+        "The pole star helps locate north in the northern hemisphere."
+      ],
+      "narration": "रात के आसमान में चमकते स्टार्स को देखकर लोगों ने बहुत पुराने समय से पैटर्न बनाए हैं। इससे कॉन्स्टेलेशन्स पहचानना आसान होता है। बिग डिपर, या सप्तर्षि, सात चमकीले स्टार्स का एक जाना पहचाना पैटर्न है। नॉर्दर्न हेमिस्फियर में पोल स्टार नॉर्थ डायरेक्शन पहचानने में मदद करता है। वह रात के आसमान में लगभग एक ही जगह दिखता है, जबकि दूसरे स्टार्स चलते हुए लगते हैं। और एक इंटरेस्टिंग बात। जो स्टार्स हमें पास पास दिखते हैं, असल स्पेस में वे एक दूसरे से बहुत दूर हो सकते हैं।"
+    },
+    {
+      "title": "Our galaxy and the universe",
+      "visual": "space:galaxy",
+      "points": [
+        "The Milky Way is our galaxy.",
+        "A galaxy contains many stars, gas and dust.",
+        "The universe includes galaxies beyond our own."
+      ],
+      "narration": "सोचो कि हम सोलर सिस्टम से बहुत दूर निकल गए। अब क्या मिलेगा? ढेर सारे स्टार्स! हमारी गैलेक्सी का नाम मिल्की वे है। इसमें बहुत सारे स्टार्स, गैस और धूल हैं। हमारा सन भी इसी गैलेक्सी का एक स्टार है। लेकिन मिल्की वे अकेली नहीं है। पूरे यूनिवर्स में और भी बहुत सारी गैलेक्सीज हैं। साइंटिस्ट्स टेलिस्कोप और स्पेसक्राफ्ट की मदद से इनकी जानकारी जुटाते हैं। जब भी तुम रात में ऊपर देखते हो, सोचो कि उस बड़े यूनिवर्स में हमें अभी कितना कुछ डिस्कवर करना बाकी है।"
+    },
+    {
+      "title": "Explorer challenge: check your discoveries",
+      "visual": "space:quiz",
+      "points": [
+        "What makes a star different from a planet?",
+        "Why does the Moon appear to change shape?",
+        "Name the largest planet and our galaxy."
+      ],
+      "narration": "अब तुम्हारा क्विक रीकैप टाइम! पहला सवाल, स्टार और प्लैनेट में क्या फर्क है? सोचो। स्टार खुद लाइट बनाता है, प्लैनेट ज्यादातर स्टार की लाइट से चमकता है। दूसरा सवाल, मून की साइज बदलती है या उसका रोशन हिस्सा हमें अलग दिखता है? सही जवाब, रोशन हिस्सा अलग दिखता है। तीसरा सवाल, सबसे बड़ा प्लैनेट कौन सा है? जूपिटर। हमारी गैलेक्सी का नाम? मिल्की वे! अब अपने नोट्स में सन और आठ प्लैनेट्स सही ऑर्डर में ड्रॉ करो। इस मिशन के बाद भी नए सवाल पूछते रहना। वही एक अच्छे स्पेस एक्सप्लोरर की पहचान है।"
+    }
+  ],
+  "study": {
+    "summary": "Explore the night sky, Sun, Earth, eight planets, the Moon, small Solar System objects, star patterns and our galaxy. These are original concept notes; compare prescribed chapter coverage before approval.",
+    "sections": [
+      {
+        "title": "Star vs planet",
+        "body": "A star emits its own light. A planet orbits a star and mainly reflects its light. The Sun is Earth's nearest star. Never look directly at the Sun."
+      },
+      {
+        "title": "Earth and the Sun",
+        "body": "Rotation around Earth's axis causes day and night (about 24 hours). Revolution around the Sun takes about one year. Rotation and revolution are different motions."
+      },
+      {
+        "title": "The Solar System",
+        "body": "In order: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. The inner four are rocky; Jupiter and Saturn are gas giants; Uranus and Neptune are ice giants. Venus is the hottest planet; Jupiter is the largest."
+      },
+      {
+        "title": "The Moon",
+        "body": "Earth's natural satellite reflects sunlight. Changing viewing geometry shows different portions of its lit half. The cycle of lunar phases is about 29.5 days."
+      },
+      {
+        "title": "Small objects",
+        "body": "Asteroids are mostly rocky or metallic; comets contain ice, dust and rock. Comet tails point generally away from the Sun. A meteor is the visible streak created when a small object enters the atmosphere."
+      },
+      {
+        "title": "Stars and galaxies",
+        "body": "Star patterns help locate regions of the sky. The Pole Star is useful for finding north in the Northern Hemisphere. The Sun belongs to the Milky Way galaxy."
+      }
+    ],
+    "practice": [
+      {
+        "question": "Why does the Moon shine?",
+        "answer": "It reflects sunlight."
+      },
+      {
+        "question": "Which planet is hottest, and why?",
+        "answer": "Venus, because its thick atmosphere traps heat."
+      },
+      {
+        "question": "Which movement produces day and night?",
+        "answer": "Earth's rotation on its axis."
+      },
+      {
+        "question": "Name the four inner planets in order.",
+        "answer": "Mercury, Venus, Earth and Mars."
+      },
+      {
+        "question": "What is a comet's tail made of?",
+        "answer": "Gas and dust released as the comet approaches the Sun."
+      },
+      {
+        "question": "Which galaxy contains our Solar System?",
+        "answer": "The Milky Way."
+      }
+    ]
+  }
+}

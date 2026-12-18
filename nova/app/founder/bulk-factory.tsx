@@ -7,6 +7,8 @@ import {likelyFull,isFullDuration,durationLabel,spokenWords,pendingReadyRows,Les
 import {prepareVisuals} from './space-visuals';
 import {loadFilm} from './prebuilt-film';
 import {readyFilms,originalScripts} from './starter-library';
+import hinglishSpace from './hinglish-beyond-earth.json' with {type:'json'};
+const SPACE_ID='class6-Science-Beyond Earth';
 import { type Row,type Story,type Draft,type VoiceMode,type RenderMode,voiceBytes,mergeRows,validateStory,getLocal,readAllDrafts,putLocal,generateStory,drawScene,renderStory } from './bulk-engine';
 import { notesFor,notesHtml } from './study-notes';
 import SubjectNotes from './subject-notes';
@@ -44,14 +46,14 @@ export default function BulkFactory({token}:{token:string}){
     const film=readyFilms[row.id],story=originalScripts[row.id]||readyPack(row);
     if(!film||!story||running.current||busy)return;
     const existing=drafts[row.id];U(row);
-    if(existing?.video&&existing.durationSeconds===film.durationSeconds&&existing.voiceMode==='indic'){view(row);return;}
+    if(existing?.video&&(existing.filmSha256===film.sha256||row.id===SPACE_ID&&existing.voiceRevision==='hinglish-v3')&&existing.voiceMode==='indic'){view(row);return;}
     if(existing?.published){view(row);N('Published lesson preserved. Unpublish in production catalog before replacing. You can still download the completed MP4.');return;}
     if(existing?.video&&!window.confirm('Open new full-length version? Previous local video will be retained as a backup.'))return;
     running.current=true;stop.current=false;B(true);P('');
     try{
       const video=await loadFilm(film,N,()=>stop.current);
       if(existing?.video)await putLocal('backup:'+row.id+':'+Date.now(),existing);
-      await save(row,{story,video,voiceMode:'indic',durationSeconds:film.durationSeconds});
+      await save(row,{story,video,voiceMode:'indic',durationSeconds:film.durationSeconds,filmSha256:film.sha256});
       P(URL.createObjectURL(video));N('Ready to watch · '+durationLabel(film.durationSeconds)+'. Review before publishing.');
     }catch(e){N(String(e));}finally{B(false);running.current=false;}
   }
@@ -60,7 +62,7 @@ export default function BulkFactory({token}:{token:string}){
     if(running.current||!ready)return;
     const selected=only?[only]:visible.filter(r=>chosen.includes(r.id));if(!selected.length){N('Select at least one lesson.');return;}
     if(!free&&mode==='videos'&&desiredVoice==='ai'){N('Choose a free local teacher voice first.');return;}
-    const eligible=free?selected:selected.filter(row=>{if(desiredLength==='full'&&readyFilms[row.id])return true;const d=drafts[row.id],local=readyPack(row);return desiredLength==='revision'?!!d||!!local:!!(d&&likelyFull(d.story)||local&&likelyFull(local));});const skipped=selected.length-eligible.length;const work=mode==='videos'&&!replace?eligible.filter(row=>!drafts[row.id]?.video):eligible;
+    const eligible=free?selected:selected.filter(row=>{if(desiredLength==='full'&&readyFilms[row.id])return true;const d=drafts[row.id],local=readyPack(row);return desiredLength==='revision'?!!d||!!local:!!(d&&likelyFull(d.story)||local&&likelyFull(local));});const skipped=selected.length-eligible.length;const work=mode==='videos'&&!replace?eligible.filter(row=>!drafts[row.id]?.video||(!drafts[row.id]?.published&&desiredLength==='full'&&desiredVoice==='indic'&&!!readyFilms[row.id]&&drafts[row.id]?.filmSha256!==readyFilms[row.id].sha256&&!(row.id===SPACE_ID&&drafts[row.id]?.voiceRevision==='hinglish-v3'))):eligible;
     if(!work.length&&eligible.length){N('All selected videos are already saved. Use Review to watch or download them.');return;}
     if(!work.length){N('No ready scripts of the selected duration. Open a completed movie, choose short revision, or use the existing provider only if its free quota is confirmed.');return;}
     running.current=true;stop.current=false;B(true);let ctx:AudioContext|undefined;let durationFailures=0;
@@ -70,18 +72,20 @@ export default function BulkFactory({token}:{token:string}){
         if(stop.current)break;const row=work[i];U(row);P('');N('Lesson '+(i+1)+' / '+work.length+' · '+row.topic);
         const old=await getLocal<Draft>(rowKey(row))||drafts[row.id];
         let draft=old;
-        if(mode==='videos'&&desiredLength==='full'&&readyFilms[row.id]&&desiredVoice==='indic'){
+        const spaceUpgrade=mode==='videos'&&replace&&row.id===SPACE_ID&&desiredLength==='full'&&desiredVoice==='indic';
+        if(spaceUpgrade){if(old?.published){N('Published lesson preserved. Unpublish before replacing.');continue;}draft={story:validateStory(hinglishSpace)};if(old?.video)await putLocal('backup:'+row.id+':'+Date.now(),old);}
+        if(!spaceUpgrade&&mode==='videos'&&desiredLength==='full'&&readyFilms[row.id]&&desiredVoice==='indic'){
           const film=readyFilms[row.id];const story=originalScripts[row.id]||readyPack(row);
           if(!story)throw Error('Missing completed film notes.');
           if(old?.published){view(row);N('Published video preserved. Unpublish before replacing.');continue;}
           const video=await loadFilm(film,N,()=>stop.current);
           if(old?.video)await putLocal('backup:'+row.id+':'+Date.now(),old);
-          await save(row,{story,video,voiceMode:'indic',durationSeconds:film.durationSeconds});P(URL.createObjectURL(video));continue;
+          await save(row,{story,video,voiceMode:'indic',durationSeconds:film.durationSeconds,filmSha256:film.sha256});P(URL.createObjectURL(video));continue;
         }
         if(old?.video&&mode==='scripts'){N('Kept existing saved video and script.');continue;}
         const mismatch=old?.measuredNarrationSeconds;
         const upgrade=desiredLength==='full'&&(!old||!likelyFull(old.story)||!!mismatch&&free);
-        if(!draft||upgrade){
+        if(!spaceUpgrade&&(!draft||upgrade)){
           const local=readyPack(row);
           if(local&&(desiredLength==='revision'||likelyFull(local)))draft={story:validateStory(local)};
           else if(free)draft={story:await generateStory(row,token,desiredLength,mismatch&&old?spokenWords(old.story)*450/mismatch:undefined)};
@@ -93,7 +97,7 @@ export default function BulkFactory({token}:{token:string}){
         if(canvas.current)drawScene(canvas.current,row,draft.story,0,0);
         if(mode==='videos'&&(!draft.video||replace)){
           try{const {video,durationSeconds}=await renderStory(canvas.current!,row,draft.story,ctx!,message=>N('Video '+(i+1)+' / '+work.length+' · '+row.topic+' · '+message),()=>stop.current,token,desiredVoice,desiredRender,desiredLength);
-            draft={story:draft.story,video,voiceMode:desiredVoice,durationSeconds};await save(row,draft);
+            draft={story:draft.story,video,voiceMode:desiredVoice,durationSeconds,...(spaceUpgrade?{voiceRevision:'hinglish-v3'}:{})};await save(row,draft);
           }catch(e){const message=e instanceof Error?e.message:String(e);await save(row,{...(old?.video?old:draft),error:message,...(e instanceof LessonLengthError?{measuredNarrationSeconds:e.seconds}:{})});if(e instanceof LessonLengthError){durationFailures++;continue;}throw e;}
         }
         if(draft.video)P(URL.createObjectURL(draft.video));
@@ -191,9 +195,9 @@ export default function BulkFactory({token}:{token:string}){
       }):<p className="text-slate-300">No topics match this filter. Clear search or change subject.</p>}
     </div>
     <label className="flex items-start gap-2 text-sm"><input type="checkbox" checked={free} disabled={busy} onChange={e=>F(e.target.checked)}/> Optional: use the existing AI provider for missing scripts or AI voice only if you have confirmed free quota. Without this option, only existing scripts or the built-in full lesson render. Full lessons may need new content-specific scripts. No paid plan is activated.</label>
-    <label className="block font-bold">Teacher voice<select className={field} value={voiceMode} disabled={busy} onChange={e=>{VM(e.target.value as VoiceMode);VP('');}}><option value="indic">Approved Hindi female (native, local)</option><option value="ai" disabled={!free}>Existing AI voice (requires free provider quota)</option></select></label>
-    <p className="text-sm text-slate-300">Approved female voice uses the native Hindi model locally. First use for a new chapter downloads approximately 91 MB once; stored narration is reused. Beyond Earth narration is already prepared. No paid TTS.</p>
-    <div className="flex flex-wrap gap-2"><button className={btn} disabled={busy||!ready||(voiceMode==='ai'&&!free)} onClick={async()=>{B(true);N('Preparing a short Hindi voice preview…');VP('');try{const bytes=await voiceBytes('नमस्ते बच्चों! आज हम भिन्न सीखेंगे। जब हम किसी पूरी चीज़ को बराबर भागों में बाँटते हैं, तब उसके प्रत्येक भाग को भिन्न कहते हैं।',N,token,voiceMode);VP(URL.createObjectURL(new Blob([bytes],{type:'audio/wav'})));N('Voice preview ready. Play it before rendering the entire lesson.');}catch(e){N(String(e));}finally{B(false);}}}>Preview Hindi voice</button></div>{voicePreview&&<audio controls src={voicePreview} className="w-full"/>}
+    <label className="block font-bold">Teacher voice<select className={field} value={voiceMode} disabled={busy} onChange={e=>{VM(e.target.value as VoiceMode);VP('');}}><option value="indic">Hinglish female teacher (local)</option><option value="ai" disabled={!free}>Existing AI voice (requires free provider quota)</option></select></label>
+    <p className="text-sm text-slate-300">Hinglish female voice uses the native Hindi model locally, with punctuation-aware pauses and audio level balancing. First use for a new chapter downloads approximately 91 MB once; stored narration is reused. Beyond Earth narration is already prepared. No paid TTS.</p>
+    <div className="flex flex-wrap gap-2"><button className={btn} disabled={busy||!ready||(voiceMode==='ai'&&!free)} onClick={async()=>{B(true);N('Preparing a short Hindi voice preview…');VP('');try{const bytes=await voiceBytes('हेलो! आज हम फ्रैक्शन्स सीखेंगे। सोचो, तुम्हारे पास एक पिज्जा है। तुम उसे चार बराबर हिस्सों में काटते हो। अगर तुम एक हिस्सा लेते हो, तो कितना पिज्जा मिला? वन क्वार्टर। ईजी है ना? चलो, एक और एग्जाम्पल देखते हैं।',N,token,voiceMode);VP(URL.createObjectURL(new Blob([bytes],{type:'audio/wav'})));N('Voice preview ready. Play it before rendering the entire lesson.');}catch(e){N(String(e));}finally{B(false);}}}>Preview Hinglish voice</button></div>{voicePreview&&<audio controls src={voicePreview} className="w-full"/>}
     <label className="block font-bold">Rendering speed<select className={field} value={renderMode} disabled={busy} onChange={e=>RM(e.target.value as RenderMode)}><option value="fast">Fast export · recommended (Chrome / Edge)</option><option value="realtime">Compatibility mode · real-time recording</option></select></label>
     <p className="text-sm text-slate-300">Fast export encodes 720p video at 12 frames per second with improved visuals, without real-time recording. It keeps the full narration. Compatibility mode records smoother motion. Generation speed depends on your device; leave this tab open.</p>
     <div className="flex flex-wrap gap-2"><button className={btn} disabled={busy||!ready||!chosen.length} onClick={()=>void run('scripts')}>Prepare selected scripts</button><button className={btn} disabled={busy||!ready||!chosen.length} onClick={()=>void run('videos')}>Generate & render selected videos</button><button className={btn} disabled={!busy} onClick={()=>{stop.current=true;N('Pausing after current scene/request…');}}>Pause queue</button></div>
@@ -208,7 +212,7 @@ export default function BulkFactory({token}:{token:string}){
         <button className={btn} onClick={()=>download('NOVA-notes-'+current.grade+'-'+current.topic.replace(/[^\p{L}\p{N}-]+/gu,'-')+'.html',new Blob([notesHtml(current,d.story)],{type:'text/html;charset=utf-8'}))}>Download printable notes (PDF via Print)</button>
       </section>
       <label className="block rounded-xl border border-violet-400/40 p-3">Replace or upload your own lesson video (MP4 / WebM, up to 45 MiB)<input className="block max-w-full mt-2" type="file" accept="video/mp4,video/webm" disabled={busy||d.published} onChange={async e=>{const file=e.target.files?.[0];e.target.value='';if(!file)return;if(!['video/mp4','video/webm'].includes(file.type)||file.size>45*1024*1024||!file.size){N('Choose a valid MP4 or WebM file up to 45 MiB.');return;}try{await save(current,{story:d.story,video:file});P(URL.createObjectURL(file));N('Uploaded locally. Review and approve before publishing.');}catch(err){N(String(err));}}}/></label>
-      <div className="flex flex-wrap gap-2"><button className={btn} onClick={()=>download('NOVA-storyboard.json',new Blob([JSON.stringify({row:current,story:d.story},null,2)],{type:'application/json'}))}>Download storyboard</button>{d.video&&<>{!current.id.startsWith('nova-cinematic-demo-6-beyond-earth')&&<button className={btn} disabled={busy||!ready||d.published} onClick={()=>void run('videos',current,true)}>Re-render with selected voice</button>}<button className={btn} onClick={()=>download('NOVA-'+current.grade+'-'+current.topic.replace(/[^\p{L}\p{N}-]+/gu,'-')+(d.video!.type.includes('mp4')?'.mp4':'.webm'),d.video!)}>Download video</button><button className={btn} disabled={busy||d.approved} onClick={async()=>{try{await save(current,{...d,approved:true});N('Approved on this device. Ready to publish.');}catch(e){N(String(e));}}}>{d.approved?'Approved':'Approve reviewed video'}</button><button className={btn} disabled={busy||!d.approved||d.published} onClick={()=>void publish(current,d)}>{d.published?'Published':'Publish for students'}</button>{d.published&&<button className={btn} disabled={busy} onClick={()=>void unpublish(current,d)}>Unpublish</button>}</>}</div>
+      <div className="flex flex-wrap gap-2"><button className={btn} onClick={()=>download('NOVA-storyboard.json',new Blob([JSON.stringify({row:current,story:d.story},null,2)],{type:'application/json'}))}>Download storyboard</button>{d.video&&<>{!current.id.startsWith('nova-cinematic-demo-6-beyond-earth')&&<button className={btn} disabled={busy||!ready||d.published} onClick={()=>void run('videos',current,true,current.id===SPACE_ID?{length:'full',voice:'indic',render:renderMode}:undefined)}>{current.id===SPACE_ID?'Render Hinglish version':'Re-render with selected voice'}</button>}<button className={btn} onClick={()=>download('NOVA-'+current.grade+'-'+current.topic.replace(/[^\p{L}\p{N}-]+/gu,'-')+(d.video!.type.includes('mp4')?'.mp4':'.webm'),d.video!)}>Download video</button><button className={btn} disabled={busy||d.approved} onClick={async()=>{try{await save(current,{...d,approved:true});N('Approved on this device. Ready to publish.');}catch(e){N(String(e));}}}>{d.approved?'Approved':'Approve reviewed video'}</button><button className={btn} disabled={busy||!d.approved||d.published} onClick={()=>void publish(current,d)}>{d.published?'Published':'Publish for students'}</button>{d.published&&<button className={btn} disabled={busy} onClick={()=>void unpublish(current,d)}>Unpublish</button>}</>}</div>
     </div>;})()}
     </details>
     <a className="underline text-cyan-200" href="/video-academy">Open Student Video Academy</a>

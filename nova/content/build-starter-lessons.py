@@ -1,10 +1,222 @@
 """Original NOVA instructional stories. No textbook prose is reproduced.
 Build the reviewed seed pack from topic-specific explanations and exercises."""
 from pathlib import Path
-import json
+import json, os, re, unicodedata
 ROOT=Path(__file__).resolve().parents[1]
 catalog=json.loads((ROOT/'app/founder/syllabus-data.json').read_text())
 lessons=[]
+
+# Only authored spoken prose is adapted; English points, diagrams, values and answers are unchanged.
+COMMON_HINGLISH={
+ "कल्पना करो": "सोचो",
+ "यदि": "अगर",
+ "इस प्रकार": "इस तरह",
+ "प्रत्येक": "हर",
+ "केवल": "सिर्फ",
+ "उत्तर": "जवाब",
+ "पर्याप्त": "काफी",
+ "अधिक": "ज्यादा",
+ "स्पष्ट": "साफ",
+ "आवश्यक": "जरूरी",
+ "चित्र": "डायग्राम",
+ "परिणाम": "रिजल्ट",
+ "शून्य": "जीरो",
+ "अंतर": "फर्क",
+ "उदाहरण": "एग्जाम्पल",
+ "नियम": "रूल"
+}
+GRADE_HINGLISH={
+ "1": {
+  "कतार": "रो",
+  "कतारों": "रो",
+  "डिब्बा": "बॉक्स",
+  "डिब्बे": "बॉक्स",
+  "सिक्के": "कॉइन्स",
+  "सिक्का": "कॉइन",
+  "रंग": "कलर",
+  "गिनती": "काउंटिंग"
+ },
+ "2": {
+  "थालियाँ": "प्लेट्स",
+  "थालियों": "प्लेट्स",
+  "थाली": "प्लेट",
+  "समूह": "ग्रुप",
+  "समूहों": "ग्रुप्स",
+  "गिनती": "काउंटिंग"
+ },
+ "3": {
+  "इकाई": "वन्स",
+  "इकाइयाँ": "वन्स",
+  "इकाइयों": "वन्स",
+  "दहाई": "टेन्स",
+  "दहाइयाँ": "टेन्स",
+  "दहाइयों": "टेन्स",
+  "सैकड़ा": "हंड्रेड",
+  "सैकड़े": "हंड्रेड",
+  "सैकड़ों": "हंड्रेड",
+  "स्थान मान": "प्लेस वैल्यू",
+  "अंक": "डिजिट",
+  "अंकों": "डिजिट्स",
+ },
+ "4": {
+  "मानक इकाइयाँ": "स्टैंडर्ड यूनिट्स",
+  "इकाई": "यूनिट",
+  "इकाइयाँ": "यूनिट्स",
+  "माप अभियान": "मेजरमेंट चैलेंज",
+  "अंतिम": "आखिरी",
+  "सिरे": "एंड",
+  "लंबाई": "लेंथ",
+  "घटाओ": "माइनस करो"
+ },
+ "5": {
+  "समकोण": "राइट एंगल",
+  "न्यून कोण": "अक्यूट एंगल",
+  "सरल कोण": "स्ट्रेट एंगल",
+  "प्रतिवर्ती कोण": "रिफ्लेक्स एंगल",
+  "कोण": "एंगल",
+  "कोणों": "एंगल्स",
+  "भुजाओं": "आर्म्स",
+  "भुजाएँ": "आर्म्स",
+  "भुजा": "आर्म",
+  "मात्रा": "अमाउंट",
+  "दिशा": "डायरेक्शन",
+  "चौथाई चक्कर": "क्वार्टर टर्न",
+  "आधा चक्कर": "हाफ टर्न",
+  "पूरा चक्कर": "फुल टर्न",
+  "घुमाव": "टर्न",
+  "अधिक कोण": "ऑब्ट्यूस एंगल"
+ },
+ "7": {
+  "अज्ञात संख्या": "अननोन नंबर",
+  "अज्ञात": "अननोन",
+  "समीकरण": "इक्वेशन",
+  "समीकरणों": "इक्वेशन्स",
+  "संतुलन": "बैलेंस",
+  "चिह्न": "साइन",
+  "ऋणात्मक": "नेगेटिव",
+  "धनात्मक": "पॉजिटिव",
+  "ऋण": "माइनस",
+  "चर": "वेरिएबल"
+ },
+ "8": {
+  "वर्गमूल": "स्क्वेयर रूट",
+  "घनमूल": "क्यूब रूट",
+  "पूर्ण वर्ग": "परफेक्ट स्क्वेयर",
+  "पूर्ण घन": "परफेक्ट क्यूब",
+  "घन": "क्यूब",
+  "वर्गों": "स्क्वेयर्स",
+  "घनों": "क्यूब्स",
+  "पूर्णांक": "इंटीजर",
+  "पूर्णांकों": "इंटीजर्स",
+  "पंक्ति": "रो",
+  "पंक्तियाँ": "रो",
+  "पंक्तियों": "रो",
+  "स्तंभों": "कॉलम्स",
+  "स्तंभ": "कॉलम",
+  "ऋणात्मक": "नेगेटिव",
+  "धनात्मक": "पॉजिटिव",
+  "ऋण": "माइनस",
+  "वर्ग": "स्क्वेयर"
+ },
+ "9": {
+  "निर्देशांक तल": "कोऑर्डिनेट प्लेन",
+  "निर्देशांक": "कोऑर्डिनेट्स",
+  "क्रमित युग्म": "ऑर्डर्ड पेयर",
+  "युग्म": "पेयर",
+  "मूल बिंदु": "ऑरिजिन",
+  "बिंदुओं": "पॉइंट्स",
+  "बिंदु": "पॉइंट",
+  "क्षैतिज": "हॉरिजॉन्टल",
+  "ऊर्ध्वाधर": "वर्टिकल",
+  "लंबवत": "परपेंडिकुलर",
+  "अक्षों": "ऐक्सिस",
+  "अक्ष": "ऐक्सिस",
+  "चतुर्थांश": "क्वाड्रंट",
+  "चतुर्थांशों": "क्वाड्रंट्स",
+  "धनात्मक": "पॉजिटिव",
+  "ऋणात्मक": "नेगेटिव",
+  "ऋण": "माइनस",
+  "रेखा": "लाइन",
+  "रेखाएँ": "लाइन्स"
+ },
+ "10": {
+  "अंकगणित का मूल प्रमेय": "फंडामेंटल थ्योरम ऑफ अरिथमेटिक",
+  "अभाज्य गुणनखंडन": "प्राइम फैक्टराइजेशन",
+  "अभाज्य गुणनखंडों": "प्राइम फैक्टर्स",
+  "अभाज्य गुणनखंड": "प्राइम फैक्टर",
+  "अभाज्य": "प्राइम",
+  "महत्तम समापवर्तक": "एच सी एफ",
+  "लघुत्तम समापवर्त्य": "एल सी एम",
+  "प्राकृतिक संख्याएँ": "नैचुरल नंबर्स",
+  "प्राकृतिक संख्याओं": "नैचुरल नंबर्स",
+  "परिमेय संख्याएँ": "रैशनल नंबर्स",
+  "अपरिमेय संख्याएँ": "इरैशनल नंबर्स",
+  "परिमेय": "रैशनल",
+  "अपरिमेय": "इरैशनल",
+  "पूर्णांकों": "इंटीजर्स",
+  "पूर्णांक": "इंटीजर",
+  "धनात्मक": "पॉजिटिव",
+  "ऋणात्मक": "नेगेटिव",
+  "ऋण": "माइनस",
+  "दशमलव": "डेसिमल",
+  "अद्वितीय": "यूनिक",
+  "अनुपात": "रेशियो",
+  "गुणक": "फैक्टर्स",
+  "हर शून्य": "डिनॉमिनेटर जीरो"
+ },
+ "11": {
+  "रिक्त समुच्चय": "एम्प्टी सेट",
+  "खाली समुच्चय": "एम्प्टी सेट",
+  "उपसमुच्चय": "सबसेट",
+  "उपसमुच्चयों": "सबसेट्स",
+  "समुच्चय": "सेट",
+  "समुच्चयों": "सेट्स",
+  "सदस्य": "एलिमेंट",
+  "सदस्यों": "एलिमेंट्स",
+  "सार्वत्रिक समुच्चय": "यूनिवर्सल सेट",
+  "प्रतिच्छेद": "इंटरसेक्शन",
+  "संघ": "यूनियन",
+  "पूरक": "कॉम्प्लिमेंट",
+  "अभिव्यक्तियाँ": "एक्सप्रेशन्स",
+  "प्राकृतिक संख्याएँ": "नैचुरल नंबर्स",
+  "प्राकृतिक संख्याओं": "नैचुरल नंबर्स",
+  "संग्रह": "कलेक्शन"
+ },
+ "12": {
+  "परिवर्तित आव्यूह": "ट्रांसपोज",
+  "तत्समक आव्यूह": "आइडेंटिटी मैट्रिक्स",
+  "वर्ग आव्यूह": "स्क्वेयर मैट्रिक्स",
+  "आव्यूहों": "मैट्रिक्स",
+  "आव्यूह": "मैट्रिक्स",
+  "पंक्तियों": "रो",
+  "पंक्तियाँ": "रो",
+  "पंक्ति": "रो",
+  "स्तंभों": "कॉलम्स",
+  "स्तंभ": "कॉलम",
+  "मुख्य विकर्ण": "मेन डायगोनल",
+  "विकर्ण": "डायगोनल",
+  "गुणन": "मल्टिप्लिकेशन",
+  "आयताकार": "रेक्टैंगुलर",
+  "सदस्य": "एलिमेंट",
+  "अपरिवर्तित": "सेम",
+  "ऋण": "माइनस"
+ }
+}
+def spoken(g,text):
+ words={**COMMON_HINGLISH,**GRADE_HINGLISH.get(str(g),{})}
+ pattern=r'(?<![\u0900-\u0963\u0966-\u097f])(?:'+ '|'.join(re.escape(w) for w in sorted(words,key=len,reverse=True))+r')(?![\u0900-\u0963\u0966-\u097f])'
+ result=re.sub(pattern,lambda m:words[m.group()],text)
+ # Smooth exact phrases whose agreement or meaning changes in English.
+ for before,after in (
+  ('मैट्रिक्स या मैट्रिक्स','मैट्रिक्स'),
+  ('एक टेन्स बनती है','एक टेन बनता है'),
+  ('की नंबर्स','की संख्याएँ'),
+  ('बड़े डिजिट बनते हैं','बड़ी संख्याएँ बनती हैं'),
+  ('एग्जाम्पल के लिए','फॉर एग्जाम्पल'),
+  ('दो छोटी आर्म्स','दो छोटी आर्म्स'),
+ ):
+  result=result.replace(before,after)
+ return unicodedata.normalize('NFC',result)
 def add(g,topic,title,visual,concepts,exercises):
  matches=[]
  for grade,subject,book,board,items in catalog['groups']:
@@ -14,12 +226,14 @@ def add(g,topic,title,visual,concepts,exercises):
  if len(matches)!=1:raise ValueError((g,topic,matches))
  rid,chapter=matches[0];scenes=[]
  for heading,point,narration,graphic in concepts:
+  narration=spoken(g,narration)
   scenes.append({'title':heading,'points':[point],'narration':narration,'visual':visual,'graphic':graphic})
  practice=[]
  for heading,prompt,answer,question_hindi,answer_hindi,graphic in exercises:
+  question_hindi,answer_hindi=spoken(g,question_hindi),spoken(g,answer_hindi)
   scenes.append({'title':heading,'points':[prompt,answer],'narration':question_hindi+' '+answer_hindi,'visual':visual,'graphic':graphic,'exercise':{'prompt':prompt,'answer':answer,'questionHindi':question_hindi,'answerHindi':answer_hindi}})
   practice.append({'question':prompt,'answer':answer})
- story={'title':title,'scenes':scenes,'study':{'summary':'Original NOVA concept lesson: '+topic+'. Review the prescribed book and teacher requirements before publication.','sections':[{'title':h,'body':p+'\n'+n} for h,p,n,_ in concepts],'practice':practice}}
+ story={'title':title,'scenes':scenes,'study':{'summary':'Original NOVA concept lesson: '+topic+'. Review the prescribed book and teacher requirements before publication.','sections':[{'title':h,'body':p+'\n'+spoken(g,n)} for h,p,n,_ in concepts],'practice':practice}}
  lessons.append({'id':rid,'key':f'g{g:02}','grade':g,'subject':'Mathematics','chapter':chapter,'topic':topic,'story':story})
 # Visual definitions are explicit and mathematically meaningful. Lists encode examples, not prose.
 # Class 1
@@ -216,6 +430,7 @@ add(12,'Matrices','The Matrix Control Room','formula',[
 ('Row by column','[3 2] times column [4; 5].','22','पंक्ति में तीन और दो हैं। स्तंभ में चार और पाँच। गुणन करके एक संख्या निकालो।','तीन गुणा चार बारह और दो गुणा पाँच दस। बारह और दस का जोड़ बाईस। परिणाम एक गुणा एक है।',{'main':'3 × 4 + 2 × 5 = 22','detail':'Dot product'}),
 ('Transpose','Transpose [1 2 3; 4 5 6].','[1 4; 2 5; 3 6]','एक, दो, तीन की पहली पंक्ति और चार, पाँच, छह की दूसरी पंक्ति का परिवर्तित आव्यूह बनाओ।','पहली नई पंक्ति एक, चार। दूसरी दो, पाँच। तीसरी तीन, छह। मूल के स्तंभ नई पंक्तियाँ बन गए।',{'main':'[1 4 ; 2 5 ; 3 6]','detail':'Order becomes 3 × 2'}),
 ('Control room recap','A=[2 3; 4 5]. Find A multiplied by I₂.','[2 3; 4 5]','दो गुणा दो के आव्यूह को उसी आकार के तत्समक आव्यूह से गुणा करो। परिणाम क्या होगा?','मूल आव्यूह ही मिलेगा। हर पंक्ति का पहला स्तंभ पहले सदस्य को चुनता है और दूसरा स्तंभ दूसरे सदस्य को। दो, तीन, चार, पाँच अपरिवर्तित हैं।',{'main':'A I₂ = A','detail':'Identity preserves A'})])
-out=ROOT/'app/founder/starter-lessons.json'
+out=Path(os.environ['NOVA_STARTER_OUTPUT']) if os.environ.get('NOVA_STARTER_OUTPUT') else ROOT/'app/founder/starter-lessons.json'
+out.parent.mkdir(parents=True,exist_ok=True)
 out.write_text(json.dumps(lessons,ensure_ascii=False,indent=2)+'\n')
 print('Generated',len(lessons),'original lesson packs')

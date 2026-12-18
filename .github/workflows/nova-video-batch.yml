@@ -6,6 +6,7 @@ on:
     paths:
       - 'nova/content/build-starter-lessons.py'
       - 'nova/scripts/nova-batch-render.py'
+      - 'nova/scripts/nova-batch-voice.py'
       - '.github/workflows/nova-video-batch.yml'
 permissions:
   contents: write
@@ -46,13 +47,13 @@ jobs:
       - name: Render and verify original grade starter lessons
         working-directory: nova
         run: |
-          /tmp/nova-venv/bin/python content/build-starter-lessons.py
+          NOVA_STARTER_OUTPUT=/tmp/nova-work/starter-lessons.json /tmp/nova-venv/bin/python content/build-starter-lessons.py
           /tmp/nova-venv/bin/python scripts/nova-batch-render.py /tmp/nova-model /tmp/nova-work
       - name: Commit only successfully verified films
         if: always()
         run: |
           test -f nova/app/founder/starter-films.json || exit 0
-          git add nova/app/founder/starter-films.json
+          git add nova/app/founder/starter-films.json nova/app/founder/starter-lessons.json
           if [ -d nova/public/cinema/grade-packs ]; then
             test "$(du -sb nova/public/cinema/grade-packs | cut -f1)" -lt 120000000
             git add nova/public/cinema/grade-packs

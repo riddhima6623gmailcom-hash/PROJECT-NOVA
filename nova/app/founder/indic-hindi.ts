@@ -80,8 +80,8 @@ export function vocosWave(real:Float32Array,imag:Float32Array,frames:number):Flo
  }
  return Float32Array.from(y.subarray(N/2,y.length-N/2),(v,i)=>v/Math.max(env[i+N/2],1e-11));
 }
-function gaussian(n:number){
- const a=new Float32Array(n);let state=17;const rnd=()=>{state=(Math.imul(state,1664525)+1013904223)>>>0;return (state+.5)/4294967296;};
+function gaussian(n:number,text:string){
+ const a=new Float32Array(n);let state=17;for(const c of text)state=Math.imul(state^c.charCodeAt(0),16777619)>>>0;const rnd=()=>{state=(Math.imul(state,1664525)+1013904223)>>>0;return (state+.5)/4294967296;};
  for(let i=0;i<n;i+=2){const r=Math.sqrt(-2*Math.log(rnd()))*.667,t=2*Math.PI*rnd();a[i]=r*Math.cos(t);if(i+1<n)a[i+1]=r*Math.sin(t);}return a;
 }
 export async function nativeSentence(models:Models,text:string):Promise<Float32Array>{
@@ -96,22 +96,25 @@ export async function nativeSentence(models:Models,text:string):Promise<Float32A
  const m=new Float32Array(100*pad);
  for(let c=0;c<100;c++){let j=c*pad;for(let k=0;k<d.length;k++){m.fill(mu[c*d.length+k],j,j+d[k]);j+=d[k];}}
  const mask=new Float32Array(pad);mask.fill(1,0,n);
- const x=gaussian(m.length),shape=[1,100,pad],mt=t(m,shape),maskT=t(mask,[1,1,pad]);
- for(let step=0;step<4;step++){
-  const o=await flow.run({x:t(x,shape),mask:maskT,mu:mt,t:t(Float32Array.of(step/4),[1]),cond:out.cond});
-  const v=o.v.data as Float32Array;for(let k=0;k<x.length;k++)x[k]+=.25*v[k];
+ const x=gaussian(m.length,text),shape=[1,100,pad],mt=t(m,shape),maskT=t(mask,[1,1,pad]);
+ const steps=6;
+ for(let step=0;step<steps;step++){
+  const o=await flow.run({x:t(x,shape),mask:maskT,mu:mt,t:t(Float32Array.of(step/steps),[1]),cond:out.cond});
+  const v=o.v.data as Float32Array;for(let k=0;k<x.length;k++)x[k]+=v[k]/steps;
  }
  const mel=new Float32Array(100*n);for(let c=0;c<100;c++)for(let j=0;j<n;j++)mel[c*n+j]=x[c*pad+j]*config.mel_stats[1]+config.mel_stats[0];
  const spec=await vocoder.run({mel:t(mel,[1,100,n])});
  return vocosWave(spec.real.data as Float32Array,spec.imag.data as Float32Array,n);
 }
-export function wavPCM(parts:Float32Array[]):ArrayBuffer{
- const gap=3600;const count=parts.reduce((n,p)=>n+p.length+gap,0);if(!count)throw Error('No voice samples generated.');
+export function wavPCM(parts:Float32Array[],sentences?:string[]):ArrayBuffer{
+ // Questions get a little breathing room; sentence fragments flow together.
+ const gaps=parts.map((_,i)=>i===parts.length-1?2400:sentences?.[i]?.endsWith('?')?6720:sentences?.[i]?.endsWith('!')?4800:sentences?.[i]&& !/[।.!?]$/.test(sentences[i])?1680:4080);
+ const count=parts.reduce((n,p,i)=>n+p.length+gaps[i],0);if(!count)throw Error('No voice samples generated.');
  const b=new ArrayBuffer(44+2*count),v=new DataView(b);
  for(const [o,s] of [[0,'RIFF'],[8,'WAVE'],[12,'fmt '],[36,'data']] as const)for(let j=0;j<s.length;j++)v.setUint8(o+j,s.charCodeAt(j));
  v.setUint32(4,b.byteLength-8,true);v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,24000,true);v.setUint32(28,48000,true);v.setUint16(32,2,true);v.setUint16(34,16,true);v.setUint32(40,count*2,true);
- let peak=0;for(const p of parts)for(const x of p)if(Number.isFinite(x))peak=Math.max(peak,Math.abs(x));
- const gain=Math.min(1,.82/Math.max(peak,1e-8));let o=44;for(const p of parts){for(const x of p){const sample=Number.isFinite(x)?Math.max(-1,Math.min(1,x*gain)):0;v.setInt16(o,Math.round(sample*32767),true);o+=2;}o+=gap*2;}
+ let peak=0,sum=0,active=0;for(const p of parts)for(const x of p)if(Number.isFinite(x)){peak=Math.max(peak,Math.abs(x));if(Math.abs(x)>.008){sum+=x*x;active++;}}
+ const gain=Math.min(2,.84/Math.max(peak,1e-8),.12/Math.max(Math.sqrt(sum/Math.max(active,1)),1e-8));let o=44;for(const [i,p] of parts.entries()){for(let j=0;j<p.length;j++){const x=p[j],fade=Math.min(1,j/120,(p.length-1-j)/120);const sample=Number.isFinite(x)?Math.max(-1,Math.min(1,x*gain*fade)):0;v.setInt16(o,Math.round(sample*32767),true);o+=2;}o+=gaps[i]*2;}
  return b;
 }
 export async function indicHindi(text:string,note:Note,stop=()=>false):Promise<ArrayBuffer>{
@@ -123,5 +126,5 @@ export async function indicHindi(text:string,note:Note,stop=()=>false):Promise<A
   parts.push(await nativeSentence(models,chunks[i]));
   await new Promise(r=>setTimeout(r,0));
  }
- return wavPCM(parts);
+ return wavPCM(parts,chunks);
 }
