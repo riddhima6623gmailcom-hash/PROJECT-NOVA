@@ -10,3 +10,9 @@
 .ns-auto-row{display:flex;gap:14px;align-items:center;border:1px solid #635985;border-radius:12px;background:#282841;padding:11px 12px}.ns-auto-row span{color:#bdc4dc;font-size:12px;line-height:1.5;flex:1}.ns-auto-row button{flex:none}.ns-practice textarea{width:100%;display:block;margin-bottom:8px;background:#121829;color:#f3f3ff;border:1px solid #3d4562;border-radius:10px;padding:10px;font:inherit}.ns-lesson-main .ns-auto-row .ns-primary{background:#9ae4c8;color:#183b31}
 @media(max-width:760px){.ns-teacher-live{order:-1;display:grid;grid-template-columns:95px 1fr;column-gap:14px;align-items:center}.ns-live-heading{grid-column:1/-1}.ns-teacher-live .ns-face.big{width:95px}.ns-name{padding:0}.ns-voice-settings,.ns-audio,.ns-teacher-live>.ns-small{grid-column:1/-1}.ns-auto-row{flex-wrap:wrap;gap:8px}.ns-auto-row span{min-width:130px}}
 .ns-source{border:1px solid #39475c;border-radius:16px;padding:16px 18px;margin:14px 0;background:rgba(40,55,79,.35);text-align:left;width:100%;box-sizing:border-box}.ns-source summary{cursor:pointer;font-weight:750;color:inherit}.ns-source p{line-height:1.5;margin:12px 0}.ns-source textarea{display:block;width:100%;box-sizing:border-box;border:1px solid #52647c;background:#172338;color:#f8fafc;border-radius:10px;padding:12px;font:inherit;resize:vertical}.ns-source-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.ns-source>button{margin-top:10px}
+
+.ns-chat-steps{margin:10px 0;padding-left:20px;display:grid;gap:7px;line-height:1.55}
+.ns-chat-steps li{padding-left:3px;overflow-wrap:anywhere}
+.ns-chat-answer{display:block;padding:9px 12px;margin:9px 0;background:#191b2d;border:1px solid #7861a6;border-radius:8px;color:#e4dafe;overflow-wrap:anywhere}
+.ns-chat-follow{font-size:13px;color:#d4c8f8}
+.ns-preview-voice{width:100%;margin-top:7px;font-size:13px}
