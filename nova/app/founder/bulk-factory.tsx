@@ -11,6 +11,7 @@ import hinglishSpace from './hinglish-beyond-earth.json' with {type:'json'};
 import { type Row,type Story,type Draft,type VoiceMode,type RenderMode,voiceBytes,mergeRows,validateStory,getLocal,readAllDrafts,putLocal,generateStory,drawScene,renderStory } from './bulk-engine';
 import { notesFor,notesHtml } from './study-notes';
 import SubjectNotes from './subject-notes';
+import SyllabusBrowser from '../components/syllabus-browser';
 const SPACE_ID='class6-Science-Beyond Earth';
 const field='w-full p-3 rounded-xl bg-[#211638] border border-violet-400/40 text-white';
 const btn='bg-violet-700 rounded-xl px-4 py-3 font-bold disabled:opacity-40';
@@ -23,6 +24,8 @@ function download(name:string,blob:Blob){const u=URL.createObjectURL(blob);const
 function auth(token:string){if(!api||!key)throw Error('Existing Supabase configuration missing.');return {apikey:key,Authorization:'Bearer '+token};}
 export default function BulkFactory({token}:{token:string}){
   const [rows,setRows]=useState<Row[]>(initial),[grade,G]=useState(6),[subject,S]=useState('All subjects'),[chosen,C]=useState<string[]>([]),[drafts,D]=useState<Record<string,Draft>>({}),[busy,B]=useState(false),[ready,R]=useState(false),[status,N]=useState(''),[current,U]=useState<Row|null>(null),[preview,P]=useState(''),[free,F]=useState(false),[voiceMode,VM]=useState<VoiceMode>('indic'),[voicePreview,VP]=useState(''),[topic,T]=useState(''),[newSubject,NS]=useState('Mathematics'),[stream,ST]=useState('All streams'),[query,Q]=useState(''),[readyOnly,RO]=useState(false),[renderMode,RM]=useState<RenderMode>('fast'),[length,L]=useState<LessonLength>('full');
+  const [librarySubject,LS]=useState('');
+  const production=useRef<HTMLDetailsElement>(null);
   const canvas=useRef<HTMLCanvasElement>(null),stop=useRef(false),running=useRef(false);
   const classRows=rows.filter(r=>r.grade===grade&&(grade<11||stream==='All streams'||streamSubjects(stream).includes(r.subject)));
   const subjects=[...new Set(classRows.map(r=>r.subject))].sort();
@@ -45,11 +48,11 @@ export default function BulkFactory({token}:{token:string}){
   async function openCompleted(row:Row){
     const film=readyFilms[row.id],story=originalScripts[row.id]||readyPack(row);
     if(!film||!story||running.current||busy)return;
-    const existing=drafts[row.id];U(row);
+    const existing=drafts[row.id];
     if(existing?.video&&(existing.filmSha256===film.sha256||row.id===SPACE_ID&&existing.voiceRevision==='hinglish-v3')&&existing.voiceMode==='indic'){view(row);return;}
     if(existing?.published){view(row);N('Published lesson preserved. Unpublish in production catalog before replacing. You can still download the completed MP4.');return;}
     if(existing?.video&&!window.confirm('Open new full-length version? Previous local video will be retained as a backup.'))return;
-    running.current=true;stop.current=false;B(true);P('');
+    U(row);running.current=true;stop.current=false;B(true);P('');
     try{
       const video=await loadFilm(film,N,()=>stop.current);
       if(existing?.video)await putLocal('backup:'+row.id+':'+Date.now(),existing);
@@ -144,32 +147,39 @@ export default function BulkFactory({token}:{token:string}){
     <p>Classes 1–12 · {rows.length} catalog entries · {Object.keys(drafts).length} ready scripts on this device.</p>
     <p className="text-sm text-slate-300">NCERT/CBSE 2026–27 core books and common senior electives, plus NOVA enrichment. Check prescribed books/electives before approval. Full lessons must run 7–8 minutes. Short revision drafts are separate and cannot be marked as full-length videos.</p>
     <section className="rounded-2xl border border-emerald-300/40 bg-[#142c36] p-4 space-y-3">
-      <h3 className="text-xl font-bold text-emerald-200">Completed Video Library</h3>
-      <p className="text-sm text-slate-200">{Object.keys(readyFilms).length} verified full-length films available. Only successfully encoded and verified movies appear here. More syllabus topics remain in the production catalog below.</p>
-      <label className="block font-bold">Browse class<select className={field} value={grade} disabled={busy} onChange={e=>{G(Number(e.target.value));S('All subjects');ST('All streams');Q('');C([]);}}>{Array.from({length:12},(_,i)=><option key={i+1} value={i+1}>Class {i+1}</option>)}</select></label>
-      {rows.filter(r=>r.grade===grade&&readyFilms[r.id]).map(row=><article key={row.id} className="rounded-xl bg-[#1b3844] p-3 space-y-2">
-        <p className="text-xs font-bold text-emerald-200 uppercase">{row.subject}</p>
-        <h4 className="font-bold text-lg">{row.topic}</h4>
-        <p className="text-sm">{durationLabel(readyFilms[row.id].durationSeconds)} · Hindi female · HD MP4 · Notes & practice</p>
-        <div className="flex flex-wrap gap-2">
-          <button className={btn} disabled={busy||!ready} onClick={()=>void openCompleted(row)}>Watch & review</button>
-          <button className={btn} disabled={busy||!ready} onClick={async()=>{B(true);try{download('NOVA-'+row.grade+'-'+row.topic+'.mp4',await loadFilm(readyFilms[row.id],N));N('Download started.');}catch(e){N(String(e));}finally{B(false);}}}>Download MP4</button>
-          <button className={btn} onClick={()=>{const story=originalScripts[row.id]||readyPack(row);if(story)download('NOVA-'+row.grade+'-'+row.topic+'-notes.html',new Blob([notesHtml(row,story)],{type:'text/html;charset=utf-8'}));}}>Download notes</button>
-        </div>
-      </article>)}
-      {!rows.some(r=>r.grade===grade&&readyFilms[r.id])&&<p className="text-sm">No verified full-length movie for this class has been added yet. See prepared scripts and chapter catalog below.</p>}
+      <h3 className="text-xl font-bold text-emerald-200">Class-wise syllabus &amp; videos</h3>
+      <label className="block font-bold">Class<select className={field} value={grade} disabled={busy} onChange={e=>{G(Number(e.target.value));LS('');S('All subjects');ST('All streams');Q('');C([]);U(null);P('');}}>{Array.from({length:12},(_,i)=><option key={i+1} value={i+1}>Class {i+1}</option>)}</select></label>
+      <p className="text-sm text-slate-200">Choose a subject to open its full configured syllabus, including grammar. Ready videos can be watched now; unfinished topics remain visible.</p>
       <p className="text-sm text-emerald-100" role="status">{status}</p>
-      {current&&readyFilms[current.id]&&preview&&drafts[current.id]?.video&&<div className="space-y-2">
-        <h4 className="font-bold">{drafts[current.id].story.title}</h4><video controls playsInline preload="metadata" className="w-full rounded-xl bg-black" src={preview}/>
-        <div className="flex flex-wrap gap-2"><button className={btn} disabled={busy||drafts[current.id].approved} onClick={async()=>{try{await save(current,{...drafts[current.id],approved:true});N('Approved on this device.');}catch(e){N(String(e));}}}>{drafts[current.id].approved?'Approved':'Approve reviewed lesson'}</button>
-        <button className={btn} disabled={busy||!drafts[current.id].approved||drafts[current.id].published} onClick={()=>void publish(current,drafts[current.id])}>{drafts[current.id].published?'Published to NOVA':'Publish to NOVA'}</button>
-        <a className="text-cyan-100 underline self-center" href="/video-academy">Student Video Academy</a></div>
-      </div>}
+      <SyllabusBrowser rows={rows} grade={grade} subject={librarySubject} onSubject={name=>{LS(name);U(null);P('');}} disabled={busy}
+        isAvailable={row=>!!readyFilms[row.id]||!!drafts[row.id]?.video} availableLabel="videos ready"
+        renderTopic={row=>{
+          const film=readyFilms[row.id],d=drafts[row.id],story=d?.published?d.story:film?(originalScripts[row.id]||readyPack(row)||d?.story):(d?.story||originalScripts[row.id]||readyPack(row));
+          const saved=!!d?.video,available=!!film||saved;
+          return <div className="space-y-2">
+            <p className={'text-sm '+(available?'text-emerald-200':'text-slate-300')}>{d?.published?'Published to NOVA':d?.approved&&saved?'Approved · ready to publish':film?'Video ready · '+durationLabel(film.durationSeconds)+' · Hindi female':saved?'Saved video ready':story?'Script & notes ready · video pending':'Video not prepared yet'}</p>
+            <div className="flex flex-wrap gap-2">
+              {available&&<button className={btn} disabled={busy||!ready} onClick={()=>film?void openCompleted(row):view(row)}>Watch &amp; review</button>}
+              {film?<button className={btn} disabled={busy||!ready} onClick={async()=>{B(true);try{download('NOVA-'+row.grade+'-'+row.topic+'.mp4',await loadFilm(film,N));N('Download started.');}catch(e){N(String(e));}finally{B(false);}}}>Download MP4</button>:saved&&<button className={btn} disabled={busy} onClick={()=>download('NOVA-'+row.grade+'-'+row.topic+(d!.video!.type.includes('mp4')?'.mp4':'.webm'),d!.video!)}>Download video</button>}
+              {story&&<button className="text-cyan-100 underline px-2 py-2" onClick={()=>download('NOVA-'+row.grade+'-'+row.topic+'-notes.html',new Blob([notesHtml(row,story)],{type:'text/html;charset=utf-8'}))}>Download notes</button>}
+              {!available&&<button className="text-cyan-100 underline px-2 py-2" disabled={busy||!ready} onClick={()=>{S(row.subject);ST('All streams');RO(false);Q(row.topic);C([row.id]);view(row);if(production.current){production.current.open=true;production.current.scrollIntoView({block:'start'});}}}>Open in production catalog</button>}
+            </div>
+            {current?.id===row.id&&preview&&d?.video&&<div className="space-y-2 rounded-xl bg-[#101827] p-2">
+              <h6 className="font-bold">{d.story.title}</h6><video controls playsInline preload="metadata" className="w-full rounded-xl bg-black" src={preview}/>
+              <p className="text-sm text-emerald-100" role="status">{status}</p>
+              <div className="flex flex-wrap gap-2"><button className={btn} disabled={busy||d.approved} onClick={async()=>{try{await save(row,{...d,approved:true});N('Approved on this device.');}catch(e){N(String(e));}}}>{d.approved?'Approved':'Approve reviewed lesson'}</button>
+                <button className={btn} disabled={busy||!d.approved||d.published} onClick={()=>void publish(row,d)}>{d.published?'Published to NOVA':'Publish to NOVA'}</button>
+                {d.published&&<button className="text-sm text-cyan-200 underline" disabled={busy} onClick={()=>void unpublish(row,d)}>Unpublish</button>}
+                <a className="text-cyan-100 underline self-center" href="/video-academy">Student Video Academy</a>
+              </div>
+            </div>}
+          </div>;
+        }}/>
     </section>
-    <details className="rounded-xl border border-slate-600 p-3 space-y-3"><summary className="cursor-pointer font-bold text-cyan-200 text-lg">Production catalog · create or upload more lessons</summary>
+    <details ref={production} className="rounded-xl border border-slate-600 p-3 space-y-3"><summary className="cursor-pointer font-bold text-cyan-200 text-lg">Production catalog · create or upload more lessons</summary>
     <label className="block font-bold">Lesson length<select className={field} value={length} disabled={busy} onChange={e=>{L(e.target.value as LessonLength);C([]);}}><option value="full">Full lesson · 7–8 minutes (default)</option><option value="revision">Short concept revision · variable duration</option></select></label>
     <div className="grid sm:grid-cols-2 gap-2">
-      <label>Class<select className={field} disabled={busy} value={grade} onChange={e=>{G(Number(e.target.value));S('All subjects');ST('All streams');C([]);Q('');}}>{Array.from({length:12},(_,i)=><option key={i+1} value={i+1}>{i+1}</option>)}</select></label>
+      <label>Class<select className={field} disabled={busy} value={grade} onChange={e=>{G(Number(e.target.value));LS('');S('All subjects');ST('All streams');C([]);Q('');U(null);P('');}}>{Array.from({length:12},(_,i)=><option key={i+1} value={i+1}>{i+1}</option>)}</select></label>
       <label>Subject<select className={field} disabled={busy} value={subject} onChange={e=>{S(e.target.value);C([]);}}>{['All subjects',...subjects].map(x=><option key={x}>{x}</option>)}</select></label>
     </div>
     {grade>=11&&<label>Stream<select className={field} disabled={busy} value={stream} onChange={e=>{ST(e.target.value);S('All subjects');C([]);}}>{['All streams','Science','Commerce','Humanities','Common'].map(x=><option key={x}>{x}</option>)}</select></label>}
@@ -226,5 +236,6 @@ export default function BulkFactory({token}:{token:string}){
     <p className="text-xs text-slate-300">Keep this tab open while generating. Compatibility mode also requires the tab to remain visible. Full export checks actual narration duration (7–8 minutes); short revision export is separate. Drafts/cache stay on this browser. Publishing needs the supplied founder-only database policies.</p>
   </section>;
 }
+
 
 
