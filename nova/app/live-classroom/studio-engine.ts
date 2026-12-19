@@ -1,3 +1,5 @@
+import {conceptAnswer} from './concept-answer.ts';
+import {sequenceAnswer,extraMath,expressionAnswer} from './quick-math.ts';
 import {schoolMath} from './school-math.ts';
 import type {Row,Story,StudyNotes} from '../founder/bulk-engine';
 import {lessons,teachingBeats,answerQuestion,practiceFeedback,type Scene,type Lesson,type TutorReply,type BoardKind} from './lesson-engine.ts';
@@ -34,10 +36,14 @@ export function localAnswer(q:string,row:Row,lesson:SessionLesson,step:Step,prev
  const text=q.trim();if(!text)return;
  const k=normalized(text);
  if(/^(why|how|kyu|kyun|kaise|क्यों|कैसे|ye kaise|explain that|not clear)$/.test(k)&&previous&&previous.answer.source!=='No verified answer'){
-  if(previous.answer.steps.length)return {...previous.answer,summary:'Let’s slow down and look at the reason behind the previous answer. '+previous.answer.steps.join('\n\n'),followUp:'Which step still feels unclear?'};
+  if(previous.answer.steps.length)return {...previous.answer,summary:'Chalo, ek-ek step ko dobara samajhte hain. '+previous.answer.summary,followUp:'Which step still feels unclear?'};
  }
- if(row.subject==='Mathematics'||row.subject==='Applied Mathematics'){
-  const school=schoolMath(text);if(school)return school;
+ const mathSubject=row.subject==='Mathematics'||row.subject==='Applied Mathematics';
+ if(mathSubject||/\d+\s*[,;]\s*\d+.*\?/.test(text)){const sequence=sequenceAnswer(text);if(sequence)return sequence;}
+ if(mathSubject||/^[\d\s().+*/^×÷−-]+[?]?$/u.test(text)){
+  const extra=extraMath(text);if(extra)return extra;
+  const school=/^(?:solve |calculate |evaluate )?\s*-\d+(?:\.\d+)?\s*\^/i.test(text)?undefined:schoolMath(text);if(school)return school;
+  const calculation=expressionAnswer(text);if(calculation)return calculation;
   const math=step.math;const fallback=math||{lesson:lessons[0],scene:lessons[0].scenes[0]};
   // Context-dependent Class 6 lesson replies must not answer for another chapter.
   const contextual=/^(why|how|explain again|repeat|again|explain|another example|give me a hint|give another example|hint|answer|what is the answer|not clear|i don t understand|samajh nhi aaya|samajh nahi aaya)$/.test(k);
@@ -51,6 +57,7 @@ export function localAnswer(q:string,row:Row,lesson:SessionLesson,step:Step,prev
  const practice=lesson.notes.practice.find(p=>normalized(p.question)===k);if(practice)return {summary:practice.answer,steps:[],followUp:'Try the next question without looking.',source:'NOVA'};
  // Only return a passage if all meaningful query words appear in its heading,
  // or a substantial phrase is actually present. Label the passage as notes, not an AI solve.
+ const definition=conceptAnswer(text,row.subject);if(definition)return definition;
  const matches=lesson.notes.sections.map(n=>({n,rank:score(text,n.title),body:score(text,n.body)})).filter(x=>x.rank===1||tokens(text).length>=3&&x.body===1).sort((a,b)=>b.rank-a.rank||b.body-a.body);
  if(matches.length&&tokens(text).length){const n=matches[0].n;return {summary:n.body,steps:[n.title],followUp:'This is the matching lesson explanation. Want to try a question from this concept?',source:'NOVA'};}
  return;
@@ -70,4 +77,4 @@ export function validateAnswer(raw:string):Answer{
  return {summary:x.summary,steps:x.steps,example:typeof x.example==='string'?x.example.slice(0,500):undefined,followUp:x.followUp,source:'Device AI'};
 }
 export function lessonNotesText(row:Row,lesson:SessionLesson){return ['NOVA • Class '+row.grade+' • '+row.subject,lesson.title,lesson.origin==='AI draft'?'AI-generated study draft — verify with textbook.':lesson.origin==='Your notes'?'Learner-provided notes — not a verified NOVA lesson.':'',lesson.notes.summary,...lesson.notes.sections.flatMap(n=>['\n'+n.title,n.body]),'\nPractice & answers',...lesson.notes.practice.flatMap(p=>[p.question,p.answer])].join('\n');}
-export function noAnswer():Answer{return {summary:'I don’t have a reliable answer to that question in the prepared lesson yet. I don’t want to give you a wrong answer.',steps:[],followUp:'Try a specific concept or worked example. You can also enable on-device AI if your browser supports it.',source:'No verified answer'};}
+export function noAnswer():Answer{return {summary:'I couldn’t verify this answer yet. Send the full question or mention the concept, and we can try another way.',steps:[],followUp:'Try a specific concept or worked example. You can also enable on-device AI if your browser supports it.',source:'No verified answer'};}
