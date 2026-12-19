@@ -2,8 +2,8 @@ import {schoolMath} from './school-math.ts';
 import type {Row,Story,StudyNotes} from '../founder/bulk-engine';
 import {lessons,teachingBeats,answerQuestion,practiceFeedback,type Scene,type Lesson,type TutorReply,type BoardKind} from './lesson-engine.ts';
 export type Check={question:string;options?:string[];correct?:number;answer:string;feedback?:string[]};
-export type Step={title:string;text:string;points:string[];visual?:string;values?:number[];symbol?:string;graphic?:{main?:string;detail?:string};check?:Check;math?:{lesson:Lesson;scene:Scene}};
-export type SessionLesson={title:string;steps:Step[];notes:StudyNotes;origin:'NOVA'|'AI draft';kind:'guided'|'full script'};
+export type Step={title:string;text:string;points:string[];activitySeconds?:number;visual?:string;values?:number[];symbol?:string;graphic?:{main?:string;detail?:string};check?:Check;math?:{lesson:Lesson;scene:Scene}};
+export type SessionLesson={title:string;steps:Step[];notes:StudyNotes;origin:'NOVA'|'AI draft'|'Your notes';kind:'guided'|'full script'|'study plan'};
 export type Answer={summary:string;steps:string[];example?:string;visual?:{kind:BoardKind;values:number[];symbol?:string};followUp:string;source:'NOVA'|'Device AI'|'No verified answer'};
 export function mathFor(row:Row):SessionLesson|undefined{
  if(row.grade!==6||row.subject!=='Mathematics')return;
@@ -45,6 +45,7 @@ export function localAnswer(q:string,row:Row,lesson:SessionLesson,step:Step,prev
  }
  if(/^(hi|hello|hey|namaste|नमस्ते)$/.test(k))return {summary:'Hey! Ready to learn '+row.topic+'? Ask me a question or press Start teaching.',steps:[],followUp:'What would you like to understand first?',source:'NOVA'};
  if(/^(explain again|repeat|simpler|explain simply|not clear|samajh nhi aaya|samajh nahi aaya|explain this|explain)$/.test(k))return {summary:step.text,steps:step.points,followUp:'Tell me the exact word or line that feels difficult. I will look for an explanation.',source:'NOVA'};
+ if(/^(another example|give another example|example|give me an example)$/.test(k)){const example=step.check||lesson.notes.practice.find(p=>p.question!==previous?.question);if(example)return {summary:'Let’s work on a related example: '+example.question,steps:[example.answer],followUp:'Can you explain the method in your own words?',source:'NOVA'};}
  if(/^(give me a hint|hint|clue)$/.test(k)&&step.check)return {summary:'Look at the concept on the board first: '+step.points.join(' · '),steps:[],followUp:'Now try the question in your own words.',source:'NOVA'};
  if(/^(answer|what is the answer|show answer)$/.test(k)&&step.check)return {summary:step.check.answer,steps:[step.check.question],followUp:'Try explaining the rule yourself.',source:'NOVA'};
  const practice=lesson.notes.practice.find(p=>normalized(p.question)===k);if(practice)return {summary:practice.answer,steps:[],followUp:'Try the next question without looking.',source:'NOVA'};
@@ -68,5 +69,5 @@ export function validateAnswer(raw:string):Answer{
  if(typeof x.summary!=='string'||x.summary.length<15||x.summary.length>2500||!Array.isArray(x.steps)||x.steps.length>8||!x.steps.every(s=>typeof s==='string'&&s.length<900)||typeof x.followUp!=='string'||x.followUp.length>400)throw Error('AI answer format was incomplete. Try a shorter question.');
  return {summary:x.summary,steps:x.steps,example:typeof x.example==='string'?x.example.slice(0,500):undefined,followUp:x.followUp,source:'Device AI'};
 }
-export function lessonNotesText(row:Row,lesson:SessionLesson){return ['NOVA • Class '+row.grade+' • '+row.subject,lesson.title,lesson.origin==='AI draft'?'AI-generated study draft — verify with textbook.':'',lesson.notes.summary,...lesson.notes.sections.flatMap(n=>['\n'+n.title,n.body]),'\nPractice & answers',...lesson.notes.practice.flatMap(p=>[p.question,p.answer])].join('\n');}
+export function lessonNotesText(row:Row,lesson:SessionLesson){return ['NOVA • Class '+row.grade+' • '+row.subject,lesson.title,lesson.origin==='AI draft'?'AI-generated study draft — verify with textbook.':lesson.origin==='Your notes'?'Learner-provided notes — not a verified NOVA lesson.':'',lesson.notes.summary,...lesson.notes.sections.flatMap(n=>['\n'+n.title,n.body]),'\nPractice & answers',...lesson.notes.practice.flatMap(p=>[p.question,p.answer])].join('\n');}
 export function noAnswer():Answer{return {summary:'I don’t have a reliable answer to that question in the prepared lesson yet. I don’t want to give you a wrong answer.',steps:[],followUp:'Try a specific concept or worked example. You can also enable on-device AI if your browser supports it.',source:'No verified answer'};}
