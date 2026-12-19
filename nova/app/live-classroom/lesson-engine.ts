@@ -127,10 +127,10 @@ function normalise(q:string){return q.replace(/[०-९]/g,c=>String(c.charCodeA
 export type TutorReply={text:string;example?:string;covered:boolean;steps?:string[];visual?:{kind:BoardKind;values:number[];symbol?:string};followUp?:string};
 const ok=(text:string,example?:string,steps?:string[],visual?:TutorReply['visual'],followUp?:string):TutorReply=>({text,example,steps,visual,followUp,covered:true});
 type Rational={n:bigint;d:bigint};
-const bgcd=(a:bigint,b:bigint):bigint=>b!==0n?bgcd(b,a%b):a<0n?-a:a;
-const rat=(n:bigint,d:bigint=1n):Rational=>{if(!d)throw Error('Zero से भाग देना संभव नहीं है। Denominator शून्य नहीं हो सकता।');if(d<0n){n=-n;d=-d;}const g=bgcd(n,d);return {n:n/g,d:d/g};};
-const show=(r:Rational)=>r.d===1n?String(r.n):r.n+'/'+r.d;
-const diagram=(r:Rational):TutorReply['visual']=>r.n>=0n&&r.n<=r.d&&r.d<=12n&&r.d>1n?{kind:'fraction',values:[Number(r.n),Number(r.d)]}:undefined;
+const bgcd=(a:bigint,b:bigint):bigint=>b!==BigInt(0)?bgcd(b,a%b):a<BigInt(0)?-a:a;
+const rat=(n:bigint,d:bigint=BigInt(1)):Rational=>{if(!d)throw Error('Zero से भाग देना संभव नहीं है। Denominator शून्य नहीं हो सकता।');if(d<BigInt(0)){n=-n;d=-d;}const g=bgcd(n,d);return {n:n/g,d:d/g};};
+const show=(r:Rational)=>r.d===BigInt(1)?String(r.n):r.n+'/'+r.d;
+const diagram=(r:Rational):TutorReply['visual']=>r.n>=BigInt(0)&&r.n<=r.d&&r.d<=BigInt(12)&&r.d>BigInt(1)?{kind:'fraction',values:[Number(r.n),Number(r.d)]}:undefined;
 function expressionReply(expr:string):TutorReply|undefined{
  // A restricted exact rational parser, not eval. Reject partial/ambiguous inputs.
  const clean=expr.trim().replace(/^(?:what is|calculate|solve|evaluate|find(?: the value of)?|answer|how much is|how to solve|how to calculate|add|subtract|multiply|kitna hai|बताओ|हल करो|कितना है)\s*/i,'').replace(/\s*(?:=\s*\?|=|\?|kitna(?: hai| hoga)?|kya hai|कितना(?: है| होगा)?|क्या है)\s*$/i,'').trim();
@@ -139,7 +139,7 @@ function expressionReply(expr:string):TutorReply|undefined{
  const tokens=pure.match(/\d+(?:\.\d+)?|[+*/÷()\-]/g)||[];
  if(tokens.join('')!==pure||tokens.length>40)return;
  let i=0;const steps:string[]=[];let mathSteps=0;
- const bounded=(r:Rational)=>{if((r.n<0n?-r.n:r.n)>1000000000000000n||r.d>1000000000000000n)throw Error('इतनी बड़ी गणना इस छोटे अभ्यास की सीमा से बाहर है। थोड़ा छोटा सवाल पूछो।');return r;};
+ const bounded=(r:Rational)=>{if((r.n<BigInt(0)?-r.n:r.n)>BigInt(1000000000000000)||r.d>BigInt(1000000000000000))throw Error('इतनी बड़ी गणना इस छोटे अभ्यास की सीमा से बाहर है। थोड़ा छोटा सवाल पूछो।');return r;};
  const apply=(a:Rational,b:Rational,op:string):Rational=>{
   let result:Rational;
   const x=show(a),y=show(b);
@@ -160,7 +160,7 @@ function expressionReply(expr:string):TutorReply|undefined{
   if(t==='-'){const r=atom();return {n:-r.n,d:r.d};}
   if(t==='+'||!t||!/^\d+(?:\.\d+)?$/.test(t))throw Error('कृपया पूरा सवाल लिखो।');
   if(t.length>10)throw Error('कृपया छोटे नंबर इस्तेमाल करो।');
-  const [whole,dec]=t.split('.');let r=rat(BigInt((whole+ (dec||''))),10n**BigInt(dec?.length||0));
+  const [whole,dec]=t.split('.');let r=rat(BigInt((whole+ (dec||''))),BigInt('1'+'0'.repeat(dec?.length||0)));
   // Slash immediately after a numeral is a fraction literal. Parenthesised
   // division uses ÷; ordinary a/b is still an exact fraction.
   if(tokens[i]==='/'&&/^\d+$/.test(tokens[i+1]||'')){
