@@ -30,3 +30,8 @@ test('full drafts must contain 12 distinct segments, 1250 words and original pra
 test('notes fallback never invents textbook facts or claims NOVA approval',()=>{
  assert.throws(()=>lessonFromNotes(rows[0],'too short'));const words=Array.from({length:300},(_,i)=>'provided'+i).join(' ');const l=lessonFromNotes(rows[0],words);assert.equal(l.origin,'Your notes');assert.equal(l.steps.map(s=>s.text).join(' '),words);assert.equal(l.steps.length,3);assert.ok(l.notes.practice.every(p=>p.answer.includes('provided')));
 });
+import {grammarExtension} from '../app/live-classroom/grammar-extension.ts';
+import {miniGrammar} from '../app/live-classroom/grammar-studio.ts';
+test('additional original grammar classes match 100+ catalogue entries with model answers',()=>{
+ const rows=JSON.parse(fs.readFileSync(new URL('../app/founder/grammar-catalog.json',import.meta.url),'utf8'));const matches=rows.filter(r=>grammarExtension(r));assert.ok(matches.length>=110);assert.ok(matches.filter(r=>!miniGrammar(r)).length>=90);for(const row of matches){const l=fullStudyPlan(fromStory(grammarExtension(row)));assert.ok(l.notes.practice.length===2);assert.ok(classTiming(l).totalSeconds>=600,row.topic);assert.ok(l.notes.practice.every(q=>q.question&&q.answer));}
+});
