@@ -1,3 +1,6 @@
+import type {PublicReference} from './public-reference.ts';
+import {advancedMath} from './advanced-math.ts';
+import {schoolKnowledge} from './school-knowledge.ts';
 import {conceptAnswer} from './concept-answer.ts';
 import {sequenceAnswer,extraMath,expressionAnswer} from './quick-math.ts';
 import {schoolMath} from './school-math.ts';
@@ -5,8 +8,8 @@ import type {Row,Story,StudyNotes} from '../founder/bulk-engine';
 import {lessons,teachingBeats,answerQuestion,practiceFeedback,type Scene,type Lesson,type TutorReply,type BoardKind} from './lesson-engine.ts';
 export type Check={question:string;options?:string[];correct?:number;answer:string;feedback?:string[]};
 export type Step={title:string;text:string;points:string[];activitySeconds?:number;visual?:string;values?:number[];symbol?:string;graphic?:{main?:string;detail?:string};check?:Check;math?:{lesson:Lesson;scene:Scene}};
-export type SessionLesson={title:string;steps:Step[];notes:StudyNotes;origin:'NOVA'|'AI draft'|'Your notes';kind:'guided'|'full script'|'study plan'};
-export type Answer={summary:string;steps:string[];example?:string;visual?:{kind:BoardKind;values:number[];symbol?:string};followUp:string;source:'NOVA'|'Device AI'|'No verified answer'};
+export type SessionLesson={title:string;steps:Step[];notes:StudyNotes;origin:'NOVA'|'AI draft'|'Your notes'|'Public reference';references?:PublicReference[];kind:'guided'|'full script'|'study plan'};
+export type Answer={conceptId?:string;summary:string;steps:string[];example?:string;visual?:{kind:BoardKind;values:number[];symbol?:string};followUp:string;source:'NOVA'|'Device AI'|'No verified answer'|'Public reference';references?:PublicReference[]};
 export function mathFor(row:Row):SessionLesson|undefined{
  if(row.grade!==6||row.subject!=='Mathematics')return;
  const id=row.topic==='Lines and Angles'?'angles':row.topic==='Patterns in Mathematics'?'patterns':row.topic==='Prime Time'?'prime':row.topic.includes('Part 1: Equal parts')?'fractions':row.topic.includes('Part 3: Equivalent fractions')?'fractions':row.topic.includes('Part 5: Adding fractions')?'fractions':'';
@@ -35,10 +38,12 @@ function asAnswer(r:TutorReply):Answer{
 export function localAnswer(q:string,row:Row,lesson:SessionLesson,step:Step,previous?:{question:string;answer:Answer}):Answer|undefined{
  const text=q.trim();if(!text)return;
  const k=normalized(text);
+ const shared=schoolKnowledge(text,row.subject,row.grade,previous?.answer);if(shared)return shared;
  if(/^(why|how|kyu|kyun|kaise|क्यों|कैसे|ye kaise|explain that|not clear)$/.test(k)&&previous&&previous.answer.source!=='No verified answer'){
   if(previous.answer.steps.length)return {...previous.answer,summary:'Chalo, ek-ek step ko dobara samajhte hain. '+previous.answer.summary,followUp:'Which step still feels unclear?'};
  }
  const mathSubject=row.subject==='Mathematics'||row.subject==='Applied Mathematics';
+ if(/\d/.test(text)){const advanced=advancedMath(text);if(advanced)return advanced;}
  if(mathSubject||/\d+\s*[,;]\s*\d+.*\?/.test(text)){const sequence=sequenceAnswer(text);if(sequence)return sequence;}
  if(mathSubject||/^[\d\s().+*/^×÷−-]+[?]?$/u.test(text)){
   const extra=extraMath(text);if(extra)return extra;
@@ -76,5 +81,25 @@ export function validateAnswer(raw:string):Answer{
  if(typeof x.summary!=='string'||x.summary.length<15||x.summary.length>2500||!Array.isArray(x.steps)||x.steps.length>8||!x.steps.every(s=>typeof s==='string'&&s.length<900)||typeof x.followUp!=='string'||x.followUp.length>400)throw Error('AI answer format was incomplete. Try a shorter question.');
  return {summary:x.summary,steps:x.steps,example:typeof x.example==='string'?x.example.slice(0,500):undefined,followUp:x.followUp,source:'Device AI'};
 }
-export function lessonNotesText(row:Row,lesson:SessionLesson){return ['NOVA • Class '+row.grade+' • '+row.subject,lesson.title,lesson.origin==='AI draft'?'AI-generated study draft — verify with textbook.':lesson.origin==='Your notes'?'Learner-provided notes — not a verified NOVA lesson.':'',lesson.notes.summary,...lesson.notes.sections.flatMap(n=>['\n'+n.title,n.body]),'\nPractice & answers',...lesson.notes.practice.flatMap(p=>[p.question,p.answer])].join('\n');}
-export function noAnswer():Answer{return {summary:'I couldn’t verify this answer yet. Send the full question or mention the concept, and we can try another way.',steps:[],followUp:'Try a specific concept or worked example. You can also enable on-device AI if your browser supports it.',source:'No verified answer'};}
+export function lessonNotesText(row:Row,lesson:SessionLesson){return ['NOVA • Class '+row.grade+' • '+row.subject,lesson.title,lesson.origin==='AI draft'?'AI-generated study draft — verify with textbook.':lesson.origin==='Your notes'?'Learner-provided notes — not a verified NOVA lesson.':lesson.origin==='Public reference'?'Public reference excerpt: '+(lesson.references||[]).map(r=>r.url+' (CC BY-SA 4.0)').join('; '):'',lesson.notes.summary,...lesson.notes.sections.flatMap(n=>['\n'+n.title,n.body]),'\nPractice & answers',...lesson.notes.practice.flatMap(p=>[p.question,p.answer])].join('\n');}
+export function noAnswer():Answer{return {summary:'I don’t have a reliable answer for that exact question yet. Let’s try a simpler question, a recognised public reference, or free local AI.',steps:[],followUp:'Try a definition, reason, example, comparison or calculation. Share the exact textbook question if needed.',source:'No verified answer'};}
+
+/** Look up an exact chapter/section or exercise across the prepared catalogue.
+ * Never treat a vague partial match as an answer to a different question.
+ */
+export function courseAnswer(q:string,row:Row,catalog:Row[],prepared:Map<string,SessionLesson>):Answer|undefined{
+ const key=normalized(q).replace(/^(?:what (?:is|are) (?:the |a |an )?|define |explain |tell me about |describe |meaning of )/u,'').replace(/ (?:kya hai|kya hote hain|kya hota hai|क्या है|क्या हैं|definition|meaning)$/u,'').trim();
+ if(key.length<3||/^(?:why|how|example|answer|explain|hint|again|not clear)$/.test(key))return;
+ const exact=normalized(q);const ranked=catalog.filter(r=>r.id!==row.id&&prepared.has(r.id)).sort((a,b)=>Number(b.subject===row.subject)-Number(a.subject===row.subject)||Math.abs(a.grade-row.grade)-Math.abs(b.grade-row.grade));
+ for(const r of ranked){
+  const lesson=prepared.get(r.id)!;
+  if(lesson.origin!=='NOVA')continue;
+  const p=lesson.notes.practice.find(p=>normalized(p.question)===exact);
+  const n=lesson.notes.sections.find(n=>normalized(n.title)===key);
+  const chapter=normalized(r.topic)===key||normalized(r.chapter)===key;
+  if(!p&&!n&&!chapter)continue;
+  const note=n||lesson.notes.sections[0];if(!p&&!note)continue;
+  return {summary:p?p.answer:note!.body,steps:['From Class '+r.grade+' '+r.subject+' · '+r.topic],followUp:'Ask for an example, or open that chapter to study the complete prepared notes.',source:'NOVA'};
+ }
+ return;
+}

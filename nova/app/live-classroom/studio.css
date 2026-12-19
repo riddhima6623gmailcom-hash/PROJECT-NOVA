@@ -16,3 +16,12 @@
 .ns-chat-answer{display:block;padding:9px 12px;margin:9px 0;background:#191b2d;border:1px solid #7861a6;border-radius:8px;color:#e4dafe;overflow-wrap:anywhere}
 .ns-chat-follow{font-size:13px;color:#d4c8f8}
 .ns-preview-voice{width:100%;margin-top:7px;font-size:13px}
+
+.ns-pending-grid{align-items:start}
+.ns-pending-grid .ns-empty-state{text-align:left;align-items:stretch}
+.ns-pending-grid .ns-empty-state>button{align-self:flex-start}
+.ns-references{margin:10px 0;font-size:13px;display:grid;gap:6px}
+.ns-references a{color:#c6b7ff;text-decoration:underline;text-underline-offset:3px}
+.ns-board .ns-references a{color:#6545be}
+.ns-source-note{padding:10px 0;border-top:1px solid #38314d}
+.ns-source-note .ns-small{margin:5px 0}
