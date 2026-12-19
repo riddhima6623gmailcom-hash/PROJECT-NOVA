@@ -235,6 +235,7 @@ export default function Home() {
               <p className="text-center text-xs text-slate-400">
                 Learn freely. Dream endlessly.
               </p>
+              <a href="/live-classroom" className="block text-center rounded-xl border border-emerald-400/40 bg-emerald-900/20 p-3 font-bold text-emerald-200">Try Live Classroom · Adult test preview →</a>
             </form>
           </section>
         ) : (
@@ -260,6 +261,7 @@ export default function Home() {
               </p>
             </section>
 
+            <a href="/live-classroom" className="block mb-6 rounded-2xl border border-emerald-400/40 bg-[#183936] p-5"><h3 className="text-xl font-bold text-emerald-200">NOVA Live Classroom</h3><p className="mt-1 text-slate-300">Choose a personal AI teacher · Class 6 Maths preview</p><p className="mt-3 text-emerald-200 font-bold">Join classroom →</p></a>
             <div className="mb-5"><p className="nova-eyebrow">YOUR SPACE TO GROW</p><h2 className="text-2xl font-semibold">Explore NOVA</h2><p className="text-slate-400 mt-1">Choose a world to explore today.</p></div>
 
             {[{title:"Study & practice",hi:"पढ़ाई और अभ्यास",gu:"અભ્યાસ અને પ્રેક્ટિસ",names:["NOVA Academy","NOVA Brain","Exam Center"]},{title:"Explore & grow",hi:"खोजें और सीखें",gu:"શોધો અને શીખો",names:["Experiment Book","NOVA Skills","NOVA Career","NOVA Wellbeing"]}].map(group=><section key={group.title} className="mb-7"><h3 className="text-xl font-bold text-amber-100 mb-3">{language==="Hindi"?group.hi:language==="Gujarati"?group.gu:group.title}</h3><div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
