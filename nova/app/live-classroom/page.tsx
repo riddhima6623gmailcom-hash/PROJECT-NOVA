@@ -6,6 +6,7 @@ import {originalScripts} from '../founder/starter-library';
 import type {Row,StudyNotes} from '../founder/bulk-engine';
 import {subjectIndex,subjectLabel,bookIndex} from '../components/syllabus-index';
 import {teachers,type Teacher} from './lesson-engine';
+import {grammarExtension} from './grammar-extension';
 import {miniGrammar} from './grammar-studio';
 import {miniScience} from './science-studio';
 import {fractionMasterclass} from './fraction-masterclass';
@@ -28,7 +29,7 @@ const model=()=> (globalThis as unknown as {LanguageModel?:Model}).LanguageModel
 const recognition=()=>{const w=window as unknown as {SpeechRecognition?:new()=>Recognition;webkitSpeechRecognition?:new()=>Recognition};return w.SpeechRecognition||w.webkitSpeechRecognition;};
 const api=process.env.NEXT_PUBLIC_SUPABASE_URL,key=process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
 const prepared=new Map<string,SessionLesson>();
-for(const row of builtInRows){const math=fractionMasterclass(row)||mathFor(row),story=originalScripts[row.id]||readyPack(row)||miniGrammar(row)||miniScience(row)||chapterPack(row)||socialPack(row);if(math)prepared.set(row.id,fullStudyPlan(math));else if(story)prepared.set(row.id,fullStudyPlan(fromStory(story)));}
+for(const row of builtInRows){const math=fractionMasterclass(row)||mathFor(row),story=originalScripts[row.id]||readyPack(row)||miniGrammar(row)||grammarExtension(row)||miniScience(row)||chapterPack(row)||socialPack(row);if(math)prepared.set(row.id,fullStudyPlan(math));else if(story)prepared.set(row.id,fullStudyPlan(fromStory(story)));}
 const lang=(r:Row)=>r.subject==='Gujarati'?'gu-IN':r.subject==='Sanskrit'?'hi-IN':'hi-IN';
 const validNotes=(n:StudyNotes|undefined):n is StudyNotes=>!!n&&typeof n.summary==='string'&&Array.isArray(n.sections)&&Array.isArray(n.practice)&&n.sections.every(s=>typeof s.title==='string'&&typeof s.body==='string')&&n.practice.every(p=>typeof p.question==='string'&&typeof p.answer==='string');
 const dl=(name:string,body:string)=>{const link=document.createElement('a'),url=URL.createObjectURL(new Blob([body],{type:'text/plain;charset=utf-8'}));link.href=url;link.download=name;link.click();setTimeout(()=>URL.revokeObjectURL(url),2000);};
