@@ -31,9 +31,9 @@ export default function VideoAcademy(){
  <SyllabusBrowser rows={rows} grade={grade} subject={subject} onSubject={name=>{S(name);Play('');}} isAvailable={r=>published.has(r.id)} availableLabel="published" availabilityKnown={!error&&!loading}
  renderTopic={r=>{
    const v=published.get(r.id);
-   if(!v)return <p className="text-sm text-slate-300">{loading?'Checking video availability…':error?'Video availability unavailable':'Video not published yet'}</p>;
+   if(!v)return <div className="space-y-2"><p className="text-sm text-slate-300">{loading?'Checking video availability…':error?'Video availability unavailable':'Video not published yet'}</p><a className="inline-block rounded-lg border border-violet-300/50 px-3 py-2 font-semibold text-cyan-100" href={'/live-classroom?topic='+encodeURIComponent(r.id)}>Open AI classroom →</a></div>;
    return <div className="space-y-2">
-    <p className="text-sm text-emerald-200">Founder-approved video</p>
+    <p className="text-sm text-emerald-200">Founder-approved video</p><a className="inline-block text-cyan-100 underline" href={'/live-classroom?topic='+encodeURIComponent(r.id)}>Study with your AI teacher →</a>
     {v.title!==r.topic&&<p className="font-semibold">{v.title}</p>}
     <button className="bg-violet-700 rounded-lg px-4 py-2 font-bold" onClick={()=>Play(old=>old===v.lesson_id?'':v.lesson_id)}>{playing===v.lesson_id?'Close video':'Watch lesson'}</button>
     {playing===v.lesson_id&&<video preload="metadata" controls playsInline className="w-full rounded-xl bg-black" src={url+'/storage/v1/object/public/nova-approved-videos/'+encodeURIComponent(v.object_path)}/>}
