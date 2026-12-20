@@ -20,7 +20,9 @@ test('Vocoder inverse FFT and WAV header preserve length and finite PCM',()=>{
  assert.ok(a.every(Number.isFinite));
  assert.ok(a.some(x=>x>0));
  const w=new DataView(wavPCM([a]));assert.equal(w.getUint32(24,true),24000);
- assert.equal(w.getUint32(40,true),2*(a.length+3600));
+ assert.equal(w.getUint32(40,true),2*(a.length+2400));
+ const sentenceWav=new DataView(wavPCM([a,a],['प्रश्न?', 'उत्तर।']));
+ assert.equal(sentenceWav.getUint32(40,true),2*(2*a.length+6720+2400));
 });
 test('Full lessons use real duration; short revisions are separately permitted',()=>{
  for(const seconds of [420,450,480])assert.ok(isFullDuration(seconds));
