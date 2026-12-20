@@ -6,7 +6,7 @@ import '../learn/learning.css';
 const themes=[{id:'dawn',name:'Sunrise',detail:'Warm, quiet morning'},{id:'rain',name:'Rain window',detail:'Cool and calm'},{id:'forest',name:'Forest',detail:'A peaceful green retreat'},{id:'night',name:'Midnight',detail:'Late-night study'}] as const;
 type Log={date:number;minutes:number;theme:string};
 export default function Focus(){
- const [minutes,M]=useState(25),[custom,Custom]=useState(false),[theme,T]=useState('dawn'),[clock,C]=useState<Clock>(newClock(25)),[now,N]=useState(Date.now()),[logs,L]=useState<Log[]>([]),[active,Active]=useState(false),[sound,Sound]=useState(false);
+ const [minutes,M]=useState(25),[custom,Custom]=useState(false),[theme,T]=useState('dawn'),[clock,C]=useState<Clock>(newClock(25)),[now,N]=useState(0),[logs,L]=useState<Log[]>([]),[active,Active]=useState(false),[sound,Sound]=useState(false);
  const finished=useRef(false),audio=useRef<AudioContext|null>(null);
  const left=remaining(clock,now),running=clock.deadline!==null&&left>0,completed=active&&left===0;
  useEffect(()=>{try{const saved=JSON.parse(localStorage.getItem('nova-focus-history')||'[]');if(Array.isArray(saved))L(saved.filter(s=>typeof s?.date==='number'&&typeof s.minutes==='number'&&typeof s.theme==='string').slice(0,30));}catch{}},[]);
