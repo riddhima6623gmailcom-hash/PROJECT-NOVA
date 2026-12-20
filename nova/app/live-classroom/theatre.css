@@ -113,3 +113,54 @@
  .ns-side-body .ns-messages{max-height:290px}
 }
 @media(prefers-reduced-motion:reduce){.ns-theatre-shell *{scroll-behavior:auto!important}}
+
+/* Classroom layout drawn by the NOVA founder: one wide board, small teacher
+   in its lower-right corner, doubts below, then notes in the page flow. */
+.ns-theatre-shell.ns-in-room{height:auto;min-height:100dvh;overflow:visible;display:block}
+.ns-theatre-shell.ns-in-room .ns-session.ns-room{max-width:1180px;width:100%;height:auto;max-height:none;overflow:visible;display:flex;flex-direction:column;gap:12px;padding-bottom:36px;min-height:0}
+.ns-room .ns-sketch-layout{display:flex;flex-direction:column;gap:12px;flex:none;min-height:auto;width:100%}
+.ns-room .ns-sketch-layout .ns-lesson-main{display:flex;flex-direction:column;gap:8px;width:100%;min-width:0}
+.ns-room .ns-picture-board{display:grid;grid-template-columns:minmax(0,1fr) clamp(115px,15vw,180px);align-items:stretch;gap:18px;min-height:clamp(350px,49vw,500px);padding:20px;position:relative;border-radius:17px}
+.ns-room .ns-picture-board .ns-stage-scroll{max-height:560px;min-height:0;overflow:auto;overscroll-behavior:auto;border-radius:0;gap:8px;padding:2px 6px 6px 2px;display:block}
+.ns-room .ns-picture-board .ns-board-top{flex-wrap:wrap}
+.ns-room .ns-picture-board .ns-practice{margin-top:16px;background:#edf2f8;border-color:#d6e1ee;color:#25354c}
+.ns-room .ns-picture-board .ns-practice h3{color:#345c6b}
+.ns-room .ns-picture-board .ns-practice .ns-feedback{color:#e7f5f1}
+.ns-board-teacher{align-self:end;justify-self:end;width:100%;display:flex;justify-content:flex-end;min-width:0}
+.ns-board-teacher .ns-teacher-square{width:100%;max-width:180px;padding:6px;background:#192337;border:1px solid #37435d;border-radius:12px;box-shadow:0 5px 16px #182a4620}
+.ns-board-teacher .ns-teacher-square>b{padding-top:2px}
+.ns-board-teacher .ns-teacher-square>small{padding-bottom:3px}
+.ns-room .ns-sketch-layout .ns-class-dock{display:block;position:relative;bottom:auto;padding:10px 15px;z-index:auto}
+.ns-room .ns-sketch-layout .ns-dock-controls{display:grid;grid-template-columns:minmax(120px,1fr) auto;align-items:center;gap:6px 12px}
+.ns-room .ns-sketch-layout .ns-dock-title{margin:0}
+.ns-room .ns-sketch-layout .ns-dock-controls>.ns-small{grid-column:1/-1;margin:0}
+.ns-room .ns-inline-doubts{width:100%;min-height:0;display:block;overflow:visible}
+.ns-inline-doubts .ns-side-body{overflow:visible;display:block!important}
+.ns-inline-doubts .ns-side-body .ns-chat{padding:18px;gap:9px}
+.ns-inline-doubts .ns-side-body .ns-chat .ns-section-title{display:flex;margin:0}
+.ns-inline-doubts .ns-side-body .ns-messages{min-height:0;max-height:240px;padding:10px}
+.ns-inline-doubts .ns-chat-welcome{padding:4px!important}
+.ns-inline-doubts .ns-ask textarea{min-height:52px}
+.ns-inline-doubts .ns-ask>div{margin:5px 0 0}
+.ns-inline-doubts .ns-ai{margin:3px 0 0;align-self:flex-start;width:auto;max-width:100%}
+.ns-scroll-notes{margin-top:12px;min-height:0;overflow-wrap:anywhere;scroll-margin-top:12px}
+.ns-room .ns-scroll-notes{margin-top:0}
+.ns-scroll-notes .ns-notes>p{line-height:1.8;color:#e1e7f5}
+.ns-scroll-notes .ns-notes article{background:transparent}
+.ns-room-extras{display:grid;gap:8px;margin-top:2px}
+.ns-room-extras .ns-source{margin:0;padding:12px 16px}
+.ns-room-extras .ns-companion-settings{border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.ns-room-extras .ns-teacher-settings[open]{max-height:none;overflow:visible}
+@media(max-width:760px){
+ .ns-theatre-shell.ns-in-room .ns-session.ns-room{padding:12px 12px 28px;gap:9px}
+ .ns-room .ns-picture-board{grid-template-columns:minmax(0,1fr);gap:10px;padding:14px;min-height:340px}
+ .ns-room .ns-picture-board .ns-stage-scroll{max-height:420px;padding-right:2px}
+ .ns-board-teacher{width:104px;justify-self:end}
+ .ns-room .ns-sketch-layout .ns-dock-controls{grid-template-columns:1fr;gap:6px}
+ .ns-room .ns-sketch-layout .ns-dock-controls>.ns-small{grid-column:auto}
+ .ns-inline-doubts .ns-side-body .ns-chat{padding:12px}
+ .ns-scroll-notes{padding:15px}
+}
+.ns-board-transcript{margin-top:15px;color:#465c78;font-size:13px}
+.ns-board-transcript summary{cursor:pointer;font-weight:700}
+.ns-board-transcript p{white-space:pre-wrap;line-height:1.7;padding-top:8px}
