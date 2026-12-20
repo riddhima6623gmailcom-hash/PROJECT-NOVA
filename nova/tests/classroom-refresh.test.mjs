@@ -44,7 +44,7 @@ test('board explanation is open by default; collapsed doubts sit before direct n
 test('all core study pages read the saved NOVA theme and retain their own routes',()=>{
  for(const route of ['learn','ask','quiz','focus']){
   const source=readFileSync(new URL('../app/'+route+'/page.tsx',import.meta.url),'utf8');
-  assert.match(source,/const theme=useNovaTheme\(\)/);
-  assert.match(source,/<main data-theme=\{theme\}/);
+  assert.match(source,/const siteTheme=useNovaTheme\(\)/);
+  assert.match(source,/<main data-theme=\{siteTheme\}/);
  }
 });
