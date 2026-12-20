@@ -225,3 +225,22 @@
  .ns-room .ns-progress{flex-wrap:wrap}
 }
 @media(prefers-reduced-motion:reduce){.ns-theatre-shell .ns-board-points p{animation:none!important}}
+
+/* NOVA cosmic classroom: lightweight animated companions, accessible contrast. */
+.ns-theatre-shell[data-theme=dark] .ns-room .ns-picture-board{background:radial-gradient(ellipse at 95% 0%,#49316d 0%,transparent 45%),linear-gradient(145deg,#211b3b,#172b42);color:#f5efff;border-color:#9b85e877;box-shadow:0 18px 60px #08061788,inset 0 0 35px #a78bfa0d;border-radius:26px}
+.ns-theatre-shell[data-theme=dark] .ns-room .ns-picture-board h2{color:#f5efff}
+.ns-theatre-shell[data-theme=dark] .ns-room .ns-picture-board .ns-board-top{color:#c9b9f7}
+.ns-theatre-shell[data-theme=dark] .ns-room .ns-picture-board .ns-board-points p{background:#30284e;color:#f0eaff;border-color:#a78bfa50}
+.ns-theatre-shell[data-theme=dark] .ns-room .ns-board-transcript{background:#1b1933;color:#eee8ff;border-color:#a78bfa45}
+.ns-theatre-shell[data-theme=dark] .ns-room .ns-board-transcript h3{color:#bfaaff}
+.ns-theatre-shell[data-theme=dark] .ns-room .ns-picture-board .ns-practice{background:linear-gradient(135deg,#38285e,#194554);color:#fff;border:1px solid #a78bfa80;border-radius:22px;padding:20px;box-shadow:0 12px 35px #09071c55}
+.ns-theatre-shell[data-theme=dark] .ns-room .ns-picture-board .ns-practice h3{color:#a9f5dd}
+.ns-theatre-shell .ns-practice .ns-options button{transition:transform .18s,box-shadow .18s;min-height:48px;border-radius:14px}
+.ns-theatre-shell .ns-practice .ns-options button:hover:not(:disabled){transform:translateY(-3px);box-shadow:0 6px 20px #a78bfa45}
+.ns-theatre-shell .ns-board-teacher::before,.ns-theatre-shell .ns-intro::after{content:"";display:block;width:48px;height:42px;border-radius:50% 50% 42% 42%;background:radial-gradient(circle at 34% 46%,#23163d 0 3px,transparent 4px),radial-gradient(circle at 66% 46%,#23163d 0 3px,transparent 4px),radial-gradient(ellipse at 50% 72%,#6244a4 0 3px,transparent 4px),linear-gradient(145deg,#e5d5ff,#a78bfa 65%,#7762cf);box-shadow:0 0 24px #bca7ff66;pointer-events:none;animation:nova-companion-float 3s ease-in-out infinite;flex:none}
+.ns-theatre-shell .ns-board-teacher{flex-direction:column;align-items:flex-end;gap:12px}
+.ns-theatre-shell .ns-intro::after{align-self:center}
+.ns-theatre-shell .ns-topic,.ns-theatre-shell .ns-teacher{transition:transform .2s,border-color .2s,box-shadow .2s}
+.ns-theatre-shell .ns-topic:hover,.ns-theatre-shell .ns-teacher:hover{transform:translateY(-3px);box-shadow:0 10px 28px #a78bfa20}
+@keyframes nova-companion-float{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-9px) rotate(4deg)}}
+@media(prefers-reduced-motion:reduce){.ns-theatre-shell .ns-board-teacher::before,.ns-theatre-shell .ns-intro::after{animation:none}.ns-theatre-shell .ns-topic,.ns-theatre-shell .ns-teacher,.ns-theatre-shell .ns-practice .ns-options button{transition:none;transform:none}}
