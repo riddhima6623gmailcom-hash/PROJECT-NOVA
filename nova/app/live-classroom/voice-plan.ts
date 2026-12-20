@@ -28,10 +28,15 @@ export function speechPlan(raw:string):SpeechPart[]{
  const out:SpeechPart[]=[];for(const p of result){const last=out.at(-1);if(last&&last.lang===p.lang&&last.text.length+p.text.length<280)last.text+=' '+p.text;else out.push({...p});}
  return out;
 }
+export function voiceGender(name:string):'female'|'male'|undefined{
+ const n=name.toLowerCase();
+ if(/female|woman|heera|kalpana|swara|neerja|aditi|zira|aria|jenny|susan|sara|priya|shruti|ananya|kajal|veena|leena|anushka|shreya|samantha|moira|tessa|karen|fiona|linda|hazel|sonia|meera/.test(n))return 'female';
+ if(/\bmale\b|ravi|hemant|madhur|prabhat|david|guy|ryan|rishi|arjun|rohan|anil|rajiv|amit|kumar|thomas|daniel|alex|james|mark|george|lewis/.test(n))return 'male';
+}
 export function preferredVoice<T extends {name:string;lang:string;localService?:boolean}>(voices:T[],target:string,gender:'female'|'male'):T|undefined{
  const lang=target.slice(0,2).toLowerCase();
- const score=(v:T)=>{const name=v.name.toLowerCase();const female=/female|woman|heera|kalpana|swar|neerja|aditi|zira|aria|jenny|susan|sara/.test(name);const male=!female&&/\bmale\b|ravi|hemant|madhur|prabhat|david|guy|ryan/.test(name);return (v.lang.toLowerCase()===target.toLowerCase()?12:0)+(/natural|neural|enhanced|premium/.test(name)?10:0)+(/google|microsoft/.test(name)?4:0)+((gender==='female'?female:male)?2:0);};
- return voices.filter(v=>v.lang.toLowerCase().startsWith(lang)).sort((a,b)=>score(b)-score(a))[0];
+ const score=(v:T)=>(voiceGender(v.name)===gender?100:0)+(v.lang.toLowerCase()===target.toLowerCase()?12:0)+(isNaturalVoice(v.name)?10:0)+(/google|microsoft/i.test(v.name)?4:0);
+ return voices.filter(v=>v.lang.toLowerCase().startsWith(lang)&&voiceGender(v.name)!==(gender==='female'?'male':'female')).sort((a,b)=>score(b)-score(a))[0];
 }
 
 /** Classroom Hinglish uses one voice for whole sentences, never a new English

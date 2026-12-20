@@ -25,3 +25,16 @@
 .ns-board .ns-references a{color:#6545be}
 .ns-source-note{padding:10px 0;border-top:1px solid #38314d}
 .ns-source-note .ns-small{margin:5px 0}
+
+/* Compact lesson picture-in-picture, never a full portrait above the teaching board. */
+.ns-class-dock{position:sticky;bottom:10px;z-index:4;display:grid;grid-template-columns:minmax(0,1fr) 124px;align-items:end;gap:15px;padding:13px 14px;background:#1b2439f5;box-shadow:0 -1px 24px #080c2070;border:1px solid #516177;border-radius:18px;backdrop-filter:blur(12px)}
+.ns-dock-controls{min-width:0;align-self:center}.ns-dock-title{display:flex;align-items:center;gap:8px;color:#c5ecd9;font-size:15px;margin-bottom:8px}.ns-dock-title i,.ns-camera-status i{background:#8996a8;width:8px;height:8px;border-radius:50%;flex:none}.ns-dock-title i.on,.ns-camera-status i.on{background:#7ce2c0;box-shadow:0 0 0 3px #7ce2c02a}
+.ns-class-dock .ns-lesson-controls{display:flex;justify-content:flex-start;align-items:center;flex-wrap:wrap;gap:7px;margin:0}.ns-class-dock .ns-lesson-controls button{min-height:39px;padding:8px 12px;white-space:normal}.ns-class-dock .ns-small{margin:9px 0 0;line-height:1.45;overflow-wrap:anywhere}
+.ns-teacher-square{width:124px;max-width:100%;min-width:0;display:flex;flex-direction:column;gap:3px;justify-self:end;text-align:center;align-items:stretch}
+.ns-teacher-camera{position:relative;width:100%;aspect-ratio:1;border-radius:12px;overflow:hidden;background:#394b55;border:1px solid #657d87;box-shadow:0 4px 15px #0a122c4d}
+.ns-talking-portrait{width:100%;height:100%;display:block;object-fit:cover;background:#4d5a62 url('/live-classroom/teachers.webp') no-repeat;background-size:200% 200%}
+.ns-camera-status{position:absolute;left:5px;bottom:5px;display:flex;align-items:center;gap:4px;padding:4px 6px;max-width:calc(100% - 10px);border-radius:6px;background:#101b2cdb;color:#e7f9f2;font-size:10px;font-weight:650;line-height:1.2}.ns-camera-status i{width:6px;height:6px}.ns-teacher-square>b{font-size:12px;line-height:1.2;color:#f9f7ff}.ns-teacher-square>small{color:#b5c0ce;font-size:10px;line-height:1.2}
+.ns-teacher-settings{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}.ns-teacher-settings summary{font-weight:650;cursor:pointer;color:#d6cbff}.ns-teacher-settings[open] summary{margin-bottom:12px}.ns-teacher-settings>.ns-small{margin-top:10px}.ns-pending-grid .ns-teacher-square{align-self:flex-end}
+@media(min-width:1350px){.ns-class-dock{grid-template-columns:minmax(0,1fr) 146px}.ns-class-dock .ns-teacher-square{width:146px}}
+@media(max-width:700px){.ns-class-dock{grid-template-columns:minmax(0,1fr) 96px;gap:9px;padding:10px;bottom:5px}.ns-class-dock .ns-teacher-square{width:96px}.ns-class-dock .ns-lesson-controls{gap:5px}.ns-class-dock .ns-lesson-controls button{font-size:12px;min-height:34px;padding:7px 9px}.ns-dock-title{font-size:12px}.ns-class-dock .ns-small{font-size:11px}.ns-teacher-square>b{font-size:10px}.ns-camera-status{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.ns-class-dock{scroll-behavior:auto}}

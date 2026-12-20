@@ -31,7 +31,7 @@ async function modelBytes(name:keyof typeof assets,note:Note){
 }
 async function load(note:Note):Promise<Models>{
  if(!loading)loading=(async()=>{
-  note('Loading approved female Hindi voice locally…');
+  note('Loading approved Hindi voice model locally…');
   // Use the installed runtime, with the corresponding version-pinned WASM from its
   // public distribution. No hosted speech inference, credentials or token.
   const ort=await import('onnxruntime-web/wasm') as Runtime;
@@ -39,7 +39,7 @@ async function load(note:Note):Promise<Models>{
   ort.env.wasm.proxy=false;
   ort.env.wasm.wasmPaths='https://cdn.jsdelivr.net/npm/onnxruntime-web@1.22.0-dev.20250409-89f8206ba4/dist/';
   const [enc,flow,voc]=await Promise.all([modelBytes('text_encoder',note),modelBytes('flow_decoder',note),modelBytes('vocoder',note)]);
-  note('Initializing local female Hindi model…');
+  note('Initializing local Hindi voice model…');
   const options:ORT.InferenceSession.SessionOptions={executionProviders:['wasm'],graphOptimizationLevel:'all'};
   const encoder=await ort.InferenceSession.create(enc,options);let decoder:ORT.InferenceSession|undefined;
   try{decoder=await ort.InferenceSession.create(flow,options);const vocoder=await ort.InferenceSession.create(voc,options);return {ort,encoder,flow:decoder,vocoder};}
@@ -84,11 +84,13 @@ function gaussian(n:number,text:string){
  const a=new Float32Array(n);let state=17;for(const c of text)state=Math.imul(state^c.charCodeAt(0),16777619)>>>0;const rnd=()=>{state=(Math.imul(state,1664525)+1013904223)>>>0;return (state+.5)/4294967296;};
  for(let i=0;i<n;i+=2){const r=Math.sqrt(-2*Math.log(rnd()))*.667,t=2*Math.PI*rnd();a[i]=r*Math.cos(t);if(i+1<n)a[i+1]=r*Math.sin(t);}return a;
 }
-export async function nativeSentence(models:Models,text:string):Promise<Float32Array>{
+export type HindiGender='female'|'male';
+export function hindiSpeakerId(gender:HindiGender='female'){return config.ids.speakers[gender==='male'?'hi_M':'hi_F'];}
+export async function nativeSentence(models:Models,text:string,gender:HindiGender='female'):Promise<Float32Array>{
  const {ort,encoder,flow,vocoder}=models;
  const t=(x:Float32Array,d:number[])=>new ort.Tensor('float32',x,d);
  const i=(x:number)=>new ort.Tensor('int64',BigInt64Array.of(BigInt(x)),[1]);
- const ids=encodeTokens(text);const out=await encoder.run({tokens:new ort.Tensor('int64',ids,[1,ids.length]),token_lengths:i(ids.length),language:i(1),speaker:i(2),style:i(0)});
+ const ids=encodeTokens(text);const out=await encoder.run({tokens:new ort.Tensor('int64',ids,[1,ids.length]),token_lengths:i(ids.length),language:i(1),speaker:i(hindiSpeakerId(gender)),style:i(0)});
  const logw=out.logw.data as Float32Array,mu=out.mu_x.data as Float32Array;
  const d=Array.from(logw,w=>Math.ceil(Math.exp(w)));
  const n=d.reduce((a,b)=>a+b,0),pad=Math.ceil(n/2)*2;
@@ -117,13 +119,13 @@ export function wavPCM(parts:Float32Array[],sentences?:string[]):ArrayBuffer{
  const gain=Math.min(2,.84/Math.max(peak,1e-8),.12/Math.max(Math.sqrt(sum/Math.max(active,1)),1e-8));let o=44;for(const [i,p] of parts.entries()){for(let j=0;j<p.length;j++){const x=p[j],fade=Math.min(1,j/120,(p.length-1-j)/120);const sample=Number.isFinite(x)?Math.max(-1,Math.min(1,x*gain*fade)):0;v.setInt16(o,Math.round(sample*32767),true);o+=2;}o+=gaps[i]*2;}
  return b;
 }
-export async function indicHindi(text:string,note:Note,stop=()=>false):Promise<ArrayBuffer>{
+export async function indicHindi(text:string,note:Note,stop=()=>false,gender:HindiGender='female'):Promise<ArrayBuffer>{
  const chunks=hindiSegments(text);if(!chunks.length)throw Error('No Hindi sentences found.');
  const models=await load(note);const parts:Float32Array[]=[];
  for(let i=0;i<chunks.length;i++){
   if(stop())throw Error('Queue paused.');
-  note('Female Hindi · sentence '+(i+1)+' / '+chunks.length);
-  parts.push(await nativeSentence(models,chunks[i]));
+  note((gender==='male'?'Male':'Female')+' Hindi · sentence '+(i+1)+' / '+chunks.length);
+  parts.push(await nativeSentence(models,chunks[i],gender));
   await new Promise(r=>setTimeout(r,0));
  }
  return wavPCM(parts,chunks);
