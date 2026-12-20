@@ -1,0 +1,115 @@
+/* NOVA's original Learning Theatre. A real classroom layout rather than a video
+   player clone: board, compact teacher picture, session transport and companion. */
+.ns-theatre-shell{--bg:#101525;--panel:#192135;--panel2:#202a40;--line:#354159;--muted:#abb8d0;--accent:#b5a5ff;--mint:#93e5cf;background:radial-gradient(ellipse at 7% 0%,#242d4e 0,transparent 45%),var(--bg)}
+.ns-theatre-shell .ns-header{height:60px;padding:0 clamp(16px,3vw,44px);background:#121929;border-bottom:1px solid #354159}
+.ns-theatre-shell .ns-logo{letter-spacing:.12em;color:#e0d7ff}.ns-theatre-shell .ns-header>span{color:#a7b8d3}
+.ns-theatre-shell .ns-home{padding-top:20px;max-width:1420px}
+.ns-theatre-shell .ns-intro{padding:22px 26px;border-radius:20px;background:linear-gradient(118deg,#2e3156 0,#1c3345 100%);border-color:#475873}
+.ns-theatre-shell .ns-intro:after{display:none}
+.ns-theatre-shell .ns-intro h1{font-size:clamp(31px,4vw,48px);letter-spacing:-1.8px}.ns-theatre-shell .ns-intro p{margin-top:6px;max-width:600px;color:#d1d9eb}
+.ns-theatre-shell .ns-intro-stat{min-width:185px;background:#101a2f66;border:1px solid #8faacd35;padding:12px 16px;border-radius:14px}
+.ns-theatre-shell .ns-home-panel{margin-top:20px}
+.ns-theatre-shell .ns-teacher{padding:12px 14px;border-radius:16px;background:#1a2336;transition:background .16s,border-color .16s;min-height:84px}
+.ns-theatre-shell .ns-teacher.on{background:#2c3256;border-color:#b6a8ff;box-shadow:inset 0 0 0 1px #b6a8ff45}
+.ns-theatre-shell .ns-teacher .ns-face{width:60px}
+.ns-theatre-shell .ns-catalog{margin-top:20px;grid-template-columns:220px minmax(0,1fr);gap:16px}
+.ns-theatre-shell .ns-filter,.ns-theatre-shell .ns-library{background:#182134;border:1px solid #354159;border-radius:18px}
+.ns-theatre-shell .ns-filter{position:sticky;top:12px}
+.ns-theatre-shell .ns-library{padding:20px}
+.ns-theatre-shell .ns-book{margin:20px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.ns-theatre-shell .ns-book>h3{grid-column:1/-1;color:#dcd7ff;font-size:16px;margin:0 0 2px}
+.ns-theatre-shell .ns-topic{border:1px solid #39465d;background:#222d42;border-radius:13px;padding:14px;align-items:flex-start;flex-wrap:wrap;gap:10px;min-height:126px;transition:border-color .16s}
+.ns-theatre-shell .ns-topic:hover{border-color:#927fdf}.ns-theatre-shell .ns-topic-icon{width:38px;height:38px;border-radius:10px;background:#343959;color:#c3b6ff;font-size:16px}
+.ns-theatre-shell .ns-topic-info{flex:1;min-width:0}.ns-theatre-shell .ns-topic-info h4{font-size:15px}.ns-theatre-shell .ns-topic-meta{line-height:1.4}
+.ns-theatre-shell .ns-topic-actions{margin-left:auto;margin-top:auto;flex-basis:100%;justify-content:flex-end;gap:7px}.ns-theatre-shell .ns-topic-actions button{font-size:12px;padding:7px 12px;min-height:34px}
+.ns-room-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.ns-focus-button{background:#243149;color:#d4def5;border:1px solid #47546d;border-radius:9px;padding:6px 11px;font-size:12px!important;font-weight:700}
+.ns-theatre-shell.ns-in-room .ns-session{max-width:1750px;width:100%;padding:13px 22px 16px}
+.ns-room .ns-session-head{margin:3px 0 4px;min-height:45px}
+.ns-room .ns-session-head h1{font-size:clamp(22px,2.1vw,31px);letter-spacing:-.6px}
+.ns-room .ns-session-head>div>p{font-size:12px;margin-top:4px}
+.ns-room .ns-session-head select{max-width:180px;min-width:120px;padding:7px 11px;border-color:#53617c}
+.ns-room .ns-tabs{padding:3px;flex:none;border-radius:10px;margin:0;gap:3px}
+.ns-room .ns-tabs button{padding:7px 12px;font-size:12px;white-space:nowrap}
+.ns-room .ns-progress{margin:0;font-size:11px;gap:10px}.ns-room .ns-progress>div{height:5px}
+.ns-room .ns-longer-class{margin:0;padding:7px 11px;border-radius:9px;font-size:12px;flex:none}
+.ns-room .ns-longer-class[open]{max-height:135px;overflow:auto}
+.ns-room .ns-longer-class p{margin:7px 0}
+.ns-room .ns-class-grid{min-width:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,360px);align-items:stretch;gap:15px;min-height:0}
+.ns-room .ns-lesson-main{min-height:0;min-width:0;gap:8px;display:grid;grid-template-rows:minmax(0,1fr) auto}
+.ns-stage-scroll{min-height:0;min-width:0;overflow:auto;scrollbar-width:thin;scrollbar-color:#566582 transparent;display:flex;flex-direction:column;gap:10px;overscroll-behavior:contain;border-radius:17px}
+.ns-room .ns-board{background:#fffefa;color:#212b41;border:1px solid #e2e6e8;border-radius:17px;padding:clamp(18px,2vw,32px);min-height:320px;flex:1 0 auto;box-shadow:none}
+.ns-room .ns-board-top{color:#65748a;font-size:10px;letter-spacing:1px}.ns-room .ns-board h2{color:#202d45;font-size:clamp(24px,2.4vw,37px);margin:13px 0 17px;letter-spacing:-.8px}
+.ns-room .ns-board-points{gap:8px;margin-top:15px}.ns-room .ns-board-points p,.ns-room .ns-equation{background:#ebf0fc;color:#29466d;border:1px solid #d9e5f4;border-radius:10px;padding:13px;font-size:clamp(16px,1.6vw,21px)}
+.ns-room .ns-caption{padding:13px 18px;border-radius:12px;background:#1a2337}
+.ns-room .ns-caption>div{margin-bottom:5px}.ns-room .ns-caption>p{font-size:15px;line-height:1.65}.ns-room .ns-caption>div>span{font-size:10px}
+.ns-room .ns-practice{background:#24384a;border-color:#65bca96e;padding:17px;color:#e7f5f1}.ns-room .ns-practice h3{color:#a8f0d8}
+.ns-room .ns-class-dock{position:relative;bottom:auto;z-index:1;background:#192337;border:1px solid #3a485f;border-radius:14px;box-shadow:none;grid-template-columns:minmax(0,1fr) 102px;padding:9px 12px;gap:11px;align-items:center}
+.ns-room .ns-class-dock .ns-teacher-square{width:102px}.ns-room .ns-teacher-camera{border-radius:9px}.ns-room .ns-camera-status{font-size:9px}
+.ns-room .ns-dock-title{font-size:13px;margin:0 0 9px;line-height:1.3}
+.ns-room .ns-class-dock .ns-lesson-controls{flex-wrap:wrap;gap:6px}
+.ns-room .ns-class-dock .ns-lesson-controls .ns-primary{background:#a9ead9;color:#142a31;font-weight:800;border-color:#a9ead9;min-width:135px}
+.ns-room .ns-class-dock .ns-lesson-controls button{min-height:36px;font-size:12px;padding:7px 11px}
+.ns-room .ns-class-dock .ns-small{margin:7px 0 0;font-size:11px}
+.ns-learning-panel{display:flex;flex-direction:column;min-width:0;min-height:0;gap:0;background:#1b2438;border:1px solid #3b485e;border-radius:17px;overflow:hidden}
+.ns-side-heading{display:flex;align-items:center;justify-content:space-between;padding:13px 14px;gap:10px;flex:none}
+.ns-side-heading h2{font-size:17px;font-weight:800}.ns-side-heading p{font-size:12px;color:#abb9ce;margin-top:2px}.ns-side-heading .ns-face{width:35px;border-radius:8px}
+.ns-side-tabs{display:flex;flex:none;gap:3px;margin:0 10px 8px;padding:4px;border:1px solid #3b465d;border-radius:11px;background:#141c2d}
+.ns-side-tabs button{flex:1;min-width:0;background:transparent;color:#b8c6dc;border:0;border-radius:7px;font-size:11px;padding:8px 3px;white-space:nowrap;font-weight:700}
+.ns-side-tabs button[aria-selected=true]{background:#3b4165;color:#f5f1ff;box-shadow:0 1px 3px #10152566}
+.ns-side-body{min-height:0;flex:1;overflow:auto;scrollbar-width:thin;scrollbar-color:#566582 transparent}
+.ns-side-body .ns-chat{padding:0 12px 12px;background:transparent;border:none;border-radius:0;display:flex;flex-direction:column;gap:9px}
+.ns-side-body .ns-chat .ns-section-title{display:none}.ns-side-body .ns-messages{background:#121a2b;min-height:140px;max-height:330px;flex:1;margin:0;padding:9px}
+.ns-side-body .ns-chat-welcome{padding:10px}.ns-side-body .ns-chat-welcome p{font-size:13px}.ns-side-body .ns-ask{margin:0}.ns-side-body .ns-shortcuts{margin:0;gap:5px}.ns-side-body .ns-shortcuts button{font-size:11px;padding:6px 8px}
+.ns-panel-detail{padding:8px 14px 16px;color:#dce7fa;font-size:14px}.ns-panel-detail h3{font-size:15px;font-weight:790;margin:0 0 12px}.ns-panel-detail>p{font-size:14px;line-height:1.7;margin-bottom:11px}
+.ns-outline-entry{width:100%;min-height:42px;display:flex;gap:9px;align-items:center;text-align:left;border:1px solid transparent;color:#bfcede;background:#232d41;border-radius:9px;padding:8px;margin-bottom:5px;font-size:12px!important;line-height:1.4}
+.ns-outline-entry>span:first-child{width:25px;height:25px;display:grid;place-items:center;border-radius:7px;background:#111c2c;color:#a6d8ca;flex:none;font-weight:750}.ns-outline-entry.on{background:#3b4167;color:#fff;border-color:#a191ed}
+.ns-side-notes-head{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:9px}.ns-side-notes-head h3{margin:0}.ns-side-notes-head button{padding:6px 8px;font-size:11px}
+.ns-panel-detail .ns-notes article{padding:10px 0;border-top:1px solid #3e4960;background:transparent;margin:0}.ns-panel-detail .ns-notes h3{font-size:14px;margin-bottom:6px}.ns-panel-detail .ns-notes p{font-size:13px;line-height:1.65}
+.ns-panel-detail .ns-notes h2{font-size:16px;margin:12px 0 8px}.ns-panel-detail .ns-notes details{margin-bottom:7px;font-size:12px}
+.ns-transcript-state{font-size:11px!important;color:#9fe6d3}.ns-transcript-copy{white-space:pre-wrap;line-height:1.85!important}
+.ns-companion-settings{flex:none;border-top:1px solid #37445a;padding:8px 10px}
+.ns-companion-settings .ns-teacher-settings{padding:9px;border:0;background:transparent;border-radius:0;font-size:12px}
+.ns-companion-settings .ns-teacher-settings[open]{max-height:240px;overflow:auto}
+.ns-companion-settings .ns-teacher-settings summary{font-size:12px;cursor:pointer}
+.ns-pending-grid .ns-learning-panel{min-height:420px}
+.ns-focus-mode .ns-header{display:none}
+
+@media(min-width:1000px) and (min-height:650px){
+ .ns-in-room{height:100dvh;min-height:100dvh;overflow:hidden;display:flex;flex-direction:column}
+ .ns-in-room>.ns-header{flex:none}
+ .ns-in-room .ns-room{flex:1;min-height:0;max-height:100%;display:flex;flex-direction:column;gap:8px;overflow:hidden}
+ .ns-room>.ns-room-top,.ns-room>.ns-session-head,.ns-room>.ns-tabs,.ns-room>.ns-progress{flex:none}
+ .ns-room>.ns-class-grid{flex:1}
+ .ns-room .ns-side-body:has(.ns-chat){display:flex}
+ .ns-room .ns-side-body .ns-chat{flex:1;min-width:0}
+}
+@media(max-width:999px){
+ .ns-room .ns-class-grid{grid-template-columns:minmax(0,1fr) 285px;gap:11px}
+ .ns-room .ns-stage-scroll{overflow:visible;min-height:0}
+ .ns-room .ns-lesson-main{display:flex;flex-direction:column}
+ .ns-room .ns-class-dock{position:sticky;bottom:8px;margin:0;z-index:5}
+ .ns-theatre-shell .ns-catalog{grid-template-columns:185px minmax(0,1fr)}
+ .ns-theatre-shell .ns-book{grid-template-columns:1fr}
+}
+@media(max-width:760px){
+ .ns-theatre-shell .ns-header{height:55px;padding:0 12px}
+ .ns-theatre-shell .ns-home,.ns-theatre-shell.ns-in-room .ns-session{padding:12px 12px 24px}
+ .ns-theatre-shell .ns-intro{padding:17px 18px;gap:12px}.ns-theatre-shell .ns-intro-stat{width:100%}
+ .ns-theatre-shell .ns-teacher{padding:8px;min-height:66px;gap:7px}.ns-theatre-shell .ns-teacher .ns-face{width:43px}
+ .ns-theatre-shell .ns-catalog{grid-template-columns:1fr;gap:13px}
+ .ns-theatre-shell .ns-filter{position:relative;top:0}.ns-theatre-shell .ns-library{padding:12px}
+ .ns-theatre-shell .ns-subjects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-height:none}
+ .ns-theatre-shell .ns-topic{min-height:auto;padding:12px}
+ .ns-room .ns-class-grid{display:flex;flex-direction:column;gap:13px}
+ .ns-room .ns-lesson-main,.ns-room .ns-learning-panel{width:100%;display:flex}
+ .ns-room .ns-stage-scroll{overflow:visible;gap:9px}
+ .ns-room .ns-class-dock{grid-template-columns:minmax(0,1fr) 84px;padding:8px;bottom:6px}.ns-room .ns-class-dock .ns-teacher-square{width:84px}
+ .ns-room .ns-class-dock .ns-lesson-controls .ns-primary{min-width:0}
+ .ns-room .ns-board{min-height:250px;padding:16px}.ns-room .ns-board h2{font-size:24px}.ns-room .ns-caption{padding:12px}
+ .ns-room .ns-session-head h1{font-size:23px}.ns-room .ns-session-head select{max-width:140px;min-width:98px;font-size:12px}
+ .ns-focus-button{font-size:11px!important;padding:6px}
+ .ns-learning-panel{min-height:380px}
+ .ns-side-body{overflow:visible}
+ .ns-side-body .ns-messages{max-height:290px}
+}
+@media(prefers-reduced-motion:reduce){.ns-theatre-shell *{scroll-behavior:auto!important}}
