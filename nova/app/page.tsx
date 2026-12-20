@@ -6,7 +6,7 @@ import Image from "next/image";
 import Link from "next/link";
 import {classroomPath} from "./live-classroom/classroom-route";
 import {learningPath,quizPath} from "./quiz/quiz-route";
-import {Brain, AcademyStudio} from "./studio";
+import {Brain} from "./studio";
 import Lab from "./lab";
 import {PremiumBanner, PremiumPanel} from "./premium";
 import Skills from "./skills";
@@ -275,7 +275,7 @@ export default function Home() {
                 <button
                   key={m.name}
                   style={{borderColor:m.color+"55",background:`linear-gradient(145deg, ${m.color}20, #17142d 75%)`}}
-                  onClick={() => { setActive(m.name); window.scrollTo(0, 0); }}
+                  onClick={() => { if(m.name === "NOVA Academy"){window.location.assign(learningPath(standard || "6"));return;} setActive(m.name); window.scrollTo(0, 0); }}
                   className="nova-module rounded-3xl border p-3 sm:p-6 text-left transition hover:-translate-y-1 min-w-0"
                 >
                   <div className="nova-module-icon text-3xl sm:text-4xl mb-3">{m.icon}</div>
@@ -305,7 +305,7 @@ export default function Home() {
                 <button onClick={() => setActive("")} className="mb-6 text-violet-300 underline">← Back to Dashboard</button>
                 <div className="nova-module-heading"><span aria-hidden="true">{modules.find(m => m.name === active)?.icon}</span><div><h2 className="text-2xl sm:text-3xl font-bold">{active}</h2><p className="text-slate-400">{modules.find(m => m.name === active)?.desc}</p></div></div>
 
-                {active === "NOVA Premium" ? <PremiumPanel language={language} onProjects={()=>setActive("NOVA Projects")}/> : active === "NOVA Brain" ? <Brain standard={standard} board={board} language={language}/> : active === "NOVA Academy" ? <><a href="/video-academy" className="inline-block mt-3 rounded-xl border border-violet-400/30 bg-violet-900/30 px-4 py-3 text-violet-100">🎬 NOVA Video Academy</a><AcademyStudio standard={standard} board={board} language={language}/></> : active === "Experiment Book" ? <Lab standard={standard} board={board} language={language}/> : active === "NOVA Skills" ? <Skills standard={standard} language={language}/> : active === "NOVA Career" ? <Career standard={standard} board={board} language={language}/> : active === "Exam Center" ? <Exam standard={standard} board={board} language={language}/> : active === "NOVA Projects" ? <Projects standard={standard} board={board} language={language}/> : active === "NOVA Wellbeing" ? <Wellbeing standard={standard} board={board} language={language}/> : <p className="mt-4 text-slate-300">This learning module is under development.</p>}
+                {active === "NOVA Premium" ? <PremiumPanel language={language} onProjects={()=>setActive("NOVA Projects")}/> : active === "NOVA Brain" ? <Brain standard={standard} board={board} language={language}/> : active === "NOVA Academy" ? <Link href={learningPath(standard || "6")} className="inline-block mt-3 rounded-xl bg-violet-600 px-4 py-3 text-white">Open Study Space →</Link> : active === "Experiment Book" ? <Lab standard={standard} board={board} language={language}/> : active === "NOVA Skills" ? <Skills standard={standard} language={language}/> : active === "NOVA Career" ? <Career standard={standard} board={board} language={language}/> : active === "Exam Center" ? <Exam standard={standard} board={board} language={language}/> : active === "NOVA Projects" ? <Projects standard={standard} board={board} language={language}/> : active === "NOVA Wellbeing" ? <Wellbeing standard={standard} board={board} language={language}/> : <p className="mt-4 text-slate-300">This learning module is under development.</p>}
 
                 <button
                   onClick={() => setActive("")}
