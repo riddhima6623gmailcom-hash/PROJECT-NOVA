@@ -8,7 +8,7 @@ import {classroomPath} from "./live-classroom/classroom-route";
 import {learningPath,quizPath} from "./quiz/quiz-route";
 import {Brain} from "./studio";
 import Lab from "./lab";
-import {PremiumBanner, PremiumPanel} from "./premium";
+import {PremiumPanel} from "./premium";
 import Skills from "./skills";
 import {Career, Exam} from "./future";
 import {Projects, Wellbeing} from "./growth";
@@ -297,7 +297,7 @@ export default function Home() {
                 </button>
               ))}
             </div></section>)}
-            <PremiumBanner onOpen={()=>{setActive("NOVA Premium");window.scrollTo(0,0);}}/>
+            <button className="rounded-xl border border-violet-400/30 px-4 py-2 text-violet-200" onClick={()=>{setActive("NOVA Premium");window.scrollTo(0,0);}}>NOVA Premium →</button>
             </>}
             {active && (
               <section key={active} className="nova-content mt-4 rounded-3xl border border-violet-400/20 bg-[#181326] p-3 sm:p-8 min-w-0">
