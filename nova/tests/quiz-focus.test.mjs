@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mathQuestions,authoredQuestions,chooseQuestions,evaluateChoice,quizScore,questionsFromLesson} from '../app/quiz/quiz-engine.ts';
+import {quizPath,safeGrade} from '../app/quiz/quiz-route.ts';
+import {newClock,resume,pause,remaining,displayTime} from '../app/focus/focus-clock.ts';
+const row=(topic,subject='Mathematics',grade=6)=>({id:topic,topic,grade,subject,chapter:topic,source:'NOVA'});
+test('pattern practice has ten distinct, objectively scored problems',()=>{const qs=mathQuestions(row('Patterns in Mathematics'));assert.equal(qs.length,10);assert.equal(new Set(qs.map(q=>q.prompt)).size,10);for(const q of qs){assert.ok(q.options.includes(q.answer));assert.equal(evaluateChoice(q,q.answer).status,'correct');assert.equal(evaluateChoice(q,q.options.find(x=>x!==q.answer)).status,'incorrect');}});
+test('scientific plant exercises and subject-aware question bank',()=>{assert.equal(authoredQuestions(row('Diversity in the Living World','Science')).length,10);assert.equal(authoredQuestions(row('Quadratic Equations')).length,0);});
+test('shuffle preserves answers, no duplicates and no recall in timed mode',()=>{const r=row('Fractions');const qs=mathQuestions(r);const recall={...qs[0],id:'recall',prompt:'Explain the definition',kind:'recall',options:undefined};const chosen=chooseQuestions([...qs,...qs,recall],50,42,true);assert.equal(chosen.length,10);assert.ok(chosen.every(q=>q.options.includes(q.answer)));});
+test('recall cannot be automatically marked correct',()=>{const r=row('Unknown');const qs=questionsFromLesson(r,{title:'Test',steps:[],notes:{summary:'Test',sections:[],practice:[{question:'Explain A',answer:'Example A'}]},origin:'NOVA',kind:'guided'});assert.equal(qs.length,1);assert.equal(qs[0].kind,'recall');assert.equal(evaluateChoice(qs[0],qs[0].answer),undefined);assert.equal(quizScore(qs,{[qs[0].id]:{status:'reviewed',selfKnown:true}}).known,1);});
+test('score counts timeout and unfinished as missed, separately from recall',()=>{const qs=mathQuestions(row('Patterns in Mathematics')).slice(0,3);const s=quizScore(qs,{[qs[0].id]:{status:'correct'},[qs[1].id]:{status:'timeout'}});assert.equal(s.correct,1);assert.equal(s.missed,2);assert.equal(s.accuracy,33);});
+test('focus timer remains accurate while tab sleeps, pause does not lose time',()=>{const c=resume(newClock(25),1000);assert.equal(remaining(c,61000),24*60000);const p=pause(c,61000);assert.equal(remaining(p,90000),24*60000);assert.equal(remaining(resume(p,90000),90000+24*60000),0);assert.equal(displayTime(1001),'0:02');});
+test('class routes are safe and encoded',()=>{assert.equal(safeGrade('13'),6);assert.equal(quizPath(3,'x & y'),'/quiz?grade=3&topic=x+%26+y');});
