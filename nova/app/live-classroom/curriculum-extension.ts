@@ -1,5 +1,7 @@
 import type {Row,Story} from '../founder/bulk-engine';
 import {knowledgeTopics} from './school-knowledge.ts';
+import {hinglishConcepts} from './hinglish-knowledge.ts';
+import {courseHinglish} from './hinglish-courses.ts';
 type Pack={title:string;ids:string[];focus:string;worked:string;question:string;answer:string;challenge:string;solution:string};
 const packs=new Map<string,Pack>();
 function add(subject:string,aliases:string,ids:string,focus:string,worked:string,question:string,answer:string,challenge:string,solution:string){
@@ -78,10 +80,11 @@ e('Literary analysis|Poetry appreciation|Story and character analysis','','Liter
 export function curriculumExtension(row:Row):Story|undefined{
  const p=packs.get(row.subject+'|'+row.topic);if(!p)return;
  const cards=p.ids.map(id=>knowledgeTopics.find(t=>t.id===id)).filter(t=>t!==undefined);
- const scenes=[{title:p.title,points:[p.focus],narration:p.focus},
- ...cards.map(t=>({title:t.name,points:[t.definition,t.example],narration:t.definition+' '+t.explain+' Example: '+t.example})),
- {title:'Worked example',points:[p.worked],narration:'Let’s work through a real example. '+p.worked},
- {title:'Check your understanding',points:[p.question],narration:p.question+' Pause and think. '+p.answer},
- {title:'Apply the idea',points:[p.challenge],narration:p.challenge+' Think through a reason. '+p.solution}];
+ const spoken=courseHinglish(p.title);
+ const scenes=[{title:p.title,points:[p.focus],narration:spoken?.[0]||p.focus},
+ ...cards.map(t=>({title:t.name,points:[t.definition,t.example],narration:hinglishConcepts[t.id]?hinglishConcepts[t.id].definition+' '+hinglishConcepts[t.id].explanation+' '+hinglishConcepts[t.id].example:t.definition+' '+t.explain+' Example: '+t.example})),
+ {title:'Worked example',points:[p.worked],narration:spoken?.[1]||'Let’s work through a real example. '+p.worked},
+ {title:'Check your understanding',points:[p.question],narration:'अब पहले question खुद पढ़ो और answer सोचो। फिर model answer से compare करो। '+p.answer},
+ {title:'Apply the idea',points:[p.challenge],narration:'अब एक application question try करो। अपनी reasoning लिखो, फिर model solution check करो। '+p.solution}];
  return {title:row.topic,scenes,study:{summary:'Original NOVA concept and practice lesson. Confirm the specific prescribed textbook for exact chapter coverage.',sections:[{title:p.title,body:p.focus},...cards.map(t=>({title:t.name,body:t.definition+' '+t.explain+' Example: '+t.example})),{title:'Worked example',body:p.worked}],practice:[{question:p.question,answer:p.answer},{question:p.challenge,answer:p.solution}]}};
 }

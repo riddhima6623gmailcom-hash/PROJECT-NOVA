@@ -1,4 +1,5 @@
 import type {Row,Story} from '../founder/bulk-engine';
+import {courseHinglish} from './hinglish-courses.ts';
 type Pack=[string,string,string,string,string,string,string];
 /** Original concept mini-classes for additional grade/subject coverage. */
 const packs:Record<string,Pack>={
@@ -20,6 +21,6 @@ const packs:Record<string,Pack>={
 '12|Biology|Sexual Reproduction in Flowering Plants':['How a seed begins','The flower contains reproductive structures. Stamens produce pollen grains; the pistil includes stigma, style and ovary. Pollination transfers pollen from anther to stigma.','A pollen tube may grow towards an ovule. In flowering plants, one male gamete fuses with the egg to form a zygote; another fuses with the central cell to initiate endosperm. This is double fertilisation. The ovule develops into a seed after fertilisation.','Pollination → pollen tube → fertilisation → seed','Does pollination itself mean fertilisation has occurred?','No. Pollination is pollen transfer; fertilisation is gamete fusion.','Distinguish pollination from fertilisation and seed development.'],
 };
 export function miniScience(row:Row):Story|undefined{
- const p=packs[row.grade+'|'+row.subject+'|'+row.topic];if(!p)return;const [hook,a,b,rule,q,answer,recap]=p;
- return {title:row.topic,scenes:[{title:hook,points:[rule],narration:a},{title:'See how it works',points:[rule],narration:b},{title:'Apply the concept',points:[q,recap],narration:recap}],study:{summary:recap,sections:[{title:hook,body:a},{title:'Concept and example',body:b+'\n'+rule}],practice:[{question:q,answer}]}};
+ const p=packs[row.grade+'|'+row.subject+'|'+row.topic];if(!p)return;const [hook,a,b,rule,q,answer,recap]=p;const local=courseHinglish(row.topic);
+ return {title:row.topic,scenes:[{title:hook,points:[rule],narration:local?.[0]||a},{title:'See how it works',points:[rule],narration:local?.[1]||b},{title:'Apply the concept',points:[q,recap],narration:local?'अब board पर key idea पढ़ो और अपनी language में explain करके देखो। '+local[1]:recap}],study:{summary:recap,sections:[{title:hook,body:a},{title:'Concept and example',body:b+'\n'+rule}],practice:[{question:q,answer}]}};
 }

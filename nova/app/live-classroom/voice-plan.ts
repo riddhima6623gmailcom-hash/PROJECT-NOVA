@@ -33,3 +33,22 @@ export function preferredVoice<T extends {name:string;lang:string;localService?:
  const score=(v:T)=>{const name=v.name.toLowerCase();const female=/female|woman|heera|kalpana|swar|neerja|aditi|zira|aria|jenny|susan|sara/.test(name);const male=!female&&/\bmale\b|ravi|hemant|madhur|prabhat|david|guy|ryan/.test(name);return (v.lang.toLowerCase()===target.toLowerCase()?12:0)+(/natural|neural|enhanced|premium/.test(name)?10:0)+(/google|microsoft/.test(name)?4:0)+((gender==='female'?female:male)?2:0);};
  return voices.filter(v=>v.lang.toLowerCase().startsWith(lang)).sort((a,b)=>score(b)-score(a))[0];
 }
+
+/** Classroom Hinglish uses one voice for whole sentences, never a new English
+ * speaker for each technical word. Pure English and Gujarati stay their own language.
+ * A natural Hindi voice receives known English terms in phonetic Devanagari.
+ */
+export function continuousTeacherSpeech(raw:string):SpeechPart[]{
+ const cleaned=raw.replace(/\*\*|#/g,'').replace(/\s+/g,' ').trim();
+ const sentences=cleaned.match(/[^।!?]+(?:[।!?]+|$)/gu)||[cleaned];
+ const out:SpeechPart[]=[];
+ for(let text of sentences){
+  text=text.trim();if(!text)continue;
+  const lang:SpeechPart['lang']=/[\u0a80-\u0aff]/u.test(text)?'gu-IN':/[\u0900-\u097f]/u.test(text)?'hi-IN':'en-IN';
+  if(lang==='hi-IN')text=text.replace(/[A-Za-z]+/g,w=>hindiWord(w)||w).replace(/(\d)\s*\+\s*(?=\d)/g,'$1 प्लस ').replace(/(\d)\s*[×*]\s*(?=\d)/g,'$1 टाइम्स ').replace(/=/g,' बराबर ');
+  const last=out.at(-1);if(last&&last.lang===lang&&last.text.length+text.length<310)last.text+=' '+text;
+  else out.push({text,lang});
+ }
+ return out;
+}
+export function isNaturalVoice(name:string){return /natural|neural|enhanced|premium/i.test(name);}

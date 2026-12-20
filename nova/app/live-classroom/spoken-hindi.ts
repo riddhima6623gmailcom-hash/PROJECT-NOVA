@@ -1,3 +1,4 @@
+import {schoolPronunciation} from './speech-vocabulary.ts';
 // The established Indic model accepts native Devanagari only. Transliterate the
 // lesson's limited English vocabulary without using a paid translator or API.
 const words:Record<string,string>={
@@ -7,13 +8,13 @@ const words:Record<string,string>={
 Object.assign(words,{
  difference:'डिफरेंस',equal:'इक्वल',rule:'रूल',sequence:'सीक्वेंस',term:'टर्म',terms:'टर्म्स',missing:'मिसिंग',ratio:'रेशियो',median:'मीडियन',mode:'मोड',range:'रेंज',sorted:'सॉर्टेड',brackets:'ब्रैकेट्स',powers:'पावर्स',priority:'प्रायोरिटी',addition:'एडिशन',subtraction:'सब्ट्रैक्शन',left:'लेफ्ट',right:'राइट',triangle:'ट्रायंगल',rectangle:'रेक्टैंगल',height:'हाइट',base:'बेस',area:'एरिया',highest:'हाइएस्ट',frequency:'फ्रीक्वेंसी',relation:'रिलेशन',units:'यूनिट्स',unit:'यूनिट',simple:'सिंपल',friends:'फ्रेंड्स',problem:'प्रॉब्लम',fair:'फेयर',important:'इंपॉर्टेंट',word:'वर्ड',circle:'सर्कल',purple:'पर्पल',mix:'मिक्स',solve:'सॉल्व',math:'मैथ',question:'क्वेश्चन',questions:'क्वेश्चन्स',subtract:'सब्ट्रैक्ट',correct:'करेक्ट',wrong:'रॉन्ग',next:'नेक्स्ट',previous:'प्रीवियस',improper:'इंप्रॉपर',proper:'प्रॉपर',mixed:'मिक्स्ड',repeat:'रिपीट',natural:'नैचुरल',calculate:'कैल्क्युलेट',calculation:'कैल्क्युलेशन'
 });
-export function hindiWord(w:string){return words[w.toLowerCase()];}
+export function hindiWord(w:string){return schoolPronunciation[w.toLowerCase()]||words[w.toLowerCase()];}
 const digit=['जीरो','वन','टू','थ्री','फोर','फाइव','सिक्स','सेवन','एट','नाइन'];
 const teens=['टेन','इलेवन','ट्वेल्व','थर्टीन','फोर्टीन','फिफ्टीन','सिक्सटीन','सेवंटीन','एटीन','नाइनटीन'];
 const tens=['','','ट्वेंटी','थर्टी','फोर्टी','फिफ्टी','सिक्स्टी','सेवंटी','एटी','नाइंटी'];
 function number(n:number):string{if(n<10)return digit[n];if(n<20)return teens[n-10];if(n<100)return tens[Math.floor(n/10)]+(n%10?' '+digit[n%10]:'');if(n<1000)return digit[Math.floor(n/100)]+' हंड्रेड'+(n%100?' '+number(n%100):'');return String(n).split('').map(d=>digit[Number(d)]).join(' ');}
 export function spokenHindi(text:string):string{
- const clean=text.replace(/[०-९]/g,c=>String(c.charCodeAt(0)-0x966)).replace(/(\d+)\.(\d+)/g,(_,a,b)=>number(Number(a))+' पॉइंट '+b.split('').map((d:string)=>digit[Number(d)]).join(' ')).replace(/[0-9]+/g,s=>number(Number(s))).replace(/[A-Za-z]+/g,w=>words[w.toLowerCase()]||w).replace(/\//g,' अपॉन ').replace(/\+/g,' प्लस ').replace(/[-−]/g,' माइनस ').replace(/\^/g,' पावर ').replace(/%/g,' परसेंट ').replace(/²/g,' स्क्वेयर ').replace(/³/g,' क्यूब ').replace(/=/g,' इक्वल्स ').replace(/×|\*/g,' टाइम्स ').replace(/÷/g,' डिवाइडेड बाय ').replace(/°/g,' डिग्री ').replace(/</g,' लेस दैन ').replace(/>/g,' ग्रेटर दैन ').replace(/:/g,',').replace(/·|→|•/g,',').replace(/…/g,'।').replace(/\s+/g,' ').trim().normalize('NFC');
+ const clean=text.replace(/[०-९]/g,c=>String(c.charCodeAt(0)-0x966)).replace(/(\d+)\.(\d+)/g,(_,a,b)=>number(Number(a))+' पॉइंट '+b.split('').map((d:string)=>digit[Number(d)]).join(' ')).replace(/[0-9]+/g,s=>number(Number(s))).replace(/[A-Za-z]+/g,w=>hindiWord(w)||w).replace(/\//g,' अपॉन ').replace(/\+/g,' प्लस ').replace(/[-−]/g,' माइनस ').replace(/\^/g,' पावर ').replace(/%/g,' परसेंट ').replace(/²/g,' स्क्वेयर ').replace(/³/g,' क्यूब ').replace(/=/g,' इक्वल्स ').replace(/×|\*/g,' टाइम्स ').replace(/÷/g,' डिवाइडेड बाय ').replace(/°/g,' डिग्री ').replace(/</g,' लेस दैन ').replace(/>/g,' ग्रेटर दैन ').replace(/[:;•]/g,',').replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/\u200b/g,'').replace(/·|→|•/g,',').replace(/…/g,'।').replace(/\s+/g,' ').trim().normalize('NFC');
  if(/[A-Za-z]/.test(clean))throw Error('This answer contains words not supported by the enhanced Hindi voice. Use a browser voice or read it.');
  return clean;
 }
