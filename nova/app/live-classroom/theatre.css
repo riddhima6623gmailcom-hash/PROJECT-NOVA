@@ -164,3 +164,64 @@
 .ns-board-transcript{margin-top:15px;color:#465c78;font-size:13px}
 .ns-board-transcript summary{cursor:pointer;font-weight:700}
 .ns-board-transcript p{white-space:pre-wrap;line-height:1.7;padding-top:8px}
+
+/* NOVA classroom refresh — use the original homepage's cosmic colours.
+   The whiteboard stays light for readable school diagrams and text. */
+.ns-theatre-shell{
+ --bg:#100d24;--panel:#211a39;--panel2:#282044;--line:#a78bfa30;
+ --muted:#b9b5d0;--accent:#c4b5fd;--mint:#9ae4c8;
+ background:radial-gradient(ellipse at 10% 0%,#35215e 0%,transparent 42%),radial-gradient(ellipse at 95% 35%,#15354c 0%,transparent 45%),#100d24;
+}
+.ns-theatre-shell .ns-header{background:#100d24ec;border-color:#a78bfa30;backdrop-filter:blur(14px)}
+.ns-theatre-shell .ns-intro{background:radial-gradient(circle at 90% 10%,#6152a5,transparent 50%),linear-gradient(120deg,#40256f,#163c54);border-color:#a78bfa50}
+.ns-theatre-shell .ns-filter,.ns-theatre-shell .ns-library,.ns-theatre-shell .ns-content-panel,.ns-theatre-shell .ns-teacher{background:#211a39;border-color:#a78bfa30}
+.ns-theatre-shell .ns-teacher.on,.ns-theatre-shell .ns-teacher:hover{background:#35275b;border-color:#a78bfa}
+.ns-theatre-shell .ns-topic{border-color:#a78bfa30}
+.ns-theatre-shell .ns-session-head h1{letter-spacing:-.8px}
+.ns-theatre-shell .ns-room .ns-picture-board{background:#f8f7ff;color:#282044;border:1px solid #c4b5fd;margin:0;min-height:440px;box-shadow:0 14px 45px #08061755;padding:clamp(16px,3vw,34px);grid-template-columns:minmax(0,1fr) clamp(116px,16vw,184px);gap:18px;align-items:end}
+.ns-room .ns-picture-board .ns-stage-scroll{max-height:none;overflow:visible;align-self:start;min-width:0;padding:0}
+.ns-room .ns-picture-board .ns-board-top{color:#73678f}
+.ns-room .ns-picture-board h2{font-size:clamp(25px,3vw,38px);line-height:1.18;color:#282044;margin:12px 0 18px}
+.ns-room .ns-picture-board .ns-board-points{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px;margin:10px 0}
+.ns-room .ns-picture-board .ns-board-points p{font-size:clamp(15px,1.65vw,19px);line-height:1.5;text-align:left;background:#ece6ff;color:#412d73;border:1px solid #d6c9f8;padding:14px 16px}
+.ns-room .ns-picture-board .ns-concept-art{width:min(100%,480px);margin:8px auto 16px}
+.ns-room .ns-board-transcript{background:#fff;border:1px solid #dfd6f5;border-radius:14px;padding:16px 19px;color:#342d49;margin-top:16px}
+.ns-board-transcript h3{font-size:13px;font-weight:800;color:#62499b;margin-bottom:8px!important}
+.ns-readalong{display:grid;gap:10px}
+.ns-room .ns-board-transcript p{padding:0;font-size:16px;line-height:1.75;white-space:pre-wrap;overflow-wrap:anywhere}
+.ns-room .ns-board-teacher{align-self:end;position:sticky;bottom:12px}
+.ns-room .ns-board-teacher .ns-teacher-square{background:#211a39;border-color:#a78bfa50;max-width:184px;padding:7px;box-shadow:0 6px 18px #22193a38}
+.ns-room .ns-sketch-layout .ns-class-dock{background:#211a39;border-color:#a78bfa40;box-shadow:0 8px 20px #08061730;padding:14px 18px}
+.ns-room .ns-class-dock .ns-lesson-controls .ns-primary{background:#c4b5fd;border-color:#c4b5fd;color:#241744}
+.ns-room .ns-class-dock .ns-lesson-controls button{min-height:44px}
+.ns-room .ns-class-dock .ns-small{font-size:12px}
+.ns-doubt-drawer{background:#211a39;border:1px solid #a78bfa40;border-radius:14px;overflow:hidden}
+.ns-doubt-drawer>summary{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:48px;padding:12px 17px;cursor:pointer;font-weight:750;list-style:none}
+.ns-doubt-drawer>summary::-webkit-details-marker{display:none}
+.ns-doubt-drawer>summary span:last-child{color:#c4b5fd;font-size:12px}
+.ns-doubt-drawer .ns-inline-doubts{border:0;border-top:1px solid #a78bfa30;border-radius:0;background:transparent}
+.ns-room .ns-scroll-notes{background:#211a39;border:1px solid #a78bfa40;border-radius:20px;padding:24px}
+.ns-scroll-notes .ns-notes article{background:#a78bfa0a;border:1px solid #a78bfa26;border-radius:12px;margin-top:10px;padding:16px}
+.ns-scroll-notes .ns-notes h3{color:#d9c9ff}
+.ns-scroll-notes .ns-notes p{line-height:1.7}
+.ns-room-extras .ns-source{background:#211a39;border-color:#a78bfa30}
+.ns-theatre-shell[data-theme=light]{color-scheme:light;color:#282044;--panel:#fff;--panel2:#f1ecff;--line:#d9cbed;--muted:#62567b;--accent:#6549b8;--mint:#286f63;background:radial-gradient(ellipse at top left,#e5dcff,transparent 55%),radial-gradient(ellipse at right,#d9f5fa,transparent 55%),#f8f7ff}
+.ns-theatre-shell[data-theme=light] .ns-header,.ns-theatre-shell[data-theme=light] .ns-filter,.ns-theatre-shell[data-theme=light] .ns-library,.ns-theatre-shell[data-theme=light] .ns-content-panel,.ns-theatre-shell[data-theme=light] .ns-teacher,.ns-theatre-shell[data-theme=light] .ns-doubt-drawer,.ns-theatre-shell[data-theme=light] .ns-room .ns-scroll-notes{background:#fff;border-color:#d9cbed;color:#282044}
+.ns-theatre-shell[data-theme=light] .ns-header :where(a,span),.ns-theatre-shell[data-theme=light] .ns-session-head p,.ns-theatre-shell[data-theme=light] .ns-crumb,.ns-theatre-shell[data-theme=light] .ns-progress,.ns-theatre-shell[data-theme=light] .ns-scroll-notes :where(p,h3),.ns-theatre-shell[data-theme=light] .ns-book h3,.ns-theatre-shell[data-theme=light] .ns-topic-meta,.ns-theatre-shell[data-theme=light] .ns-teacher p,.ns-theatre-shell[data-theme=light] .ns-small,.ns-theatre-shell[data-theme=light] .ns-footer{color:#51416f}
+.ns-theatre-shell[data-theme=light] .ns-logo{color:#6549b8!important}
+.ns-theatre-shell[data-theme=light] .ns-text-btn,.ns-theatre-shell[data-theme=light] .ns-doubt-drawer>summary span:last-child,.ns-theatre-shell[data-theme=light] .ns-crumb button{color:#6549b8}
+.ns-theatre-shell[data-theme=light] .ns-teacher.on{background:#e9e1ff;color:#282044}
+.ns-theatre-shell[data-theme=light] .ns-intro,.ns-theatre-shell[data-theme=light] .ns-class-dock,.ns-theatre-shell[data-theme=light] .ns-room-extras,.ns-theatre-shell[data-theme=light] .ns-learning-panel{color-scheme:dark;color:#f8f7ff}
+.ns-theatre-shell[data-theme=light] .ns-class-dock .ns-small,.ns-theatre-shell[data-theme=light] .ns-learning-panel .ns-small,.ns-theatre-shell[data-theme=light] .ns-room-extras .ns-small{color:#c7bfdc}
+.ns-theatre-shell[data-theme=light] .ns-learning-panel{background:#211a39!important;color:#f8f7ff}
+@media(max-width:760px){
+ .ns-theatre-shell .ns-room .ns-picture-board{grid-template-columns:minmax(0,1fr);min-height:0;padding:16px;gap:14px}
+ .ns-room .ns-picture-board .ns-stage-scroll{max-height:none;overflow:visible}
+ .ns-room .ns-board-teacher{position:static;width:124px;justify-self:end}
+ .ns-room .ns-board-transcript{padding:13px}
+ .ns-room .ns-board-transcript p{font-size:15px;line-height:1.7}
+ .ns-room .ns-sketch-layout .ns-class-dock{padding:12px}
+ .ns-room .ns-scroll-notes{padding:15px}
+ .ns-room .ns-progress{flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){.ns-theatre-shell .ns-board-points p{animation:none!important}}

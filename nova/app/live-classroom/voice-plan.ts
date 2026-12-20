@@ -57,3 +57,20 @@ export function continuousTeacherSpeech(raw:string):SpeechPart[]{
  return out;
 }
 export function isNaturalVoice(name:string){return /natural|neural|enhanced|premium/i.test(name);}
+
+/** Short natural passages make playback start promptly and allow a single
+ * unsupported sentence to use device speech instead of downgrading the
+ * whole explanation. Avoid splitting decimals or changing the actual words. */
+export function classroomSpeechChunks(raw:string,max=280):string[]{
+ const clean=raw.replace(/\*\*|#/g,'').replace(/\s+/g,' ').trim();
+ if(!clean)return [];
+ const sentences=clean.match(/.*?(?:[।!?]+(?:\s+|$)|\.(?:\s+|$)|$)/gu)?.map(s=>s.trim()).filter(Boolean)||[clean];
+ const out:string[]=[];let pending='';
+ const flush=()=>{if(pending){out.push(pending);pending='';}};
+ for(const sentence of sentences){
+  if(sentence.length>max){flush();for(const word of sentence.split(' ')){if(pending&&(pending+' '+word).length>max)flush();pending+=(pending?' ':'')+word;}flush();continue;}
+  if(pending&&(pending+' '+sentence).length>max)flush();
+  pending+=(pending?' ':'')+sentence;
+ }
+ flush();return out;
+}
