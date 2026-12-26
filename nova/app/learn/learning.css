@@ -41,3 +41,5 @@
 .nl-root[data-theme=dark] .nl-bubble-user{background:#51377e}
 .nl-root[data-theme=dark] .nl-focus-view .nl-options button{background:#fff;color:#292141}
 .nl-root[data-theme=dark] .nl-mobile [aria-current=page],.nl-root[data-theme=dark] .nl-mobile [aria-current=page] small{color:#d8c9ff}
+
+.nl-hero-video{min-height:190px;display:grid;place-items:center;padding:20px}.nl-hero-screen{width:min(270px,100%);aspect-ratio:16/10;background:linear-gradient(145deg,#18122e,#3d315f);border:1px solid #d0baff95;border-radius:18px;box-shadow:0 20px 40px #130b2d48;display:grid;place-items:center;position:relative;transform:rotate(-5deg)}.nl-hero-screen span{display:grid;place-items:center;background:#b49bff;color:#241848;border-radius:50%;width:58px;height:58px;font-size:23px}.nl-hero-timeline{position:absolute;bottom:15px;left:12%;right:12%;height:5px;border-radius:10px;background:linear-gradient(90deg,#d7c1ff 38%,#5b496e 38%)}

@@ -105,7 +105,7 @@ export default function Home() {
           <div className="flex flex-wrap items-center gap-2">
           <button type="button" onClick={toggleTheme} aria-pressed={light} className="nova-theme rounded-xl border border-white/20 px-4 py-2">{light ? "☾ Dark" : "☀ Light"}</button>
           <Link href={learningPath(standard)} prefetch={false} className="rounded-xl bg-violet-300 px-4 py-2 font-semibold text-[#231648]">Study Space</Link>
-          {started && <Link href={classroomPath(standard)} prefetch={false} className="rounded-xl bg-violet-600 px-4 py-2 font-semibold text-white">AI Classroom</Link>}
+          {started && <Link href={classroomPath(standard)} prefetch={false} className="rounded-xl bg-violet-600 px-4 py-2 font-semibold text-white">Video Classroom</Link>}
           {started && <a href="#nova-feedback" className="rounded-xl border border-violet-400/40 px-4 py-2">★ Feedback</a>}
           {started && (
             <button
@@ -241,7 +241,7 @@ export default function Home() {
                 Learn freely. Dream endlessly.
               </p>
               <Link href={learningPath(standard)} prefetch={false} className="block text-center rounded-xl bg-violet-400 p-3 font-bold text-[#19112a]">Explore NOVA Study Space →</Link>
-              <Link href={classroomPath(standard)} prefetch={false} className="block text-center rounded-xl border border-emerald-400/40 bg-emerald-900/20 p-3 font-bold text-emerald-200">Open AI Classroom · Adult test preview →</Link>
+              <Link href={classroomPath(standard)} prefetch={false} className="block text-center rounded-xl border border-emerald-400/40 bg-emerald-900/20 p-3 font-bold text-emerald-200">Open Video Classroom · Adult test preview →</Link>
             </form>
           </section>
         ) : (
@@ -267,7 +267,7 @@ export default function Home() {
               </p>
             </section>
 
-            <Link href={classroomPath(standard)} prefetch={false} className="group flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between mb-6 rounded-3xl border border-violet-400/50 bg-gradient-to-br from-[#322c62] to-[#182b3e] p-5 sm:p-7 shadow-xl"><div><h3 className="text-2xl sm:text-3xl font-bold text-white">AI Classroom</h3><p className="mt-2 text-slate-200">Choose your teacher, learn on an interactive board, ask doubts and revise with notes.</p><p className="mt-3 text-emerald-200 text-sm font-semibold">Class 1–12 · Guided lessons</p></div><span className="shrink-0 rounded-xl bg-violet-400 px-5 py-3 text-center font-bold text-[#171026] group-hover:bg-violet-300">Enter classroom →</span></Link>
+            <Link href={classroomPath(standard)} prefetch={false} className="group flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between mb-6 rounded-3xl border border-violet-400/50 bg-gradient-to-br from-[#322c62] to-[#182b3e] p-5 sm:p-7 shadow-xl"><div><h3 className="text-2xl sm:text-3xl font-bold text-white">Video Classroom</h3><p className="mt-2 text-slate-200">Watch published chapter videos, ask doubts and revise with notes.</p><p className="mt-3 text-emerald-200 text-sm font-semibold">Class 1–12 · Video lessons</p></div><span className="shrink-0 rounded-xl bg-violet-400 px-5 py-3 text-center font-bold text-[#171026] group-hover:bg-violet-300">Enter classroom →</span></Link>
             <div className="grid sm:grid-cols-3 gap-3 mb-6"><Link href={learningPath(standard)} prefetch={false} className="rounded-2xl border border-violet-400/40 p-4 font-bold text-violet-200">Study Space →</Link><Link href={quizPath(standard)} prefetch={false} className="rounded-2xl border border-emerald-400/40 p-4 font-bold text-emerald-200">Quiz Lab →</Link><Link href="/focus" prefetch={false} className="rounded-2xl border border-amber-400/40 p-4 font-bold text-amber-200">Focus Studio →</Link></div><div className="mb-5"><p className="nova-eyebrow">YOUR SPACE TO GROW</p><h2 className="text-2xl font-semibold">Explore NOVA</h2><p className="text-slate-400 mt-1">Choose a world to explore today.</p></div>
 
             {[{title:"Study & practice",hi:"पढ़ाई और अभ्यास",gu:"અભ્યાસ અને પ્રેક્ટિસ",names:["NOVA Academy","NOVA Brain","Exam Center"]},{title:"Explore & grow",hi:"खोजें और सीखें",gu:"શોધો અને શીખો",names:["Experiment Book","NOVA Skills","NOVA Career","NOVA Wellbeing"]}].map(group=><section key={group.title} className="mb-7"><h3 className="text-xl font-bold text-amber-100 mb-3">{language==="Hindi"?group.hi:language==="Gujarati"?group.gu:group.title}</h3><div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">

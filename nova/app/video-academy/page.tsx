@@ -1,6 +1,8 @@
 'use client';
 import {useEffect,useState} from 'react';
 import type {Row,StudyNotes} from '../founder/bulk-engine';
+import {classroomPath} from '../live-classroom/classroom-route';
+import {safeGrade} from '../quiz/quiz-route';
 import {builtInRows} from '../founder/syllabus';
 import SyllabusBrowser from '../components/syllabus-browser';
 import SubjectNotes from '../founder/subject-notes';
@@ -10,6 +12,7 @@ const key=process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
 const validNotes=(n:StudyNotes|undefined):n is StudyNotes=>!!n&&typeof n.summary==='string'&&Array.isArray(n.sections)&&Array.isArray(n.practice)&&n.sections.every(x=>typeof x.title==='string'&&typeof x.body==='string')&&n.practice.every(x=>typeof x.question==='string'&&typeof x.answer==='string');
 export default function VideoAcademy(){
  const [videos,V]=useState<Video[]>([]),[error,E]=useState(''),[loading,L]=useState(true),[grade,G]=useState(6),[subject,S]=useState('');
+ useEffect(()=>{G(safeGrade(new URLSearchParams(location.search).get('grade')));},[]);
  const [retry,Retry]=useState(0),[playing,Play]=useState('');
  useEffect(()=>{const abort=new AbortController();async function load(){L(true);E('');try{
    if(!url||!key)throw Error('Video library is not configured yet.');
@@ -31,9 +34,9 @@ export default function VideoAcademy(){
  <SyllabusBrowser rows={rows} grade={grade} subject={subject} onSubject={name=>{S(name);Play('');}} isAvailable={r=>published.has(r.id)} availableLabel="published" availabilityKnown={!error&&!loading}
  renderTopic={r=>{
    const v=published.get(r.id);
-   if(!v)return <div className="space-y-2"><p className="text-sm text-slate-300">{loading?'Checking video availability…':error?'Video availability unavailable':'Video not published yet'}</p><a className="inline-block rounded-lg border border-violet-300/50 px-3 py-2 font-semibold text-cyan-100" href={'/live-classroom?topic='+encodeURIComponent(r.id)}>Open AI classroom →</a></div>;
+   if(!v)return <div className="space-y-2"><p className="text-sm text-slate-300">{loading?'Checking video availability…':error?'Video availability unavailable':'Video not published yet'}</p><a className="inline-block rounded-lg border border-violet-300/50 px-3 py-2 font-semibold text-cyan-100" href={classroomPath(r.grade,r.id)}>Open classroom →</a></div>;
    return <div className="space-y-2">
-    <p className="text-sm text-emerald-200">Founder-approved video</p><a className="inline-block text-cyan-100 underline" href={'/live-classroom?topic='+encodeURIComponent(r.id)}>Study with your AI teacher →</a>
+    <p className="text-sm text-emerald-200">Founder-approved video</p><a className="inline-block text-cyan-100 underline" href={classroomPath(r.grade,r.id)}>Open video classroom →</a>
     {v.title!==r.topic&&<p className="font-semibold">{v.title}</p>}
     <button className="bg-violet-700 rounded-lg px-4 py-2 font-bold" onClick={()=>Play(old=>old===v.lesson_id?'':v.lesson_id)}>{playing===v.lesson_id?'Close video':'Watch lesson'}</button>
     {playing===v.lesson_id&&<video preload="metadata" controls playsInline className="w-full rounded-xl bg-black" src={url+'/storage/v1/object/public/nova-approved-videos/'+encodeURIComponent(v.object_path)}/>}

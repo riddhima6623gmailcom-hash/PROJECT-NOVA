@@ -11,6 +11,7 @@ import hinglishSpace from './hinglish-beyond-earth.json' with {type:'json'};
 import { type Row,type Story,type Draft,type VoiceMode,type RenderMode,voiceBytes,mergeRows,validateStory,getLocal,readAllDrafts,putLocal,generateStory,drawScene,renderStory } from './bulk-engine';
 import { notesFor,notesHtml } from './study-notes';
 import SubjectNotes from './subject-notes';
+import {generateVideoDraft,pronounceableStory,videoPrompt} from './video-prompt';
 import SyllabusBrowser from '../components/syllabus-browser';
 const SPACE_ID='class6-Science-Beyond Earth';
 const field='w-full p-3 rounded-xl bg-[#211638] border border-violet-400/40 text-white';
@@ -24,7 +25,7 @@ function download(name:string,blob:Blob){const u=URL.createObjectURL(blob);const
 function auth(token:string){if(!api||!key)throw Error('Existing Supabase configuration missing.');return {apikey:key,Authorization:'Bearer '+token};}
 export default function BulkFactory({token}:{token:string}){
   const [rows,setRows]=useState<Row[]>(initial),[grade,G]=useState(6),[subject,S]=useState('All subjects'),[chosen,C]=useState<string[]>([]),[drafts,D]=useState<Record<string,Draft>>({}),[busy,B]=useState(false),[ready,R]=useState(false),[status,N]=useState(''),[current,U]=useState<Row|null>(null),[preview,P]=useState(''),[free,F]=useState(false),[voiceMode,VM]=useState<VoiceMode>('indic'),[voicePreview,VP]=useState(''),[topic,T]=useState(''),[newSubject,NS]=useState('Mathematics'),[stream,ST]=useState('All streams'),[query,Q]=useState(''),[readyOnly,RO]=useState(false),[renderMode,RM]=useState<RenderMode>('fast'),[length,L]=useState<LessonLength>('full');
-  const [librarySubject,LS]=useState('');
+  const [librarySubject,LS]=useState(''),[importNotes,IN]=useState(''),[importId,II]=useState('');
   const production=useRef<HTMLDetailsElement>(null);
   const canvas=useRef<HTMLCanvasElement>(null),stop=useRef(false),running=useRef(false);
   const classRows=rows.filter(r=>r.grade===grade&&(grade<11||stream==='All streams'||streamSubjects(stream).includes(r.subject)));
@@ -110,16 +111,52 @@ export default function BulkFactory({token}:{token:string}){
     }catch(e){N('Queue stopped: '+(e instanceof Error?e.message:String(e))+' Saved drafts are retained.');}
     finally{if(ctx && ctx.state!=='closed')await ctx.close().catch(()=>{});B(false);running.current=false;}
   }
+  async function startChapter(row:Row){
+    if(busy||running.current||!ready)return;
+    if(drafts[row.id]?.video){view(row);return;}
+    if(readyFilms[row.id]){await openCompleted(row);return;}
+    U(row);P('');running.current=true;stop.current=false;B(true);
+    if(production.current)production.current.open=true;
+    let ctx:AudioContext|undefined;
+    try{
+      if(!canvas.current)throw Error('Video renderer is not mounted.');
+      ctx=new AudioContext();await ctx.resume();
+      let story:Story|undefined;
+      const old=drafts[row.id]?.story||originalScripts[row.id]||readyPack(row);
+      if(old&&likelyFull(old)){try{story=pronounceableStory(old);}catch{/* Generate a new, pronounceable script instead. */}}
+      if(!story){N('Preparing original chapter script on this device (free model; first download can be 1–2 GB).');story=await generateVideoDraft(row,N,()=>stop.current);}
+      if(stop.current)throw Error('Generation stopped.');
+      await save(row,{story});
+      const {video,durationSeconds}=await renderStory(canvas.current,row,story,ctx,N,()=>stop.current,token,'indic',renderMode,'revision');
+      await save(row,{story,video,voiceMode:'indic',durationSeconds});
+      P(URL.createObjectURL(video));N('Video ready · '+durationLabel(durationSeconds)+'. Watch the entire video, review pronunciation and chapter coverage before approval.');
+    }catch(e){N('Generation stopped: '+(e instanceof Error?e.message:String(e))+' You may retry or upload a completed video with notes.');}
+    finally{if(ctx&&ctx.state!=='closed')await ctx.close().catch(()=>{});running.current=false;B(false);}
+  }
+  async function importVideo(row:Row,file:File){
+    if(busy||drafts[row.id]?.published)return;
+    if(!['video/mp4','video/webm'].includes(file.type)||!file.size||file.size>45*1024*1024){N('Choose a valid MP4 or WebM up to 45 MiB.');return;}
+    const earlier=drafts[row.id]?.story||originalScripts[row.id]||readyPack(row);
+    const notes=importNotes.trim();
+    if(!earlier&&!notes){N('Add chapter notes before importing a video.');return;}
+    const story=notes?validateStory({title:row.topic,scenes:[{title:row.topic,points:[notes.slice(0,200)],narration:'यह इस वीडियो के रिव्यू नोट्स हैं।'}],study:{summary:row.topic,sections:[{title:'Chapter notes',body:notes}],practice:[]}}):earlier!;
+    B(true);try{
+      const link=URL.createObjectURL(file);
+      try{await new Promise<void>((resolve,reject)=>{const media=document.createElement('video');const timer=setTimeout(()=>{media.removeAttribute('src');reject(Error('Could not read video metadata.'));},12000);media.onloadedmetadata=()=>{clearTimeout(timer);resolve();};media.onerror=()=>{clearTimeout(timer);reject(Error('Video cannot be played in this browser.'));};media.preload='metadata';media.src=link;});}finally{URL.revokeObjectURL(link);}
+      if(drafts[row.id]?.video)await putLocal('backup:'+row.id+':'+Date.now(),drafts[row.id]);
+      await save(row,{story,video:file});U(row);P(URL.createObjectURL(file));N('Video imported locally. Review and approve before publishing.');II('');IN('');
+    }catch(e){N(String(e));}finally{B(false);}
+  }
   async function publish(row:Row,draft:Draft){
     if(!draft.approved||!draft.video||busy)return;
     B(true);N('Publishing approved video…');
     const path=encodeURIComponent(row.id).replace(/%/g,'_').slice(0,150)+'-'+crypto.randomUUID()+ (draft.video.type.includes('mp4')?'.mp4':'.webm');
     try{
       if(draft.video.size>45*1024*1024)throw Error('Video exceeds 45 MB free-tier upload limit. Download it instead.');
-      const headers=auth(token);const upload=await fetch(api+'/storage/v1/object/nova-approved-videos/'+path,{method:'POST',headers:{...headers,'Content-Type':draft.video.type||'video/webm'},body:draft.video});
+      const headers=auth(token);const existing=await fetch(api+'/rest/v1/nova_published_videos?lesson_id=eq.'+encodeURIComponent(row.id)+'&select=lesson_id',{headers});if(!existing.ok)throw Error('Could not check existing publication. Try again.');if((await existing.json()).length)throw Error('A video for this chapter is already published. Existing student video was preserved.');const upload=await fetch(api+'/storage/v1/object/nova-approved-videos/'+path,{method:'POST',headers:{...headers,'Content-Type':draft.video.type||'video/webm'},body:draft.video});
       if(!upload.ok)throw Error('Publishing storage unavailable or not configured. Existing draft retained.');
       const data={lesson_id:row.id,grade:row.grade,subject:row.subject,chapter:row.chapter,title:draft.story.title,object_path:path,study_notes:notesFor(draft.story)};
-      const p=await fetch(api+'/rest/v1/nova_published_videos?on_conflict=lesson_id',{method:'POST',headers:{...headers,'Content-Type':'application/json',Prefer:'resolution=merge-duplicates,return=minimal'},body:JSON.stringify(data)});
+      const p=await fetch(api+'/rest/v1/nova_published_videos?on_conflict=lesson_id',{method:'POST',headers:{...headers,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify(data)});
       if(!p.ok){await fetch(api+'/storage/v1/object/nova-approved-videos/'+path,{method:'DELETE',headers}).catch(()=>{});throw Error('Publishing database unavailable or study notes migration missing. Draft and notes retained locally.');}
       await save(row,{...draft,published:true});N('Published to NOVA Video Academy.');
     }catch(e){N(String(e));}finally{B(false);}
@@ -143,13 +180,14 @@ export default function BulkFactory({token}:{token:string}){
     }catch(e){N(String(e));}finally{B(false);}
   }
   return <section className="rounded-2xl border border-cyan-400/40 bg-[#171a32] p-4 space-y-4">
-    <h2 className="text-2xl font-bold text-cyan-200">NOVA Automatic Bulk Video Factory</h2>
+    <h2 className="text-2xl font-bold text-cyan-200">NOVA Founder Video Studio</h2>
     <p>Classes 1–12 · {rows.length} catalog entries · {Object.keys(drafts).length} ready scripts on this device.</p>
-    <p className="text-sm text-slate-300">NCERT/CBSE 2026–27 core books and common senior electives, plus NOVA enrichment. Check prescribed books/electives before approval. Full lessons must run 7–8 minutes. Short revision drafts are separate and cannot be marked as full-length videos.</p>
+    <p className="text-sm text-slate-300">NCERT/CBSE 2026–27 core books and common senior electives, plus NOVA enrichment. Check prescribed books/electives before approval. Start creates an original narrated video on this device. Aim for about 10 minutes; actual runtime is shown after rendering. Verify the chapter against the textbook before publishing. The first local-model download may require 1–2 GB and a compatible desktop browser.</p>
     <section className="rounded-2xl border border-emerald-300/40 bg-[#142c36] p-4 space-y-3">
       <h3 className="text-xl font-bold text-emerald-200">Class-wise syllabus &amp; videos</h3>
       <label className="block font-bold">Class<select className={field} value={grade} disabled={busy} onChange={e=>{G(Number(e.target.value));LS('');S('All subjects');ST('All streams');Q('');C([]);U(null);P('');}}>{Array.from({length:12},(_,i)=><option key={i+1} value={i+1}>Class {i+1}</option>)}</select></label>
-      <p className="text-sm text-slate-200">Choose a subject to open its full configured syllabus, including grammar. Ready videos can be watched now; unfinished topics remain visible.</p>
+      <p className="text-sm text-slate-200">Choose a subject, then Start video on any pending chapter. The chapter prompt is built automatically. Existing videos can be watched and reviewed. No paid provider is used by Start.</p>
+      <label className="block text-sm">Video export mode<select className={field} value={renderMode} disabled={busy} onChange={e=>RM(e.target.value as RenderMode)}><option value="fast">Fast export (recommended Chrome / Edge)</option><option value="realtime">Compatibility recording (keep tab visible)</option></select></label>
       <p className="text-sm text-emerald-100" role="status">{status}</p>
       <SyllabusBrowser rows={rows} grade={grade} subject={librarySubject} onSubject={name=>{LS(name);U(null);P('');}} disabled={busy}
         isAvailable={row=>!!readyFilms[row.id]||!!drafts[row.id]?.video} availableLabel="videos ready"
@@ -162,15 +200,19 @@ export default function BulkFactory({token}:{token:string}){
               {available&&<button className={btn} disabled={busy||!ready} onClick={()=>film?void openCompleted(row):view(row)}>Watch &amp; review</button>}
               {film?<button className={btn} disabled={busy||!ready} onClick={async()=>{B(true);try{download('NOVA-'+row.grade+'-'+row.topic+'.mp4',await loadFilm(film,N));N('Download started.');}catch(e){N(String(e));}finally{B(false);}}}>Download MP4</button>:saved&&<button className={btn} disabled={busy} onClick={()=>download('NOVA-'+row.grade+'-'+row.topic+(d!.video!.type.includes('mp4')?'.mp4':'.webm'),d!.video!)}>Download video</button>}
               {story&&<button className="text-cyan-100 underline px-2 py-2" onClick={()=>download('NOVA-'+row.grade+'-'+row.topic+'-notes.html',new Blob([notesHtml(row,story)],{type:'text/html;charset=utf-8'}))}>Download notes</button>}
-              {!available&&<button className="text-cyan-100 underline px-2 py-2" disabled={busy||!ready} onClick={()=>{S(row.subject);ST('All streams');RO(false);Q(row.topic);C([row.id]);view(row);if(production.current){production.current.open=true;production.current.scrollIntoView({block:'start'});}}}>Open in production catalog</button>}
+              {!available&&<button className={btn} disabled={busy||!ready} onClick={()=>void startChapter(row)}>▶ Start video</button>}
+              <button className="text-cyan-100 underline px-2 py-2" disabled={busy} onClick={async()=>{try{await navigator.clipboard.writeText(videoPrompt(row));N('Chapter-specific prompt copied. You can use it in your own video tool.');}catch{N('Clipboard unavailable.');}}}>Copy video prompt</button>
+              {!d?.published&&<button className="text-cyan-100 underline px-2 py-2" disabled={busy} onClick={()=>{II(importId===row.id?'':row.id);IN('');}}>Upload finished video</button>}
             </div>
+            {importId===row.id&&<div className="space-y-2 rounded-xl border border-violet-400/30 p-3"><label className="block">Chapter notes{story?' (leave blank to use prepared notes)':' (required)'}<textarea className={field} rows={5} value={importNotes} disabled={busy} onChange={e=>IN(e.target.value)} placeholder="Key ideas, worked examples, revision answers…"/></label><label className="block">Finished video (MP4 / WebM, up to 45 MiB)<input type="file" className="block w-full" accept="video/mp4,video/webm" disabled={busy||(!story&&!importNotes.trim())} onChange={e=>{const f=e.target.files?.[0];e.target.value='';if(f)void importVideo(row,f);}}/></label></div>}
+            {current?.id===row.id&&busy&&<div className="space-y-2"><p role="status">{status}</p><button className={btn} onClick={()=>{stop.current=true;N('Stopping after current operation…');}}>Stop generation</button></div>}
             {current?.id===row.id&&preview&&d?.video&&<div className="space-y-2 rounded-xl bg-[#101827] p-2">
-              <h6 className="font-bold">{d.story.title}</h6><video controls playsInline preload="metadata" className="w-full rounded-xl bg-black" src={preview}/>
+              <h6 className="font-bold">{d.story.title}</h6>{d.durationSeconds!==undefined&&<p>Actual duration: {durationLabel(d.durationSeconds)}</p>}<video controls playsInline preload="metadata" className="w-full rounded-xl bg-black" src={preview}/>
               <p className="text-sm text-emerald-100" role="status">{status}</p>
               <div className="flex flex-wrap gap-2"><button className={btn} disabled={busy||d.approved} onClick={async()=>{try{await save(row,{...d,approved:true});N('Approved on this device.');}catch(e){N(String(e));}}}>{d.approved?'Approved':'Approve reviewed lesson'}</button>
                 <button className={btn} disabled={busy||!d.approved||d.published} onClick={()=>void publish(row,d)}>{d.published?'Published to NOVA':'Publish to NOVA'}</button>
                 {d.published&&<button className="text-sm text-cyan-200 underline" disabled={busy} onClick={()=>void unpublish(row,d)}>Unpublish</button>}
-                <a className="text-cyan-100 underline self-center" href="/video-academy">Student Video Academy</a>
+                <a className="text-cyan-100 underline self-center" href={'/live-classroom?grade='+row.grade+'&topic='+encodeURIComponent(row.id)}>Student classroom</a>
               </div>
             </div>}
           </div>;
@@ -218,7 +260,7 @@ export default function BulkFactory({token}:{token:string}){
     <p className="text-sm text-slate-300">Fast export encodes 720p video at 12 frames per second with improved visuals, without real-time recording. It keeps the full narration. Compatibility mode records smoother motion. Generation speed depends on your device; leave this tab open.</p>
     <div className="flex flex-wrap gap-2"><button className={btn} disabled={busy||!ready||!chosen.length} onClick={()=>void run('scripts')}>Prepare selected scripts</button><button className={btn} disabled={busy||!ready||!chosen.length} onClick={()=>void run('videos')}>Generate & render selected videos</button><button className={btn} disabled={!busy} onClick={()=>{stop.current=true;N('Pausing after current scene/request…');}}>Pause queue</button></div>
     <p role="status" aria-live="polite" className="text-cyan-100">{status}</p><canvas ref={canvas} width={1280} height={720} className="w-full rounded-xl bg-[#101827]" aria-label="Animated video preview"/>
-    {current&&drafts[current.id]&&(()=>{const d=drafts[current.id],notes=notesFor(d.story);return <div className="space-y-3"><h3 className="font-bold text-xl">{d.story.title}</h3>{d.error&&<p className="text-yellow-200">{d.error}</p>}{preview&&<video controls className="w-full" src={preview}/>} {typeof d.durationSeconds==='number'&&<p className="text-sm text-cyan-200">Video duration: {durationLabel(d.durationSeconds)} {isFullDuration(d.durationSeconds)?' · Full 7–8 minute lesson':' · Outside full-lesson duration'}</p>}
+    {current&&drafts[current.id]&&(()=>{const d=drafts[current.id],notes=notesFor(d.story);return <div className="space-y-3"><h3 className="font-bold text-xl">{d.story.title}</h3>{d.error&&<p className="text-yellow-200">{d.error}</p>}{preview&&<video controls className="w-full" src={preview}/>} {typeof d.durationSeconds==='number'&&<p className="text-sm text-cyan-200">Video duration: {durationLabel(d.durationSeconds)} {isFullDuration(d.durationSeconds)?' · Full 7–8 minute lesson':' · Review chapter coverage'}</p>}
       <details><summary>Review narration and chapter points ({d.story.scenes.length} scenes)</summary>{d.story.scenes.map((s,i)=><article key={i} className="p-2 border-b border-slate-600"><strong>{i+1}. {s.title}</strong><p>{s.points.join(' · ')}</p><p>{s.narration}</p></article>)}</details>
       <section className="rounded-xl border border-cyan-400/30 p-4 space-y-3">
         <h3 className="text-xl font-bold text-cyan-200">Lesson notes & practice</h3>
