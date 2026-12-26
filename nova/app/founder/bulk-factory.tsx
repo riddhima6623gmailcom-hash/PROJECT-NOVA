@@ -11,7 +11,9 @@ import hinglishSpace from './hinglish-beyond-earth.json' with {type:'json'};
 import { type Row,type Story,type Draft,type VoiceMode,type RenderMode,voiceBytes,mergeRows,validateStory,getLocal,readAllDrafts,putLocal,generateStory,drawScene,renderStory } from './bulk-engine';
 import { notesFor,notesHtml } from './study-notes';
 import SubjectNotes from './subject-notes';
-import {generateVideoDraft,pronounceableStory,videoPrompt} from './video-prompt';
+import {generateVideoDraft,openVideoDraftSession,pronounceableStory,videoPrompt,type VideoDraftSession} from './video-prompt';
+import {pendingSubjectVideos,subjectVideoRows,videoAlreadySaved,runSubjectVideoQueue,QueueBlocked,type QueueItem} from './subject-video-queue';
+import {subjectIndex,subjectLabel} from '../components/syllabus-index';
 import SyllabusBrowser from '../components/syllabus-browser';
 const SPACE_ID='class6-Science-Beyond Earth';
 const field='w-full p-3 rounded-xl bg-[#211638] border border-violet-400/40 text-white';
@@ -26,6 +28,8 @@ function auth(token:string){if(!api||!key)throw Error('Existing Supabase configu
 export default function BulkFactory({token}:{token:string}){
   const [rows,setRows]=useState<Row[]>(initial),[grade,G]=useState(6),[subject,S]=useState('All subjects'),[chosen,C]=useState<string[]>([]),[drafts,D]=useState<Record<string,Draft>>({}),[busy,B]=useState(false),[ready,R]=useState(false),[status,N]=useState(''),[current,U]=useState<Row|null>(null),[preview,P]=useState(''),[free,F]=useState(false),[voiceMode,VM]=useState<VoiceMode>('indic'),[voicePreview,VP]=useState(''),[topic,T]=useState(''),[newSubject,NS]=useState('Mathematics'),[stream,ST]=useState('All streams'),[query,Q]=useState(''),[readyOnly,RO]=useState(false),[renderMode,RM]=useState<RenderMode>('fast'),[length,L]=useState<LessonLength>('full');
   const [librarySubject,LS]=useState(''),[importNotes,IN]=useState(''),[importId,II]=useState('');
+  const [subjectRunning,SubjectRunning]=useState(false),[queueItems,QueueItems]=useState<Record<string,QueueItem>>({}),[queueSummary,QueueSummary]=useState('');
+  const queueCanvas=useRef<HTMLCanvasElement>(null);
   const production=useRef<HTMLDetailsElement>(null);
   const canvas=useRef<HTMLCanvasElement>(null),stop=useRef(false),running=useRef(false);
   const classRows=rows.filter(r=>r.grade===grade&&(grade<11||stream==='All streams'||streamSubjects(stream).includes(r.subject)));
@@ -35,6 +39,17 @@ export default function BulkFactory({token}:{token:string}){
   const available=visible.filter(readyForLength);
   const pending=pendingReadyRows(available,drafts);
   const finished=rows.filter(r=>r.grade===grade&&!!drafts[r.id]?.video).length;
+  const subjectOptions=subjectIndex(rows,grade);
+  const subjectRows=subjectVideoRows(rows,grade,librarySubject);
+  const subjectPending=pendingSubjectVideos(subjectRows,drafts);
+  const savedInSubject=subjectRows.length-subjectPending.length;
+  const queueTotal=Object.keys(queueItems).length;
+  const queueCompleted=Object.values(queueItems).filter(item=>['saved','skipped','failed'].includes(item.stage)).length;
+  function chooseGrade(next:number){G(next);LS('');S('All subjects');ST('All streams');Q('');C([]);U(null);P('');QueueItems({});QueueSummary('');}
+  function chooseLibrarySubject(next:string){LS(next);U(null);P('');QueueItems({});QueueSummary('');}
+  function reviewSubjectVideo(row:Row){
+    view(row);document.getElementById('video-card-'+encodeURIComponent(row.id))?.scrollIntoView({behavior:'smooth',block:'start'});
+  }
   useEffect(()=>{let live=true;async function restore(){try{
     const all=restoreRows(await getLocal<Row[]>('catalog')||[]);const record:Record<string,Draft>={};const saved=await readAllDrafts();
     for(const row of all){const stored=saved[rowKey(row)];if(stored){const seed=seeds[row.id]?.story;const legacy=seed&&stored.story.scenes.length===seed.scenes.length&&stored.story.scenes.every((scene,i)=>scene.title===seed.scenes[i].title)&&!stored.story.scenes.some(scene=>/[\u0900-\u097f]/.test(scene.narration));record[row.id]=legacy?{...stored,story:validateStory(seed)}:stored;if(legacy)await putLocal(rowKey(row),record[row.id]);}else if(seeds[row.id])record[row.id]={story:validateStory(seeds[row.id].story)};else {const local=originalScripts[row.id]||readyPack(row);if(local)record[row.id]={story:validateStory(local)};}}
@@ -133,6 +148,79 @@ export default function BulkFactory({token}:{token:string}){
     }catch(e){N('Generation stopped: '+(e instanceof Error?e.message:String(e))+' You may retry or upload a completed video with notes.');}
     finally{if(ctx&&ctx.state!=='closed')await ctx.close().catch(()=>{});running.current=false;B(false);}
   }
+  async function startSubjectVideos(){
+    if(busy||running.current||!ready||!librarySubject)return;
+    const work=pendingSubjectVideos(subjectVideoRows(rows,grade,librarySubject),drafts);
+    if(!work.length){QueueSummary('All videos for this subject are already saved. Review and publish them below.');return;}
+    const board=queueCanvas.current;
+    if(!board){QueueSummary('Video renderer is not ready. Reload the page and try again.');return;}
+    running.current=true;stop.current=false;B(true);SubjectRunning(true);U(null);P('');QueueSummary('');
+    QueueItems(Object.fromEntries(work.map(row=>[row.id,{id:row.id,stage:'waiting' as const}])));
+    let ctx:AudioContext|undefined,session:VideoDraftSession|undefined,mode:RenderMode|undefined;
+    let progressPrefix='';
+    const stopped=()=>stop.current;
+    const note=(message:string)=>N(progressPrefix+message);
+    // Create the audio context during the Start click rather than later in a background operation.
+    try{if(typeof AudioContext!=='undefined'){ctx=new AudioContext();await ctx.resume();}
+      const result=await runSubjectVideoQueue(work,{stopped,update:item=>QueueItems(old=>({...old,[item.id]:item})),
+        process:async(row,index,total)=>{
+          progressPrefix='Video '+(index+1)+' / '+total+' · '+row.topic+' · ';
+          note('Checking saved content…');
+          U(row);P('');
+          const latest=await getLocal<Draft>(rowKey(row))||drafts[row.id];
+          if(videoAlreadySaved(latest)){if(latest)D(old=>({...old,[row.id]:latest}));return 'skipped';}
+          const film=readyFilms[row.id],prepared=originalScripts[row.id]||readyPack(row);
+          if(film&&prepared){
+            try{const video=await loadFilm(film,note,stopped);
+              if(stopped())throw Error('Queue paused.');
+              await save(row,{story:prepared,video,voiceMode:'indic',durationSeconds:film.durationSeconds,filmSha256:film.sha256});P(URL.createObjectURL(video));return 'saved';
+            }catch(e){if(stopped())throw e;note('Prepared film unavailable; generating from its lesson instead.');}
+          }
+          if(stopped())throw Error('Queue paused.');
+          if(!ctx)throw new QueueBlocked('Audio rendering needs an updated desktop Chrome or Edge browser.');
+          if(!mode){const {fastSupport}=await import('./fast-render');
+            if(await fastSupport(board.width,board.height))mode='fast';
+            else if(typeof MediaRecorder!=='undefined'&&typeof board.captureStream==='function')mode='realtime';
+            else throw new QueueBlocked('Video rendering is not supported on this device. Open desktop Chrome or Edge.');
+            note(mode==='fast'?'Fast video export selected automatically.':'Compatibility recording selected; keep this tab visible.');
+          }
+          let story:Story|undefined;
+          const candidates=[latest?.story,prepared].filter((s):s is Story=>!!s);
+          for(const candidate of candidates){
+            if(!likelyFull(candidate)&&!(candidate.scenes.length>=12&&candidate.scenes.every(scene=>scene.visual?.startsWith('overview:'))))continue;
+            try{story=pronounceableStory(candidate);break;}catch{/* Try the next prepared story or local AI. */}
+          }
+          if(!story){
+            if(!session){
+              note('Preparing free local AI model. First download can be 1–2 GB.');
+              try{session=await openVideoDraftSession(note);}catch(e){throw new QueueBlocked('Local AI could not start. '+(e instanceof Error?e.message:String(e)));}
+            }
+            if(stopped())throw Error('Queue paused.');
+            story=await generateVideoDraft(row,note,stopped,session);
+          }
+          if(stopped())throw Error('Queue paused.');
+          // Persist the script before rendering so a paused or failed export can resume.
+          await save(row,{story});
+          let output:{video:Blob;durationSeconds:number};
+          try{output=await renderStory(board,row,story,ctx,note,stopped,token,'indic',mode,'revision');}
+          catch(e){if(stopped())throw e;if(mode==='fast'&&String(e).includes('Fast export failed')&&typeof MediaRecorder!=='undefined'&&typeof board.captureStream==='function'){
+            mode='realtime';note('Fast export failed; switching to compatibility recording. Keep this tab visible.');
+            output=await renderStory(board,row,story,ctx,note,stopped,token,'indic',mode,'revision');
+          }else throw e;}
+          if(!output.video.size)throw Error('Video export is empty.');
+          await save(row,{story,video:output.video,voiceMode:'indic',durationSeconds:output.durationSeconds});
+          P(URL.createObjectURL(output.video));note('Video saved · '+durationLabel(output.durationSeconds));
+          return 'saved';
+        }});
+      const summary=(result.paused?'Queue paused. ':result.blocked?'Queue stopped to avoid repeated failures. ':'Subject queue finished. ')+result.saved+' newly saved · '+result.skipped+' already saved · '+result.failed+' failed · '+result.remaining+' still waiting. '+(result.blocked?result.blocked+' ':'')+'Review saved videos before publishing. Select Generate again to retry unfinished chapters.';
+      QueueSummary(summary);N(summary);
+    }catch(e){const message='Queue stopped: '+(e instanceof Error?e.message:String(e));QueueSummary(message);N(message);}
+    finally{
+      try{session?.destroy();}catch{}
+      if(ctx&&ctx.state!=='closed')await ctx.close().catch(()=>{});
+      running.current=false;B(false);SubjectRunning(false);
+    }
+  }
   async function importVideo(row:Row,file:File){
     if(busy||drafts[row.id]?.published)return;
     if(!['video/mp4','video/webm'].includes(file.type)||!file.size||file.size>45*1024*1024){N('Choose a valid MP4 or WebM up to 45 MiB.');return;}
@@ -183,18 +271,31 @@ export default function BulkFactory({token}:{token:string}){
     <h2 className="text-2xl font-bold text-cyan-200">NOVA Founder Video Studio</h2>
     <p>Classes 1–12 · {rows.length} catalog entries · {Object.keys(drafts).length} ready scripts on this device.</p>
     <p className="text-sm text-slate-300">NCERT/CBSE 2026–27 core books and common senior electives, plus NOVA enrichment. Check prescribed books/electives before approval. Start creates an original narrated video on this device. Aim for about 10 minutes; actual runtime is shown after rendering. Verify the chapter against the textbook before publishing. The first local-model download may require 1–2 GB and a compatible desktop browser.</p>
+    <section aria-label="Subject video generator" className="rounded-3xl border border-violet-300/40 bg-gradient-to-br from-[#30215e] via-[#221c45] to-[#173549] p-5 sm:p-6 space-y-4 shadow-xl">
+      <div className="flex items-start gap-3"><span aria-hidden="true" className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-violet-300 text-[#25154c] text-xl">▶</span><div><h3 className="text-2xl font-black text-white">Video Overview</h3><p className="mt-1 text-sm text-violet-100">Choose your class and subject. NOVA creates one narrated visual lesson for each pending syllabus topic.</p></div></div>
+      <div className="grid sm:grid-cols-2 gap-3">
+        <label className="block font-bold text-violet-100">Class<select aria-label="Video overview class" className={field+' mt-1'} value={grade} disabled={busy} onChange={e=>chooseGrade(Number(e.target.value))}>{Array.from({length:12},(_,i)=><option key={i+1} value={i+1}>Class {i+1}</option>)}</select></label>
+        <label className="block font-bold text-violet-100">Subject<select aria-label="Video overview subject" className={field+' mt-1'} value={librarySubject} disabled={busy} onChange={e=>chooseLibrarySubject(e.target.value)}><option value="">Choose subject</option>{subjectOptions.map(option=><option key={option.name} value={option.name}>{subjectLabel(option.name)}</option>)}</select></label>
+      </div>
+      {librarySubject&&<div className="grid grid-cols-3 gap-2 rounded-2xl bg-[#110e29]/60 p-3 text-center"><div><p className="text-2xl font-black">{subjectRows.length}</p><p className="text-xs text-violet-200">Topics</p></div><div><p className="text-2xl font-black text-emerald-200">{savedInSubject}</p><p className="text-xs text-violet-200">Saved</p></div><div><p className="text-2xl font-black text-amber-100">{subjectPending.length}</p><p className="text-xs text-violet-200">Pending</p></div></div>}
+      <button type="button" className="w-full rounded-xl bg-violet-300 px-4 py-3 text-lg font-black text-[#21133f] hover:bg-violet-200 disabled:opacity-50" disabled={busy||!ready||!librarySubject||!subjectPending.length} onClick={()=>void startSubjectVideos()}>{subjectRunning?'Generating videos…':librarySubject&&subjectPending.length===0?'All subject videos saved':'✦ Generate '+(librarySubject?'subject videos':'videos')}</button>
+      <p className="text-xs text-violet-100">Hinglish voiceover · visual explanations · examples · notes &amp; practice. Aim: about 10 minutes per topic; actual duration is shown. Free local generation; initial model download can be 1–2 GB. Keep this tab open. Review before publishing.</p>
+      {subjectRunning&&<div className="space-y-2"><p className="text-sm text-emerald-100" role="status" aria-live="polite">{status}</p><progress className="w-full h-2 accent-violet-300" max={queueTotal||1} value={queueCompleted} aria-label="Subject video queue progress"/><p className="text-sm text-violet-200">{queueCompleted} of {queueTotal} queue items processed</p><button className="rounded-xl border border-violet-300/50 px-4 py-2 font-bold" onClick={()=>{stop.current=true;N('Pausing after current operation…');}}>Pause queue</button></div>}
+      <canvas ref={queueCanvas} width={1280} height={720} className={subjectRunning?'block w-full rounded-xl bg-[#101827]':'hidden'} aria-label="Generating video overview preview"/>
+      {queueSummary&&<p className="rounded-xl bg-[#110e29]/60 p-3 text-sm text-violet-100" role="status">{queueSummary}</p>}
+      {librarySubject&&<details open={subjectRunning||!!queueSummary}><summary className="cursor-pointer font-semibold">Chapter videos &amp; progress</summary><div className="mt-2 max-h-80 overflow-auto space-y-2">{subjectRows.map(row=>{const d=drafts[row.id],item=queueItems[row.id];const label=d?.published?'Published':d?.video?'Saved · review':item?.stage==='generating'?'Generating…':item?.stage==='failed'?'Needs retry':readyFilms[row.id]?'Prepared film · ready to save':'Pending';return <article key={row.id} className="rounded-xl bg-[#110e29]/60 px-3 py-3"><div className="flex flex-wrap items-center justify-between gap-2"><div className="min-w-0"><p className="font-bold break-words">{row.topic}</p><p className="text-xs text-violet-200">{label}{d?.durationSeconds!==undefined?' · '+durationLabel(d.durationSeconds):''}</p></div>{d?.video&&<button className="rounded-lg bg-violet-700 px-3 py-2 text-sm font-bold disabled:opacity-40" disabled={busy} onClick={()=>reviewSubjectVideo(row)}>Review video</button>}</div>{item?.detail&&<p className="mt-1 text-xs text-amber-200 break-words">{item.detail}</p>}</article>;})}</div></details>}
+    </section>
     <section className="rounded-2xl border border-emerald-300/40 bg-[#142c36] p-4 space-y-3">
       <h3 className="text-xl font-bold text-emerald-200">Class-wise syllabus &amp; videos</h3>
-      <label className="block font-bold">Class<select className={field} value={grade} disabled={busy} onChange={e=>{G(Number(e.target.value));LS('');S('All subjects');ST('All streams');Q('');C([]);U(null);P('');}}>{Array.from({length:12},(_,i)=><option key={i+1} value={i+1}>Class {i+1}</option>)}</select></label>
-      <p className="text-sm text-slate-200">Choose a subject, then Start video on any pending chapter. The chapter prompt is built automatically. Existing videos can be watched and reviewed. No paid provider is used by Start.</p>
+      <p className="text-sm text-slate-200">Review generated videos, upload your own, or create an individual topic below.</p>
       <label className="block text-sm">Video export mode<select className={field} value={renderMode} disabled={busy} onChange={e=>RM(e.target.value as RenderMode)}><option value="fast">Fast export (recommended Chrome / Edge)</option><option value="realtime">Compatibility recording (keep tab visible)</option></select></label>
       <p className="text-sm text-emerald-100" role="status">{status}</p>
-      <SyllabusBrowser rows={rows} grade={grade} subject={librarySubject} onSubject={name=>{LS(name);U(null);P('');}} disabled={busy}
+      <SyllabusBrowser rows={rows} grade={grade} subject={librarySubject} onSubject={chooseLibrarySubject} disabled={busy}
         isAvailable={row=>!!readyFilms[row.id]||!!drafts[row.id]?.video} availableLabel="videos ready"
         renderTopic={row=>{
           const film=readyFilms[row.id],d=drafts[row.id],story=d?.published?d.story:film?(originalScripts[row.id]||readyPack(row)||d?.story):(d?.story||originalScripts[row.id]||readyPack(row));
           const saved=!!d?.video,available=!!film||saved;
-          return <div className="space-y-2">
+          return <div id={'video-card-'+encodeURIComponent(row.id)} className="space-y-2 scroll-mt-6">
             <p className={'text-sm '+(available?'text-emerald-200':'text-slate-300')}>{d?.published?'Published to NOVA':d?.approved&&saved?'Approved · ready to publish':film?'Video ready · '+durationLabel(film.durationSeconds)+' · Hindi female':saved?'Saved video ready':story?'Script & notes ready · video pending':'Video not prepared yet'}</p>
             <div className="flex flex-wrap gap-2">
               {available&&<button className={btn} disabled={busy||!ready} onClick={()=>film?void openCompleted(row):view(row)}>Watch &amp; review</button>}
@@ -221,7 +322,7 @@ export default function BulkFactory({token}:{token:string}){
     <details ref={production} className="rounded-xl border border-slate-600 p-3 space-y-3"><summary className="cursor-pointer font-bold text-cyan-200 text-lg">Production catalog · create or upload more lessons</summary>
     <label className="block font-bold">Lesson length<select className={field} value={length} disabled={busy} onChange={e=>{L(e.target.value as LessonLength);C([]);}}><option value="full">Full lesson · 7–8 minutes (default)</option><option value="revision">Short concept revision · variable duration</option></select></label>
     <div className="grid sm:grid-cols-2 gap-2">
-      <label>Class<select className={field} disabled={busy} value={grade} onChange={e=>{G(Number(e.target.value));LS('');S('All subjects');ST('All streams');C([]);Q('');U(null);P('');}}>{Array.from({length:12},(_,i)=><option key={i+1} value={i+1}>{i+1}</option>)}</select></label>
+      <label>Class<select className={field} disabled={busy} value={grade} onChange={e=>chooseGrade(Number(e.target.value))}>{Array.from({length:12},(_,i)=><option key={i+1} value={i+1}>{i+1}</option>)}</select></label>
       <label>Subject<select className={field} disabled={busy} value={subject} onChange={e=>{S(e.target.value);C([]);}}>{['All subjects',...subjects].map(x=><option key={x}>{x}</option>)}</select></label>
     </div>
     {grade>=11&&<label>Stream<select className={field} disabled={busy} value={stream} onChange={e=>{ST(e.target.value);S('All subjects');C([]);}}>{['All streams','Science','Commerce','Humanities','Common'].map(x=><option key={x}>{x}</option>)}</select></label>}

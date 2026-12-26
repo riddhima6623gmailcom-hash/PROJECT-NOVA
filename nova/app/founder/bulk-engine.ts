@@ -1,3 +1,4 @@
+import { drawOverview } from './overview-visual.ts';
 import { conceptVisual } from './lesson-visuals.ts';
 import { drawSpace,prepareVisuals } from './space-visuals.ts';
 import { checkLength,type LessonLength } from './lesson-length.ts';
@@ -89,6 +90,7 @@ export function drawScene(canvas: HTMLCanvasElement, row: Row, story: Story, i: 
   c.fillStyle=palette[2];c.font='bold 20px Arial';c.fillText('NOVA  /  CLASS '+row.grade+'  /  '+row.subject.toUpperCase(),42,50,1195);
   c.fillRect(42,72,100,4);
   c.fillStyle='#fff';c.font='bold 46px Arial';lines(c,s.title,42,127,1180,53,2);
+  if(!drawOverview(c,s,progress,palette[2])){
   c.fillStyle='#ffffff0e';c.beginPath();c.roundRect(42,205,690,400,20);c.fill();c.beginPath();c.roundRect(755,205,483,400,20);c.fill();
   c.strokeStyle='#ffffff1a';c.lineWidth=1;c.stroke();
   c.font='600 18px Arial';c.fillStyle=palette[2];c.fillText('KEY IDEAS',66,235);
@@ -114,6 +116,7 @@ export function drawScene(canvas: HTMLCanvasElement, row: Row, story: Story, i: 
   } else {
     const n=Math.max(1,Math.min(4,s.points.length)); const step=Math.min(n-1,Math.floor(progress*n));
     for(let k=0;k<n;k++){const yy=247+k*77;c.fillStyle=k===step?'#6be0c0':'#526482';c.fillRect(790,yy,415,58);c.fillStyle=k===step?'#162d42':'#fff';c.font='bold 24px Arial';lines(c,s.points[k]||s.title,808,yy+25,385,26,2);}
+  }
   }
   c.fillStyle='#ffffff25';c.fillRect(42,650,1196,8);c.fillStyle='#70e4c1';c.fillRect(42,650,1196*(i+progress)/story.scenes.length,8);
   c.fillStyle='#bde9ec';c.font='20px Arial';c.fillText('Riddhima Joshi  •  NOVA Video Academy',42,695);c.textAlign='right';c.fillText('Scene '+(i+1)+' / '+story.scenes.length,1238,695);c.restore();
