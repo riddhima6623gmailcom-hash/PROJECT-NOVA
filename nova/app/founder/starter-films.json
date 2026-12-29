@@ -353,5 +353,89 @@
         "sha256": "32e07a809ad82e236c8d9a2d2da0cf60adc51ebd4edb3bb6d012a46d6b3215bb"
       }
     ]
+  },
+  "nova-6-English-Poorvi-The Raven and the Fox": {
+    "revision": "hinglish-female-v3",
+    "durationSeconds": 541.533333,
+    "bytes": 6076569,
+    "sha256": "454b364292ba188e2dc2b0ffdc1ff91c67ce3484214a2674f79c152297751ba8",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-english-raven/film-00.part",
+        "bytes": 1572864,
+        "sha256": "14ee94a8e20dfab672c5a59846239b1d032996e5c9fef52b4db1944d5e95fbe3"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-english-raven/film-01.part",
+        "bytes": 1572864,
+        "sha256": "c8abd4aa6a1a6f962e13cd39f8e2c9c8d88ae850013cb96a72336cef9a7b8715"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-english-raven/film-02.part",
+        "bytes": 1572864,
+        "sha256": "b003f0a75f110740f841c7531531db07b1a7f44e04d8819f5828b71230331638"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-english-raven/film-03.part",
+        "bytes": 1357977,
+        "sha256": "28eb3a3df502355bd8e652d2320afcda4b8a12f2785adc2f7589bc4da7f24104"
+      }
+    ]
+  },
+  "nova-6-English-Poorvi-Rama to the Rescue": {
+    "revision": "hinglish-female-v3",
+    "durationSeconds": 532.267,
+    "bytes": 5839227,
+    "sha256": "fcdcb6b157acfb310bca1ac33014dcb2099d007b19b1127305f0bf2cbff6460b",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-english-rescue/film-00.part",
+        "bytes": 1572864,
+        "sha256": "d8439a2358a813ba17bb76dc8da0cfd9d935d03afb36b998b112119b52fde181"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-english-rescue/film-01.part",
+        "bytes": 1572864,
+        "sha256": "43baaca7965dd91656b8a11baa16475350515f0f63e9b0624802ae9501039fd4"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-english-rescue/film-02.part",
+        "bytes": 1572864,
+        "sha256": "c93bdc5b273df447dbc6f95af32fdfd3949342bb3cdce4e77753fb6c7fa0d57d"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-english-rescue/film-03.part",
+        "bytes": 1120635,
+        "sha256": "2af39e6ab3e65acea0aa9517c5031d21a192311c0e15e4ad5b80114c21fddc23"
+      }
+    ]
+  },
+  "nova-6-English-Poorvi-The Unlikely Best Friends": {
+    "revision": "hinglish-female-v3",
+    "durationSeconds": 548.333333,
+    "bytes": 6176883,
+    "sha256": "1be1f63de7d6cb27caf14c56cf51f260d20f5864c880c75712c31f9bf874376f",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-english-friends/film-00.part",
+        "bytes": 1572864,
+        "sha256": "8f5e0dc5e2d0fdb259f4e3f9da531a8aef7af05e9f882e0224196d3d52dd572c"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-english-friends/film-01.part",
+        "bytes": 1572864,
+        "sha256": "3291e925c75dd7f4245a9cef71244b8b3889ba35ccc792343d6db18bfa9d41fc"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-english-friends/film-02.part",
+        "bytes": 1572864,
+        "sha256": "9aef886e463d31260b850d87226b3b949593a8bc522f0416e0cf25ea5fb8cd90"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-english-friends/film-03.part",
+        "bytes": 1458291,
+        "sha256": "26e8f6e678d10600f490cd2eb6116087745a169ac10dda096392beb4bc1a8ed2"
+      }
+    ]
   }
 }
