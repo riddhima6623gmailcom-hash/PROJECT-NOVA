@@ -6181,5 +6181,703 @@
         ]
       }
     }
+  },
+  {
+    "id": "nova-6-English-Poorvi-The Winner",
+    "key": "g06-auto-eng-06",
+    "grade": 6,
+    "subject": "English",
+    "chapter": "Sports and Wellness",
+    "topic": "The Winner",
+    "targetSeconds": 600,
+    "story": {
+      "title": "The Winner",
+      "scenes": [
+        {
+          "title": "A game outdoors",
+          "points": [
+            "The poem explores outdoor play and approaching darkness."
+          ],
+          "narration": "कल्पना करो शाम के समय बच्चे मैदान में खेल रहे हैं। आसमान की रोशनी धीरे धीरे बदलती है और खेल खत्म होने का समय पास आता है। द विनर पोएम हमें इसी अनुभव के बारे में सोचने देती है। पढ़ते समय देखो कि खेल और प्रकृति का रिश्ता कैसे दिखता है। अपने मन में मैदान का दृश्य बनाओ। क्या तुम गेंद की आवाज सुन सकते हो? क्या आसमान का रंग बदलता हुआ महसूस होता है? ऐसा दृश्य पढ़ने से पहले विषय की भावना को समझने में मदद करता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "A game outdoors",
+            "detail": "The poem explores outdoor play and approaching darkness."
+          },
+          "pictures": [
+            "court",
+            "shuttle",
+            "fair-play"
+          ]
+        },
+        {
+          "title": "Imagery",
+          "points": [
+            "Imagery creates pictures through sensory details."
+          ],
+          "narration": "इमेजरी ऐसे शब्दों का इस्तेमाल है जिनसे दिमाग में तस्वीर बनती है। मैदान की घास, बदलती रोशनी और खेल की आवाज जैसे अपने उदाहरण सोचो। पाठ पढ़ते समय ऐसे शब्द खोजो जो तुम्हें कोई दृश्य देखने या कोई आवाज सुनने का अनुभव दें। एक वाक्य में केवल शाम लिखना और दूसरे में धीमी होती रोशनी का वर्णन करना अलग असर पैदा करता है। दूसरे वाक्य में पाठक खुद जगह की कल्पना कर सकता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Imagery",
+            "detail": "Imagery creates pictures through sensory details."
+          },
+          "pictures": [
+            "shuttle",
+            "fair-play",
+            "sport"
+          ]
+        },
+        {
+          "title": "Time as a theme",
+          "points": [
+            "Even enjoyable moments have an ending."
+          ],
+          "narration": "खेलते हुए समय जल्दी बीतता हुआ लगता है। जब अंधेरा आने लगता है तो बच्चे खेल रोकते हैं। इस अनुभव में समय का महत्व दिखता है। पोएम का आनंद केवल स्कोर में नहीं बल्कि साथ खेलने और उस पल को महसूस करने में हो सकता है। समय का अनुभव घड़ी के अंक से अलग भी होता है। मजेदार गतिविधि में हमें लगता है कि मिनट जल्दी बीते। यही अनुभव कविता के बड़े विचार से जुड़ सकता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Time as a theme",
+            "detail": "Even enjoyable moments have an ending."
+          },
+          "pictures": [
+            "fair-play",
+            "sport",
+            "court"
+          ]
+        },
+        {
+          "title": "Meaning of the title",
+          "points": [
+            "A title may have a playful symbolic meaning."
+          ],
+          "narration": "विनर सुनते ही हमें किसी प्रतियोगिता का विजेता याद आता है। लेकिन पोएम में टाइटल का मतलब केवल किसी खिलाड़ी की जीत नहीं भी हो सकता है। पढ़कर देखो कि खेल समाप्त करने वाली चीज क्या है। अपनी व्याख्या को पाठ के संकेतों से जोड़ो। किसी पोएम का टाइटल पढ़कर पहला अनुमान बनाओ। बाद में कविता खत्म करके अनुमान जांचो। यदि पहले की समझ बदले तो यह अच्छी रीडिंग का हिस्सा है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Meaning of the title",
+            "detail": "A title may have a playful symbolic meaning."
+          },
+          "pictures": [
+            "sport",
+            "court",
+            "shuttle"
+          ]
+        },
+        {
+          "title": "Mood",
+          "points": [
+            "Mood is the feeling created for the reader."
+          ],
+          "narration": "मूड उस एहसास का नाम है जो पढ़ते समय हमारे मन में बनता है। बाहर खेलना खुशी और उत्साह जगा सकता है। शाम का बदलना शांत या थोड़ा उदास अहसास दे सकता है। अपनी पसंद का मूड बताओ और उसके पीछे कोई सही संकेत खोजो। मूड के सवाल में केवल खुशी या उदासी लिखना अधूरा हो सकता है। बताओ कि कौन सा दृश्य या शब्द वह भावना बनाता है। पाठ से संबंध जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Mood",
+            "detail": "Mood is the feeling created for the reader."
+          },
+          "pictures": [
+            "court",
+            "shuttle",
+            "fair-play"
+          ]
+        },
+        {
+          "title": "Personification",
+          "points": [
+            "Human qualities can be given to an idea or object."
+          ],
+          "narration": "जब हम कहते हैं कि शाम ने मैदान को चुप कर दिया, तो शाम को एक इंसान जैसी हरकत दे रहे हैं। यह एक नया उदाहरण है। कविता में ऐसी भाषा का असर समझो। यह जरूरी नहीं कि शब्दों को हमेशा सचमुच की घटना मान लिया जाए। पर्सोनिफिकेशन पहचानने के लिए पूछो कि क्या कोई निर्जीव चीज इंसान की तरह काम कर रही है। यदि हां, तो उस तुलना का भाव समझो। हर रूपक को वास्तविक घटना मत समझो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Personification",
+            "detail": "Human qualities can be given to an idea or object."
+          },
+          "pictures": [
+            "shuttle",
+            "fair-play",
+            "sport"
+          ]
+        },
+        {
+          "title": "Description",
+          "points": [
+            "Specific details make writing vivid."
+          ],
+          "narration": "एक साधारण वाक्य है बच्चे खेले। इसे बेहतर बनाने के लिए जगह, समय और कोई आवाज जोड़ सकते हो। जैसे शाम के मैदान में गेंद की टप्प की आवाज सुनाई दी। यह किसी पोएम की लाइन नहीं, हमारा अपना उदाहरण है। ऐसे विवरण से दृश्य साफ होता है। विवरण में सबसे महत्वपूर्ण दो बातों को चुनो। बहुत सारे विशेषण जोड़कर वाक्य भारी मत बनाओ। सही क्रिया और एक सटीक विवरण अक्सर दृश्य को मजबूत बनाते हैं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Description",
+            "detail": "Specific details make writing vivid."
+          },
+          "pictures": [
+            "fair-play",
+            "sport",
+            "court"
+          ]
+        },
+        {
+          "title": "Answer with evidence",
+          "points": [
+            "Give your interpretation and support it."
+          ],
+          "narration": "अगर सवाल आए कि पोएम का टाइटल क्यों अच्छा है, तो सिर्फ कहो कि यह अच्छी पोएम है, ऐसा मत करना। पहले अपनी समझ लिखो। फिर खेल, समय या अंधेरे के बारे में पाठ का संकेत चुनो। अंत में बताओ कि संकेत तुम्हारी बात को कैसे साबित करता है। यदि दो विद्यार्थियों की व्याख्या अलग हो तो दोनों पाठ से आधार दे सकते हैं। कविता समझने में सटीक संकेत और तार्किक कारण महत्वपूर्ण होते हैं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Answer with evidence",
+            "detail": "Give your interpretation and support it."
+          },
+          "pictures": [
+            "sport",
+            "court",
+            "shuttle"
+          ]
+        },
+        {
+          "title": "A changing scene",
+          "points": [
+            "Describe the same playground at two different times."
+          ],
+          "narration": "अपने शब्दों में दो छोटे दृश्य सोचो। पहले दृश्य में शाम की हल्की धूप है, बच्चे मैदान में गेंद के पीछे दौड़ रहे हैं और खेल का उत्साह है। दूसरे दृश्य में आसमान गहरा होता जा रहा है और बच्चे घर जाने के लिए तैयार हैं। ध्यान दो कि जगह वही है लेकिन समय और एहसास बदल गए हैं। पहले दृश्य के लिए एक्टिव और जॉयफुल जैसे शब्द चुन सकते हो। दूसरे के लिए क्वाइट या कैल्म जैसे शब्द ठीक हो सकते हैं। इन नए उदाहरणों से समझ आता है कि पोएम में समय और दृश्य के बदलाव का कितना असर हो सकता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "A changing scene",
+            "detail": "Describe the same playground at two different times."
+          },
+          "pictures": [
+            "court",
+            "shuttle",
+            "fair-play"
+          ]
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "Language that helps a reader imagine sensory experience."
+          ],
+          "narration": "ऐसे शब्द जिनसे तस्वीर, आवाज या कोई अनुभव दिमाग में बन सके। उदाहरण में मैदान की घास और गेंद की आवाज याद करो। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Practice 1",
+            "detail": "Language that helps a reader imagine sensory experience."
+          },
+          "pictures": [
+            "court",
+            "shuttle",
+            "fair-play"
+          ],
+          "exercise": {
+            "questionHindi": "इमेजरी क्या होती है?",
+            "prompt": "What is imagery?",
+            "answer": "Language that helps a reader imagine sensory experience.",
+            "answerHindi": "ऐसे शब्द जिनसे तस्वीर, आवाज या कोई अनुभव दिमाग में बन सके। उदाहरण में मैदान की घास और गेंद की आवाज याद करो। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।"
+          },
+          "quiz": {
+            "question": "What is imagery?",
+            "answer": "Language that helps a reader imagine sensory experience."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "Approaching darkness brings the playtime to an end."
+          ],
+          "narration": "शाम बढ़ने पर रोशनी कम होती है। समय बदलता है और बच्चों को खेल रोकना पड़ता है। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Practice 2",
+            "detail": "Approaching darkness brings the playtime to an end."
+          },
+          "pictures": [
+            "shuttle",
+            "fair-play",
+            "sport"
+          ],
+          "exercise": {
+            "questionHindi": "खेल खत्म होने का क्या कारण है?",
+            "prompt": "Why does outdoor play end?",
+            "answer": "Approaching darkness brings the playtime to an end.",
+            "answerHindi": "शाम बढ़ने पर रोशनी कम होती है। समय बदलता है और बच्चों को खेल रोकना पड़ता है। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।"
+          },
+          "quiz": {
+            "question": "Why does outdoor play end?",
+            "answer": "Approaching darkness brings the playtime to an end."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "It can point to a larger idea beyond the literal meaning."
+          ],
+          "narration": "टाइटल सिर्फ स्कोर का विजेता नहीं बताता। समय और प्रकृति जैसे बड़े विचार से जुड़ सकता है। अपनी बात पाठ से समझाओ। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Practice 3",
+            "detail": "It can point to a larger idea beyond the literal meaning."
+          },
+          "pictures": [
+            "fair-play",
+            "sport",
+            "court"
+          ],
+          "exercise": {
+            "questionHindi": "टाइटल का प्रतीक वाला अर्थ क्या हो सकता है?",
+            "prompt": "How can a title be symbolic?",
+            "answer": "It can point to a larger idea beyond the literal meaning.",
+            "answerHindi": "टाइटल सिर्फ स्कोर का विजेता नहीं बताता। समय और प्रकृति जैसे बड़े विचार से जुड़ सकता है। अपनी बात पाठ से समझाओ। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।"
+          },
+          "quiz": {
+            "question": "How can a title be symbolic?",
+            "answer": "It can point to a larger idea beyond the literal meaning."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Recall the key ideas and complete the practice."
+          ],
+          "narration": "आज हमने द विनर को खेल, समय और प्रकृति के संदर्भ में पढ़ा। इमेजरी, मूड, पर्सोनिफिकेशन और प्रतीक के विचार सीखे। बाहर खेलना आनंद का अनुभव है और समय बदलने पर खेल समाप्त हो सकता है। कविता की व्याख्या में पाठ का आधार रखना जरूरी है। अब स्क्रीन के मुख्य बिंदुओं को देखकर अपनी नोटबुक में तीन जरूरी शब्द और उनके अर्थ लिखो। फिर आज के पाठ से एक ऐसा विचार चुनो जिसे तुम किसी दोस्त को समझा सकते हो। बिना वीडियो देखे दो वाक्य बोलकर अपनी समझ जांचो। अगर किसी शब्द का अर्थ साफ नहीं है तो नोट्स खोलकर उसे फिर पढ़ो। पाठ के अभ्यास सवाल अपने शब्दों में हल करो। मूल पाठ को साथ में पढ़ना मत भूलना।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Recap and revision",
+            "detail": "Recall the key ideas and complete the practice."
+          },
+          "pictures": [
+            "court",
+            "shuttle",
+            "fair-play"
+          ]
+        }
+      ],
+      "study": {
+        "summary": "NOVA guided revision: The Winner. Read the assigned text alongside the lesson.",
+        "sections": [
+          {
+            "title": "A game outdoors",
+            "body": "The poem explores outdoor play and approaching darkness."
+          },
+          {
+            "title": "Imagery",
+            "body": "Imagery creates pictures through sensory details."
+          },
+          {
+            "title": "Time as a theme",
+            "body": "Even enjoyable moments have an ending."
+          },
+          {
+            "title": "Meaning of the title",
+            "body": "A title may have a playful symbolic meaning."
+          },
+          {
+            "title": "Mood",
+            "body": "Mood is the feeling created for the reader."
+          },
+          {
+            "title": "Personification",
+            "body": "Human qualities can be given to an idea or object."
+          },
+          {
+            "title": "Description",
+            "body": "Specific details make writing vivid."
+          },
+          {
+            "title": "Answer with evidence",
+            "body": "Give your interpretation and support it."
+          },
+          {
+            "title": "A changing scene",
+            "body": "Describe the same playground at two different times."
+          },
+          {
+            "title": "Practice 1",
+            "body": "Language that helps a reader imagine sensory experience."
+          },
+          {
+            "title": "Practice 2",
+            "body": "Approaching darkness brings the playtime to an end."
+          },
+          {
+            "title": "Practice 3",
+            "body": "It can point to a larger idea beyond the literal meaning."
+          },
+          {
+            "title": "Recap and revision",
+            "body": "Recall the key ideas and complete the practice."
+          }
+        ],
+        "practice": [
+          {
+            "question": "What is imagery?",
+            "answer": "Language that helps a reader imagine sensory experience."
+          },
+          {
+            "question": "Why does outdoor play end?",
+            "answer": "Approaching darkness brings the playtime to an end."
+          },
+          {
+            "question": "How can a title be symbolic?",
+            "answer": "It can point to a larger idea beyond the literal meaning."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-6-English-Poorvi-Ila Sachani: Embroidering Dreams with her Feet",
+    "key": "g06-auto-eng-10",
+    "grade": 6,
+    "subject": "English",
+    "chapter": "Culture and Tradition",
+    "topic": "Ila Sachani: Embroidering Dreams with her Feet",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Ila Sachani: Embroidering Dreams with her Feet",
+      "scenes": [
+        {
+          "title": "Meet the artist",
+          "points": [
+            "Ila Sachani is a skilled embroidery artist who learned to use her feet."
+          ],
+          "narration": "इला सचानी की कहानी एक कुशल कलाकार के बारे में है। उन्होंने अपने पैरों की मदद से कढ़ाई का कौशल सीखा। इस पाठ को पढ़ते समय हमारा ध्यान उनकी कला, अभ्यास और परिवार के सहयोग पर है। किसी व्यक्ति को केवल उसकी शारीरिक स्थिति से पहचानना ठीक नहीं। किसी कलाकार से परिचय देते समय उसका काम बताना जरूरी है। इला को एक कुशल कलाकार के रूप में पहचानना पाठ की समझ का पहला कदम है। उनकी अपनी पसंद और अनुभव भी मायने रखते हैं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "Meet the artist",
+            "detail": "Ila Sachani is a skilled embroidery artist who learned to use her feet."
+          },
+          "pictures": [
+            "craft",
+            "culture",
+            "book"
+          ]
+        },
+        {
+          "title": "What is embroidery?",
+          "points": [
+            "Embroidery decorates fabric using stitches and thread."
+          ],
+          "narration": "एम्ब्रॉयडरी यानी कढ़ाई। इसमें कपड़े पर धागे और टांकों से डिजाइन बनाए जाते हैं। गुजरात की कला की अलग परंपराएं हैं। किसी कलाकार के काम में रंग और पैटर्न के अलावा धैर्य और नियंत्रण भी होता है। यह कौशल सीखने में समय और अभ्यास लगता है। कढ़ाई में एक छोटा पैटर्न बार बार अलग रंगों में बनाया जा सकता है। पैटर्न पहचानना और सही क्रम रखना कला की स्किल है। अपने आसपास किसी कपड़े पर बने डिजाइन को ध्यान से देख सकते हो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "What is embroidery?",
+            "detail": "Embroidery decorates fabric using stitches and thread."
+          },
+          "pictures": [
+            "culture",
+            "book",
+            "craft"
+          ]
+        },
+        {
+          "title": "Family and support",
+          "points": [
+            "Encouragement and access help skills develop."
+          ],
+          "narration": "जब कोई नया कौशल सीखता है तो सही साधन और सहयोग बहुत महत्वपूर्ण होते हैं। परिवार प्रोत्साहन दे सकता है और तरीका सीखने में मदद कर सकता है। इला की कहानी पढ़ते समय परिवार के सहयोग के उदाहरण खोजो। सफलता को केवल अकेले संघर्ष की कहानी मत बनाओ। सहयोग का अर्थ किसी के सारे काम अपने आप करना नहीं है। सही साधन और अवसर देकर व्यक्ति को अपनी तरह काम करने देना भी सहयोग है। पाठ में इस तरह के संकेत खोजो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "Family and support",
+            "detail": "Encouragement and access help skills develop."
+          },
+          "pictures": [
+            "book",
+            "craft",
+            "culture"
+          ]
+        },
+        {
+          "title": "Accessibility",
+          "points": [
+            "Different methods can make activities accessible."
+          ],
+          "narration": "एक ही काम करने के कई तरीके हो सकते हैं। कोई छात्र पेंसिल पकड़ने के लिए सहायक साधन इस्तेमाल कर सकता है। कोई अपने काम को किसी अलग ढंग से व्यवस्थित कर सकता है। एक्सेसिबिलिटी का मतलब अवसर और सही साधन उपलब्ध होना है, दया दिखाना नहीं। मान लो स्कूल का कोई सामान ऐसी जगह रखा है जहां हर छात्र पहुंच नहीं सकता। व्यवस्था बदलने से अधिक छात्र उसे इस्तेमाल कर सकते हैं। यह एक्सेसिबिलिटी का एक साधारण उदाहरण है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "Accessibility",
+            "detail": "Different methods can make activities accessible."
+          },
+          "pictures": [
+            "craft",
+            "culture",
+            "book"
+          ]
+        },
+        {
+          "title": "Perseverance",
+          "points": [
+            "Persistence means continuing to learn through difficulty."
+          ],
+          "narration": "पर्सिवियरेंस का अर्थ मुश्किल के बावजूद सीखते रहने की कोशिश है। कोई डिजाइन पहली बार में सही न बने तो उसे सुधारना अभ्यास का हिस्सा होता है। इसका मतलब यह नहीं कि हर मुश्किल सिर्फ मेहनत से हल हो जाती है। सहायता, अवसर और अच्छे संसाधन भी जरूरी होते हैं। किसी नई स्किल में सुधार हमेशा सीधी रेखा की तरह नहीं होता। कभी मुश्किल आ सकती है और कभी मदद चाहिए होती है। कोशिश जारी रखने और सही सहयोग पाने में कोई शर्म नहीं है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "Perseverance",
+            "detail": "Persistence means continuing to learn through difficulty."
+          },
+          "pictures": [
+            "culture",
+            "book",
+            "craft"
+          ]
+        },
+        {
+          "title": "Biography",
+          "points": [
+            "A biography describes a real person's life and achievements."
+          ],
+          "narration": "बायोग्राफी किसी वास्तविक व्यक्ति के जीवन के बारे में लिखी जाती है। लेखक उसके अनुभव, कौशल और घटनाओं को समझाता है। कहानी की तरह इसमें क्रम हो सकता है, लेकिन तथ्य सही होना जरूरी है। ऐसे नाम, तारीख या पुरस्कार अपने आप मत जोड़ो जो पाठ में दिए नहीं हैं। बायोग्राफी में लेखक किसी व्यक्ति के जीवन की महत्वपूर्ण बात चुनता है। पाठक को यह पहचानना चाहिए कि कौन सी घटना का संबंध व्यक्ति के काम या बदलाव से है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "Biography",
+            "detail": "A biography describes a real person's life and achievements."
+          },
+          "pictures": [
+            "book",
+            "craft",
+            "culture"
+          ]
+        },
+        {
+          "title": "Respectful words",
+          "points": [
+            "Focus on skills, agency and choices."
+          ],
+          "narration": "किसी व्यक्ति के बारे में लिखते समय उसका नाम और कौशल बताओ। कलाकार को केवल प्रेरणा का साधन समझने की बजाय उसकी अपनी पसंद और मेहनत का सम्मान करो। जैसे इला एक कुशल कढ़ाई कलाकार हैं। यह वाक्य उनके काम को साफ तरीके से बताता है। सम्मानजनक भाषा में किसी की क्षमता को कम करके नहीं दिखाया जाता। हम सही तथ्य बताते हैं और व्यक्ति के अपने काम पर ध्यान देते हैं। अच्छे उत्तर में यही स्पष्ट होना चाहिए।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "Respectful words",
+            "detail": "Focus on skills, agency and choices."
+          },
+          "pictures": [
+            "craft",
+            "culture",
+            "book"
+          ]
+        },
+        {
+          "title": "The title and central idea",
+          "points": [
+            "The title connects art, dreams and an individual way of working."
+          ],
+          "narration": "एम्ब्रॉयडरिंग ड्रीम्स में ड्रीम्स शब्द आशाओं और लक्ष्य से जुड़ता है। यह टाइटल कला और जीवन की यात्रा को एक साथ सोचने का मौका देता है। अपने जवाब में बताओ कि कलाकार का कौशल क्या है और सहयोग तथा अभ्यास का उसके काम से क्या संबंध है। ड्रीम्स का मतलब यहां नींद में देखे जाने वाले सपने नहीं बल्कि आकांक्षाएं हो सकता है। संदर्भ की मदद से दोनों अर्थों में सही अर्थ चुनो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "The title and central idea",
+            "detail": "The title connects art, dreams and an individual way of working."
+          },
+          "pictures": [
+            "culture",
+            "book",
+            "craft"
+          ]
+        },
+        {
+          "title": "An accessible art table",
+          "points": [
+            "Support can help people participate without taking over their work."
+          ],
+          "narration": "एक नया उदाहरण सोचो। स्कूल के कला कार्यक्रम में धागे, कागज और रंग ऊंची मेज पर रखे हैं। कुछ बच्चों के लिए वहां तक पहुंचना आसान नहीं है। शिक्षक सामान अलग ऊंचाई पर व्यवस्थित करते हैं और बच्चों को अपनी पसंद से काम करने देते हैं। यहां शिक्षक ने बच्चों की जगह पूरी कला नहीं बनाई। उन्होंने जगह को अधिक उपयोगी बनाया। अब हर बच्चे को अपनी स्किल दिखाने का मौका है। इस उदाहरण में सहयोग और एक्सेसिबिलिटी दोनों समझ आते हैं। इला की कहानी का जवाब लिखते समय भी कौशल, परिवार का समर्थन और व्यक्ति की अपनी मेहनत को सम्मान के साथ जोड़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "An accessible art table",
+            "detail": "Support can help people participate without taking over their work."
+          },
+          "pictures": [
+            "craft",
+            "culture",
+            "book"
+          ]
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "Decoration of fabric with stitches and thread."
+          ],
+          "narration": "कपड़े पर धागे और टांकों से सुंदर डिजाइन बनाना। यह एक कलात्मक कौशल है। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "Practice 1",
+            "detail": "Decoration of fabric with stitches and thread."
+          },
+          "pictures": [
+            "craft",
+            "culture",
+            "book"
+          ],
+          "exercise": {
+            "questionHindi": "एम्ब्रॉयडरी क्या होती है?",
+            "prompt": "What is embroidery?",
+            "answer": "Decoration of fabric with stitches and thread.",
+            "answerHindi": "कपड़े पर धागे और टांकों से सुंदर डिजाइन बनाना। यह एक कलात्मक कौशल है। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।"
+          },
+          "quiz": {
+            "question": "What is embroidery?",
+            "answer": "Decoration of fabric with stitches and thread."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "Making activities and opportunities usable for people with different needs."
+          ],
+          "narration": "ऐसे साधन और अवसर उपलब्ध करना जिनसे अलग जरूरतों वाले लोग भाग ले सकें। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "Practice 2",
+            "detail": "Making activities and opportunities usable for people with different needs."
+          },
+          "pictures": [
+            "culture",
+            "book",
+            "craft"
+          ],
+          "exercise": {
+            "questionHindi": "एक्सेसिबिलिटी का क्या मतलब है?",
+            "prompt": "What does accessibility mean?",
+            "answer": "Making activities and opportunities usable for people with different needs.",
+            "answerHindi": "ऐसे साधन और अवसर उपलब्ध करना जिनसे अलग जरूरतों वाले लोग भाग ले सकें। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।"
+          },
+          "quiz": {
+            "question": "What does accessibility mean?",
+            "answer": "Making activities and opportunities usable for people with different needs."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "It describes the life and work of a real person."
+          ],
+          "narration": "इसमें वास्तविक कलाकार इला सचानी के जीवन, कला और सीखने के अनुभवों का वर्णन है। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "Practice 3",
+            "detail": "It describes the life and work of a real person."
+          },
+          "pictures": [
+            "book",
+            "craft",
+            "culture"
+          ],
+          "exercise": {
+            "questionHindi": "यह पाठ बायोग्राफी क्यों है?",
+            "prompt": "Why is this text a biography?",
+            "answer": "It describes the life and work of a real person.",
+            "answerHindi": "इसमें वास्तविक कलाकार इला सचानी के जीवन, कला और सीखने के अनुभवों का वर्णन है। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।"
+          },
+          "quiz": {
+            "question": "Why is this text a biography?",
+            "answer": "It describes the life and work of a real person."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Recall the key ideas and complete the practice."
+          ],
+          "narration": "आज हमने इला सचानी की कला, परिवार का समर्थन, एक्सेसिबिलिटी और अभ्यास की अहमियत समझी। बायोग्राफी वास्तविक व्यक्ति के जीवन और काम का वर्णन है। व्यक्ति की अपनी पहचान और कौशल का आदर करना जरूरी है। टाइटल कला और आकांक्षाओं को जोड़ता है। अब स्क्रीन के मुख्य बिंदुओं को देखकर अपनी नोटबुक में तीन जरूरी शब्द और उनके अर्थ लिखो। फिर आज के पाठ से एक ऐसा विचार चुनो जिसे तुम किसी दोस्त को समझा सकते हो। बिना वीडियो देखे दो वाक्य बोलकर अपनी समझ जांचो। अगर किसी शब्द का अर्थ साफ नहीं है तो नोट्स खोलकर उसे फिर पढ़ो। पाठ के अभ्यास सवाल अपने शब्दों में हल करो। मूल पाठ को साथ में पढ़ना मत भूलना।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "Recap and revision",
+            "detail": "Recall the key ideas and complete the practice."
+          },
+          "pictures": [
+            "craft",
+            "culture",
+            "book"
+          ]
+        }
+      ],
+      "study": {
+        "summary": "NOVA guided revision: Ila Sachani: Embroidering Dreams with her Feet. Read the assigned text alongside the lesson.",
+        "sections": [
+          {
+            "title": "Meet the artist",
+            "body": "Ila Sachani is a skilled embroidery artist who learned to use her feet."
+          },
+          {
+            "title": "What is embroidery?",
+            "body": "Embroidery decorates fabric using stitches and thread."
+          },
+          {
+            "title": "Family and support",
+            "body": "Encouragement and access help skills develop."
+          },
+          {
+            "title": "Accessibility",
+            "body": "Different methods can make activities accessible."
+          },
+          {
+            "title": "Perseverance",
+            "body": "Persistence means continuing to learn through difficulty."
+          },
+          {
+            "title": "Biography",
+            "body": "A biography describes a real person's life and achievements."
+          },
+          {
+            "title": "Respectful words",
+            "body": "Focus on skills, agency and choices."
+          },
+          {
+            "title": "The title and central idea",
+            "body": "The title connects art, dreams and an individual way of working."
+          },
+          {
+            "title": "An accessible art table",
+            "body": "Support can help people participate without taking over their work."
+          },
+          {
+            "title": "Practice 1",
+            "body": "Decoration of fabric with stitches and thread."
+          },
+          {
+            "title": "Practice 2",
+            "body": "Making activities and opportunities usable for people with different needs."
+          },
+          {
+            "title": "Practice 3",
+            "body": "It describes the life and work of a real person."
+          },
+          {
+            "title": "Recap and revision",
+            "body": "Recall the key ideas and complete the practice."
+          }
+        ],
+        "practice": [
+          {
+            "question": "What is embroidery?",
+            "answer": "Decoration of fabric with stitches and thread."
+          },
+          {
+            "question": "What does accessibility mean?",
+            "answer": "Making activities and opportunities usable for people with different needs."
+          },
+          {
+            "question": "Why is this text a biography?",
+            "answer": "It describes the life and work of a real person."
+          }
+        ]
+      }
+    }
   }
 ]

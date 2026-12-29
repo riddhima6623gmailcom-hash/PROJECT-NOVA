@@ -536,5 +536,71 @@
         "sha256": "b46994841f859bbb7b9e115577eb9952166e148f18315cff6cb853db4d446675"
       }
     ]
+  },
+  "nova-6-English-Poorvi-The Winner": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 532.4,
+    "bytes": 6406816,
+    "sha256": "f0580b3b2b17f689bfb3efe0bbf4903d714a2ea71e63c20747b6d9e5d6e88fc1",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-06/film-00.part",
+        "bytes": 1572864,
+        "sha256": "3b9e476d31d2a0503b1f4c41612d26c6730ccbfc0adbbace263ff8583fe7d87f"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-06/film-01.part",
+        "bytes": 1572864,
+        "sha256": "f70ce63227ea74366bbb7c5717893c4ece565714f3ff241fa546f7cb8a70e38f"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-06/film-02.part",
+        "bytes": 1572864,
+        "sha256": "64c7d098e9efbb7b684430784b6ad7704a68b4f054b210c0c6978e8f1c409d4e"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-06/film-03.part",
+        "bytes": 1572864,
+        "sha256": "6cf083fec4c4a061469f57a99f10772e3eda76af02cfedb75553152be49ee30b"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-06/film-04.part",
+        "bytes": 115360,
+        "sha256": "89827c57bcd4b73e711e7596213c40d2db0671a8650e2069f01bbf84c30fbc73"
+      }
+    ]
+  },
+  "nova-6-English-Poorvi-Ila Sachani: Embroidering Dreams with her Feet": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 545.4,
+    "bytes": 6783445,
+    "sha256": "6868832743c80dc29d4020eb82045708583efa37f3a490663696ab01bdcf1b4e",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-10/film-00.part",
+        "bytes": 1572864,
+        "sha256": "319c171a096f219e59c18bb3b932f9c2dbf08d4fdb688e6a26ff760a1a57b19c"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-10/film-01.part",
+        "bytes": 1572864,
+        "sha256": "8143c4a85b42fe79ac233ec61b7bd20edb22af6f289ddc87007022e949e56b3c"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-10/film-02.part",
+        "bytes": 1572864,
+        "sha256": "cc6b4c272ab0641a350864b76599bccc0d802c173b8210fc3a76308e86d49bb9"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-10/film-03.part",
+        "bytes": 1572864,
+        "sha256": "f1ee68b0118ea85aeef076758cf29bfedef0a0df880946da1ba972979617355c"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-10/film-04.part",
+        "bytes": 491989,
+        "sha256": "f994000735bcb6bec2d7a83bfc8e2cc8176ad28ea0e3b914c7e79838b616d383"
+      }
+    ]
   }
 }
