@@ -86,19 +86,17 @@ export default function Home() {
     "w-full rounded-2xl border border-white/15 bg-white/5 p-4 text-white outline-none focus:border-violet-400";
 
   return (
-    <main data-theme={light ? "light" : "dark"} className="nova-shell min-h-screen text-white px-3 sm:px-6 py-5 sm:py-10 font-sans">
+    <main data-theme={light ? "light" : "dark"} className="nova-shell nova-home min-h-screen text-white px-4 sm:px-6 py-5 sm:py-8 font-sans">
       <div className="mx-auto max-w-6xl">
 
-        <header className="flex flex-wrap items-center justify-between gap-3 mb-7 sm:mb-12">
+        <header className="nova-home-header flex flex-wrap items-center justify-between gap-3 mb-7 sm:mb-10">
           <div className="flex items-center gap-3">
             <Image src={novaWings} alt="NOVA logo" width={96} height={96} className="rounded-2xl shrink-0 w-14 h-14 sm:w-20 sm:h-20" priority />
             <div>
             <h1 className="text-2xl sm:text-3xl font-bold tracking-[0.15em] text-violet-300">
               ✦ NOVA
             </h1>
-            <p className="text-xs tracking-widest text-slate-400 mt-2">
-              LEARN. EXPLORE. EVOLVE.
-            </p><p className="font-bold text-violet-300 mt-2">Founded by Riddhima Joshi</p>
+            <p className="text-xs text-slate-400 mt-1">Founded by Riddhima Joshi</p>
             </div>
           </div>
 
@@ -122,23 +120,25 @@ export default function Home() {
         </header>
 
         {!started ? (
-          <section className="mx-auto max-w-lg rounded-[32px] border border-violet-400/20 bg-gradient-to-br from-[#211638] to-[#100d20] p-5 sm:p-8 shadow-2xl nova-welcome">
-
-            <div className="text-center mb-8">
-              <div className="nova-star text-6xl mb-5">✦</div>
-              <p className="text-violet-300 text-sm tracking-widest">
-                YOUR FUTURE STARTS HERE
-              </p>
-              <h2 className="text-3xl sm:text-4xl font-bold mt-3">
-                Welcome to NOVA
-              </h2>
-              <p className="text-slate-400 mt-3">
-                A universe of learning, made for you.
-              </p>
+          <section className="nova-onboarding">
+            <div className="nova-intro">
+              <div className="nova-intro-mark" aria-hidden="true">✦</div>
+              <h2>Welcome to <span>NOVA.</span></h2>
+              <p>Learn at your own pace, understand every chapter and build confidence.</p>
+              <div className="nova-intro-features">
+                <div><span aria-hidden="true">▶</span><div><strong>Chapter videos</strong><small>Watch, ask doubts and revise.</small></div></div>
+                <div><span aria-hidden="true">✦</span><div><strong>Ask NOVA</strong><small>Get help with tricky concepts.</small></div></div>
+                <div><span aria-hidden="true">✓</span><div><strong>Practice & focus</strong><small>Quizzes and distraction-free study.</small></div></div>
+              </div>
             </div>
+            <div className="nova-welcome nova-onboarding-card">
+              <div className="nova-form-heading">
+                <h3>Set up your study space</h3>
+                <p>Choose your class, board and preferred language.</p>
+              </div>
 
             <form
-              className="space-y-4"
+              className="nova-setup-form space-y-4"
               onSubmit={(e) => {
                 e.preventDefault();
                 if (name.trim() && standard && board && verified && consent && !busy) {
@@ -146,16 +146,16 @@ export default function Home() {
                 }
               }}
             >
-              <input
+              <label className="nova-field-label">Name<input
                 className={field}
                 placeholder="Your name"
                 aria-label="Your name"
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 required
-              />
+              /></label>
 
-              <select
+              <label className="nova-field-label">Gender (optional)<select
                 className={field}
                 value={gender}
                 aria-label="Gender"
@@ -169,9 +169,9 @@ export default function Home() {
                     {g}
                   </option>
                 ))}
-              </select>
+              </select></label>
 
-              <select
+              <div className="nova-paired-fields"><label className="nova-field-label">Class<select
                 className={field}
                 value={standard}
                 aria-label="Standard"
@@ -189,9 +189,9 @@ export default function Home() {
                 ))}
 
                 <option className="bg-[#211638]">College</option>
-              </select>
+              </select></label>
 
-              <select
+              <label className="nova-field-label">Board<select
                 className={field}
                 value={board}
                 aria-label="Education board"
@@ -207,9 +207,9 @@ export default function Home() {
                     {b}
                   </option>
                 ))}
-              </select>
+              </select></label></div>
 
-              <select
+              <label className="nova-field-label">Language<select
                 className={field}
                 value={language}
                 aria-label="Preferred language"
@@ -220,9 +220,9 @@ export default function Home() {
                     {l}
                   </option>
                 ))}
-              </select>
+              </select></label>
 
-              <section className="rounded-2xl border border-violet-400/30 p-4 space-y-3">
+              <section className="nova-parent-panel rounded-2xl border border-violet-400/30 p-4 space-y-3">
                 <h3 className="text-xl font-bold text-violet-300">Parent Verification</h3>
                 <p className="text-sm text-slate-300">Setup preview: adult test accounts only. Do not enter real student information. Parent contact details are used for account access, not marketing.</p>
                 <input className={field} aria-label="Parent full name" placeholder="Parent full name" value={parentName} disabled={busy} onChange={e=>{setParentName(e.target.value);resetVerification();}} required />
@@ -237,12 +237,9 @@ export default function Home() {
                 Begin My Journey →
               </button>
 
-              <p className="text-center text-xs text-slate-400">
-                Learn freely. Dream endlessly.
-              </p>
-              <Link href={learningPath(standard)} prefetch={false} className="block text-center rounded-xl bg-violet-400 p-3 font-bold text-[#19112a]">Explore NOVA Study Space →</Link>
-              <Link href={classroomPath(standard)} prefetch={false} className="block text-center rounded-xl border border-emerald-400/40 bg-emerald-900/20 p-3 font-bold text-emerald-200">Open Video Classroom · Adult test preview →</Link>
+              <Link href={learningPath(standard)} prefetch={false} className="nova-secondary-link block text-center rounded-xl p-3 font-bold">Explore NOVA Study Space →</Link>
             </form>
+            </div>
           </section>
         ) : (
           <>
@@ -267,10 +264,10 @@ export default function Home() {
               </p>
             </section>
 
-            <Link href={classroomPath(standard)} prefetch={false} className="group flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between mb-6 rounded-3xl border border-violet-400/50 bg-gradient-to-br from-[#322c62] to-[#182b3e] p-5 sm:p-7 shadow-xl"><div><h3 className="text-2xl sm:text-3xl font-bold text-white">Video Classroom</h3><p className="mt-2 text-slate-200">Watch published chapter videos, ask doubts and revise with notes.</p><p className="mt-3 text-emerald-200 text-sm font-semibold">Class 1–12 · Video lessons</p></div><span className="shrink-0 rounded-xl bg-violet-400 px-5 py-3 text-center font-bold text-[#171026] group-hover:bg-violet-300">Enter classroom →</span></Link>
-            <div className="grid sm:grid-cols-3 gap-3 mb-6"><Link href={learningPath(standard)} prefetch={false} className="rounded-2xl border border-violet-400/40 p-4 font-bold text-violet-200">Study Space →</Link><Link href={quizPath(standard)} prefetch={false} className="rounded-2xl border border-emerald-400/40 p-4 font-bold text-emerald-200">Quiz Lab →</Link><Link href="/focus" prefetch={false} className="rounded-2xl border border-amber-400/40 p-4 font-bold text-amber-200">Focus Studio →</Link></div><div className="mb-5"><p className="nova-eyebrow">YOUR SPACE TO GROW</p><h2 className="text-2xl font-semibold">Explore NOVA</h2><p className="text-slate-400 mt-1">Choose a world to explore today.</p></div>
+            <Link href={classroomPath(standard)} prefetch={false} className="nova-classroom-card group flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between mb-6 rounded-3xl border border-violet-400/50 bg-gradient-to-br from-[#322c62] to-[#182b3e] p-5 sm:p-7 shadow-xl"><div><h3 className="text-2xl sm:text-3xl font-bold text-white">Video Classroom</h3><p className="mt-2 text-slate-200">Watch published chapter videos, ask doubts and revise with notes.</p><p className="mt-3 text-emerald-200 text-sm font-semibold">Class 1–12 · Video lessons</p></div><span className="shrink-0 rounded-xl bg-violet-400 px-5 py-3 text-center font-bold text-[#171026] group-hover:bg-violet-300">Enter classroom →</span></Link>
+            <div className="nova-quick-links grid sm:grid-cols-3 gap-3 mb-6"><Link href={learningPath(standard)} prefetch={false} className="rounded-2xl border border-violet-400/40 p-4 font-bold text-violet-200">Study Space →</Link><Link href={quizPath(standard)} prefetch={false} className="rounded-2xl border border-emerald-400/40 p-4 font-bold text-emerald-200">Quiz Lab →</Link><Link href="/focus" prefetch={false} className="rounded-2xl border border-amber-400/40 p-4 font-bold text-amber-200">Focus Studio →</Link></div><div className="mb-5"><p className="nova-eyebrow">YOUR SPACE TO GROW</p><h2 className="text-2xl font-semibold">Explore NOVA</h2><p className="text-slate-400 mt-1">Choose a world to explore today.</p></div>
 
-            {[{title:"Study & practice",hi:"पढ़ाई और अभ्यास",gu:"અભ્યાસ અને પ્રેક્ટિસ",names:["NOVA Academy","NOVA Brain","Exam Center"]},{title:"Explore & grow",hi:"खोजें और सीखें",gu:"શોધો અને શીખો",names:["Experiment Book","NOVA Skills","NOVA Career","NOVA Wellbeing"]}].map(group=><section key={group.title} className="mb-7"><h3 className="text-xl font-bold text-amber-100 mb-3">{language==="Hindi"?group.hi:language==="Gujarati"?group.gu:group.title}</h3><div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            {[{title:"Study & practice",hi:"पढ़ाई और अभ्यास",gu:"અભ્યાસ અને પ્રેક્ટિસ",names:["NOVA Academy","NOVA Brain","Exam Center"]},{title:"Explore & grow",hi:"खोजें और सीखें",gu:"શોધો અને શીખો",names:["Experiment Book","NOVA Skills","NOVA Career","NOVA Wellbeing"]}].map(group=><section key={group.title} className="mb-7"><h3 className="nova-group-heading text-xl font-bold mb-3">{language==="Hindi"?group.hi:language==="Gujarati"?group.gu:group.title}</h3><div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
               {modules.filter(m=>group.names.includes(m.name)).map((m) => (
                 <button
                   key={m.name}
