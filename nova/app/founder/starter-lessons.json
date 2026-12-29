@@ -13664,5 +13664,1130 @@
         ]
       }
     }
+  },
+  {
+    "id": "class6-Science-Diversity in the Living World",
+    "key": "g06-auto-sci-01",
+    "grade": 6,
+    "subject": "Science",
+    "chapter": "Diversity in the Living World",
+    "topic": "Diversity in the Living World",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Diversity in the Living World",
+      "scenes": [
+        {
+          "title": "Living diversity",
+          "points": [
+            "Living organisms vary in form, habitat and ways of surviving."
+          ],
+          "narration": "अपने आसपास देखो तो पेड़, घास, पक्षी, कीड़े और कई तरह के जीव दिखाई देते हैं। हर जीव एक जैसा नहीं है। बायो डाइवर्सिटी का मतलब जीवों की विविधता है। आकार, रंग, रहने की जगह और जीवन की जरूरतों में अंतर हो सकता है। इन्हें ध्यान से पहचानना सीखते हैं। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "Living diversity",
+            "detail": "Living organisms vary in form, habitat and ways of surviving."
+          },
+          "pictures": [
+            "habitat",
+            "plants",
+            "classification"
+          ],
+          "visualExample": "Tree • grass • bird • insect"
+        },
+        {
+          "title": "Grouping organisms",
+          "points": [
+            "Classification groups organisms using shared features."
+          ],
+          "narration": "किताबें अलग विषयों में रखने से ढूंढना आसान होता है। इसी तरह जीवों को कुछ समान फीचर्स के आधार पर ग्रुप कर सकते हैं। जैसे पौधों के तने, पत्तियों और बढ़ने के तरीके देख सकते हैं। एक फीचर से हर जीव की पूरी पहचान हमेशा संभव नहीं होती। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "Grouping organisms",
+            "detail": "Classification groups organisms using shared features."
+          },
+          "pictures": [
+            "plants",
+            "classification",
+            "habitat"
+          ],
+          "visualExample": "Group by a clear feature."
+        },
+        {
+          "title": "Herbs, shrubs and trees",
+          "points": [
+            "Plant growth forms differ in stem and overall structure."
+          ],
+          "narration": "हर्ब्स में अक्सर मुलायम तने होते हैं, श्रब्स में जमीन के पास से कई लकड़ी जैसे तने निकल सकते हैं, और ट्री में आम तौर पर एक मजबूत मुख्य ट्रंक होता है। ये सरल ग्रुप फीचर्स हैं। पौधों की हर किस्म को एकदम साफ तरीके से बांटना हमेशा आसान नहीं होता। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "Herbs, shrubs and trees",
+            "detail": "Plant growth forms differ in stem and overall structure."
+          },
+          "pictures": [
+            "classification",
+            "habitat",
+            "plants"
+          ],
+          "visualExample": "Herb / shrub / tree"
+        },
+        {
+          "title": "Leaves and roots",
+          "points": [
+            "Leaf patterns and root systems can be compared."
+          ],
+          "narration": "पत्तियों की वेन्स में पैरेलल या जाल जैसे पैटर्न देख सकते हैं। कुछ पौधों में मुख्य टैप रूट होती है तो कुछ में कई पतली फाइब्रस रूट्स होती हैं। उदाहरण में घास और कई अनाज में फाइब्रस रूट्स देख सकते हैं। पौधों को उखाड़कर नुकसान मत पहुंचाओ। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "Leaves and roots",
+            "detail": "Leaf patterns and root systems can be compared."
+          },
+          "pictures": [
+            "habitat",
+            "plants",
+            "classification"
+          ],
+          "visualExample": "Parallel / net-like veins; tap / fibrous roots"
+        },
+        {
+          "title": "Animal habitats",
+          "points": [
+            "A habitat is the place where an organism lives."
+          ],
+          "narration": "मछली सामान्य रूप से पानी के हैबिटैट से जुड़ी है। रेगिस्तान में रहने वाले जीवों को वहां की स्थितियों के साथ जीवन बिताना होता है। हैबिटैट भोजन, पानी, रहने की जगह और अन्य जरूरी स्थितियां दे सकता है। जीव और उसका पर्यावरण आपस में जुड़े हैं। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "Animal habitats",
+            "detail": "A habitat is the place where an organism lives."
+          },
+          "pictures": [
+            "plants",
+            "classification",
+            "habitat"
+          ],
+          "visualExample": "Pond / forest / desert"
+        },
+        {
+          "title": "Adaptations",
+          "points": [
+            "Adaptations help organisms survive in their environments."
+          ],
+          "narration": "मछली के फिन पानी में गति करने में मदद करते हैं। कई कैक्टस में पत्तियां कांटों जैसी और तना पानी रखने में मदद कर सकता है। ये फीचर्स पर्यावरण से जुड़े हैं। किसी जीव के बारे में यह मत सोचो कि उसने सोचकर एक ही दिन में अपना शरीर बदल लिया। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "Adaptations",
+            "detail": "Adaptations help organisms survive in their environments."
+          },
+          "pictures": [
+            "classification",
+            "habitat",
+            "plants"
+          ],
+          "visualExample": "Fish fins → movement in water"
+        },
+        {
+          "title": "Dependence and interconnections",
+          "points": [
+            "Organisms depend on their environment and one another."
+          ],
+          "narration": "फूल वाले पौधों और कुछ कीड़ों में पराग के ट्रांसफर से संबंध हो सकता है। पेड़ पक्षियों को रहने की जगह दे सकते हैं। किसी जगह के जीवों के बीच कई तरह के संबंध होते हैं। एक ही जीव से पूरी प्रकृति का काम तय नहीं होता। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "Dependence and interconnections",
+            "detail": "Organisms depend on their environment and one another."
+          },
+          "pictures": [
+            "habitat",
+            "plants",
+            "classification"
+          ],
+          "visualExample": "Flower ↔ pollinating insect"
+        },
+        {
+          "title": "Protect biodiversity",
+          "points": [
+            "Observe respectfully and protect habitats."
+          ],
+          "narration": "जीवों का निरीक्षण करने के लिए उन्हें पकड़ना या परेशान करना जरूरी नहीं है। दूर से नोट्स बनाना, फोटो देखना या शिक्षक से पूछना बेहतर हो सकता है। कचरा सही जगह रखना और स्थानीय प्रकृति का ध्यान रखना छोटे उपयोगी काम हैं। सभी जीवों की अपनी भूमिका हो सकती है। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "Protect biodiversity",
+            "detail": "Observe respectfully and protect habitats."
+          },
+          "pictures": [
+            "plants",
+            "classification",
+            "habitat"
+          ],
+          "visualExample": "Observe without disturbing wildlife."
+        },
+        {
+          "title": "Compare two habitats",
+          "points": [
+            "Observe features without assuming every species is the same."
+          ],
+          "narration": "कल्पना करो एक स्कूल गार्डन और एक तालाब। गार्डन में घास, बड़े पौधे और कुछ कीड़े दिखाई दे सकते हैं। तालाब में पानी वाले पौधे और जलीय जीव हो सकते हैं। दोनों जगह जीवों की जरूरतें और शरीर के फीचर्स अलग हो सकते हैं। एक टेबल में जगह, देखा गया जीव और फीचर लिख सकते हो। ध्यान रहे कि यह एक काल्पनिक उदाहरण है, हर तालाब या गार्डन में वही जीव नहीं होंगे। वास्तविक निरीक्षण में जो दिखाई दे वही नोट करो। किसी जीव को उसके घर से हटाने की जरूरत नहीं है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "Compare two habitats",
+            "detail": "Observe features without assuming every species is the same."
+          },
+          "pictures": [
+            "habitat",
+            "plants",
+            "classification"
+          ],
+          "visualExample": "Tree • grass • bird • insect"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "The variety of living organisms."
+          ],
+          "narration": "जीवों की विविधता। पौधों, जानवरों और अन्य जीवों के अलग रूप और विशेषताएं इसमें आती हैं। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "Practice 1",
+            "detail": "The variety of living organisms."
+          },
+          "pictures": [
+            "habitat",
+            "plants",
+            "classification"
+          ],
+          "exercise": {
+            "questionHindi": "बायो डाइवर्सिटी का अर्थ क्या है?",
+            "prompt": "What is biodiversity?",
+            "answer": "The variety of living organisms.",
+            "answerHindi": "जीवों की विविधता। पौधों, जानवरों और अन्य जीवों के अलग रूप और विशेषताएं इसमें आती हैं। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।"
+          },
+          "quiz": {
+            "question": "What is biodiversity?",
+            "answer": "The variety of living organisms."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "The place and conditions where an organism lives."
+          ],
+          "narration": "जीव के रहने की जगह और वहां की जरूरी स्थितियां। जैसे कई मछलियों के लिए पानी का पर्यावरण। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "Practice 2",
+            "detail": "The place and conditions where an organism lives."
+          },
+          "pictures": [
+            "habitat",
+            "plants",
+            "classification"
+          ],
+          "exercise": {
+            "questionHindi": "हैबिटैट किसे कहते हैं?",
+            "prompt": "What is a habitat?",
+            "answer": "The place and conditions where an organism lives.",
+            "answerHindi": "जीव के रहने की जगह और वहां की जरूरी स्थितियां। जैसे कई मछलियों के लिए पानी का पर्यावरण। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।"
+          },
+          "quiz": {
+            "question": "What is a habitat?",
+            "answer": "The place and conditions where an organism lives."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "Fins."
+          ],
+          "narration": "फिन्स गति और दिशा नियंत्रित करने में मदद करते हैं। यह शरीर की बनावट और हैबिटैट के संबंध का उदाहरण है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "Practice 3",
+            "detail": "Fins."
+          },
+          "pictures": [
+            "habitat",
+            "plants",
+            "classification"
+          ],
+          "exercise": {
+            "questionHindi": "मछली पानी में चलने के लिए किस फीचर का उपयोग करती है?",
+            "prompt": "Which feature helps a fish move in water?",
+            "answer": "Fins.",
+            "answerHindi": "फिन्स गति और दिशा नियंत्रित करने में मदद करते हैं। यह शरीर की बनावट और हैबिटैट के संबंध का उदाहरण है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।"
+          },
+          "quiz": {
+            "question": "Which feature helps a fish move in water?",
+            "answer": "Fins."
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "To organise and compare shared characteristics."
+          ],
+          "narration": "समान और अलग फीचर्स को पहचानकर व्यवस्थित अध्ययन आसान बनाने के लिए। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "Practice 4",
+            "detail": "To organise and compare shared characteristics."
+          },
+          "pictures": [
+            "habitat",
+            "plants",
+            "classification"
+          ],
+          "exercise": {
+            "questionHindi": "जीवों का क्लासिफिकेशन क्यों करते हैं?",
+            "prompt": "Why classify organisms?",
+            "answer": "To organise and compare shared characteristics.",
+            "answerHindi": "समान और अलग फीचर्स को पहचानकर व्यवस्थित अध्ययन आसान बनाने के लिए। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।"
+          },
+          "quiz": {
+            "question": "Why classify organisms?",
+            "answer": "To organise and compare shared characteristics."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Recall key ideas, diagrams, examples and safe study habits."
+          ],
+          "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "Revision checklist",
+            "detail": "Recall • Explain • Check"
+          },
+          "pictures": [
+            "habitat",
+            "plants",
+            "classification"
+          ],
+          "visualExample": "Recall → Explain → Check"
+        }
+      ],
+      "study": {
+        "summary": "NOVA Class 6 Science • Diversity in the Living World. Original revision guide: use your prescribed textbook alongside this lesson.",
+        "sections": [
+          {
+            "title": "Living diversity",
+            "body": "Living organisms vary in form, habitat and ways of surviving.\nExample: Tree • grass • bird • insect"
+          },
+          {
+            "title": "Grouping organisms",
+            "body": "Classification groups organisms using shared features.\nExample: Group by a clear feature."
+          },
+          {
+            "title": "Herbs, shrubs and trees",
+            "body": "Plant growth forms differ in stem and overall structure.\nExample: Herb / shrub / tree"
+          },
+          {
+            "title": "Leaves and roots",
+            "body": "Leaf patterns and root systems can be compared.\nExample: Parallel / net-like veins; tap / fibrous roots"
+          },
+          {
+            "title": "Animal habitats",
+            "body": "A habitat is the place where an organism lives.\nExample: Pond / forest / desert"
+          },
+          {
+            "title": "Adaptations",
+            "body": "Adaptations help organisms survive in their environments.\nExample: Fish fins → movement in water"
+          },
+          {
+            "title": "Dependence and interconnections",
+            "body": "Organisms depend on their environment and one another.\nExample: Flower ↔ pollinating insect"
+          },
+          {
+            "title": "Protect biodiversity",
+            "body": "Observe respectfully and protect habitats.\nExample: Observe without disturbing wildlife."
+          },
+          {
+            "title": "Compare two habitats",
+            "body": "Observe features without assuming every species is the same."
+          }
+        ],
+        "practice": [
+          {
+            "question": "What is biodiversity?",
+            "answer": "The variety of living organisms."
+          },
+          {
+            "question": "What is a habitat?",
+            "answer": "The place and conditions where an organism lives."
+          },
+          {
+            "question": "Which feature helps a fish move in water?",
+            "answer": "Fins."
+          },
+          {
+            "question": "Why classify organisms?",
+            "answer": "To organise and compare shared characteristics."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "class6-Science-Materials Around Us",
+    "key": "g06-auto-sci-05",
+    "grade": 6,
+    "subject": "Science",
+    "chapter": "Materials Around Us",
+    "topic": "Materials Around Us",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Materials Around Us",
+      "scenes": [
+        {
+          "title": "Objects and materials",
+          "points": [
+            "Objects are made from materials with different properties."
+          ],
+          "narration": "टेबल एक ऑब्जेक्ट है और वह लकड़ी, मेटल या प्लास्टिक जैसे मटेरियल से बन सकती है। एक ही मटेरियल से कई वस्तुएं बन सकती हैं। वस्तु का नाम और मटेरियल का नाम अलग रखना सीखो। इससे हम समझ पाते हैं कि कोई वस्तु कैसे बनाई गई है। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "materials",
+            "main": "Objects and materials",
+            "detail": "Objects are made from materials with different properties."
+          },
+          "pictures": [
+            "materials",
+            "transparency",
+            "mixture"
+          ],
+          "visualExample": "Object: cup; material: glass or steel"
+        },
+        {
+          "title": "Appearance and lustre",
+          "points": [
+            "Some materials have shiny surfaces; others are dull."
+          ],
+          "narration": "कुछ मेटल की सतह चमकदार हो सकती है। लकड़ी और कागज की सतह सामान्य तौर पर अलग दिखती है। चमक का मतलब हमेशा मेटल ही नहीं होता। सतह की हालत, पॉलिश या रोशनी भी असर कर सकती है। केवल देखकर अंतिम पहचान तय नहीं करो। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "materials",
+            "main": "Appearance and lustre",
+            "detail": "Some materials have shiny surfaces; others are dull."
+          },
+          "pictures": [
+            "transparency",
+            "mixture",
+            "materials"
+          ],
+          "visualExample": "Shiny ≠ always metal"
+        },
+        {
+          "title": "Hardness and softness",
+          "points": [
+            "Hardness describes resistance to scratching or deformation in context."
+          ],
+          "narration": "पत्थर और स्पंज को सोचो। स्पंज आसानी से दब सकता है, पत्थर सामान्य दबाव से नहीं। हार्डनेस की जांच अलग तरीकों से हो सकती है। कांच जैसी भंगुर वस्तु को तोड़कर टेस्ट मत करो। स्कूल में सुरक्षित उदाहरण और शिक्षक का मार्गदर्शन उपयोग करो। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "materials",
+            "main": "Hardness and softness",
+            "detail": "Hardness describes resistance to scratching or deformation in context."
+          },
+          "pictures": [
+            "mixture",
+            "materials",
+            "transparency"
+          ],
+          "visualExample": "Sponge: compressible; stone: rigid"
+        },
+        {
+          "title": "Solubility in water",
+          "points": [
+            "Some substances dissolve in water; others do not visibly dissolve."
+          ],
+          "narration": "चीनी पानी में घुल सकती है जबकि साफ रेत सामान्य तौर पर नीचे रह जाती है। घुलना और गायब हो जाना एक ही बात नहीं है। घुले पदार्थ का मिश्रण में होना जारी रहता है। अनजान पदार्थ को चखकर या मिलाकर जांच करना सुरक्षित नहीं है। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "materials",
+            "main": "Solubility in water",
+            "detail": "Some substances dissolve in water; others do not visibly dissolve."
+          },
+          "pictures": [
+            "materials",
+            "transparency",
+            "mixture"
+          ],
+          "visualExample": "Sugar dissolves; sand remains visible."
+        },
+        {
+          "title": "Transparency",
+          "points": [
+            "Transparent, translucent and opaque describe light transmission."
+          ],
+          "narration": "साफ कांच से सामान्य तौर पर स्पष्ट देख सकते हैं। कुछ फ्रॉस्टेड शीट से रोशनी आती है लेकिन तस्वीर साफ नहीं दिखती। लकड़ी की ठोस शीट से सामान्य रोशनी नहीं गुजरती। इन्हें ट्रांसपेरेंट, ट्रांसलूसेंट और ओपेक के उदाहरण से समझ सकते हैं। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "materials",
+            "main": "Transparency",
+            "detail": "Transparent, translucent and opaque describe light transmission."
+          },
+          "pictures": [
+            "transparency",
+            "mixture",
+            "materials"
+          ],
+          "visualExample": "Clear glass / frosted sheet / wood"
+        },
+        {
+          "title": "Float and sink",
+          "points": [
+            "Floating depends on material, shape and overall density."
+          ],
+          "narration": "लकड़ी का टुकड़ा कई बार पानी पर तैर सकता है और लोहे का ठोस टुकड़ा डूब सकता है। लेकिन मेटल की नाव अपने आकार से पानी में तैर सकती है। इसलिए केवल मटेरियल का नाम देखकर हर वस्तु की स्थिति तय नहीं की जा सकती। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "materials",
+            "main": "Float and sink",
+            "detail": "Floating depends on material, shape and overall density."
+          },
+          "pictures": [
+            "mixture",
+            "materials",
+            "transparency"
+          ],
+          "visualExample": "Shape matters as well as material."
+        },
+        {
+          "title": "Choose by property",
+          "points": [
+            "Material selection depends on function and safety."
+          ],
+          "narration": "खिड़की में ऐसा मटेरियल उपयोग होता है जो रोशनी गुजरने दे सकता है। छाते के लिए ऐसा मटेरियल काम आता है जो पानी से बचाने में मदद करे। बर्तन के मटेरियल में गर्मी और सुरक्षा के गुण देखे जाते हैं। आवश्यकता जानकर सही प्रॉपर्टी चुनना जरूरी है। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "materials",
+            "main": "Choose by property",
+            "detail": "Material selection depends on function and safety."
+          },
+          "pictures": [
+            "materials",
+            "transparency",
+            "mixture"
+          ],
+          "visualExample": "Window → transparency; umbrella → water resistance"
+        },
+        {
+          "title": "Classifying responsibly",
+          "points": [
+            "Group materials by an observed, relevant property."
+          ],
+          "narration": "किसी ग्रुप में वस्तुओं को उनके पदार्थ या गुण के आधार पर रख सकते हैं। एक वस्तु एक से ज्यादा ग्रुप में आ सकती है। जैसे कोई शीट चमकदार भी हो और ओपेक भी। पहले तय करो कि किस प्रॉपर्टी के आधार पर तुलना कर रहे हो। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "materials",
+            "main": "Classifying responsibly",
+            "detail": "Group materials by an observed, relevant property."
+          },
+          "pictures": [
+            "transparency",
+            "mixture",
+            "materials"
+          ],
+          "visualExample": "Classify by one clear property."
+        },
+        {
+          "title": "Choose material for a task",
+          "points": [
+            "Explain which properties suit a particular object."
+          ],
+          "narration": "कल्पना करो स्कूल को ऐसी खिड़की चाहिए जिससे अंदर रोशनी आए और बाहर का दृश्य दिखे। हम ट्रांसपेरेंसी को जरूरी गुण मानते हैं। फिर सुरक्षा और मजबूती भी देखनी होगी। दूसरी जरूरत है एक ऐसी फाइल जिसमें कागज सुरक्षित रहें। वहां फ्लेक्सिबिलिटी और पानी से कुछ सुरक्षा उपयोगी हो सकती है। दोनों वस्तुओं के लिए एक ही मटेरियल जरूरी नहीं है। इस उदाहरण में हमने पहले जरूरत पहचानी, फिर गुणों से उसका संबंध बनाया। अपने नोटबुक में ऑब्जेक्ट, जरूरी गुण और संभावित मटेरियल लिखकर तीन उदाहरण बना सकते हो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "materials",
+            "main": "Choose material for a task",
+            "detail": "Explain which properties suit a particular object."
+          },
+          "pictures": [
+            "materials",
+            "transparency",
+            "mixture"
+          ],
+          "visualExample": "Object: cup; material: glass or steel"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "Transparency."
+          ],
+          "narration": "ट्रांसपेरेंसी। इससे सामान्य रोशनी अच्छी तरह गुजर सकती है और वस्तु स्पष्ट दिखती है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "materials",
+            "main": "Practice 1",
+            "detail": "Transparency."
+          },
+          "pictures": [
+            "materials",
+            "transparency",
+            "mixture"
+          ],
+          "exercise": {
+            "questionHindi": "कांच के आर पार साफ दिखाई देने का गुण क्या है?",
+            "prompt": "What material property lets you see clearly through glass?",
+            "answer": "Transparency.",
+            "answerHindi": "ट्रांसपेरेंसी। इससे सामान्य रोशनी अच्छी तरह गुजर सकती है और वस्तु स्पष्ट दिखती है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।"
+          },
+          "quiz": {
+            "question": "What material property lets you see clearly through glass?",
+            "answer": "Transparency."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "No; it is present in the solution."
+          ],
+          "narration": "नहीं। उदाहरण में चीनी घुलकर सॉल्यूशन का हिस्सा बनती है। वह केवल अलग दानों के रूप में दिखाई नहीं देती। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "materials",
+            "main": "Practice 2",
+            "detail": "No; it is present in the solution."
+          },
+          "pictures": [
+            "materials",
+            "transparency",
+            "mixture"
+          ],
+          "exercise": {
+            "questionHindi": "क्या घुलने पर पदार्थ खत्म हो जाता है?",
+            "prompt": "Does dissolving mean the substance stops existing?",
+            "answer": "No; it is present in the solution.",
+            "answerHindi": "नहीं। उदाहरण में चीनी घुलकर सॉल्यूशन का हिस्सा बनती है। वह केवल अलग दानों के रूप में दिखाई नहीं देती। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।"
+          },
+          "quiz": {
+            "question": "Does dissolving mean the substance stops existing?",
+            "answer": "No; it is present in the solution."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "Its shape and overall density help it displace water."
+          ],
+          "narration": "उसकी बनावट और कुल डेंसिटी के कारण वह पानी को हटाकर तैर सकती है। केवल मेटल का नाम देखकर फैसला करना ठीक नहीं है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "materials",
+            "main": "Practice 3",
+            "detail": "Its shape and overall density help it displace water."
+          },
+          "pictures": [
+            "materials",
+            "transparency",
+            "mixture"
+          ],
+          "exercise": {
+            "questionHindi": "मेटल की नाव तैर सकती है, क्यों?",
+            "prompt": "Why might a metal boat float?",
+            "answer": "Its shape and overall density help it displace water.",
+            "answerHindi": "उसकी बनावट और कुल डेंसिटी के कारण वह पानी को हटाकर तैर सकती है। केवल मेटल का नाम देखकर फैसला करना ठीक नहीं है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।"
+          },
+          "quiz": {
+            "question": "Why might a metal boat float?",
+            "answer": "Its shape and overall density help it displace water."
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "An object is a thing; a material is what it is made from."
+          ],
+          "narration": "कप एक ऑब्जेक्ट है। ग्लास या स्टील उसका मटेरियल हो सकता है। एक मटेरियल से कई ऑब्जेक्ट बन सकते हैं। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "materials",
+            "main": "Practice 4",
+            "detail": "An object is a thing; a material is what it is made from."
+          },
+          "pictures": [
+            "materials",
+            "transparency",
+            "mixture"
+          ],
+          "exercise": {
+            "questionHindi": "ऑब्जेक्ट और मटेरियल में अंतर क्या है?",
+            "prompt": "What is the difference between an object and a material?",
+            "answer": "An object is a thing; a material is what it is made from.",
+            "answerHindi": "कप एक ऑब्जेक्ट है। ग्लास या स्टील उसका मटेरियल हो सकता है। एक मटेरियल से कई ऑब्जेक्ट बन सकते हैं। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।"
+          },
+          "quiz": {
+            "question": "What is the difference between an object and a material?",
+            "answer": "An object is a thing; a material is what it is made from."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Recall key ideas, diagrams, examples and safe study habits."
+          ],
+          "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "materials",
+            "main": "Revision checklist",
+            "detail": "Recall • Explain • Check"
+          },
+          "pictures": [
+            "materials",
+            "transparency",
+            "mixture"
+          ],
+          "visualExample": "Recall → Explain → Check"
+        }
+      ],
+      "study": {
+        "summary": "NOVA Class 6 Science • Materials Around Us. Original revision guide: use your prescribed textbook alongside this lesson.",
+        "sections": [
+          {
+            "title": "Objects and materials",
+            "body": "Objects are made from materials with different properties.\nExample: Object: cup; material: glass or steel"
+          },
+          {
+            "title": "Appearance and lustre",
+            "body": "Some materials have shiny surfaces; others are dull.\nExample: Shiny ≠ always metal"
+          },
+          {
+            "title": "Hardness and softness",
+            "body": "Hardness describes resistance to scratching or deformation in context.\nExample: Sponge: compressible; stone: rigid"
+          },
+          {
+            "title": "Solubility in water",
+            "body": "Some substances dissolve in water; others do not visibly dissolve.\nExample: Sugar dissolves; sand remains visible."
+          },
+          {
+            "title": "Transparency",
+            "body": "Transparent, translucent and opaque describe light transmission.\nExample: Clear glass / frosted sheet / wood"
+          },
+          {
+            "title": "Float and sink",
+            "body": "Floating depends on material, shape and overall density.\nExample: Shape matters as well as material."
+          },
+          {
+            "title": "Choose by property",
+            "body": "Material selection depends on function and safety.\nExample: Window → transparency; umbrella → water resistance"
+          },
+          {
+            "title": "Classifying responsibly",
+            "body": "Group materials by an observed, relevant property.\nExample: Classify by one clear property."
+          },
+          {
+            "title": "Choose material for a task",
+            "body": "Explain which properties suit a particular object."
+          }
+        ],
+        "practice": [
+          {
+            "question": "What material property lets you see clearly through glass?",
+            "answer": "Transparency."
+          },
+          {
+            "question": "Does dissolving mean the substance stops existing?",
+            "answer": "No; it is present in the solution."
+          },
+          {
+            "question": "Why might a metal boat float?",
+            "answer": "Its shape and overall density help it displace water."
+          },
+          {
+            "question": "What is the difference between an object and a material?",
+            "answer": "An object is a thing; a material is what it is made from."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-6-Science-Curiosity-Living Creatures: Exploring their Characteristics",
+    "key": "g06-auto-sci-09",
+    "grade": 6,
+    "subject": "Science",
+    "chapter": "Living Creatures: Exploring their Characteristics",
+    "topic": "Living Creatures: Exploring their Characteristics",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Living Creatures: Exploring their Characteristics",
+      "scenes": [
+        {
+          "title": "Characteristics of life",
+          "points": [
+            "Living organisms show a set of life processes."
+          ],
+          "narration": "पौधे, जानवर और दूसरे जीव कई लाइफ प्रोसेस दिखाते हैं। वे ऊर्जा और सामग्री का उपयोग करते हैं, बढ़ सकते हैं और अपने पर्यावरण के प्रति प्रतिक्रिया दे सकते हैं। केवल एक फीचर देखकर जीवित और निर्जीव तय करना हमेशा सही नहीं होता। पूरी विशेषताओं को साथ देखना जरूरी है। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Characteristics of life",
+            "detail": "Living organisms show a set of life processes."
+          },
+          "pictures": [
+            "life",
+            "life-cycle",
+            "germination"
+          ],
+          "visualExample": "Life processes considered together"
+        },
+        {
+          "title": "Growth and development",
+          "points": [
+            "Living organisms grow and develop through internal processes."
+          ],
+          "narration": "बीज से पौधे का विकसित होना ग्रोथ और डेवलपमेंट का उदाहरण है। किसी गुब्बारे में हवा भरने से उसका आकार बढ़ता है लेकिन वह जीवित नहीं हो जाता। दोनों में आकार बदल सकता है, पर कारण अलग है। जीवों में वृद्धि आंतरिक जीव प्रक्रियाओं से जुड़ी होती है। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Growth and development",
+            "detail": "Living organisms grow and develop through internal processes."
+          },
+          "pictures": [
+            "life-cycle",
+            "germination",
+            "life"
+          ],
+          "visualExample": "Seedling growth ≠ inflating a balloon"
+        },
+        {
+          "title": "Movement and responses",
+          "points": [
+            "Living organisms can respond to stimuli; some movement is not locomotion."
+          ],
+          "narration": "जानवर स्थान बदल सकते हैं, लेकिन पौधे आम तौर पर एक ही जगह रहते हुए भी रोशनी या अन्य परिस्थितियों के प्रति प्रतिक्रिया दिखा सकते हैं। गति का मतलब केवल चलना नहीं है। हवा से उड़ता कागज गति करता है, पर वह जीवित नहीं है। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Movement and responses",
+            "detail": "Living organisms can respond to stimuli; some movement is not locomotion."
+          },
+          "pictures": [
+            "germination",
+            "life",
+            "life-cycle"
+          ],
+          "visualExample": "Movement alone does not prove life."
+        },
+        {
+          "title": "Nutrition and respiration",
+          "points": [
+            "Organisms obtain and use materials and energy."
+          ],
+          "narration": "जीवों को अपने शरीर के काम के लिए सामग्री और ऊर्जा की आवश्यकता होती है। हरे पौधे रोशनी की मदद से भोजन बनाने की प्रक्रिया कर सकते हैं। जीव कोशिकाओं में ऊर्जा उपयोग से जुड़ी रेस्पिरेशन प्रक्रिया करते हैं। सांस लेना और कोशिकीय रेस्पिरेशन बिल्कुल एक ही प्रक्रिया नहीं हैं। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Nutrition and respiration",
+            "detail": "Organisms obtain and use materials and energy."
+          },
+          "pictures": [
+            "life",
+            "life-cycle",
+            "germination"
+          ],
+          "visualExample": "Energy and materials support life."
+        },
+        {
+          "title": "Excretion and waste",
+          "points": [
+            "Organisms manage waste products from their life processes."
+          ],
+          "narration": "जीवित शरीर की प्रक्रियाओं से कुछ अपशिष्ट पदार्थ बनते हैं। एक्सक्रीशन उन्हें हटाने या प्रबंधित करने से जुड़ी प्रक्रिया है। अलग जीवों में अलग तरीके हो सकते हैं। इसे केवल ठोस खाना बाहर निकालने की प्रक्रिया समझना पूरी तरह सही नहीं है। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Excretion and waste",
+            "detail": "Organisms manage waste products from their life processes."
+          },
+          "pictures": [
+            "life-cycle",
+            "germination",
+            "life"
+          ],
+          "visualExample": "Life processes produce waste."
+        },
+        {
+          "title": "Reproduction and life cycles",
+          "points": [
+            "Reproduction continues populations; individuals may not reproduce."
+          ],
+          "narration": "जीवों की आबादी में नए जीवों के बनने की प्रक्रिया रिप्रोडक्शन है। हर व्यक्तिगत जीव का रिप्रोड्यूस करना जरूरी नहीं है ताकि उसे जीवित माना जाए। जीवन चक्र में अलग चरण हो सकते हैं। पौधे में बीज, अंकुर और परिपक्व पौधे के चरण उदाहरण हैं। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Reproduction and life cycles",
+            "detail": "Reproduction continues populations; individuals may not reproduce."
+          },
+          "pictures": [
+            "germination",
+            "life",
+            "life-cycle"
+          ],
+          "visualExample": "Seed → seedling → mature plant"
+        },
+        {
+          "title": "Germination",
+          "points": [
+            "Seeds need suitable conditions to germinate."
+          ],
+          "narration": "बीज के जर्मिनेशन में पानी, उपयुक्त तापमान और आम तौर पर हवा से ऑक्सीजन की जरूरत होती है। हर किस्म की जरूरत बिल्कुल समान नहीं होती। बीज तुरंत नहीं उगे तो वह जरूरी नहीं कि निर्जीव हो। कई बीज उचित स्थितियों तक डॉर्मेंट रह सकते हैं। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Germination",
+            "detail": "Seeds need suitable conditions to germinate."
+          },
+          "pictures": [
+            "life",
+            "life-cycle",
+            "germination"
+          ],
+          "visualExample": "Seed + suitable conditions → seedling"
+        },
+        {
+          "title": "Observe life responsibly",
+          "points": [
+            "Use comparisons without harming organisms."
+          ],
+          "narration": "पौधों को देखने के लिए उन्हें उखाड़ना जरूरी नहीं है। अंकुर की ऊंचाई चित्र या सुरक्षित निरीक्षण से नोट कर सकते हैं। जानवरों और कीड़ों को पकड़ने से बचो। जीव विज्ञान में अवलोकन के साथ जीव की सुरक्षा और उसके पर्यावरण का सम्मान भी महत्वपूर्ण है। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Observe life responsibly",
+            "detail": "Use comparisons without harming organisms."
+          },
+          "pictures": [
+            "life-cycle",
+            "germination",
+            "life"
+          ],
+          "visualExample": "Observe, record, protect."
+        },
+        {
+          "title": "Living or nonliving?",
+          "points": [
+            "Compare life processes rather than one visible feature."
+          ],
+          "narration": "सोचो एक बीज, एक खिलौना कार और हवा से हिलता पत्ता। खिलौना कार बैटरी से चल सकती है लेकिन जीवित शरीर की प्रक्रियाएं नहीं दिखाती। बीज बाहर से शांत दिख सकता है और फिर उचित परिस्थितियों में अंकुर विकसित कर सकता है। पेड़ पर लगा पत्ता जीवित पौधे का हिस्सा है और हवा में हिल सकता है। केवल गति या आकार देखकर निष्कर्ष नहीं बनाना चाहिए। तुलना में आंतरिक वृद्धि, ऊर्जा उपयोग, पर्यावरण की प्रतिक्रिया और जीवन चक्र जैसे विचार साथ देखो। यह एक कॉन्सेप्ट तुलना है, किसी जीव को नुकसान पहुंचाने वाला प्रयोग नहीं है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Living or nonliving?",
+            "detail": "Compare life processes rather than one visible feature."
+          },
+          "pictures": [
+            "life",
+            "life-cycle",
+            "germination"
+          ],
+          "visualExample": "Life processes considered together"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "No; wind can move nonliving objects."
+          ],
+          "narration": "नहीं। हवा कागज को भी हिला सकती है। कई लाइफ प्रोसेस एक साथ देखकर जीवित चीजों की पहचान बेहतर होती है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Practice 1",
+            "detail": "No; wind can move nonliving objects."
+          },
+          "pictures": [
+            "life",
+            "life-cycle",
+            "germination"
+          ],
+          "exercise": {
+            "questionHindi": "क्या गति अकेले किसी वस्तु के जीवित होने का प्रमाण है?",
+            "prompt": "Does movement alone prove that something is alive?",
+            "answer": "No; wind can move nonliving objects.",
+            "answerHindi": "नहीं। हवा कागज को भी हिला सकती है। कई लाइफ प्रोसेस एक साथ देखकर जीवित चीजों की पहचान बेहतर होती है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।"
+          },
+          "quiz": {
+            "question": "Does movement alone prove that something is alive?",
+            "answer": "No; wind can move nonliving objects."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "The beginning of seed growth into a seedling under suitable conditions."
+          ],
+          "narration": "उचित परिस्थितियों में बीज से अंकुर विकसित होने की शुरुआत। पौधे की वृद्धि के शुरुआती चरणों में यह महत्वपूर्ण है। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Practice 2",
+            "detail": "The beginning of seed growth into a seedling under suitable conditions."
+          },
+          "pictures": [
+            "life",
+            "life-cycle",
+            "germination"
+          ],
+          "exercise": {
+            "questionHindi": "जर्मिनेशन क्या है?",
+            "prompt": "What is germination?",
+            "answer": "The beginning of seed growth into a seedling under suitable conditions.",
+            "answerHindi": "उचित परिस्थितियों में बीज से अंकुर विकसित होने की शुरुआत। पौधे की वृद्धि के शुरुआती चरणों में यह महत्वपूर्ण है। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।"
+          },
+          "quiz": {
+            "question": "What is germination?",
+            "answer": "The beginning of seed growth into a seedling under suitable conditions."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "No; reproduction is a population-level life characteristic."
+          ],
+          "narration": "नहीं। हर व्यक्ति रिप्रोड्यूस नहीं करता। फिर भी उसमें अन्य लाइफ प्रोसेस हो सकते हैं। आबादी के स्तर पर रिप्रोडक्शन महत्वपूर्ण है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Practice 3",
+            "detail": "No; reproduction is a population-level life characteristic."
+          },
+          "pictures": [
+            "life",
+            "life-cycle",
+            "germination"
+          ],
+          "exercise": {
+            "questionHindi": "क्या हर जीव का रिप्रोड्यूस करना जरूरी है ताकि वह जीवित माना जाए?",
+            "prompt": "Must every individual reproduce to be considered alive?",
+            "answer": "No; reproduction is a population-level life characteristic.",
+            "answerHindi": "नहीं। हर व्यक्ति रिप्रोड्यूस नहीं करता। फिर भी उसमें अन्य लाइफ प्रोसेस हो सकते हैं। आबादी के स्तर पर रिप्रोडक्शन महत्वपूर्ण है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।"
+          },
+          "quiz": {
+            "question": "Must every individual reproduce to be considered alive?",
+            "answer": "No; reproduction is a population-level life characteristic."
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "Yes, plants can respond to stimuli such as light."
+          ],
+          "narration": "हां। रोशनी जैसी परिस्थितियों के प्रति पौधों की प्रतिक्रियाएं हो सकती हैं। स्थान बदलना ही प्रतिक्रिया का एकमात्र तरीका नहीं है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Practice 4",
+            "detail": "Yes, plants can respond to stimuli such as light."
+          },
+          "pictures": [
+            "life",
+            "life-cycle",
+            "germination"
+          ],
+          "exercise": {
+            "questionHindi": "क्या पौधे अपने आसपास की परिस्थितियों को प्रतिक्रिया दे सकते हैं?",
+            "prompt": "Can plants respond to their surroundings?",
+            "answer": "Yes, plants can respond to stimuli such as light.",
+            "answerHindi": "हां। रोशनी जैसी परिस्थितियों के प्रति पौधों की प्रतिक्रियाएं हो सकती हैं। स्थान बदलना ही प्रतिक्रिया का एकमात्र तरीका नहीं है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।"
+          },
+          "quiz": {
+            "question": "Can plants respond to their surroundings?",
+            "answer": "Yes, plants can respond to stimuli such as light."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Recall key ideas, diagrams, examples and safe study habits."
+          ],
+          "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Revision checklist",
+            "detail": "Recall • Explain • Check"
+          },
+          "pictures": [
+            "life",
+            "life-cycle",
+            "germination"
+          ],
+          "visualExample": "Recall → Explain → Check"
+        }
+      ],
+      "study": {
+        "summary": "NOVA Class 6 Science • Living Creatures: Exploring their Characteristics. Original revision guide: use your prescribed textbook alongside this lesson.",
+        "sections": [
+          {
+            "title": "Characteristics of life",
+            "body": "Living organisms show a set of life processes.\nExample: Life processes considered together"
+          },
+          {
+            "title": "Growth and development",
+            "body": "Living organisms grow and develop through internal processes.\nExample: Seedling growth ≠ inflating a balloon"
+          },
+          {
+            "title": "Movement and responses",
+            "body": "Living organisms can respond to stimuli; some movement is not locomotion.\nExample: Movement alone does not prove life."
+          },
+          {
+            "title": "Nutrition and respiration",
+            "body": "Organisms obtain and use materials and energy.\nExample: Energy and materials support life."
+          },
+          {
+            "title": "Excretion and waste",
+            "body": "Organisms manage waste products from their life processes.\nExample: Life processes produce waste."
+          },
+          {
+            "title": "Reproduction and life cycles",
+            "body": "Reproduction continues populations; individuals may not reproduce.\nExample: Seed → seedling → mature plant"
+          },
+          {
+            "title": "Germination",
+            "body": "Seeds need suitable conditions to germinate.\nExample: Seed + suitable conditions → seedling"
+          },
+          {
+            "title": "Observe life responsibly",
+            "body": "Use comparisons without harming organisms.\nExample: Observe, record, protect."
+          },
+          {
+            "title": "Living or nonliving?",
+            "body": "Compare life processes rather than one visible feature."
+          }
+        ],
+        "practice": [
+          {
+            "question": "Does movement alone prove that something is alive?",
+            "answer": "No; wind can move nonliving objects."
+          },
+          {
+            "question": "What is germination?",
+            "answer": "The beginning of seed growth into a seedling under suitable conditions."
+          },
+          {
+            "question": "Must every individual reproduce to be considered alive?",
+            "answer": "No; reproduction is a population-level life characteristic."
+          },
+          {
+            "question": "Can plants respond to their surroundings?",
+            "answer": "Yes, plants can respond to stimuli such as light."
+          }
+        ]
+      }
+    }
   }
 ]

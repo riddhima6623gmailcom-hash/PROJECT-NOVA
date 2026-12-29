@@ -1229,5 +1229,104 @@
         "sha256": "e4a43e0db0fe700374f759a2cf4af81a64d7499755eb8436ee40142fbb6efe67"
       }
     ]
+  },
+  "class6-Science-Diversity in the Living World": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 592.333333,
+    "bytes": 6913602,
+    "sha256": "f343382fac54cfbf70343621d75fcdfaa0db87f76d89dff1e28c5a6f870fafdb",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-01/film-00.part",
+        "bytes": 1572864,
+        "sha256": "f6a01c1b1c239be7d3a659c5f1e2a289ead48c97f269380a12b1f6533b6e883c"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-01/film-01.part",
+        "bytes": 1572864,
+        "sha256": "86e81968ad1131c5feeec3bf63b7eca7827b36d4404d0aceb2a89961fba5e3f7"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-01/film-02.part",
+        "bytes": 1572864,
+        "sha256": "c4d383701511ce25b60bca851847b0db236b3523aecfcee5a18fdd00595f1c5a"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-01/film-03.part",
+        "bytes": 1572864,
+        "sha256": "1215775d02d1eab6d03af3626bb693cbfcae8b357f1177ff2b76ba9a65494736"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-01/film-04.part",
+        "bytes": 622146,
+        "sha256": "9203b14346aadf097370b495a225ab47b1684a98c2b9c616e1986286f41ebd03"
+      }
+    ]
+  },
+  "class6-Science-Materials Around Us": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 594.2,
+    "bytes": 6896343,
+    "sha256": "042fd1e2ca5e42b1cff429eddb4021d8c2407c6563f9a92c2e178c2bffb5ffff",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-05/film-00.part",
+        "bytes": 1572864,
+        "sha256": "75f9550757416de85937ae982e3f505d2056d56d79407d90cb1c5caf6f2af007"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-05/film-01.part",
+        "bytes": 1572864,
+        "sha256": "28676cb122ea80c531ee4ebbf2b6c357a1216ac019875e033d7ebc6dda9a6968"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-05/film-02.part",
+        "bytes": 1572864,
+        "sha256": "92671cdfb0d4f8459df3909bc3ba6db3e74977916bab0d81ce25816c5cea9e81"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-05/film-03.part",
+        "bytes": 1572864,
+        "sha256": "bfad27a3dfb15dd929df702482f8dc826d85cfbab8258817c437278519d8892a"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-05/film-04.part",
+        "bytes": 604887,
+        "sha256": "9f1ff717ef3669901f5766c4405790bbaaf11a59cac79dce654ea7b6acc48f3c"
+      }
+    ]
+  },
+  "nova-6-Science-Curiosity-Living Creatures: Exploring their Characteristics": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 600.867,
+    "bytes": 7398547,
+    "sha256": "1c289144cf80b06ffa997f26d03aa4057822214c17d3559360c4386e876a8e5a",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-09/film-00.part",
+        "bytes": 1572864,
+        "sha256": "fbc94761890c371451d558842562a616e97a0c4d720f19262637c6df6179f5fd"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-09/film-01.part",
+        "bytes": 1572864,
+        "sha256": "9493d3a7cdbf10a51ddfc3617285cac8a748718c8b9b71f5bedd0ba978c52d70"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-09/film-02.part",
+        "bytes": 1572864,
+        "sha256": "e46c342e00b6517a2250f4a338dcc0fb063f9d39121d7abe64f602e898e9a34a"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-09/film-03.part",
+        "bytes": 1572864,
+        "sha256": "90344ffb19466e9173e08c54881c8228df3a133d174aeaa46eb006812d753f97"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-09/film-04.part",
+        "bytes": 1107091,
+        "sha256": "edb63c84069b218d59d9762999a9e0190aafd463e4e2a0bd1e78cb6d02bb7d0b"
+      }
+    ]
   }
 }
