@@ -1,0 +1,98 @@
+name: NOVA Class 6 English full offline batch
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'nova/content/english-full-outlines.json'
+      - 'nova/scripts/nova-english-full-batch.py'
+      - '.github/workflows/nova-english-full-batch.yml'
+permissions:
+  contents: write
+concurrency:
+  group: nova-class6-english-full-offline
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.event.repository.private == false && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        shard: [0, 1, 2, 3]
+    env:
+      SHARD: ${{ matrix.shard }}
+      CMAKE_BUILD_PARALLEL_LEVEL: '4'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install offline renderer
+        run: |
+          python3 -m venv /tmp/nova-venv
+          /tmp/nova-venv/bin/pip install --only-binary=:all: --disable-pip-version-check numpy==2.5.5 onnxruntime==1.32.0 Pillow==11.2.1
+          if ! command -v ffmpeg >/dev/null || ! test -f /usr/share/fonts/truetype/noto/NotoSansGujarati-Regular.ttf; then sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-core; fi
+      - name: Download pinned open Hindi voice
+        run: |
+          mkdir -p /tmp/nova-model/onnx
+          cd /tmp/nova-model
+          base=https://huggingface.co/sulabhkatiyar/indic-tiny-tts-hindi/resolve/0ec944736087f6815201c3efc6403e58b24ae091
+          for file in config.json onnx/onnx_manifest.json onnx/text_encoder.onnx onnx/flow_decoder.onnx onnx/vocoder.onnx; do
+            curl --fail --retry 3 --max-time 600 -L "$base/$file" -o "$file"
+          done
+          sha256sum -c <<'HASHES'
+          7c0710fd9fa97e61c89459616dc3d7168fc051e3ba766497b201ac1a109e077f  config.json
+          38df505ea822800d91a13bdc4a670f81ee964e9e0fe24a705590859fe7cfd08f  onnx/text_encoder.onnx
+          923a0472ec4d4c05c43bfc8ea512f8f762cf447b9f6ce1f01043144e1f6d1252  onnx/flow_decoder.onnx
+          44d36238a761750447038895ab194e2378f6f4ba2c2d089a4766fa52810ef353  onnx/vocoder.onnx
+          HASHES
+      - name: Install local script model runtime
+        run: /tmp/nova-venv/bin/pip install --disable-pip-version-check llama-cpp-python==0.3.16
+      - name: Download Apache-2.0 open model weights
+        run: |
+          curl --fail --retry 3 --max-time 900 -L https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/bc640142c66e1fdd12af0bd68f40445458f3869b/Qwen3-4B-Q4_K_M.gguf -o /tmp/nova-script-model.gguf
+          echo "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5  /tmp/nova-script-model.gguf" | sha256sum -c -
+      - name: Generate, render and verify assigned chapters
+        working-directory: nova
+        run: /tmp/nova-venv/bin/python scripts/nova-english-full-batch.py "$SHARD" /tmp/nova-english-work /tmp/nova-model /tmp/nova-script-model.gguf
+      - name: Preserve verified outputs on independent public asset branch
+        if: always()
+        run: |
+          git add nova/app/founder/starter-films.json nova/app/founder/starter-lessons.json
+          if find nova/public/cinema/grade-packs -maxdepth 1 -type d -name 'g06-auto-eng-*' | grep -q .; then
+            git add nova/public/cinema/grade-packs/g06-auto-eng-*
+          fi
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "NOVA verified Class 6 English films shard $SHARD"
+          git push origin "HEAD:refs/heads/nova-english-assets-${GITHUB_RUN_ID}-$SHARD"
+  collect:
+    if: always() && !cancelled() && github.event.repository.private == false && github.ref == 'refs/heads/main'
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Collect only verified films, preserve existing approved catalog
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for shard in 0 1 2 3; do
+            branch="nova-english-assets-${GITHUB_RUN_ID}-$shard"
+            if git ls-remote --exit-code --heads origin "$branch" >/dev/null; then
+              git fetch --depth=1 origin "refs/heads/$branch:refs/remotes/origin/$branch"
+            fi
+          done
+          python3 nova/scripts/nova-english-collect.py "$GITHUB_RUN_ID"
+          git add nova/app/founder/starter-films.json nova/app/founder/starter-lessons.json
+          if git diff --cached --quiet; then echo "No newly verified films to collect"; exit 0; fi
+          git commit -m "Collect NOVA Class 6 English verified drafts"
+          git pull --rebase origin main
+          git push origin HEAD:main
