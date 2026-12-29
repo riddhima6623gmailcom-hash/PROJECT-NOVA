@@ -9627,5 +9627,1106 @@
         ]
       }
     }
+  },
+  {
+    "id": "class6-English-Adjectives and adverbs",
+    "key": "g06-auto-eng-15",
+    "grade": 6,
+    "subject": "English",
+    "chapter": "Adjectives and adverbs",
+    "topic": "Adjectives and adverbs",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Adjectives and adverbs",
+      "scenes": [
+        {
+          "title": "Describing nouns",
+          "points": [
+            "Adjectives describe nouns or pronouns."
+          ],
+          "narration": "अ रेड काइट में रेड पतंग का रंग बताता है। अ टॉल ट्री में टॉल पेड़ की ऊंचाई बताता है। द बुक इज यूजफुल में यूजफुल बुक के बारे में जानकारी देता है। एडजेक्टिव हमेशा नाउन के ठीक पहले ही नहीं आता, बाद में भी आ सकता है। अब स्क्रीन पर दिए छोटे उदाहरण को ध्यान से पढ़ो। पहले अपना अनुमान बनाओ कि उसमें कौन सी बात समझाई जा रही है। फिर अभी बताए हुए नियम से उसे मिलाओ। इस तुलना से परिभाषा का वास्तविक उपयोग समझ आता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "cards",
+            "main": "Describing nouns",
+            "detail": "Adjectives describe nouns or pronouns."
+          },
+          "pictures": [
+            "compare",
+            "grammar-cards",
+            "word-web"
+          ],
+          "visualExample": "a red kite / the book is useful"
+        },
+        {
+          "title": "Kinds of description",
+          "points": [
+            "Adjectives may describe quality, quantity or number."
+          ],
+          "narration": "स्मॉल बॉक्स आकार बताता है। थ्री बॉक्सेज संख्या बताता है। सम वॉटर मात्रा बताता है। अलग स्कूल बुक इन शब्दों को अलग प्रकार के डिटरमिनर के रूप में भी समझा सकती है। यहां ध्यान है कि कौन सा शब्द चीज या समूह के बारे में अतिरिक्त जानकारी देता है। अपने नोटबुक में दो अलग उदाहरण लिखकर उनके बीच का फर्क बताओ। सिर्फ शब्द की पहचान नहीं, उसकी वजह भी लिखने की कोशिश करो। यदि उदाहरण बदल जाए तो जांचो कि वही नियम उस नए वाक्य में सही बैठता है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "cards",
+            "main": "Kinds of description",
+            "detail": "Adjectives may describe quality, quantity or number."
+          },
+          "pictures": [
+            "grammar-cards",
+            "word-web",
+            "compare"
+          ],
+          "visualExample": "three books / some water"
+        },
+        {
+          "title": "Adverbs of manner",
+          "points": [
+            "Adverbs can describe how an action happens."
+          ],
+          "narration": "शी स्पीक्स क्लियरली में क्लियरली बताता है कि वह कैसे बोलती है। ही वॉक्स स्लोली में स्लोली चलने का तरीका बताता है। ऐसे शब्द कई बार एडजेक्टिव में एल वाई जोड़कर बनते हैं। लेकिन हर शब्द पर यह नियम लागू नहीं होता। एक मिनट के लिए सोचो कि तुम्हें यह बात किसी छोटे विद्यार्थी को समझानी है। लंबी परिभाषा की जगह सरल उदाहरण चुनो और बताओ कि कौन सी बात उसे सही बनाती है। अपने उदाहरण को स्क्रीन के उदाहरण से मिलाकर देखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "cards",
+            "main": "Adverbs of manner",
+            "detail": "Adverbs can describe how an action happens."
+          },
+          "pictures": [
+            "word-web",
+            "compare",
+            "grammar-cards"
+          ],
+          "visualExample": "She speaks clearly."
+        },
+        {
+          "title": "Other adverb roles",
+          "points": [
+            "Adverbs can show time, frequency, degree or modify another adverb."
+          ],
+          "narration": "वी अराइव्ड येस्टरडे में येस्टरडे समय बताता है। शी ऑफन रीड्स में ऑफन आवृत्ति बताता है। वेरी टॉल में वेरी टॉल एडजेक्टिव की डिग्री बताता है। क्वाइट स्लोली में क्वाइट दूसरे एडवर्ब को बदल रहा है। एडवर्ब सिर्फ कैसे का उत्तर नहीं होता। इस उदाहरण को पढ़ते हुए पहले पूरे वाक्य का अर्थ समझो। फिर जरूरी शब्दों या हिस्सों पर ध्यान दो। कोई छोटा बदलाव करने पर अर्थ या व्याकरण बदलता है या नहीं, यह जांचने से तुम्हारी समझ और मजबूत होगी।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "cards",
+            "main": "Other adverb roles",
+            "detail": "Adverbs can show time, frequency, degree or modify another adverb."
+          },
+          "pictures": [
+            "compare",
+            "grammar-cards",
+            "word-web"
+          ],
+          "visualExample": "She often reads. / Very tall."
+        },
+        {
+          "title": "Comparative forms",
+          "points": [
+            "Compare two: smaller, taller, more beautiful."
+          ],
+          "narration": "स्मॉल, स्मॉलर, स्मॉलेस्ट तीन रूप हैं। दो चीजों की तुलना में स्मॉलर आता है। ब्यूटिफुल के साथ मोर ब्यूटिफुल सामान्य रूप है। हर लंबे या छोटे शब्द के लिए एक बिल्कुल कठोर नियम नहीं होता। शब्द का सही प्रचलित रूप सीखना जरूरी है। अब अपने आसपास से मिलता हुआ एक नया वाक्य या स्थिति सोचो। उसे पहले बताए नियम से जांचो। किताब के उदाहरण को केवल याद कर लेने की बजाय अपने बनाए उदाहरण के साथ प्रयोग करना अधिक उपयोगी होता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "cards",
+            "main": "Comparative forms",
+            "detail": "Compare two: smaller, taller, more beautiful."
+          },
+          "pictures": [
+            "grammar-cards",
+            "word-web",
+            "compare"
+          ],
+          "visualExample": "small → smaller"
+        },
+        {
+          "title": "Superlative and irregular",
+          "points": [
+            "Compare within a group: smallest, most useful; good, better, best."
+          ],
+          "narration": "दिस इज द स्मॉलेस्ट बॉक्स इन द ग्रुप में सबसे छोटा बताया गया है। गुड का बेटर और बेस्ट होता है। गुडर या गुडेस्ट मानक रूप नहीं हैं। बैड, वर्स और वर्स्ट भी अलग रूप हैं। तुलना में किससे या किस समूह में तुलना है, स्पष्ट रखो। इस अवधारणा का उपयोग करते समय अक्सर दो विकल्प सही जैसे लग सकते हैं। पहले वाक्य का उद्देश्य और संदर्भ समझो। फिर सबसे उपयुक्त विकल्प चुनकर उसकी वजह बताओ। सही उत्तर के साथ स्पष्ट कारण रखना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "cards",
+            "main": "Superlative and irregular",
+            "detail": "Compare within a group: smallest, most useful; good, better, best."
+          },
+          "pictures": [
+            "word-web",
+            "compare",
+            "grammar-cards"
+          ],
+          "visualExample": "good → better → best"
+        },
+        {
+          "title": "Not every adverb ends in ly",
+          "points": [
+            "Fast and well can function as adverbs."
+          ],
+          "narration": "अ फास्ट रनर में फास्ट एडजेक्टिव है। शी रनज फास्ट में फास्ट एडवर्ब है। गुड सिंगर और सिंग्स वेल की तुलना करो। कुछ शब्द एल वाई पर खत्म होते हुए भी एडजेक्टिव हो सकते हैं, जैसे फ्रेंडली। इसलिए वाक्य में काम देखो। स्क्रीन के उदाहरण को नोटबुक में लिखने के बाद उसमें एक छोटा बदलाव करके नया उदाहरण बनाओ। ध्यान दो कि नया उदाहरण पहले जैसा नियम दिखाता है या अलग अवधारणा। यदि गलती आए तो मूल नियम दोबारा पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "cards",
+            "main": "Not every adverb ends in ly",
+            "detail": "Fast and well can function as adverbs."
+          },
+          "pictures": [
+            "compare",
+            "grammar-cards",
+            "word-web"
+          ],
+          "visualExample": "a fast runner / runs fast"
+        },
+        {
+          "title": "Choose the right word",
+          "points": [
+            "Careful driver; drives carefully."
+          ],
+          "narration": "शी इज अ केयरफुल ड्राइवर में केयरफुल ड्राइवर का वर्णन है। शी ड्राइव्स केयरफुली में केयरफुली ड्राइव करने का तरीका है। सुंदर गायकी के लिए शी सिंग्स ब्यूटिफुली कहेंगे, शी सिंग्स ब्यूटिफुल नहीं। यह फर्क उपयोग से याद रखो। अब आज की इस स्किल का एक छोटा चेक करो। बिना स्क्रीन देखे अपने शब्दों में नियम समझाने की कोशिश करो। फिर स्क्रीन पर वापस देखकर जांचो कि कोई जरूरी बात छूट गई है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "cards",
+            "main": "Choose the right word",
+            "detail": "Careful driver; drives carefully."
+          },
+          "pictures": [
+            "grammar-cards",
+            "word-web",
+            "compare"
+          ],
+          "visualExample": "a careful driver / drives carefully"
+        },
+        {
+          "title": "Make a vivid description",
+          "points": [
+            "Use precise adjectives and adverbs without overloading a sentence."
+          ],
+          "narration": "मान लो एक वाक्य है द बर्ड फ्लू। हम इसमें बेहतर जानकारी जोड़ते हैं। द स्मॉल बर्ड फ्लू क्विकली। स्मॉल बर्ड का वर्णन करता है। क्विकली फ्लू का तरीका बताता है। अब द लिटिल ब्राइट बर्ड फ्लू क्विकली अक्रॉस द गार्डन जैसा वाक्य सोचो। ज्यादा जानकारी तभी जोड़ो जब वह दृश्य समझाने में मदद करे। हर नाउन के साथ बहुत सारे एडजेक्टिव और हर वर्ब के साथ कई एडवर्ब जोड़ना जरूरी नहीं है। अच्छे लेखन में सटीक शब्द ज्यादा महत्वपूर्ण होते हैं। अपने आसपास की एक चीज का वर्णन करके एक छोटा वाक्य बनाओ।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "cards",
+            "main": "Make a vivid description",
+            "detail": "Use precise adjectives and adverbs without overloading a sentence."
+          },
+          "pictures": [
+            "compare",
+            "grammar-cards",
+            "word-web"
+          ],
+          "visualExample": "a red kite / the book is useful"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "Small and red."
+          ],
+          "narration": "स्मॉल आकार और रेड रंग बताता है। दोनों बैग नाउन का वर्णन करते हैं। बैग खुद नाउन है। इसलिए स्मॉल और रेड उत्तर हैं। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "cards",
+            "main": "Practice 1",
+            "detail": "Small and red."
+          },
+          "pictures": [
+            "compare",
+            "grammar-cards",
+            "word-web"
+          ],
+          "exercise": {
+            "questionHindi": "अ स्मॉल रेड बैग में एडजेक्टिव कौन से हैं?",
+            "prompt": "Find adjectives: A small red bag.",
+            "answer": "Small and red.",
+            "answerHindi": "स्मॉल आकार और रेड रंग बताता है। दोनों बैग नाउन का वर्णन करते हैं। बैग खुद नाउन है। इसलिए स्मॉल और रेड उत्तर हैं। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।"
+          },
+          "quiz": {
+            "question": "Find adjectives: A small red bag.",
+            "answer": "Small and red."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "Speaks quietly."
+          ],
+          "narration": "हम बोलने का तरीका बता रहे हैं, इसलिए क्वाइटली एडवर्ब चाहिए। अ क्वाइट रूम में क्वाइट एडजेक्टिव होगा क्योंकि वह रूम का वर्णन करता है। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "cards",
+            "main": "Practice 2",
+            "detail": "Speaks quietly."
+          },
+          "pictures": [
+            "compare",
+            "grammar-cards",
+            "word-web"
+          ],
+          "exercise": {
+            "questionHindi": "स्पीक्स क्वाइट या स्पीक्स क्वाइटली में क्या सही है?",
+            "prompt": "Choose: speaks quiet / quietly.",
+            "answer": "Speaks quietly.",
+            "answerHindi": "हम बोलने का तरीका बता रहे हैं, इसलिए क्वाइटली एडवर्ब चाहिए। अ क्वाइट रूम में क्वाइट एडजेक्टिव होगा क्योंकि वह रूम का वर्णन करता है। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।"
+          },
+          "quiz": {
+            "question": "Choose: speaks quiet / quietly.",
+            "answer": "Speaks quietly."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "Better."
+          ],
+          "narration": "बेटर। यह इरेगुलर रूप है। सबसे अच्छा बताने के लिए बेस्ट होता है। गुडर और गुडेस्ट का इस्तेमाल मानक इंग्लिश में नहीं करते। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "cards",
+            "main": "Practice 3",
+            "detail": "Better."
+          },
+          "pictures": [
+            "compare",
+            "grammar-cards",
+            "word-web"
+          ],
+          "exercise": {
+            "questionHindi": "गुड का कंपेरेटिव क्या है?",
+            "prompt": "Comparative of good?",
+            "answer": "Better.",
+            "answerHindi": "बेटर। यह इरेगुलर रूप है। सबसे अच्छा बताने के लिए बेस्ट होता है। गुडर और गुडेस्ट का इस्तेमाल मानक इंग्लिश में नहीं करते। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।"
+          },
+          "quiz": {
+            "question": "Comparative of good?",
+            "answer": "Better."
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "Fast."
+          ],
+          "narration": "फास्ट बताता है कि वह कैसे दौड़ती है। इसलिए यहां एडवर्ब है। अ फास्ट रनर में वही शब्द एडजेक्टिव बनता है। वाक्य में शब्द का काम देखना जरूरी है। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "cards",
+            "main": "Practice 4",
+            "detail": "Fast."
+          },
+          "pictures": [
+            "compare",
+            "grammar-cards",
+            "word-web"
+          ],
+          "exercise": {
+            "questionHindi": "शी रनज फास्ट में एडवर्ब पहचानो।",
+            "prompt": "Find the adverb: She runs fast.",
+            "answer": "Fast.",
+            "answerHindi": "फास्ट बताता है कि वह कैसे दौड़ती है। इसलिए यहां एडवर्ब है। अ फास्ट रनर में वही शब्द एडजेक्टिव बनता है। वाक्य में शब्द का काम देखना जरूरी है। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।"
+          },
+          "quiz": {
+            "question": "Find the adverb: She runs fast.",
+            "answer": "Fast."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Review the rules, apply them to new examples and check your work."
+          ],
+          "narration": "अब पूरे लेसन का छोटा रिवीजन करो। स्क्रीन पर दिख रहे मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के लिए एक अपना उदाहरण बनाओ और बताओ कि वह उस नियम से कैसे जुड़ा है। आज के नोट्स में मुश्किल शब्दों के अर्थ भी लिखो। प्रैक्टिस सवाल हल करके अपने मुकाबले में खुद की समझ बढ़ाओ। यदि कोई जवाब गलत हुआ है तो सिर्फ सही उत्तर मत रटो, उसका कारण समझो। फिर अपने स्कूल की निर्धारित किताब से संबंधित अभ्यास पढ़कर उन्हें हल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "cards",
+            "main": "Revision checklist",
+            "detail": "Recall • Apply • Check"
+          },
+          "pictures": [
+            "compare",
+            "grammar-cards",
+            "word-web"
+          ],
+          "visualExample": "Recall → Apply → Check"
+        }
+      ],
+      "study": {
+        "summary": "Adjectives describe nouns or pronouns; adverbs modify verbs, adjectives or other adverbs.",
+        "sections": [
+          {
+            "title": "Adjectives",
+            "body": "A bright kite, a tall tree, the book is useful. These tell what kind or how many."
+          },
+          {
+            "title": "Adverbs",
+            "body": "She speaks clearly. Very tall. Quite slowly. Not all adverbs end in -ly: fast, often, well."
+          },
+          {
+            "title": "Comparisons",
+            "body": "Small, smaller, smallest; beautiful, more beautiful, most beautiful; good, better, best."
+          },
+          {
+            "title": "Common mistake",
+            "body": "She is a careful driver. She drives carefully. Fast can be both: a fast runner, runs fast."
+          }
+        ],
+        "practice": [
+          {
+            "question": "Identify adjectives: The small red bag.",
+            "answer": "Small and red."
+          },
+          {
+            "question": "Choose: She sings beautiful / beautifully.",
+            "answer": "Beautifully."
+          },
+          {
+            "question": "Comparative of good?",
+            "answer": "Better."
+          },
+          {
+            "question": "Find adjectives: A small red bag.",
+            "answer": "Small and red."
+          },
+          {
+            "question": "Choose: speaks quiet / quietly.",
+            "answer": "Speaks quietly."
+          },
+          {
+            "question": "Comparative of good?",
+            "answer": "Better."
+          },
+          {
+            "question": "Find the adverb: She runs fast.",
+            "answer": "Fast."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "class6-English-Vocabulary in context",
+    "key": "g06-auto-eng-19",
+    "grade": 6,
+    "subject": "English",
+    "chapter": "Vocabulary in context",
+    "topic": "Vocabulary in context",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Vocabulary in context",
+      "scenes": [
+        {
+          "title": "Meaning from context",
+          "points": [
+            "Use nearby words and sentences to infer meaning."
+          ],
+          "narration": "कई बार टेक्स्ट में कोई अनजान शब्द दिखता है। सीधे रुकने की बजाय उस पूरे वाक्य को पढ़ो। उससे पहले और बाद की बात भी देखो। हो सकता है लेखक ने अर्थ का संकेत दिया हो। कॉन्टेक्स्ट क्लू एक तरह का अनुमान लगाने का साधन है। अब स्क्रीन पर दिए छोटे उदाहरण को ध्यान से पढ़ो। पहले अपना अनुमान बनाओ कि उसमें कौन सी बात समझाई जा रही है। फिर अभी बताए हुए नियम से उसे मिलाओ। इस तुलना से परिभाषा का वास्तविक उपयोग समझ आता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Meaning from context",
+            "detail": "Use nearby words and sentences to infer meaning."
+          },
+          "pictures": [
+            "magnify",
+            "word-web",
+            "book"
+          ],
+          "visualExample": "Read the whole sentence first."
+        },
+        {
+          "title": "Definition clues",
+          "points": [
+            "A writer may explain a word directly in the same sentence."
+          ],
+          "narration": "अ हैबिटैट, ऑर नैचरल होम, इज व्हेयर एन एनिमल लिव्ज। यहां ऑर नैचरल होम हैबिटैट का अर्थ समझाता है। कॉमा के अंदर दिया विवरण या इज जैसे शब्द परिभाषा का संकेत दे सकते हैं। लेकिन हर कॉमा परिभाषा नहीं बताता। अपने नोटबुक में दो अलग उदाहरण लिखकर उनके बीच का फर्क बताओ। सिर्फ शब्द की पहचान नहीं, उसकी वजह भी लिखने की कोशिश करो। यदि उदाहरण बदल जाए तो जांचो कि वही नियम उस नए वाक्य में सही बैठता है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Definition clues",
+            "detail": "A writer may explain a word directly in the same sentence."
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "magnify"
+          ],
+          "visualExample": "Habitat, or natural home"
+        },
+        {
+          "title": "Contrast clues",
+          "points": [
+            "Opposite ideas can reveal meaning."
+          ],
+          "narration": "अनलाइक हर नॉइजी ब्रदर, मीरा वॉज क्वाइट। अनलाइक विरोध का संकेत है। नॉइजी और क्वाइट एक दूसरे से अलग व्यवहार बताते हैं। बट, हाउएवर और अनलाइक जैसे शब्दों से समझ सकते हो कि लेखक कोई अंतर बता रहा है। बाकी वाक्य को भी पढ़ना जरूरी है। एक मिनट के लिए सोचो कि तुम्हें यह बात किसी छोटे विद्यार्थी को समझानी है। लंबी परिभाषा की जगह सरल उदाहरण चुनो और बताओ कि कौन सी बात उसे सही बनाती है। अपने उदाहरण को स्क्रीन के उदाहरण से मिलाकर देखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Contrast clues",
+            "detail": "Opposite ideas can reveal meaning."
+          },
+          "pictures": [
+            "book",
+            "magnify",
+            "word-web"
+          ],
+          "visualExample": "Unlike her noisy brother, Mira was quiet."
+        },
+        {
+          "title": "Example clues",
+          "points": [
+            "Examples can help identify a category."
+          ],
+          "narration": "फ्रूट्स सच ऐज ऑरेंजेज एंड लेमन्स आर सिट्रस फ्रूट्स। यहां ऑरेंज और लेमन उदाहरण हैं। सच ऐज या फॉर एग्जांपल के बाद उदाहरण आ सकते हैं। उनसे अनजान कैटेगरी का सामान्य अर्थ समझ सकते हैं। सटीक परिभाषा बाद में डिक्शनरी से जांचो। इस उदाहरण को पढ़ते हुए पहले पूरे वाक्य का अर्थ समझो। फिर जरूरी शब्दों या हिस्सों पर ध्यान दो। कोई छोटा बदलाव करने पर अर्थ या व्याकरण बदलता है या नहीं, यह जांचने से तुम्हारी समझ और मजबूत होगी।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Example clues",
+            "detail": "Examples can help identify a category."
+          },
+          "pictures": [
+            "magnify",
+            "word-web",
+            "book"
+          ],
+          "visualExample": "Citrus fruits, such as oranges and lemons"
+        },
+        {
+          "title": "Inference clues",
+          "points": [
+            "Sometimes the meaning is implied rather than stated."
+          ],
+          "narration": "द फ्रैजाइल ग्लास ब्रोक व्हेन इट फेल। यहां फ्रैजाइल की परिभाषा सीधे नहीं दी गई। लेकिन कांच के आसानी से टूटने का संकेत है। अनुमान लगा सकते हैं कि फ्रैजाइल का अर्थ आसानी से टूटने वाला है। फिर शब्दकोश में अर्थ की पुष्टि करो। अब अपने आसपास से मिलता हुआ एक नया वाक्य या स्थिति सोचो। उसे पहले बताए नियम से जांचो। किताब के उदाहरण को केवल याद कर लेने की बजाय अपने बनाए उदाहरण के साथ प्रयोग करना अधिक उपयोगी होता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Inference clues",
+            "detail": "Sometimes the meaning is implied rather than stated."
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "magnify"
+          ],
+          "visualExample": "The fragile cup broke easily."
+        },
+        {
+          "title": "Multiple meanings",
+          "points": [
+            "The same word may have different meanings in different contexts."
+          ],
+          "narration": "बैंक शब्द नदी के किनारे या पैसे रखने वाली संस्था के लिए आ सकता है। दे सैट ऑन द रिवर बैंक में नदी का किनारा अर्थ है। शी डिपॉजिटेड मनी इन द बैंक में वित्तीय संस्था अर्थ है। एक अनुवाद हर जगह सही नहीं होगा। इस अवधारणा का उपयोग करते समय अक्सर दो विकल्प सही जैसे लग सकते हैं। पहले वाक्य का उद्देश्य और संदर्भ समझो। फिर सबसे उपयुक्त विकल्प चुनकर उसकी वजह बताओ। सही उत्तर के साथ स्पष्ट कारण रखना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Multiple meanings",
+            "detail": "The same word may have different meanings in different contexts."
+          },
+          "pictures": [
+            "book",
+            "magnify",
+            "word-web"
+          ],
+          "visualExample": "river bank / bank account"
+        },
+        {
+          "title": "Substitution check",
+          "points": [
+            "Replace the unknown word with your guessed meaning and reread."
+          ],
+          "narration": "अगर किसी शब्द का अनुमान लगाया है तो उसी जगह आसान अर्थ रखकर वाक्य फिर पढ़ो। फ्रैजाइल ग्लास की जगह ईजिली ब्रोकन ग्लास सोच सकते हो। अर्थ फिट बैठता है। अगर वाक्य अजीब लगे तो अनुमान बदलो या अन्य संकेत देखो। स्क्रीन के उदाहरण को नोटबुक में लिखने के बाद उसमें एक छोटा बदलाव करके नया उदाहरण बनाओ। ध्यान दो कि नया उदाहरण पहले जैसा नियम दिखाता है या अलग अवधारणा। यदि गलती आए तो मूल नियम दोबारा पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Substitution check",
+            "detail": "Replace the unknown word with your guessed meaning and reread."
+          },
+          "pictures": [
+            "magnify",
+            "word-web",
+            "book"
+          ],
+          "visualExample": "fragile → easily broken"
+        },
+        {
+          "title": "Dictionary confirmation",
+          "points": [
+            "Check the relevant definition and example."
+          ],
+          "narration": "डिक्शनरी खोलने पर शब्द के कई मीनिंग मिल सकते हैं। सबसे पहला अर्थ हमेशा सही नहीं होता। अपने वाक्य से मिलाकर सही मीनिंग चुनो। पार्ट ऑफ स्पीच, उदाहरण और उच्चारण भी देख सकते हो। इस तरह अनुमान और पुष्टि दोनों काम आते हैं। अब आज की इस स्किल का एक छोटा चेक करो। बिना स्क्रीन देखे अपने शब्दों में नियम समझाने की कोशिश करो। फिर स्क्रीन पर वापस देखकर जांचो कि कोई जरूरी बात छूट गई है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Dictionary confirmation",
+            "detail": "Check the relevant definition and example."
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "magnify"
+          ],
+          "visualExample": "Select the dictionary meaning that fits."
+        },
+        {
+          "title": "Read a mini passage",
+          "points": [
+            "Use clues in an original paragraph about a library."
+          ],
+          "narration": "एक नया उदाहरण सुनो। मीरा वॉज रेलक्टंट टू स्पीक इन क्लास। शी डिड नॉट वॉन्ट टू आंसर एट फर्स्ट। बट हर फ्रेंड एन्करेज्ड हर। दूसरे वाक्य में संकेत है कि शुरू में मीरा जवाब नहीं देना चाहती थी। इसलिए रेलक्टंट का अर्थ किसी काम के लिए तैयार या इच्छुक न होना हो सकता है। बट के बाद स्थिति में बदलाव है। एन्करेज्ड का अर्थ हिम्मत देना समझ सकते हो। अब दोनों अनुमान नोट करो और पाठ के संकेतों को उनके साथ लिखो। केवल अर्थ याद करने के बजाय बताओ कि वह अर्थ क्यों सही बैठता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Read a mini passage",
+            "detail": "Use clues in an original paragraph about a library."
+          },
+          "pictures": [
+            "magnify",
+            "word-web",
+            "book"
+          ],
+          "visualExample": "Read the whole sentence first."
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "Easily broken."
+          ],
+          "narration": "ईजिली ब्रोकन, यानी जो आसानी से टूट जाए। संकेत कप का आसानी से टूटना है। इस अर्थ को वाक्य में रखकर जांच सकते हो। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Practice 1",
+            "detail": "Easily broken."
+          },
+          "pictures": [
+            "magnify",
+            "word-web",
+            "book"
+          ],
+          "exercise": {
+            "questionHindi": "फ्रैजाइल कप ब्रोक ईजिली में फ्रैजाइल का अर्थ बताओ।",
+            "prompt": "Meaning of fragile in 'The fragile cup broke easily'?",
+            "answer": "Easily broken.",
+            "answerHindi": "ईजिली ब्रोकन, यानी जो आसानी से टूट जाए। संकेत कप का आसानी से टूटना है। इस अर्थ को वाक्य में रखकर जांच सकते हो। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।"
+          },
+          "quiz": {
+            "question": "Meaning of fragile in 'The fragile cup broke easily'?",
+            "answer": "Easily broken."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "The edge of the river."
+          ],
+          "narration": "नदी का किनारा। रिवर शब्द स्पष्ट संकेत देता है। यहां पैसे की संस्था का अर्थ नहीं बैठेगा। संदर्भ के अनुसार सही अर्थ चुनना है। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Practice 2",
+            "detail": "The edge of the river."
+          },
+          "pictures": [
+            "magnify",
+            "word-web",
+            "book"
+          ],
+          "exercise": {
+            "questionHindi": "दे सैट बाय द रिवर बैंक में बैंक का अर्थ क्या है?",
+            "prompt": "Meaning of bank in 'They sat by the river bank'?",
+            "answer": "The edge of the river.",
+            "answerHindi": "नदी का किनारा। रिवर शब्द स्पष्ट संकेत देता है। यहां पैसे की संस्था का अर्थ नहीं बैठेगा। संदर्भ के अनुसार सही अर्थ चुनना है। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।"
+          },
+          "quiz": {
+            "question": "Meaning of bank in 'They sat by the river bank'?",
+            "answer": "The edge of the river."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "A contrast clue."
+          ],
+          "narration": "कॉन्ट्रास्ट क्लू। अनलाइक दो चीजों का अंतर बताता है। दूसरे हिस्से के अर्थ से अनजान शब्द को समझने में मदद मिल सकती है। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Practice 3",
+            "detail": "A contrast clue."
+          },
+          "pictures": [
+            "magnify",
+            "word-web",
+            "book"
+          ],
+          "exercise": {
+            "questionHindi": "अनलाइक शब्द किस तरह के क्लू का संकेत है?",
+            "prompt": "Which clue is 'unlike'?",
+            "answer": "A contrast clue.",
+            "answerHindi": "कॉन्ट्रास्ट क्लू। अनलाइक दो चीजों का अंतर बताता है। दूसरे हिस्से के अर्थ से अनजान शब्द को समझने में मदद मिल सकती है। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।"
+          },
+          "quiz": {
+            "question": "Which clue is 'unlike'?",
+            "answer": "A contrast clue."
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "Reread with the guessed meaning and check a dictionary."
+          ],
+          "narration": "आसान अर्थ को उसी वाक्य में रखकर पढ़ो। फिर डिक्शनरी में उपयुक्त उदाहरण और अर्थ से मिलाओ। ऐसा करने से गलत अनुमान सुधार सकते हैं। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Practice 4",
+            "detail": "Reread with the guessed meaning and check a dictionary."
+          },
+          "pictures": [
+            "magnify",
+            "word-web",
+            "book"
+          ],
+          "exercise": {
+            "questionHindi": "शब्द का अनुमानित अर्थ कैसे जांचोगे?",
+            "prompt": "How do you verify a guessed word meaning?",
+            "answer": "Reread with the guessed meaning and check a dictionary.",
+            "answerHindi": "आसान अर्थ को उसी वाक्य में रखकर पढ़ो। फिर डिक्शनरी में उपयुक्त उदाहरण और अर्थ से मिलाओ। ऐसा करने से गलत अनुमान सुधार सकते हैं। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।"
+          },
+          "quiz": {
+            "question": "How do you verify a guessed word meaning?",
+            "answer": "Reread with the guessed meaning and check a dictionary."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Review the rules, apply them to new examples and check your work."
+          ],
+          "narration": "अब पूरे लेसन का छोटा रिवीजन करो। स्क्रीन पर दिख रहे मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के लिए एक अपना उदाहरण बनाओ और बताओ कि वह उस नियम से कैसे जुड़ा है। आज के नोट्स में मुश्किल शब्दों के अर्थ भी लिखो। प्रैक्टिस सवाल हल करके अपने मुकाबले में खुद की समझ बढ़ाओ। यदि कोई जवाब गलत हुआ है तो सिर्फ सही उत्तर मत रटो, उसका कारण समझो। फिर अपने स्कूल की निर्धारित किताब से संबंधित अभ्यास पढ़कर उन्हें हल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Revision checklist",
+            "detail": "Recall • Apply • Check"
+          },
+          "pictures": [
+            "magnify",
+            "word-web",
+            "book"
+          ],
+          "visualExample": "Recall → Apply → Check"
+        }
+      ],
+      "study": {
+        "summary": "Use clues in surrounding words and sentences to identify the appropriate meaning.",
+        "sections": [
+          {
+            "title": "Definition clue",
+            "body": "A habitat, or natural home, supports an animal. 'Natural home' explains habitat."
+          },
+          {
+            "title": "Contrast clue",
+            "body": "Unlike his noisy brother, Aarav was quiet. Unlike signals contrast."
+          },
+          {
+            "title": "Example clue",
+            "body": "Citrus fruits, such as oranges and lemons, have a distinctive taste. Examples help identify a category."
+          },
+          {
+            "title": "Multiple meanings",
+            "body": "Bank can mean river edge or financial institution. Substitute the guessed meaning and check if the sentence still makes sense."
+          }
+        ],
+        "practice": [
+          {
+            "question": "Meaning of fragile in 'The fragile glass broke easily'?",
+            "answer": "Easily broken."
+          },
+          {
+            "question": "Meaning of bank in 'They sat on the river bank'?",
+            "answer": "The edge of the river."
+          },
+          {
+            "question": "How to confirm a guessed meaning?",
+            "answer": "Check context and a dictionary."
+          },
+          {
+            "question": "Meaning of fragile in 'The fragile cup broke easily'?",
+            "answer": "Easily broken."
+          },
+          {
+            "question": "Meaning of bank in 'They sat by the river bank'?",
+            "answer": "The edge of the river."
+          },
+          {
+            "question": "Which clue is 'unlike'?",
+            "answer": "A contrast clue."
+          },
+          {
+            "question": "How do you verify a guessed word meaning?",
+            "answer": "Reread with the guessed meaning and check a dictionary."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "class6-English-Letter writing",
+    "key": "g06-auto-eng-23",
+    "grade": 6,
+    "subject": "English",
+    "chapter": "Letter writing",
+    "topic": "Letter writing",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Letter writing",
+      "scenes": [
+        {
+          "title": "Purpose and reader",
+          "points": [
+            "A letter communicates a specific message to a specific reader."
+          ],
+          "narration": "लेटर लिखने से पहले दो सवाल पूछो। किसको लिख रहे हो और क्यों लिख रहे हो? दोस्त को जन्मदिन की शुभकामना देना और प्रिंसिपल से स्कूल सुविधा की रिक्वेस्ट करना अलग उद्देश्य हैं। इन दोनों में भाषा का तरीका और फॉर्मेट भी अलग हो सकता है। अब स्क्रीन पर दिए छोटे उदाहरण को ध्यान से पढ़ो। पहले अपना अनुमान बनाओ कि उसमें कौन सी बात समझाई जा रही है। फिर अभी बताए हुए नियम से उसे मिलाओ। इस तुलना से परिभाषा का वास्तविक उपयोग समझ आता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Purpose and reader",
+            "detail": "A letter communicates a specific message to a specific reader."
+          },
+          "pictures": [
+            "letter",
+            "paragraph",
+            "proofread"
+          ],
+          "visualExample": "Principal: formal / friend: informal"
+        },
+        {
+          "title": "Formal and informal",
+          "points": [
+            "Formal letters use respectful, direct language; informal letters sound friendly."
+          ],
+          "narration": "फॉर्मल लेटर की भाषा नम्र और स्पष्ट होती है। इन्फॉर्मल लेटर में अपने दोस्त से स्वाभाविक बात कर सकते हो। दोनों में सही ग्रामर और सम्मान जरूरी है। फॉर्मल का मतलब बहुत कठिन शब्द नहीं, और इन्फॉर्मल का मतलब लापरवाह या अस्पष्ट भाषा नहीं है। अपने नोटबुक में दो अलग उदाहरण लिखकर उनके बीच का फर्क बताओ। सिर्फ शब्द की पहचान नहीं, उसकी वजह भी लिखने की कोशिश करो। यदि उदाहरण बदल जाए तो जांचो कि वही नियम उस नए वाक्य में सही बैठता है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Formal and informal",
+            "detail": "Formal letters use respectful, direct language; informal letters sound friendly."
+          },
+          "pictures": [
+            "paragraph",
+            "proofread",
+            "letter"
+          ],
+          "visualExample": "Clear purpose + polite tone"
+        },
+        {
+          "title": "Formal format",
+          "points": [
+            "Address, date, recipient, subject, greeting, body and closing."
+          ],
+          "narration": "स्कूल के सिखाए फॉर्मेट में अपना एड्रेस, डेट, रिसीवर का एड्रेस और सब्जेक्ट लिखना पड़ सकता है। फिर सैल्यूटेशन और बॉडी। उपयुक्त क्लोजिंग के साथ नाम लिखो। स्कूल या परीक्षा के निर्देश अलग हों तो उसी दिए हुए फॉर्मेट को प्राथमिकता दो। एक मिनट के लिए सोचो कि तुम्हें यह बात किसी छोटे विद्यार्थी को समझानी है। लंबी परिभाषा की जगह सरल उदाहरण चुनो और बताओ कि कौन सी बात उसे सही बनाती है। अपने उदाहरण को स्क्रीन के उदाहरण से मिलाकर देखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Formal format",
+            "detail": "Address, date, recipient, subject, greeting, body and closing."
+          },
+          "pictures": [
+            "proofread",
+            "letter",
+            "paragraph"
+          ],
+          "visualExample": "Address → date → subject → body → closing"
+        },
+        {
+          "title": "Subject and greeting",
+          "points": [
+            "State the purpose briefly and greet the recipient respectfully."
+          ],
+          "narration": "रिक्वेस्ट फॉर न्यू लाइब्रेरी बुक्स एक स्पष्ट सब्जेक्ट है। यह पढ़ने वाले को पहले ही कारण बता देता है। रिसीवर के अनुसार सैल्यूटेशन लिखो, जैसे डियर लाइब्रेरियन। नाम पता नहीं है तो अपने स्कूल के मानक संबोधन का उपयोग करो। इस उदाहरण को पढ़ते हुए पहले पूरे वाक्य का अर्थ समझो। फिर जरूरी शब्दों या हिस्सों पर ध्यान दो। कोई छोटा बदलाव करने पर अर्थ या व्याकरण बदलता है या नहीं, यह जांचने से तुम्हारी समझ और मजबूत होगी।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Subject and greeting",
+            "detail": "State the purpose briefly and greet the recipient respectfully."
+          },
+          "pictures": [
+            "letter",
+            "paragraph",
+            "proofread"
+          ],
+          "visualExample": "Subject: Request for new library books"
+        },
+        {
+          "title": "Body structure",
+          "points": [
+            "State the purpose, supporting reason and polite request."
+          ],
+          "narration": "पहले वाक्य में बताओ कि तुम क्यों लिख रहे हो। दूसरे हिस्से में संबंधित जानकारी या कारण दो। आखिर में साफ और विनम्र रिक्वेस्ट लिखो। रीडर को समझ आना चाहिए कि तुम क्या चाहते हो। अनावश्यक कहानी या बहुत सारे अलग विषय मत जोड़ो। अब अपने आसपास से मिलता हुआ एक नया वाक्य या स्थिति सोचो। उसे पहले बताए नियम से जांचो। किताब के उदाहरण को केवल याद कर लेने की बजाय अपने बनाए उदाहरण के साथ प्रयोग करना अधिक उपयोगी होता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Body structure",
+            "detail": "State the purpose, supporting reason and polite request."
+          },
+          "pictures": [
+            "paragraph",
+            "proofread",
+            "letter"
+          ],
+          "visualExample": "Request → reason → polite close"
+        },
+        {
+          "title": "Informal structure",
+          "points": [
+            "Use a friendly opening, relevant personal details and closing."
+          ],
+          "narration": "डियर फ्रेंड से शुरू कर सकते हो। उसके बाद आशा है कि तुम ठीक हो जैसा स्वाभाविक ओपनिंग हो सकता है। फिर अपना अनुभव या समाचार लिखो। अंत में जवाब का इंतजार या बेस्ट विशेज लिख सकते हो। आवश्यक एड्रेस और डेट स्कूल के फॉर्मेट के अनुसार लिखो। इस अवधारणा का उपयोग करते समय अक्सर दो विकल्प सही जैसे लग सकते हैं। पहले वाक्य का उद्देश्य और संदर्भ समझो। फिर सबसे उपयुक्त विकल्प चुनकर उसकी वजह बताओ। सही उत्तर के साथ स्पष्ट कारण रखना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Informal structure",
+            "detail": "Use a friendly opening, relevant personal details and closing."
+          },
+          "pictures": [
+            "proofread",
+            "letter",
+            "paragraph"
+          ],
+          "visualExample": "Dear friend, I hope you are well."
+        },
+        {
+          "title": "Closing and tone",
+          "points": [
+            "Choose a closing appropriate to the relationship."
+          ],
+          "narration": "थैंक यू फॉर कंसिडरिंग माय रिक्वेस्ट फॉर्मल लेटर में अच्छा विनम्र समापन हो सकता है। योर्स सिंसियरली या स्कूल द्वारा सिखाया क्लोजिंग रूप चुनो। दोस्त के लिए बेस्ट विशेज या योर्स फ्रेंडली की जगह कोई प्रचलित दोस्ताना समापन चुन सकते हो। स्क्रीन के उदाहरण को नोटबुक में लिखने के बाद उसमें एक छोटा बदलाव करके नया उदाहरण बनाओ। ध्यान दो कि नया उदाहरण पहले जैसा नियम दिखाता है या अलग अवधारणा। यदि गलती आए तो मूल नियम दोबारा पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Closing and tone",
+            "detail": "Choose a closing appropriate to the relationship."
+          },
+          "pictures": [
+            "letter",
+            "paragraph",
+            "proofread"
+          ],
+          "visualExample": "Thank you for considering my request."
+        },
+        {
+          "title": "Check before sending",
+          "points": [
+            "Verify purpose, audience, format and accuracy."
+          ],
+          "narration": "लेटर पूरा होने पर देखो कि डेट, एड्रेस और ग्रीटिंग सही हैं। क्या सब्जेक्ट और बॉडी में उद्देश्य समान है? क्या रिक्वेस्ट साफ लिखी है? स्पेलिंग, विराम चिन्ह और हस्ताक्षर या नाम जांचो। अभ्यास में काल्पनिक विवरण उपयोग कर सकते हो, वास्तविक लोगों की निजी जानकारी नहीं। अब आज की इस स्किल का एक छोटा चेक करो। बिना स्क्रीन देखे अपने शब्दों में नियम समझाने की कोशिश करो। फिर स्क्रीन पर वापस देखकर जांचो कि कोई जरूरी बात छूट गई है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Check before sending",
+            "detail": "Verify purpose, audience, format and accuracy."
+          },
+          "pictures": [
+            "paragraph",
+            "proofread",
+            "letter"
+          ],
+          "visualExample": "Review format, tone and spelling."
+        },
+        {
+          "title": "Model library request",
+          "points": [
+            "Write a concise, polite formal body."
+          ],
+          "narration": "एक नई मिसाल लेते हैं। तुम स्कूल लाइब्रेरियन से ज्यादा स्टोरी बुक्स चाहते हो। सब्जेक्ट रख सकते हो रिक्वेस्ट फॉर एडिशनल स्टोरी बुक्स। बॉडी की शुरुआत आई वुड लाइक टू रिक्वेस्ट मोर स्टोरी बुक्स फॉर आवर स्कूल लाइब्रेरी। अगला विचार दे वुड हेल्प स्टूडेंट्स डेवलप रीडिंग हैबिट्स। समापन थैंक यू फॉर कंसिडरिंग माय रिक्वेस्ट। यह उदाहरण छोटा है लेकिन उद्देश्य, कारण और सम्मान तीनों साफ हैं। अब अपनी स्कूल की फॉर्मेट की जानकारी के अनुसार ऊपर एड्रेस और डेट और आखिर में क्लोजिंग और नाम जोड़ो। इसी स्ट्रक्चर को किसी और उचित स्कूल रिक्वेस्ट पर भी इस्तेमाल कर सकते हो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Model library request",
+            "detail": "Write a concise, polite formal body."
+          },
+          "pictures": [
+            "letter",
+            "paragraph",
+            "proofread"
+          ],
+          "visualExample": "Principal: formal / friend: informal"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "Polite and formal."
+          ],
+          "narration": "पोलाइट और फॉर्मल। सीधे उद्देश्य बताओ और विनम्र निवेदन करो। सम्मानजनक भाषा जरूरी है, बहुत कठिन शब्द नहीं। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Practice 1",
+            "detail": "Polite and formal."
+          },
+          "pictures": [
+            "letter",
+            "paragraph",
+            "proofread"
+          ],
+          "exercise": {
+            "questionHindi": "प्रिंसिपल को लेटर का टोन कैसा होना चाहिए?",
+            "prompt": "Tone for a letter to the principal?",
+            "answer": "Polite and formal.",
+            "answerHindi": "पोलाइट और फॉर्मल। सीधे उद्देश्य बताओ और विनम्र निवेदन करो। सम्मानजनक भाषा जरूरी है, बहुत कठिन शब्द नहीं। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।"
+          },
+          "quiz": {
+            "question": "Tone for a letter to the principal?",
+            "answer": "Polite and formal."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "To state the letter's main purpose briefly."
+          ],
+          "narration": "लेटर का मुख्य उद्देश्य छोटे रूप में बताना। जैसे रिक्वेस्ट फॉर लाइब्रेरी बुक्स। इससे रिसीवर को जल्दी पता चलता है कि लेटर किस विषय का है। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Practice 2",
+            "detail": "To state the letter's main purpose briefly."
+          },
+          "pictures": [
+            "letter",
+            "paragraph",
+            "proofread"
+          ],
+          "exercise": {
+            "questionHindi": "सब्जेक्ट लाइन का काम क्या है?",
+            "prompt": "What is the purpose of a subject line?",
+            "answer": "To state the letter's main purpose briefly.",
+            "answerHindi": "लेटर का मुख्य उद्देश्य छोटे रूप में बताना। जैसे रिक्वेस्ट फॉर लाइब्रेरी बुक्स। इससे रिसीवर को जल्दी पता चलता है कि लेटर किस विषय का है। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।"
+          },
+          "quiz": {
+            "question": "What is the purpose of a subject line?",
+            "answer": "To state the letter's main purpose briefly."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "Purpose, relevant details and the message or request."
+          ],
+          "narration": "मुख्य उद्देश्य, संबंधित जानकारी और साफ मैसेज या रिक्वेस्ट। यदि फॉर्मल लेटर है तो विनम्र भाषा में अनुरोध पूरा करो। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Practice 3",
+            "detail": "Purpose, relevant details and the message or request."
+          },
+          "pictures": [
+            "letter",
+            "paragraph",
+            "proofread"
+          ],
+          "exercise": {
+            "questionHindi": "लेटर की बॉडी में क्या चाहिए?",
+            "prompt": "What belongs in the body?",
+            "answer": "Purpose, relevant details and the message or request.",
+            "answerHindi": "मुख्य उद्देश्य, संबंधित जानकारी और साफ मैसेज या रिक्वेस्ट। यदि फॉर्मल लेटर है तो विनम्र भाषा में अनुरोध पूरा करो। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।"
+          },
+          "quiz": {
+            "question": "What belongs in the body?",
+            "answer": "Purpose, relevant details and the message or request."
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "Informal letter."
+          ],
+          "narration": "इन्फॉर्मल लेटर। दोस्ताना ग्रीटिंग, खबर या अनुभव और गर्मजोशी वाला समापन लिख सकते हो। स्कूल का दिया फॉर्मेट जरूर फॉलो करो। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Practice 4",
+            "detail": "Informal letter."
+          },
+          "pictures": [
+            "letter",
+            "paragraph",
+            "proofread"
+          ],
+          "exercise": {
+            "questionHindi": "दोस्त को छुट्टी की खबर बताने के लिए किस प्रकार का लेटर लिखोगे?",
+            "prompt": "Choose a form for sharing holiday news with a friend.",
+            "answer": "Informal letter.",
+            "answerHindi": "इन्फॉर्मल लेटर। दोस्ताना ग्रीटिंग, खबर या अनुभव और गर्मजोशी वाला समापन लिख सकते हो। स्कूल का दिया फॉर्मेट जरूर फॉलो करो। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।"
+          },
+          "quiz": {
+            "question": "Choose a form for sharing holiday news with a friend.",
+            "answer": "Informal letter."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Review the rules, apply them to new examples and check your work."
+          ],
+          "narration": "अब पूरे लेसन का छोटा रिवीजन करो। स्क्रीन पर दिख रहे मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के लिए एक अपना उदाहरण बनाओ और बताओ कि वह उस नियम से कैसे जुड़ा है। आज के नोट्स में मुश्किल शब्दों के अर्थ भी लिखो। प्रैक्टिस सवाल हल करके अपने मुकाबले में खुद की समझ बढ़ाओ। यदि कोई जवाब गलत हुआ है तो सिर्फ सही उत्तर मत रटो, उसका कारण समझो। फिर अपने स्कूल की निर्धारित किताब से संबंधित अभ्यास पढ़कर उन्हें हल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Revision checklist",
+            "detail": "Recall • Apply • Check"
+          },
+          "pictures": [
+            "letter",
+            "paragraph",
+            "proofread"
+          ],
+          "visualExample": "Recall → Apply → Check"
+        }
+      ],
+      "study": {
+        "summary": "Write letters with a clear purpose, suitable tone and the format prescribed by your school.",
+        "sections": [
+          {
+            "title": "Formal structure",
+            "body": "Sender's address, date, receiver's address, subject, salutation, body, complimentary close and name."
+          },
+          {
+            "title": "Informal structure",
+            "body": "Sender details and date as required, greeting, friendly opening, body and closing."
+          },
+          {
+            "title": "Example formal body",
+            "body": "I request that additional storybooks be made available in the school library. They would help students develop reading habits. Thank you for considering this request."
+          },
+          {
+            "title": "Revision checklist",
+            "body": "Is your purpose clear? Does tone suit the reader? Are details correct and concise? Check spelling, punctuation, date and closing."
+          }
+        ],
+        "practice": [
+          {
+            "question": "What should a subject line do?",
+            "answer": "State the main purpose briefly."
+          },
+          {
+            "question": "Suitable tone for a school librarian?",
+            "answer": "Respectful and formal."
+          },
+          {
+            "question": "Which style for a letter to a friend?",
+            "answer": "Informal and friendly."
+          },
+          {
+            "question": "Tone for a letter to the principal?",
+            "answer": "Polite and formal."
+          },
+          {
+            "question": "What is the purpose of a subject line?",
+            "answer": "To state the letter's main purpose briefly."
+          },
+          {
+            "question": "What belongs in the body?",
+            "answer": "Purpose, relevant details and the message or request."
+          },
+          {
+            "question": "Choose a form for sharing holiday news with a friend.",
+            "answer": "Informal letter."
+          }
+        ]
+      }
+    }
   }
 ]
