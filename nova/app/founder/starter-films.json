@@ -1658,5 +1658,95 @@
         "sha256": "5ffb5dd188af3834454f51f01d387f9f07476744df67802fc33098c8942d5606"
       }
     ]
+  },
+  "grammar-hi-06-03": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 263.6,
+    "bytes": 2237865,
+    "sha256": "0dbde55d0564ff90ee3ce594752fb89aa301c7ccba7aa0b585b4c316c4813071",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-hi-03/film-00.part",
+        "bytes": 1572864,
+        "sha256": "65e4b68c1af4fd723eba4ce8f57fd67cabf6bdf211af4255b4101e9c3663000f"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-hi-03/film-01.part",
+        "bytes": 665001,
+        "sha256": "220c4c929ff752ac363dd938798821579662cfa99d2b1da648378da3dc61a1e9"
+      }
+    ]
+  },
+  "grammar-gu-06-02": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 265.867,
+    "bytes": 2328335,
+    "sha256": "b51660d1780959ae5ecb5763d7cbd129577820b2dab58ab83782ec7280b8820d",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-gu-02/film-00.part",
+        "bytes": 1572864,
+        "sha256": "f1d8e6bf237c59264327b2c0093a3c86a66d740c801eb2fa387522f68f0adfd1"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-gu-02/film-01.part",
+        "bytes": 755471,
+        "sha256": "c50fbf6590a7fac841b764bc285553b05505db92fffa4a09ca4bba180439c786"
+      }
+    ]
+  },
+  "grammar-gu-06-06": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 256.6,
+    "bytes": 2197250,
+    "sha256": "15049bb6d927ded519df3cb87bf218daea005f4408fdd359277a6875f6816887",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-gu-06/film-00.part",
+        "bytes": 1572864,
+        "sha256": "a59b3d941f2433c2c99e9f902d61552a579e9074a89ff2daa63bfda8bdb279f7"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-gu-06/film-01.part",
+        "bytes": 624386,
+        "sha256": "53b5629c855fe748df7052ac9c91dfd089f63d0d9026f58493ed3512bd01f4f3"
+      }
+    ]
+  },
+  "grammar-gu-06-08": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 242.2,
+    "bytes": 1984195,
+    "sha256": "9277c72588cb5733fe924fb6ab8b07fede300ce993170d7c36d99c94e06d69ce",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-gu-08/film-00.part",
+        "bytes": 1572864,
+        "sha256": "336689591a792f65363e0785359a01693346dc0989c971decadf15162ca7ed28"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-gu-08/film-01.part",
+        "bytes": 411331,
+        "sha256": "8583796e6d8f2a24af04d0beb5ac574597f482015e5917b5a452de851993093f"
+      }
+    ]
+  },
+  "grammar-gu-06-12": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 241.667,
+    "bytes": 2026642,
+    "sha256": "ab389828a0c1f5d54aba1c33a4a1a572d5520bcf21fbd1160e0a86871e6219fa",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-gu-12/film-00.part",
+        "bytes": 1572864,
+        "sha256": "df5dabdda7898f8bbe515539b128df0f3281ca3a1baabc7bb7de5351b662e2c4"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-gu-12/film-01.part",
+        "bytes": 453778,
+        "sha256": "72ce7174d5ceec418d09a7651b1d0538586ad83b11b49956cbf3a3ad668dfa71"
+      }
+    ]
   }
 }
