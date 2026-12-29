@@ -148,11 +148,11 @@ export default function BulkFactory({token}:{token:string}){
     }catch(e){N('Generation stopped: '+(e instanceof Error?e.message:String(e))+' You may retry or upload a completed video with notes.');}
     finally{if(ctx&&ctx.state!=='closed')await ctx.close().catch(()=>{});running.current=false;B(false);}
   }
-  async function startSubjectVideos(){
+  async function startSubjectVideos(preparedOnly=false){
     if(busy||running.current||!ready||!librarySubject)return;
     // Save existing complete films before initializing the device model for missing scripts.
-    const work=pendingSubjectVideos(subjectVideoRows(rows,grade,librarySubject),drafts).sort((a,b)=>Number(!!readyFilms[b.id])-Number(!!readyFilms[a.id]));
-    if(!work.length){QueueSummary('All videos for this subject are already saved. Review and publish them below.');return;}
+    const work=pendingSubjectVideos(subjectVideoRows(rows,grade,librarySubject),drafts).filter(row=>!preparedOnly||!!readyFilms[row.id]).sort((a,b)=>Number(!!readyFilms[b.id])-Number(!!readyFilms[a.id]));
+    if(!work.length){QueueSummary(preparedOnly?'No more prepared videos are available yet. Saved videos are ready for review.':'All videos for this subject are already saved. Review and publish them below.');return;}
     const board=queueCanvas.current;
     if(!board){QueueSummary('Video renderer is not ready. Reload the page and try again.');return;}
     running.current=true;stop.current=false;B(true);SubjectRunning(true);U(null);P('');QueueSummary('');
@@ -175,9 +175,10 @@ export default function BulkFactory({token}:{token:string}){
             try{const video=await loadFilm(film,note,stopped);
               if(stopped())throw Error('Queue paused.');
               await save(row,{story:prepared,video,voiceMode:'indic',durationSeconds:film.durationSeconds,filmSha256:film.sha256});P(URL.createObjectURL(video));return 'saved';
-            }catch(e){if(stopped())throw e;note('Prepared film unavailable; generating from its lesson instead.');}
+            }catch(e){if(stopped()||preparedOnly)throw e;note('Prepared film unavailable; generating from its lesson instead.');}
           }
           if(stopped())throw Error('Queue paused.');
+          if(preparedOnly)throw Error('Prepared video could not be loaded. No AI requests were sent.');
           if(!ctx)throw new QueueBlocked('Audio rendering needs an updated desktop Chrome or Edge browser.');
           if(!mode){const {fastSupport}=await import('./fast-render');
             if(await fastSupport(board.width,board.height))mode='fast';
@@ -220,7 +221,7 @@ export default function BulkFactory({token}:{token:string}){
           P(URL.createObjectURL(output.video));note('Video saved · '+durationLabel(output.durationSeconds));
           return 'saved';
         }});
-      const summary=(result.paused?'Queue paused. ':result.blocked?'Queue stopped to avoid repeated failures. ':'Subject queue finished. ')+result.saved+' newly saved · '+result.skipped+' already saved · '+result.failed+' failed · '+result.remaining+' still waiting. '+(result.blocked?result.blocked+' ':'')+'Review saved videos before publishing. Select Generate again to retry unfinished chapters.';
+      const summary=(result.paused?'Queue paused. ':result.blocked?'Queue stopped to avoid repeated failures. ':'Subject queue finished. ')+result.saved+' newly saved · '+result.skipped+' already saved · '+result.failed+' failed · '+result.remaining+' still waiting. '+(result.blocked?result.blocked+' ':'')+'Review saved videos before publishing. '+(preparedOnly?'Only prepared films were requested.':'Select Generate again to retry unfinished chapters.');
       QueueSummary(summary);N(summary);
     }catch(e){const message='Queue stopped: '+(e instanceof Error?e.message:String(e));QueueSummary(message);N(message);}
     finally{
@@ -287,6 +288,7 @@ export default function BulkFactory({token}:{token:string}){
       </div>
       {librarySubject&&<div className="grid grid-cols-3 gap-2 rounded-2xl bg-[#110e29]/60 p-3 text-center"><div><p className="text-2xl font-black">{subjectRows.length}</p><p className="text-xs text-violet-200">Topics</p></div><div><p className="text-2xl font-black text-emerald-200">{savedInSubject}</p><p className="text-xs text-violet-200">Saved</p></div><div><p className="text-2xl font-black text-amber-100">{subjectPending.length}</p><p className="text-xs text-violet-200">Pending</p></div></div>}
       <button type="button" className="w-full rounded-xl bg-violet-300 px-4 py-3 text-lg font-black text-[#21133f] hover:bg-violet-200 disabled:opacity-50" disabled={busy||!ready||!librarySubject||!subjectPending.length} onClick={()=>void startSubjectVideos()}>{subjectRunning?'Generating videos…':librarySubject&&subjectPending.length===0?'All subject videos saved':'✦ Generate '+(librarySubject?'subject videos':'videos')}</button>
+      {librarySubject&&<button type="button" className="w-full rounded-xl bg-emerald-700 px-4 py-3 text-lg font-bold text-white disabled:opacity-50" disabled={busy||!ready||!subjectPending.some(row=>!!readyFilms[row.id])} onClick={()=>void startSubjectVideos(true)}>Save ready videos ({subjectPending.filter(row=>!!readyFilms[row.id]).length}) · no AI download</button>}
       <p className="text-xs text-violet-100">Hinglish voiceover · visual explanations · examples · notes &amp; practice. Aim: about 10 minutes per topic; actual duration is shown. Free local generation; initial model download can be 1–2 GB. Keep this tab open. Prepared films are saved first. Review before publishing.</p>
       <label className="flex items-start gap-2 text-xs text-violet-100"><input type="checkbox" checked={free} disabled={busy} onChange={e=>F(e.target.checked)}/> Use existing Gemini script provider instead of the browser model for missing scripts, only if its free quota is confirmed. A new chapter uses four short script requests (occasionally more for format correction); voice and video render locally. No paid plan is enabled by NOVA.</label>
       {subjectRunning&&<div className="space-y-2"><p className="text-sm text-emerald-100" role="status" aria-live="polite">{status}</p><progress className="w-full h-2 accent-violet-300" max={queueTotal||1} value={queueCompleted} aria-label="Subject video queue progress"/><p className="text-sm text-violet-200">{queueCompleted} of {queueTotal} queue items processed</p><button className="rounded-xl border border-violet-300/50 px-4 py-2 font-bold" onClick={()=>{stop.current=true;N('Pausing after current operation…');}}>Pause queue</button></div>}
