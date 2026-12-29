@@ -13664,5 +13664,1130 @@
         ]
       }
     }
+  },
+  {
+    "id": "class6-Science-Exploring Magnets",
+    "key": "g06-auto-sci-03",
+    "grade": 6,
+    "subject": "Science",
+    "chapter": "Exploring Magnets",
+    "topic": "Exploring Magnets",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Exploring Magnets",
+      "scenes": [
+        {
+          "title": "Magnetic attraction",
+          "points": [
+            "Magnets attract certain materials, not every metal."
+          ],
+          "narration": "मैग्नेट ऐसी वस्तु है जो कुछ पदार्थों को आकर्षित कर सकती है। आयरन इसके सामान्य उदाहरणों में से एक है। हर मेटल मैग्नेट की तरफ एक जैसा नहीं खिंचता। लकड़ी और कागज सामान्य मैग्नेट से आकर्षित नहीं होते। पदार्थ पहचानने के लिए सुरक्षित उदाहरण और शिक्षक की मदद उपयोगी है। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnet",
+            "main": "Magnetic attraction",
+            "detail": "Magnets attract certain materials, not every metal."
+          },
+          "pictures": [
+            "magnet",
+            "poles",
+            "compass"
+          ],
+          "visualExample": "Iron: attracted; paper: not attracted"
+        },
+        {
+          "title": "Magnetic and nonmagnetic",
+          "points": [
+            "Classify materials by their response to a magnet."
+          ],
+          "narration": "मैग्नेटिक और नॉन मैग्नेटिक का फर्क टेस्ट के संदर्भ में देख सकते हैं। अगर कोई चीज साधारण मैग्नेट से स्पष्ट रूप से खिंचती है तो उसे इस गतिविधि में मैग्नेटिक कह सकते हैं। एल्युमिनियम जैसे पदार्थ साधारण टेस्ट में आयरन जैसा व्यवहार नहीं करते। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnet",
+            "main": "Magnetic and nonmagnetic",
+            "detail": "Classify materials by their response to a magnet."
+          },
+          "pictures": [
+            "poles",
+            "compass",
+            "magnet"
+          ],
+          "visualExample": "Test one safe object at a time."
+        },
+        {
+          "title": "Magnet poles",
+          "points": [
+            "A typical bar magnet has north and south poles."
+          ],
+          "narration": "बार मैग्नेट के दो छोर को नॉर्थ पोल और साउथ पोल कहते हैं। कई मैग्नेट में आकर्षण छोर के पास मजबूत महसूस हो सकता है। पोल के नाम पृथ्वी की दिशाओं से जुड़े हैं। मैग्नेट के अंदर केवल एक पोल अलग कर पाना साधारण तरीके से संभव नहीं है। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnet",
+            "main": "Magnet poles",
+            "detail": "A typical bar magnet has north and south poles."
+          },
+          "pictures": [
+            "compass",
+            "magnet",
+            "poles"
+          ],
+          "visualExample": "N | S"
+        },
+        {
+          "title": "Attraction and repulsion",
+          "points": [
+            "Like poles repel; unlike poles attract."
+          ],
+          "narration": "दो मैग्नेट के नॉर्थ पोल पास लाने पर वे एक दूसरे को दूर धकेल सकते हैं। नॉर्थ और साउथ पास लाने पर आकर्षण होता है। समान पोल रिपेल और अलग पोल अट्रैक्ट करते हैं। मैग्नेट को छोटे बच्चों और इलेक्ट्रॉनिक या मेडिकल उपकरणों के पास मत ले जाओ। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnet",
+            "main": "Attraction and repulsion",
+            "detail": "Like poles repel; unlike poles attract."
+          },
+          "pictures": [
+            "magnet",
+            "poles",
+            "compass"
+          ],
+          "visualExample": "N ↔ N repel; N ↔ S attract"
+        },
+        {
+          "title": "Direction and compass",
+          "points": [
+            "A freely turning magnet aligns approximately north–south."
+          ],
+          "narration": "कम्पस में छोटी मैग्नेटिक नीडल होती है जो घूम सकती है। पृथ्वी के मैग्नेटिक फील्ड के कारण वह लगभग नॉर्थ साउथ दिशा में रहती है। पास के मैग्नेट या धातु का असर रीडिंग पर पड़ सकता है। शिक्षक के साथ कम्पस का सुरक्षित निरीक्षण करो। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnet",
+            "main": "Direction and compass",
+            "detail": "A freely turning magnet aligns approximately north–south."
+          },
+          "pictures": [
+            "poles",
+            "compass",
+            "magnet"
+          ],
+          "visualExample": "Compass needle → approximate north–south"
+        },
+        {
+          "title": "Magnetic force at a distance",
+          "points": [
+            "Magnetic effects can occur without direct contact."
+          ],
+          "narration": "मैग्नेट किसी आयरन की चीज को बिना छुए भी खींच सकता है, अगर दूरी और मैग्नेट की ताकत उपयुक्त हो। जैसे दूरी बढ़ती है, साधारण स्थिति में आकर्षण का प्रभाव कम हो सकता है। हर मैग्नेट की ताकत और हर वस्तु की प्रतिक्रिया समान नहीं होती। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnet",
+            "main": "Magnetic force at a distance",
+            "detail": "Magnetic effects can occur without direct contact."
+          },
+          "pictures": [
+            "compass",
+            "magnet",
+            "poles"
+          ],
+          "visualExample": "Magnetic force can act across a gap."
+        },
+        {
+          "title": "Uses of magnets",
+          "points": [
+            "Magnets are used in compasses, closures and many devices."
+          ],
+          "narration": "कम्पस, कुछ दरवाजों के क्लोजर और स्पीकर जैसे उपकरणों में अलग तरीकों से मैग्नेट उपयोग होते हैं। यह मत मानो कि कोई भी मैग्नेट किसी भी मशीन में इस्तेमाल कर सकते हैं। डिजाइन और सुरक्षा के हिसाब से सही मैग्नेट चाहिए। डिवाइस खोलकर प्रयोग मत करो। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnet",
+            "main": "Uses of magnets",
+            "detail": "Magnets are used in compasses, closures and many devices."
+          },
+          "pictures": [
+            "magnet",
+            "poles",
+            "compass"
+          ],
+          "visualExample": "Compass • magnetic closures • speakers"
+        },
+        {
+          "title": "Safe investigation",
+          "points": [
+            "Use classroom-safe magnets and avoid small loose magnets."
+          ],
+          "narration": "मैग्नेट का प्रयोग शिक्षक के साथ रहकर करो। छोटे मजबूत मैग्नेट निगलना बहुत खतरनाक हो सकता है। इन्हें मुंह में न डालो और छोटे बच्चों से दूर रखो। बड़े सुरक्षित मैग्नेट के साथ पोल की दिशा और पदार्थ की प्रतिक्रिया का रिकॉर्ड बनाना सीख सकते हैं। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnet",
+            "main": "Safe investigation",
+            "detail": "Use classroom-safe magnets and avoid small loose magnets."
+          },
+          "pictures": [
+            "poles",
+            "compass",
+            "magnet"
+          ],
+          "visualExample": "Keep magnets away from mouth and devices."
+        },
+        {
+          "title": "A material comparison",
+          "points": [
+            "Predict, compare and record using safe classroom objects."
+          ],
+          "narration": "शिक्षक ने क्लास में कुछ सुरक्षित वस्तुओं की तस्वीरें दीं, जैसे लोहे की पेपर क्लिप, लकड़ी का टुकड़ा और कागज। पहले अंदाजा लगाते हैं कि इनमें से कौन साधारण मैग्नेट से आकर्षित हो सकता है। लोहे की क्लिप के लिए हां और लकड़ी तथा कागज के लिए नहीं का अनुमान है। फिर शिक्षक की निगरानी में वास्तविक वस्तुओं की तुलना की जा सकती है। नतीजे लिखो और अनुमान से मिलाओ। यदि कोई वस्तु दिखने में मेटल है लेकिन खिंचती नहीं, तो तुरंत मैग्नेट खराब मत मानो। हर मेटल की मैग्नेटिक प्रतिक्रिया एक जैसी नहीं होती।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnet",
+            "main": "A material comparison",
+            "detail": "Predict, compare and record using safe classroom objects."
+          },
+          "pictures": [
+            "magnet",
+            "poles",
+            "compass"
+          ],
+          "visualExample": "Iron: attracted; paper: not attracted"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "No; iron is a familiar strongly attracted example."
+          ],
+          "narration": "नहीं। आयरन सामान्य तौर पर स्पष्ट आकर्षण दिखाता है लेकिन कई दूसरे मेटल वैसा व्यवहार नहीं करते। टेस्ट में निष्कर्ष वस्तु के पदार्थ पर निर्भर करता है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnet",
+            "main": "Practice 1",
+            "detail": "No; iron is a familiar strongly attracted example."
+          },
+          "pictures": [
+            "magnet",
+            "poles",
+            "compass"
+          ],
+          "exercise": {
+            "questionHindi": "क्या सारे मेटल साधारण मैग्नेट से चिपकते हैं?",
+            "prompt": "Do all metals stick to an ordinary magnet?",
+            "answer": "No; iron is a familiar strongly attracted example.",
+            "answerHindi": "नहीं। आयरन सामान्य तौर पर स्पष्ट आकर्षण दिखाता है लेकिन कई दूसरे मेटल वैसा व्यवहार नहीं करते। टेस्ट में निष्कर्ष वस्तु के पदार्थ पर निर्भर करता है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।"
+          },
+          "quiz": {
+            "question": "Do all metals stick to an ordinary magnet?",
+            "answer": "No; iron is a familiar strongly attracted example."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "They repel."
+          ],
+          "narration": "वे रिपेल करते हैं, यानी एक दूसरे से दूर जाने की प्रवृत्ति दिखाते हैं। नॉर्थ और साउथ अलग पोल हैं, उनमें आकर्षण हो सकता है। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnet",
+            "main": "Practice 2",
+            "detail": "They repel."
+          },
+          "pictures": [
+            "magnet",
+            "poles",
+            "compass"
+          ],
+          "exercise": {
+            "questionHindi": "दो नॉर्थ पोल पास लाने पर क्या होता है?",
+            "prompt": "What happens when two north poles approach?",
+            "answer": "They repel.",
+            "answerHindi": "वे रिपेल करते हैं, यानी एक दूसरे से दूर जाने की प्रवृत्ति दिखाते हैं। नॉर्थ और साउथ अलग पोल हैं, उनमें आकर्षण हो सकता है। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।"
+          },
+          "quiz": {
+            "question": "What happens when two north poles approach?",
+            "answer": "They repel."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "A compass."
+          ],
+          "narration": "कम्पस। नीडल पृथ्वी के मैग्नेटिक फील्ड में लगभग नॉर्थ साउथ की दिशा में व्यवस्थित होती है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnet",
+            "main": "Practice 3",
+            "detail": "A compass."
+          },
+          "pictures": [
+            "magnet",
+            "poles",
+            "compass"
+          ],
+          "exercise": {
+            "questionHindi": "कौन सा उपकरण घूमने वाली मैग्नेटिक नीडल से दिशा दिखाता है?",
+            "prompt": "What device uses a freely turning magnetic needle?",
+            "answer": "A compass.",
+            "answerHindi": "कम्पस। नीडल पृथ्वी के मैग्नेटिक फील्ड में लगभग नॉर्थ साउथ की दिशा में व्यवस्थित होती है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।"
+          },
+          "quiz": {
+            "question": "What device uses a freely turning magnetic needle?",
+            "answer": "A compass."
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "Yes, over an appropriate distance."
+          ],
+          "narration": "हां, उचित दूरी पर मैग्नेट किसी मैग्नेटिक पदार्थ पर असर डाल सकता है। असर दूरी और मैग्नेट पर निर्भर करता है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnet",
+            "main": "Practice 4",
+            "detail": "Yes, over an appropriate distance."
+          },
+          "pictures": [
+            "magnet",
+            "poles",
+            "compass"
+          ],
+          "exercise": {
+            "questionHindi": "क्या मैग्नेटिक फोर्स बिना छुए असर कर सकती है?",
+            "prompt": "Can magnetic force act without contact?",
+            "answer": "Yes, over an appropriate distance.",
+            "answerHindi": "हां, उचित दूरी पर मैग्नेट किसी मैग्नेटिक पदार्थ पर असर डाल सकता है। असर दूरी और मैग्नेट पर निर्भर करता है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।"
+          },
+          "quiz": {
+            "question": "Can magnetic force act without contact?",
+            "answer": "Yes, over an appropriate distance."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Recall key ideas, diagrams, examples and safe study habits."
+          ],
+          "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnet",
+            "main": "Revision checklist",
+            "detail": "Recall • Explain • Check"
+          },
+          "pictures": [
+            "magnet",
+            "poles",
+            "compass"
+          ],
+          "visualExample": "Recall → Explain → Check"
+        }
+      ],
+      "study": {
+        "summary": "NOVA Class 6 Science • Exploring Magnets. Original revision guide: use your prescribed textbook alongside this lesson.",
+        "sections": [
+          {
+            "title": "Magnetic attraction",
+            "body": "Magnets attract certain materials, not every metal.\nExample: Iron: attracted; paper: not attracted"
+          },
+          {
+            "title": "Magnetic and nonmagnetic",
+            "body": "Classify materials by their response to a magnet.\nExample: Test one safe object at a time."
+          },
+          {
+            "title": "Magnet poles",
+            "body": "A typical bar magnet has north and south poles.\nExample: N | S"
+          },
+          {
+            "title": "Attraction and repulsion",
+            "body": "Like poles repel; unlike poles attract.\nExample: N ↔ N repel; N ↔ S attract"
+          },
+          {
+            "title": "Direction and compass",
+            "body": "A freely turning magnet aligns approximately north–south.\nExample: Compass needle → approximate north–south"
+          },
+          {
+            "title": "Magnetic force at a distance",
+            "body": "Magnetic effects can occur without direct contact.\nExample: Magnetic force can act across a gap."
+          },
+          {
+            "title": "Uses of magnets",
+            "body": "Magnets are used in compasses, closures and many devices.\nExample: Compass • magnetic closures • speakers"
+          },
+          {
+            "title": "Safe investigation",
+            "body": "Use classroom-safe magnets and avoid small loose magnets.\nExample: Keep magnets away from mouth and devices."
+          },
+          {
+            "title": "A material comparison",
+            "body": "Predict, compare and record using safe classroom objects."
+          }
+        ],
+        "practice": [
+          {
+            "question": "Do all metals stick to an ordinary magnet?",
+            "answer": "No; iron is a familiar strongly attracted example."
+          },
+          {
+            "question": "What happens when two north poles approach?",
+            "answer": "They repel."
+          },
+          {
+            "question": "What device uses a freely turning magnetic needle?",
+            "answer": "A compass."
+          },
+          {
+            "question": "Can magnetic force act without contact?",
+            "answer": "Yes, over an appropriate distance."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "class6-Science-A Journey through States of Water",
+    "key": "g06-auto-sci-07",
+    "grade": 6,
+    "subject": "Science",
+    "chapter": "A Journey through States of Water",
+    "topic": "A Journey through States of Water",
+    "targetSeconds": 600,
+    "story": {
+      "title": "A Journey through States of Water",
+      "scenes": [
+        {
+          "title": "Three states",
+          "points": [
+            "Water can exist as solid ice, liquid water or gaseous water vapour."
+          ],
+          "narration": "पानी को हम रोज लिक्विड रूप में देखते हैं। बर्फ उसका सॉलिड रूप है और वॉटर वेपर गैस रूप है। तीनों में पदार्थ पानी ही है, लेकिन उसकी स्थिति और व्यवहार अलग हो सकता है। स्थिति का बदलाव तापमान और आसपास की परिस्थितियों से जुड़ा होता है। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "water",
+            "main": "Three states",
+            "detail": "Water can exist as solid ice, liquid water or gaseous water vapour."
+          },
+          "pictures": [
+            "water",
+            "water-cycle",
+            "condensation"
+          ],
+          "visualExample": "Ice → liquid water → water vapour"
+        },
+        {
+          "title": "Melting and freezing",
+          "points": [
+            "Melting changes solid to liquid; freezing changes liquid to solid."
+          ],
+          "narration": "बर्फ पिघलकर पानी बन सकती है। इसे मेल्टिंग कहते हैं। पानी ठंडा होकर बर्फ बने तो फ्रीजिंग कहते हैं। सामान्य वायुमंडलीय दबाव में शुद्ध पानी करीब जीरो डिग्री सेल्सियस पर जमता या पिघलता है। अशुद्धि और परिस्थितियां इस माप को प्रभावित कर सकती हैं। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "water",
+            "main": "Melting and freezing",
+            "detail": "Melting changes solid to liquid; freezing changes liquid to solid."
+          },
+          "pictures": [
+            "water-cycle",
+            "condensation",
+            "water"
+          ],
+          "visualExample": "Ice ⇄ water"
+        },
+        {
+          "title": "Evaporation",
+          "points": [
+            "Evaporation occurs at the surface and can occur below boiling point."
+          ],
+          "narration": "गीले कपड़े सूखते हैं क्योंकि पानी का कुछ हिस्सा हवा में वेपर के रूप में चला जाता है। यह इवैपोरेशन है। पानी को उबालना जरूरी नहीं है। सतह पर होने वाली इस प्रक्रिया का असर तापमान, हवा और नमी जैसे फैक्टर से जुड़ सकता है। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "water",
+            "main": "Evaporation",
+            "detail": "Evaporation occurs at the surface and can occur below boiling point."
+          },
+          "pictures": [
+            "condensation",
+            "water",
+            "water-cycle"
+          ],
+          "visualExample": "Wet cloth → water vapour"
+        },
+        {
+          "title": "Condensation",
+          "points": [
+            "Water vapour can change into liquid droplets as it cools."
+          ],
+          "narration": "ठंडे गिलास के बाहर बूंदें बनती दिखाई दे सकती हैं। बाहर की हवा में मौजूद पानी की वेपर ठंडी सतह के पास लिक्विड बूंद बन सकती है। यह कन्डेन्सेशन है। बूंदें हमेशा गिलास के अंदर से बाहर रिसकर नहीं आई होतीं। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "water",
+            "main": "Condensation",
+            "detail": "Water vapour can change into liquid droplets as it cools."
+          },
+          "pictures": [
+            "water",
+            "water-cycle",
+            "condensation"
+          ],
+          "visualExample": "Water vapour → liquid droplets"
+        },
+        {
+          "title": "Boiling and evaporation",
+          "points": [
+            "Boiling occurs throughout a liquid at its boiling point."
+          ],
+          "narration": "इवैपोरेशन सतह पर होता है और कई तापमान पर हो सकता है। बॉइलिंग में लिक्विड के भीतर भी वेपर की बुलबुले बनते हैं। सामान्य दबाव पर शुद्ध पानी करीब सौ डिग्री सेल्सियस पर उबलता है। गर्म पानी या उबलते बर्तन से बच्चों को खुद प्रयोग नहीं करना चाहिए। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "water",
+            "main": "Boiling and evaporation",
+            "detail": "Boiling occurs throughout a liquid at its boiling point."
+          },
+          "pictures": [
+            "water-cycle",
+            "condensation",
+            "water"
+          ],
+          "visualExample": "Evaporation: surface; boiling: throughout liquid"
+        },
+        {
+          "title": "Water cycle",
+          "points": [
+            "Evaporation, condensation and precipitation connect water movement."
+          ],
+          "narration": "पानी सतह से इवैपोरेट हो सकता है। हवा में वेपर ठंडी स्थितियों में बूंदों या बर्फ के कणों में बदलकर बादल बना सकती है। उचित परिस्थितियों में बारिश या दूसरे रूप में पानी वापस धरती पर आता है। पानी का यह लगातार मूवमेंट वॉटर साइकल का हिस्सा है। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "water",
+            "main": "Water cycle",
+            "detail": "Evaporation, condensation and precipitation connect water movement."
+          },
+          "pictures": [
+            "condensation",
+            "water",
+            "water-cycle"
+          ],
+          "visualExample": "Evaporation → condensation → precipitation"
+        },
+        {
+          "title": "Factors affecting drying",
+          "points": [
+            "Air movement, warmth and exposed surface can influence evaporation."
+          ],
+          "narration": "एक गीले कपड़े को फैला देने से ज्यादा सतह हवा के संपर्क में आ सकती है। हवा की गति और आसपास की नमी भी सुखने की दर को प्रभावित करती है। एक साथ कई फैक्टर बदलें तो यह तय करना मुश्किल होगा कि किसका कितना असर था। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "water",
+            "main": "Factors affecting drying",
+            "detail": "Air movement, warmth and exposed surface can influence evaporation."
+          },
+          "pictures": [
+            "water",
+            "water-cycle",
+            "condensation"
+          ],
+          "visualExample": "Surface area • air • humidity"
+        },
+        {
+          "title": "Save water",
+          "points": [
+            "Understand water movement and use water responsibly."
+          ],
+          "narration": "वॉटर साइकल होने का मतलब यह नहीं है कि साफ और उपयोग करने योग्य पानी हर जगह हमेशा उपलब्ध रहता है। पानी की बर्बादी से बचना, रिसाव की सूचना देना और पानी का स्रोत साफ रखना उपयोगी कदम हैं। प्राकृतिक साइकल और स्थानीय पानी की उपलब्धता अलग मुद्दे हैं। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "water",
+            "main": "Save water",
+            "detail": "Understand water movement and use water responsibly."
+          },
+          "pictures": [
+            "water-cycle",
+            "condensation",
+            "water"
+          ],
+          "visualExample": "Water cycles; accessible clean water is limited."
+        },
+        {
+          "title": "Follow a water droplet",
+          "points": [
+            "Connect evaporation, condensation and precipitation."
+          ],
+          "narration": "एक काल्पनिक पानी की बूंद तालाब में है। धूप और हवा की परिस्थितियों में पानी का कुछ हिस्सा वेपर बनकर हवा में जा सकता है। ऊपर की ठंडी स्थितियों में पानी के छोटे लिक्विड ड्रॉपलेट या बर्फ के कण बन सकते हैं। जब परिस्थितियां सही होती हैं तो बारिश या अन्य रूप में पानी वापस गिरता है। कुछ पानी जमीन में जा सकता है और कुछ नदियों या तालाबों तक पहुंच सकता है। हर बूंद का रास्ता बिल्कुल एक जैसा नहीं होता। यह उदाहरण हमें वॉटर साइकल के मुख्य प्रोसेस समझने में मदद करता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "water",
+            "main": "Follow a water droplet",
+            "detail": "Connect evaporation, condensation and precipitation."
+          },
+          "pictures": [
+            "water",
+            "water-cycle",
+            "condensation"
+          ],
+          "visualExample": "Ice → liquid water → water vapour"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "Melting."
+          ],
+          "narration": "मेल्टिंग। पदार्थ पानी ही रहता है लेकिन उसकी स्थिति सॉलिड से लिक्विड होती है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "water",
+            "main": "Practice 1",
+            "detail": "Melting."
+          },
+          "pictures": [
+            "water",
+            "water-cycle",
+            "condensation"
+          ],
+          "exercise": {
+            "questionHindi": "बर्फ से लिक्विड पानी बनने की प्रक्रिया क्या है?",
+            "prompt": "Ice to liquid water is called what?",
+            "answer": "Melting.",
+            "answerHindi": "मेल्टिंग। पदार्थ पानी ही रहता है लेकिन उसकी स्थिति सॉलिड से लिक्विड होती है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।"
+          },
+          "quiz": {
+            "question": "Ice to liquid water is called what?",
+            "answer": "Melting."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "Yes."
+          ],
+          "narration": "हां। गीले कपड़े सामान्य तापमान पर भी सूख सकते हैं। इवैपोरेशन सतह पर होता है। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "water",
+            "main": "Practice 2",
+            "detail": "Yes."
+          },
+          "pictures": [
+            "water",
+            "water-cycle",
+            "condensation"
+          ],
+          "exercise": {
+            "questionHindi": "क्या बिना उबाले इवैपोरेशन हो सकती है?",
+            "prompt": "Can evaporation occur without boiling?",
+            "answer": "Yes.",
+            "answerHindi": "हां। गीले कपड़े सामान्य तापमान पर भी सूख सकते हैं। इवैपोरेशन सतह पर होता है। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।"
+          },
+          "quiz": {
+            "question": "Can evaporation occur without boiling?",
+            "answer": "Yes."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "Water vapour in surrounding air condenses on the cool surface."
+          ],
+          "narration": "आसपास की हवा में मौजूद वॉटर वेपर ठंडी सतह के पास कन्डेन्स होकर लिक्विड बूंद बन सकती है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "water",
+            "main": "Practice 3",
+            "detail": "Water vapour in surrounding air condenses on the cool surface."
+          },
+          "pictures": [
+            "water",
+            "water-cycle",
+            "condensation"
+          ],
+          "exercise": {
+            "questionHindi": "ठंडे गिलास के बाहर पानी की बूंदें क्यों बन सकती हैं?",
+            "prompt": "Why can droplets form outside a cold glass?",
+            "answer": "Water vapour in surrounding air condenses on the cool surface.",
+            "answerHindi": "आसपास की हवा में मौजूद वॉटर वेपर ठंडी सतह के पास कन्डेन्स होकर लिक्विड बूंद बन सकती है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।"
+          },
+          "quiz": {
+            "question": "Why can droplets form outside a cold glass?",
+            "answer": "Water vapour in surrounding air condenses on the cool surface."
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "Freezing."
+          ],
+          "narration": "फ्रीजिंग। पानी की स्थिति लिक्विड से सॉलिड बदलती है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "water",
+            "main": "Practice 4",
+            "detail": "Freezing."
+          },
+          "pictures": [
+            "water",
+            "water-cycle",
+            "condensation"
+          ],
+          "exercise": {
+            "questionHindi": "लिक्विड पानी से बर्फ बनने की प्रक्रिया कौन सी है?",
+            "prompt": "Which process changes liquid water to ice?",
+            "answer": "Freezing.",
+            "answerHindi": "फ्रीजिंग। पानी की स्थिति लिक्विड से सॉलिड बदलती है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।"
+          },
+          "quiz": {
+            "question": "Which process changes liquid water to ice?",
+            "answer": "Freezing."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Recall key ideas, diagrams, examples and safe study habits."
+          ],
+          "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "water",
+            "main": "Revision checklist",
+            "detail": "Recall • Explain • Check"
+          },
+          "pictures": [
+            "water",
+            "water-cycle",
+            "condensation"
+          ],
+          "visualExample": "Recall → Explain → Check"
+        }
+      ],
+      "study": {
+        "summary": "NOVA Class 6 Science • A Journey through States of Water. Original revision guide: use your prescribed textbook alongside this lesson.",
+        "sections": [
+          {
+            "title": "Three states",
+            "body": "Water can exist as solid ice, liquid water or gaseous water vapour.\nExample: Ice → liquid water → water vapour"
+          },
+          {
+            "title": "Melting and freezing",
+            "body": "Melting changes solid to liquid; freezing changes liquid to solid.\nExample: Ice ⇄ water"
+          },
+          {
+            "title": "Evaporation",
+            "body": "Evaporation occurs at the surface and can occur below boiling point.\nExample: Wet cloth → water vapour"
+          },
+          {
+            "title": "Condensation",
+            "body": "Water vapour can change into liquid droplets as it cools.\nExample: Water vapour → liquid droplets"
+          },
+          {
+            "title": "Boiling and evaporation",
+            "body": "Boiling occurs throughout a liquid at its boiling point.\nExample: Evaporation: surface; boiling: throughout liquid"
+          },
+          {
+            "title": "Water cycle",
+            "body": "Evaporation, condensation and precipitation connect water movement.\nExample: Evaporation → condensation → precipitation"
+          },
+          {
+            "title": "Factors affecting drying",
+            "body": "Air movement, warmth and exposed surface can influence evaporation.\nExample: Surface area • air • humidity"
+          },
+          {
+            "title": "Save water",
+            "body": "Understand water movement and use water responsibly.\nExample: Water cycles; accessible clean water is limited."
+          },
+          {
+            "title": "Follow a water droplet",
+            "body": "Connect evaporation, condensation and precipitation."
+          }
+        ],
+        "practice": [
+          {
+            "question": "Ice to liquid water is called what?",
+            "answer": "Melting."
+          },
+          {
+            "question": "Can evaporation occur without boiling?",
+            "answer": "Yes."
+          },
+          {
+            "question": "Why can droplets form outside a cold glass?",
+            "answer": "Water vapour in surrounding air condenses on the cool surface."
+          },
+          {
+            "question": "Which process changes liquid water to ice?",
+            "answer": "Freezing."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "class6-Science-Mindful Eating",
+    "key": "g06-auto-sci-11",
+    "grade": 6,
+    "subject": "Science",
+    "chapter": "Mindful Eating",
+    "topic": "Mindful Eating",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Mindful Eating",
+      "scenes": [
+        {
+          "title": "Read a food table",
+          "points": [
+            "Identify nutrient roles without judging a person's meal."
+          ],
+          "narration": "आज हम माइंडफुल ईटिंग का रिवीजन करेंगे। फूड टेबल पढ़कर पोषक तत्वों के अलग रोल समझना सीखेंगे। उदाहरण में चावल, दाल, फल, दूध और दूसरे खाद्य पदार्थ हो सकते हैं। किसी विद्यार्थी की प्लेट को अच्छे या बुरे की रैंकिंग नहीं देनी है। हमारी जरूरतें अलग हो सकती हैं। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Read a food table",
+            "detail": "Identify nutrient roles without judging a person's meal."
+          },
+          "pictures": [
+            "food",
+            "nutrients",
+            "label"
+          ],
+          "visualExample": "Food → nutrients → body functions"
+        },
+        {
+          "title": "Nutrients are not food labels",
+          "points": [
+            "A food may contain a combination of nutrients."
+          ],
+          "narration": "जब कोई कहता है कि अनाज में कार्बोहाइड्रेट होते हैं, इसका अर्थ यह नहीं कि अनाज में केवल कार्बोहाइड्रेट हैं। दाल में प्रोटीन के साथ दूसरे पोषक तत्व भी हो सकते हैं। फूड ग्रुप और न्यूट्रिएंट एक ही चीज नहीं हैं। उन्हें अलग पहचानो। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Nutrients are not food labels",
+            "detail": "A food may contain a combination of nutrients."
+          },
+          "pictures": [
+            "nutrients",
+            "label",
+            "food"
+          ],
+          "visualExample": "One food can contain multiple nutrients."
+        },
+        {
+          "title": "Energy and growth",
+          "points": [
+            "Energy supply and growth support are different roles."
+          ],
+          "narration": "कार्बोहाइड्रेट और फैट शरीर को ऊर्जा दे सकते हैं। प्रोटीन शरीर की वृद्धि और मरम्मत में महत्वपूर्ण है। ये काम पूरी तरह अलग डिब्बों में बंद नहीं हैं। शरीर की प्रक्रियाएं साथ काम करती हैं। स्कूल की टेबल सामान्य भूमिकाएं समझाने का सरल तरीका है। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Energy and growth",
+            "detail": "Energy supply and growth support are different roles."
+          },
+          "pictures": [
+            "label",
+            "food",
+            "nutrients"
+          ],
+          "visualExample": "Energy support / growth and repair"
+        },
+        {
+          "title": "Micronutrients",
+          "points": [
+            "Vitamins and minerals help normal functions in different ways."
+          ],
+          "narration": "विटामिन और मिनरल को शरीर के सामान्य कामों से जोड़कर पढ़ो। हर विटामिन या मिनरल का रोल एक जैसा नहीं है। अलग खाद्य पदार्थ उनके अलग स्रोत हो सकते हैं। किसी कमी का संदेह होने पर अपने आप सप्लीमेंट या इलाज तय करना सही नहीं है। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Micronutrients",
+            "detail": "Vitamins and minerals help normal functions in different ways."
+          },
+          "pictures": [
+            "food",
+            "nutrients",
+            "label"
+          ],
+          "visualExample": "Different vitamins and minerals have different roles."
+        },
+        {
+          "title": "Food journeys",
+          "points": [
+            "Food can travel from farms and producers to markets and homes."
+          ],
+          "narration": "कई खाद्य पदार्थ खेत से आते हैं। उनमें से कुछ को साफ किया जाता है या पकाने योग्य बनाया जाता है, फिर बाजार और घर तक आते हैं। स्थानीय भोजन, मौसम और उपलब्धता से खाने में अंतर हो सकता है। इस जर्नी को समझना भोजन के महत्व को जानने में मदद करता है। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Food journeys",
+            "detail": "Food can travel from farms and producers to markets and homes."
+          },
+          "pictures": [
+            "nutrients",
+            "label",
+            "food"
+          ],
+          "visualExample": "Farm → preparation → market → home"
+        },
+        {
+          "title": "Read package information",
+          "points": [
+            "Identify ingredients, storage and dates on a label."
+          ],
+          "narration": "काल्पनिक पैकेट पर इंग्रीडिएंट्स की सूची और स्टोरेज निर्देश हो सकते हैं। तारीख भी जरूरी जानकारी है। लेबल से एक जानकारी पढ़कर पूरे भोजन के बारे में जल्दी निष्कर्ष मत निकालो। जरूरत पर घर के जिम्मेदार बड़े से समझने में मदद लो। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Read package information",
+            "detail": "Identify ingredients, storage and dates on a label."
+          },
+          "pictures": [
+            "label",
+            "food",
+            "nutrients"
+          ],
+          "visualExample": "Ingredients / storage / date"
+        },
+        {
+          "title": "Respect differences",
+          "points": [
+            "Eating practices vary across cultures and individual needs."
+          ],
+          "narration": "हर घर के खाने और भोजन करने के तरीके अलग हो सकते हैं। कुछ लोग विशेष स्वास्थ्य या सांस्कृतिक कारण से अलग चीजें खाते हैं। दूसरे की प्लेट पर टिप्पणी करके उसे शर्मिंदा करना ठीक नहीं है। विज्ञान के तथ्य सीखना और सम्मानजनक भाषा उपयोग करना दोनों जरूरी हैं। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Respect differences",
+            "detail": "Eating practices vary across cultures and individual needs."
+          },
+          "pictures": [
+            "food",
+            "nutrients",
+            "label"
+          ],
+          "visualExample": "Different foods, different needs, mutual respect."
+        },
+        {
+          "title": "Mindful attention",
+          "points": [
+            "Mindful eating means noticing the meal without imposing rigid rules."
+          ],
+          "narration": "खाने की खुशबू, स्वाद और अनुभव को ध्यान से महसूस करना माइंडफुलनेस का सरल उदाहरण है। इसे वजन कम करने, मात्रा पर सख्त रोक लगाने या किसी खाने से डरने की बात नहीं बनाना है। भोजन के बारे में चिंता हो तो भरोसेमंद बड़े या योग्य विशेषज्ञ से बात करो। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Mindful attention",
+            "detail": "Mindful eating means noticing the meal without imposing rigid rules."
+          },
+          "pictures": [
+            "nutrients",
+            "label",
+            "food"
+          ],
+          "visualExample": "Attention and enjoyment, not rigid restriction."
+        },
+        {
+          "title": "A classroom food-information chart",
+          "points": [
+            "Match fictional foods with broad nutrient roles and respect differences."
+          ],
+          "narration": "कल्पना करो क्लास में अलग अलग खाद्य पदार्थों के नाम का एक चार्ट है। हम अनाज के बारे में पूछते हैं कि उसमें कौन से पोषक तत्व हो सकते हैं। दाल के लिए प्रोटीन की भूमिका याद करते हैं। फल और सब्जियों के लिए विभिन्न विटामिन, मिनरल और फाइबर के विचार से जोड़ते हैं। हर खाद्य पदार्थ में कई घटक हो सकते हैं, इसलिए चार्ट को सरल सीखने का साधन मानते हैं। किसी छात्र को अपना खाना बदलने या खाने की मात्रा घटाने की सलाह नहीं देते। अब अपनी किताब के पोषक तत्वों वाले पाठ से इस चार्ट को मिलाओ।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "A classroom food-information chart",
+            "detail": "Match fictional foods with broad nutrient roles and respect differences."
+          },
+          "pictures": [
+            "food",
+            "nutrients",
+            "label"
+          ],
+          "visualExample": "Food → nutrients → body functions"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "Yes."
+          ],
+          "narration": "हां। खाना कई घटकों का मिश्रण हो सकता है। दाल में प्रोटीन और दूसरे पोषक तत्व भी हो सकते हैं। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Practice 1",
+            "detail": "Yes."
+          },
+          "pictures": [
+            "food",
+            "nutrients",
+            "label"
+          ],
+          "exercise": {
+            "questionHindi": "क्या किसी एक खाद्य पदार्थ में एक से ज्यादा न्यूट्रिएंट हो सकते हैं?",
+            "prompt": "Can one food contain more than one nutrient?",
+            "answer": "Yes.",
+            "answerHindi": "हां। खाना कई घटकों का मिश्रण हो सकता है। दाल में प्रोटीन और दूसरे पोषक तत्व भी हो सकते हैं। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।"
+          },
+          "quiz": {
+            "question": "Can one food contain more than one nutrient?",
+            "answer": "Yes."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "Support growth and repair."
+          ],
+          "narration": "शरीर की ग्रोथ और रिपेयर में सहायता करना। यह पोषक तत्व की सामान्य भूमिका है, कोई व्यक्तिगत उपचार की सलाह नहीं। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Practice 2",
+            "detail": "Support growth and repair."
+          },
+          "pictures": [
+            "food",
+            "nutrients",
+            "label"
+          ],
+          "exercise": {
+            "questionHindi": "प्रोटीन का एक मुख्य रोल बताओ।",
+            "prompt": "What is one role of protein?",
+            "answer": "Support growth and repair.",
+            "answerHindi": "शरीर की ग्रोथ और रिपेयर में सहायता करना। यह पोषक तत्व की सामान्य भूमिका है, कोई व्यक्तिगत उपचार की सलाह नहीं। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।"
+          },
+          "quiz": {
+            "question": "What is one role of protein?",
+            "answer": "Support growth and repair."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "Culture, availability, preferences and individual needs vary."
+          ],
+          "narration": "संस्कृति, उपलब्धता, पसंद और व्यक्तिगत जरूरतें अलग हो सकती हैं। इस अंतर का सम्मान करना जरूरी है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Practice 3",
+            "detail": "Culture, availability, preferences and individual needs vary."
+          },
+          "pictures": [
+            "food",
+            "nutrients",
+            "label"
+          ],
+          "exercise": {
+            "questionHindi": "अलग घरों में खाना अलग क्यों हो सकता है?",
+            "prompt": "Why do food choices differ across households?",
+            "answer": "Culture, availability, preferences and individual needs vary.",
+            "answerHindi": "संस्कृति, उपलब्धता, पसंद और व्यक्तिगत जरूरतें अलग हो सकती हैं। इस अंतर का सम्मान करना जरूरी है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।"
+          },
+          "quiz": {
+            "question": "Why do food choices differ across households?",
+            "answer": "Culture, availability, preferences and individual needs vary."
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "Ingredients, storage instructions and dates."
+          ],
+          "narration": "इंग्रीडिएंट्स, स्टोरेज के निर्देश और तारीख। इन्हें समझने में जिम्मेदार बड़े की मदद ले सकते हैं। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Practice 4",
+            "detail": "Ingredients, storage instructions and dates."
+          },
+          "pictures": [
+            "food",
+            "nutrients",
+            "label"
+          ],
+          "exercise": {
+            "questionHindi": "फूड लेबल पर कौन सी जानकारी देख सकते हैं?",
+            "prompt": "What can you check on a food label?",
+            "answer": "Ingredients, storage instructions and dates.",
+            "answerHindi": "इंग्रीडिएंट्स, स्टोरेज के निर्देश और तारीख। इन्हें समझने में जिम्मेदार बड़े की मदद ले सकते हैं। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।"
+          },
+          "quiz": {
+            "question": "What can you check on a food label?",
+            "answer": "Ingredients, storage instructions and dates."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Recall key ideas, diagrams, examples and safe study habits."
+          ],
+          "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Revision checklist",
+            "detail": "Recall • Explain • Check"
+          },
+          "pictures": [
+            "food",
+            "nutrients",
+            "label"
+          ],
+          "visualExample": "Recall → Explain → Check"
+        }
+      ],
+      "study": {
+        "summary": "NOVA Class 6 Science • Mindful Eating. Original revision guide: use your prescribed textbook alongside this lesson.",
+        "sections": [
+          {
+            "title": "Read a food table",
+            "body": "Identify nutrient roles without judging a person's meal.\nExample: Food → nutrients → body functions"
+          },
+          {
+            "title": "Nutrients are not food labels",
+            "body": "A food may contain a combination of nutrients.\nExample: One food can contain multiple nutrients."
+          },
+          {
+            "title": "Energy and growth",
+            "body": "Energy supply and growth support are different roles.\nExample: Energy support / growth and repair"
+          },
+          {
+            "title": "Micronutrients",
+            "body": "Vitamins and minerals help normal functions in different ways.\nExample: Different vitamins and minerals have different roles."
+          },
+          {
+            "title": "Food journeys",
+            "body": "Food can travel from farms and producers to markets and homes.\nExample: Farm → preparation → market → home"
+          },
+          {
+            "title": "Read package information",
+            "body": "Identify ingredients, storage and dates on a label.\nExample: Ingredients / storage / date"
+          },
+          {
+            "title": "Respect differences",
+            "body": "Eating practices vary across cultures and individual needs.\nExample: Different foods, different needs, mutual respect."
+          },
+          {
+            "title": "Mindful attention",
+            "body": "Mindful eating means noticing the meal without imposing rigid rules.\nExample: Attention and enjoyment, not rigid restriction."
+          },
+          {
+            "title": "A classroom food-information chart",
+            "body": "Match fictional foods with broad nutrient roles and respect differences."
+          }
+        ],
+        "practice": [
+          {
+            "question": "Can one food contain more than one nutrient?",
+            "answer": "Yes."
+          },
+          {
+            "question": "What is one role of protein?",
+            "answer": "Support growth and repair."
+          },
+          {
+            "question": "Why do food choices differ across households?",
+            "answer": "Culture, availability, preferences and individual needs vary."
+          },
+          {
+            "question": "What can you check on a food label?",
+            "answer": "Ingredients, storage instructions and dates."
+          }
+        ]
+      }
+    }
   }
 ]

@@ -1229,5 +1229,104 @@
         "sha256": "e4a43e0db0fe700374f759a2cf4af81a64d7499755eb8436ee40142fbb6efe67"
       }
     ]
+  },
+  "class6-Science-Exploring Magnets": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 600.533333,
+    "bytes": 7344597,
+    "sha256": "d24aa041e2d36ccf92989e87ce6ea86b4a874fca0f88d7c6295b8e1baa069f2c",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-03/film-00.part",
+        "bytes": 1572864,
+        "sha256": "d441a14afc0240876b78ee5c649dbd2efbd23011e937d97c90ab8431cb0e38a3"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-03/film-01.part",
+        "bytes": 1572864,
+        "sha256": "601be2d9529f5852a3dfb44f8448bd539f894ec5fae2e2d2be98c4c648f489be"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-03/film-02.part",
+        "bytes": 1572864,
+        "sha256": "322ab9ad0444f441fd2993f5ce503af71d13396434543075775265d70a14d4a4"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-03/film-03.part",
+        "bytes": 1572864,
+        "sha256": "b51bcbbf4c04a5602969fd54a278e7ccb6d250672d0990cce254c652a16f3751"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-03/film-04.part",
+        "bytes": 1053141,
+        "sha256": "0a4bd9c04b5160682ffcd01733a67d56b34aef02f8869f22c0335dce99f16125"
+      }
+    ]
+  },
+  "class6-Science-A Journey through States of Water": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 590.133333,
+    "bytes": 6940537,
+    "sha256": "f4915d8956a1c940369a8b997b3eec0745eb7cb28f24d4c4496c7c1bd2c8345c",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-07/film-00.part",
+        "bytes": 1572864,
+        "sha256": "65ed3f6996628333ddae3010d63a842fb36c0f9f9693cfb31f0276d78a2c69f9"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-07/film-01.part",
+        "bytes": 1572864,
+        "sha256": "fb99b74552e1c09c37752a7406474271c1893b217a79221df2faa2e5648d59fa"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-07/film-02.part",
+        "bytes": 1572864,
+        "sha256": "5ed4c51261c0b9a7200fc488ac4b6cccbde4431571a7269a9106639c2166e09a"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-07/film-03.part",
+        "bytes": 1572864,
+        "sha256": "dcfae275fa5648c921a24249f0ab1b0767eb606ab0a6fa49b01c951a779ed5cb"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-07/film-04.part",
+        "bytes": 649081,
+        "sha256": "eecd56a0817466cdc03fbddfd8fcd9c5edfe52c1d649dcc850ce2e035a841a16"
+      }
+    ]
+  },
+  "class6-Science-Mindful Eating": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 600.667,
+    "bytes": 7307097,
+    "sha256": "3387b93f68c9504a34cb6094511c16ea95342bc5acad7d30cefc1fe415ad5abf",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-11/film-00.part",
+        "bytes": 1572864,
+        "sha256": "d8254718f887ea703c8bd7b2d79f5ac309e03a877297e6ee897ebd9c1a05c1c1"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-11/film-01.part",
+        "bytes": 1572864,
+        "sha256": "107a6380fb1b4e59e389fb3925651ff112bfa442ec5240a443f72ebcc5556c9a"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-11/film-02.part",
+        "bytes": 1572864,
+        "sha256": "5503484b48bae1c9f3f83758c41259fe5d255c3d9a667ec07167b9e17b2b26f5"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-11/film-03.part",
+        "bytes": 1572864,
+        "sha256": "2f0736ea1907653c3b022707b3575b66494fe32ae48f3e9caab688302394a7d1"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-11/film-04.part",
+        "bytes": 1015641,
+        "sha256": "5ffb5dd188af3834454f51f01d387f9f07476744df67802fc33098c8942d5606"
+      }
+    ]
   }
 }
