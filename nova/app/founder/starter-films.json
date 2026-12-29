@@ -536,5 +536,335 @@
         "sha256": "b46994841f859bbb7b9e115577eb9952166e148f18315cff6cb853db4d446675"
       }
     ]
+  },
+  "nova-6-English-Poorvi-Spices that Heal Us": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 585.333333,
+    "bytes": 7081032,
+    "sha256": "f04eb3e29475d0d33647bfa3ec0d5857b8e389a77829d973982d435d12575282",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/6dc3bb76298aae3daf386ca6c3ad5a0c113a675b/nova/public/cinema/grade-packs/g06-auto-eng-04/film-00.part",
+        "bytes": 1572864,
+        "sha256": "795a6a606f920c88d95003c9151fad831dbc68fac681739407a05e8303af6657"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/6dc3bb76298aae3daf386ca6c3ad5a0c113a675b/nova/public/cinema/grade-packs/g06-auto-eng-04/film-01.part",
+        "bytes": 1572864,
+        "sha256": "80cb4423073cd67c81dc2ae5de91799a54b25ba019aef81bdee81d8f98adb922"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/6dc3bb76298aae3daf386ca6c3ad5a0c113a675b/nova/public/cinema/grade-packs/g06-auto-eng-04/film-02.part",
+        "bytes": 1572864,
+        "sha256": "9125f77a6c62aa8bf9fe3325a8613e64b06f135bf9b2fc977790057f3cf5e647"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/6dc3bb76298aae3daf386ca6c3ad5a0c113a675b/nova/public/cinema/grade-packs/g06-auto-eng-04/film-03.part",
+        "bytes": 1572864,
+        "sha256": "364499ee3d7aec3010c8327e09bfed3c46c1109abbe0474a0cfde7ed9a22f754"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/6dc3bb76298aae3daf386ca6c3ad5a0c113a675b/nova/public/cinema/grade-packs/g06-auto-eng-04/film-04.part",
+        "bytes": 789576,
+        "sha256": "c371184895fff6601e7b7076b1b5c49337d28be3be172d34e37d49df17a46013"
+      }
+    ]
+  },
+  "nova-6-English-Poorvi-Hamara Bharat—Incredible India!": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 549.667,
+    "bytes": 6725317,
+    "sha256": "19092988d0ebffe19deb4ae6ddb1c35731287935d1aa97d9ced7ff891fcb6219",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/6dc3bb76298aae3daf386ca6c3ad5a0c113a675b/nova/public/cinema/grade-packs/g06-auto-eng-08/film-00.part",
+        "bytes": 1572864,
+        "sha256": "f6ce9031d6fb605e3b8d5afd82ea882cd87bd7150f1e9844932c3a364ade2ea7"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/6dc3bb76298aae3daf386ca6c3ad5a0c113a675b/nova/public/cinema/grade-packs/g06-auto-eng-08/film-01.part",
+        "bytes": 1572864,
+        "sha256": "0b94e327f47835a45f6c1f4e1f2f53ab164cacb448f8d323b0bc9f1a0da6e4c1"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/6dc3bb76298aae3daf386ca6c3ad5a0c113a675b/nova/public/cinema/grade-packs/g06-auto-eng-08/film-02.part",
+        "bytes": 1572864,
+        "sha256": "249267108a4e978f0ab368b89f03d491979c2736457edbb4e432e93635946f42"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/6dc3bb76298aae3daf386ca6c3ad5a0c113a675b/nova/public/cinema/grade-packs/g06-auto-eng-08/film-03.part",
+        "bytes": 1572864,
+        "sha256": "86d5bdab35248f2768d44fcd174a9dcdf846cdb805ee1da391a26d31b2852f64"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/6dc3bb76298aae3daf386ca6c3ad5a0c113a675b/nova/public/cinema/grade-packs/g06-auto-eng-08/film-04.part",
+        "bytes": 433861,
+        "sha256": "dd06bb02fcac1dbc6ba3fa84f95fbf28fa86d7f660e04bc62b89815ea747e66a"
+      }
+    ]
+  },
+  "class6-English-Reading comprehension": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 542.933333,
+    "bytes": 6394914,
+    "sha256": "ec29c9a79ee334700f40182400f66db0a1f2772386930050eae4ee6f5d811568",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/6dc3bb76298aae3daf386ca6c3ad5a0c113a675b/nova/public/cinema/grade-packs/g06-auto-eng-12/film-00.part",
+        "bytes": 1572864,
+        "sha256": "00babae66639614eaecdde100c6cdd7a0e193875406c337daa2c44cdc8d29f86"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/6dc3bb76298aae3daf386ca6c3ad5a0c113a675b/nova/public/cinema/grade-packs/g06-auto-eng-12/film-01.part",
+        "bytes": 1572864,
+        "sha256": "0d99cf493551b9470603bdded99c1e35ea43046ef5568be96647ca77edd96c39"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/6dc3bb76298aae3daf386ca6c3ad5a0c113a675b/nova/public/cinema/grade-packs/g06-auto-eng-12/film-02.part",
+        "bytes": 1572864,
+        "sha256": "59e71c0be99bc3a61b4acb6e20f2fb0fabef7bf04834ec399d6e7ccfcef43c7f"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/6dc3bb76298aae3daf386ca6c3ad5a0c113a675b/nova/public/cinema/grade-packs/g06-auto-eng-12/film-03.part",
+        "bytes": 1572864,
+        "sha256": "9d9f79fd40dc76c8d75aa8b7bd53c5ff9c6486c8de2b55634857c91716f4597c"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/6dc3bb76298aae3daf386ca6c3ad5a0c113a675b/nova/public/cinema/grade-packs/g06-auto-eng-12/film-04.part",
+        "bytes": 103458,
+        "sha256": "da68f85d5dc6871b0c9406df0c39a412b9c1930f91fb2d7aa54157d1ff6d21ab"
+      }
+    ]
+  },
+  "nova-6-English-Poorvi-Change of Heart": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 560.533333,
+    "bytes": 6678800,
+    "sha256": "4ce656c95b140004ea7b56d2f6d9d9d464b0af9b27b6f5ffd927f4d8ff3696ed",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/72c8087b9c3b32f70d647c566bf384d9bfa03bea/nova/public/cinema/grade-packs/g06-auto-eng-05/film-00.part",
+        "bytes": 1572864,
+        "sha256": "4c25be49514d75a5614b506975343344b4ba031814ff0dedd6ff9474feb2ce72"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/72c8087b9c3b32f70d647c566bf384d9bfa03bea/nova/public/cinema/grade-packs/g06-auto-eng-05/film-01.part",
+        "bytes": 1572864,
+        "sha256": "e151831e5e4ffaa63f37b4155f85e57f791c77fb81cd4ccc41aee8a14c34605c"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/72c8087b9c3b32f70d647c566bf384d9bfa03bea/nova/public/cinema/grade-packs/g06-auto-eng-05/film-02.part",
+        "bytes": 1572864,
+        "sha256": "6f78f295f8bced50731899030518c52ffcf404b0cd912c413d6371c9fe8343b0"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/72c8087b9c3b32f70d647c566bf384d9bfa03bea/nova/public/cinema/grade-packs/g06-auto-eng-05/film-03.part",
+        "bytes": 1572864,
+        "sha256": "b824c327975530132394e1e20571b284ae65a631b6657e62b67156c48c235061"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/72c8087b9c3b32f70d647c566bf384d9bfa03bea/nova/public/cinema/grade-packs/g06-auto-eng-05/film-04.part",
+        "bytes": 387344,
+        "sha256": "7e884e4ca49d4eda12870ef8c89679f6114bc9b3cfa660c07fd215e457ec49b3"
+      }
+    ]
+  },
+  "nova-6-English-Poorvi-The Kites": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 535.2,
+    "bytes": 6352671,
+    "sha256": "2ae494ce14bca1f6e3afa3fb79d2daa2cede258bc86ffef0b85356e485f7e20a",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/72c8087b9c3b32f70d647c566bf384d9bfa03bea/nova/public/cinema/grade-packs/g06-auto-eng-09/film-00.part",
+        "bytes": 1572864,
+        "sha256": "f2249546279404c96d7c287d9b032179fe350d4ff0fdff9f0ec6bc6a46e33292"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/72c8087b9c3b32f70d647c566bf384d9bfa03bea/nova/public/cinema/grade-packs/g06-auto-eng-09/film-01.part",
+        "bytes": 1572864,
+        "sha256": "e076cf1c36fbc212031dce01c9d3a4ab373dddf68ab62db9f36a2e1f76f1f484"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/72c8087b9c3b32f70d647c566bf384d9bfa03bea/nova/public/cinema/grade-packs/g06-auto-eng-09/film-02.part",
+        "bytes": 1572864,
+        "sha256": "582cc1f1b4002a4a0213859978bb4f7d01e741c523274cc65b38551fbcb77ee9"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/72c8087b9c3b32f70d647c566bf384d9bfa03bea/nova/public/cinema/grade-packs/g06-auto-eng-09/film-03.part",
+        "bytes": 1572864,
+        "sha256": "e1af476aa0590baa259e1e54e80522cfe9fdbaa39daaba4db1900036117915fa"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/72c8087b9c3b32f70d647c566bf384d9bfa03bea/nova/public/cinema/grade-packs/g06-auto-eng-09/film-04.part",
+        "bytes": 61215,
+        "sha256": "86752cf03ea3c2cc917cbfde23c28fa780c770337568442a6a559b90c7f6aa04"
+      }
+    ]
+  },
+  "nova-6-English-Poorvi-The Winner": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 532.4,
+    "bytes": 6406816,
+    "sha256": "f0580b3b2b17f689bfb3efe0bbf4903d714a2ea71e63c20747b6d9e5d6e88fc1",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/80c10fdce149cc578d5d35235e6ba88b5614d24e/nova/public/cinema/grade-packs/g06-auto-eng-06/film-00.part",
+        "bytes": 1572864,
+        "sha256": "3b9e476d31d2a0503b1f4c41612d26c6730ccbfc0adbbace263ff8583fe7d87f"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/80c10fdce149cc578d5d35235e6ba88b5614d24e/nova/public/cinema/grade-packs/g06-auto-eng-06/film-01.part",
+        "bytes": 1572864,
+        "sha256": "f70ce63227ea74366bbb7c5717893c4ece565714f3ff241fa546f7cb8a70e38f"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/80c10fdce149cc578d5d35235e6ba88b5614d24e/nova/public/cinema/grade-packs/g06-auto-eng-06/film-02.part",
+        "bytes": 1572864,
+        "sha256": "64c7d098e9efbb7b684430784b6ad7704a68b4f054b210c0c6978e8f1c409d4e"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/80c10fdce149cc578d5d35235e6ba88b5614d24e/nova/public/cinema/grade-packs/g06-auto-eng-06/film-03.part",
+        "bytes": 1572864,
+        "sha256": "6cf083fec4c4a061469f57a99f10772e3eda76af02cfedb75553152be49ee30b"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/80c10fdce149cc578d5d35235e6ba88b5614d24e/nova/public/cinema/grade-packs/g06-auto-eng-06/film-04.part",
+        "bytes": 115360,
+        "sha256": "89827c57bcd4b73e711e7596213c40d2db0671a8650e2069f01bbf84c30fbc73"
+      }
+    ]
+  },
+  "nova-6-English-Poorvi-Ila Sachani: Embroidering Dreams with her Feet": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 545.4,
+    "bytes": 6783445,
+    "sha256": "6868832743c80dc29d4020eb82045708583efa37f3a490663696ab01bdcf1b4e",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/80c10fdce149cc578d5d35235e6ba88b5614d24e/nova/public/cinema/grade-packs/g06-auto-eng-10/film-00.part",
+        "bytes": 1572864,
+        "sha256": "319c171a096f219e59c18bb3b932f9c2dbf08d4fdb688e6a26ff760a1a57b19c"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/80c10fdce149cc578d5d35235e6ba88b5614d24e/nova/public/cinema/grade-packs/g06-auto-eng-10/film-01.part",
+        "bytes": 1572864,
+        "sha256": "8143c4a85b42fe79ac233ec61b7bd20edb22af6f289ddc87007022e949e56b3c"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/80c10fdce149cc578d5d35235e6ba88b5614d24e/nova/public/cinema/grade-packs/g06-auto-eng-10/film-02.part",
+        "bytes": 1572864,
+        "sha256": "cc6b4c272ab0641a350864b76599bccc0d802c173b8210fc3a76308e86d49bb9"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/80c10fdce149cc578d5d35235e6ba88b5614d24e/nova/public/cinema/grade-packs/g06-auto-eng-10/film-03.part",
+        "bytes": 1572864,
+        "sha256": "f1ee68b0118ea85aeef076758cf29bfedef0a0df880946da1ba972979617355c"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/80c10fdce149cc578d5d35235e6ba88b5614d24e/nova/public/cinema/grade-packs/g06-auto-eng-10/film-04.part",
+        "bytes": 491989,
+        "sha256": "f994000735bcb6bec2d7a83bfc8e2cc8176ad28ea0e3b914c7e79838b616d383"
+      }
+    ]
+  },
+  "nova-6-English-Poorvi-What a Bird Thought": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 575.2,
+    "bytes": 6846217,
+    "sha256": "316be54695a17290175b729b4dc862cf8c0af59927ea3d7970d73362bc4d24b2",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/47d6b79f30aa6c7b1a6a1d92c2f9af0a3c16983c/nova/public/cinema/grade-packs/g06-auto-eng-03/film-00.part",
+        "bytes": 1572864,
+        "sha256": "f84d7297ebff55ece24c52569fc4bed7aa674336b821f8043cc65018d2a288db"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/47d6b79f30aa6c7b1a6a1d92c2f9af0a3c16983c/nova/public/cinema/grade-packs/g06-auto-eng-03/film-01.part",
+        "bytes": 1572864,
+        "sha256": "dbf3b2d556a00715c1686ae8da81a4f1755ae1bda79b941762b852b9920f2d04"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/47d6b79f30aa6c7b1a6a1d92c2f9af0a3c16983c/nova/public/cinema/grade-packs/g06-auto-eng-03/film-02.part",
+        "bytes": 1572864,
+        "sha256": "a9068679ec3e762a98d9c717ba6eb21d18552b59217583e25f9f81667689aee0"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/47d6b79f30aa6c7b1a6a1d92c2f9af0a3c16983c/nova/public/cinema/grade-packs/g06-auto-eng-03/film-03.part",
+        "bytes": 1572864,
+        "sha256": "d747098f13c1ca62898c01952b7240348909efec4d71e0ba1962a3b3a043ead7"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/47d6b79f30aa6c7b1a6a1d92c2f9af0a3c16983c/nova/public/cinema/grade-packs/g06-auto-eng-03/film-04.part",
+        "bytes": 554761,
+        "sha256": "5aef46923f3bb9a524e14bfb24dd89d89f761a1022e469650a2d43ef0c6851f9"
+      }
+    ]
+  },
+  "nova-6-English-Poorvi-Yoga—A Way of Life": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 538.6,
+    "bytes": 6576864,
+    "sha256": "6b9266df657bc51a776f76ecb2e993d809a9171ada560dbc00f269a7c5ae6cce",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/47d6b79f30aa6c7b1a6a1d92c2f9af0a3c16983c/nova/public/cinema/grade-packs/g06-auto-eng-07/film-00.part",
+        "bytes": 1572864,
+        "sha256": "0a73f90bf5f8d86e6300c22242c40cedffc0924be4c812af135f21639c288ee0"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/47d6b79f30aa6c7b1a6a1d92c2f9af0a3c16983c/nova/public/cinema/grade-packs/g06-auto-eng-07/film-01.part",
+        "bytes": 1572864,
+        "sha256": "916c2a4d2d2d9e87665eef5453bb971a2d10cb765ad8c2d36cbd26c827f5c8cf"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/47d6b79f30aa6c7b1a6a1d92c2f9af0a3c16983c/nova/public/cinema/grade-packs/g06-auto-eng-07/film-02.part",
+        "bytes": 1572864,
+        "sha256": "ddf13662d3a41b55b7f5ccc159d3bedafd7d2570972e454caa23a50182e47fe5"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/47d6b79f30aa6c7b1a6a1d92c2f9af0a3c16983c/nova/public/cinema/grade-packs/g06-auto-eng-07/film-03.part",
+        "bytes": 1572864,
+        "sha256": "d1d2b4a1e3f2f1b104fb22551e065ffeb868ecf0fb9c02e385ea215617914dcb"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/47d6b79f30aa6c7b1a6a1d92c2f9af0a3c16983c/nova/public/cinema/grade-packs/g06-auto-eng-07/film-04.part",
+        "bytes": 285408,
+        "sha256": "5e6fc40dd98c832771c84de31970a26ba2dbc6eedf9e7400b8a5cd0b8f348e0e"
+      }
+    ]
+  },
+  "nova-6-English-Poorvi-National War Memorial": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 536.467,
+    "bytes": 6364942,
+    "sha256": "12dd2ee66700405d280923078fa97099782d54282bcf256e382727b60f0d5f1d",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/47d6b79f30aa6c7b1a6a1d92c2f9af0a3c16983c/nova/public/cinema/grade-packs/g06-auto-eng-11/film-00.part",
+        "bytes": 1572864,
+        "sha256": "8ffef1ecc11a9a896aab65828783034c237a3768247bf6545c58515cdbd3d3ad"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/47d6b79f30aa6c7b1a6a1d92c2f9af0a3c16983c/nova/public/cinema/grade-packs/g06-auto-eng-11/film-01.part",
+        "bytes": 1572864,
+        "sha256": "e0981f414770bbafe03ecf873d70a91c8b0639a13e31d100d03a764e572e3c2a"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/47d6b79f30aa6c7b1a6a1d92c2f9af0a3c16983c/nova/public/cinema/grade-packs/g06-auto-eng-11/film-02.part",
+        "bytes": 1572864,
+        "sha256": "bd6195236d9ea39b6f89dae8347a813fbef8347b552fcaed8d2f0488d22c53e2"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/47d6b79f30aa6c7b1a6a1d92c2f9af0a3c16983c/nova/public/cinema/grade-packs/g06-auto-eng-11/film-03.part",
+        "bytes": 1572864,
+        "sha256": "0a212ec873ea8489981c2758ad91e2678e00ba39342cbb95a6078fa468d059fd"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/47d6b79f30aa6c7b1a6a1d92c2f9af0a3c16983c/nova/public/cinema/grade-packs/g06-auto-eng-11/film-04.part",
+        "bytes": 73486,
+        "sha256": "b779087f2a79c4afa68c766a1c6f24e78cc296154ffc8a80f9f0b48117083f70"
+      }
+    ]
   }
 }
