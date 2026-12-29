@@ -6181,5 +6181,703 @@
         ]
       }
     }
+  },
+  {
+    "id": "nova-6-English-Poorvi-Change of Heart",
+    "key": "g06-auto-eng-05",
+    "grade": 6,
+    "subject": "English",
+    "chapter": "Sports and Wellness",
+    "topic": "Change of Heart",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Change of Heart",
+      "scenes": [
+        {
+          "title": "Winning and playing",
+          "points": [
+            "Winning matters less than playing honestly."
+          ],
+          "narration": "प्रभात जीतने को इतना जरूरी समझता है कि खेल की खुशी पीछे छूट जाती है। सूर्य का नजरिया अलग है। वह खेल को सीखने और आनंद लेने का मौका समझता है। दोनों की तुलना से कहानी का मुख्य सवाल निकलता है। जीत हासिल करने का तरीका भी उतना ही जरूरी है जितना परिणाम। प्रभात की सोच को समझने के लिए पहले एक ऐसा लक्ष्य याद करो जो तुम पाना चाहते हो। क्या उसके लिए हर तरीका सही होगा? लक्ष्य अच्छा हो सकता है लेकिन उसे पाने के लिए सही तरीका चुनना भी जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Winning and playing",
+            "detail": "Winning matters less than playing honestly."
+          },
+          "pictures": [
+            "court",
+            "shuttle",
+            "fair-play"
+          ]
+        },
+        {
+          "title": "Fair play",
+          "points": [
+            "Follow the same rules even when losing."
+          ],
+          "narration": "सोचो बैडमिंटन में तुम्हारा शटल लाइन के बाहर गिरा। अगर कोई नहीं देख रहा तो गलत पॉइंट लेना आसान लग सकता है। लेकिन ईमानदारी का मतलब है सही बात बताना। एक गलत पॉइंट से मैच का स्कोर बदल सकता है और दूसरे खिलाड़ी का भरोसा टूट सकता है। खेल में लाइन का फैसला करना मुश्किल हो तो किसी निष्पक्ष व्यक्ति की मदद ले सकते हो। दोनों खिलाड़ी पहले से नियम तय करें तो बहस कम हो सकती है। यह उदाहरण कहानी की नैतिकता को अपने जीवन से जोड़ता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Fair play",
+            "detail": "Follow the same rules even when losing."
+          },
+          "pictures": [
+            "shuttle",
+            "fair-play",
+            "sport"
+          ]
+        },
+        {
+          "title": "Character motivation",
+          "points": [
+            "Motivation explains why a character acts."
+          ],
+          "narration": "प्रभात के व्यवहार को समझने के लिए उसके लक्ष्य को देखो। वह जीत चाहता है। सूर्य खेल का आनंद चाहता है। जब हम किसी किरदार की हरकत और उसके कारण को साथ पढ़ते हैं तो मोटिवेशन समझ आता है। किसी को सिर्फ अच्छा या बुरा कहना पूरी कहानी नहीं बताता। यदि किसी किरदार का उद्देश्य जीत है, तो हर फैसला उसी लक्ष्य से प्रभावित हो सकता है। लेकिन उसके इरादे और उसके काम को अलग अलग देखना चाहिए। क्या वह परिणाम के लिए गलत व्यवहार चुनता है?",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Character motivation",
+            "detail": "Motivation explains why a character acts."
+          },
+          "pictures": [
+            "fair-play",
+            "sport",
+            "court"
+          ]
+        },
+        {
+          "title": "Cause and effect",
+          "points": [
+            "Actions affect trust and learning."
+          ],
+          "narration": "अगर कोई खिलाड़ी बेईमानी करता है तो उसके साथी फिर उसके साथ खेलना पसंद नहीं करेंगे। यह कॉज और इफेक्ट का उदाहरण है। कारण है गलत फैसला। असर है भरोसे का कम होना। कहानी में भी किसी फैसले के बाद क्या बदलता है, इस पर ध्यान दो। मान लो एक खिलाड़ी सच बताता है और एक पॉइंट खो देता है। तुरंत असर स्कोर पर होगा लेकिन आगे साथी उसे भरोसेमंद मान सकते हैं। कहानी का कारण और असर इसी तरह एक से ज्यादा स्तर पर देखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Cause and effect",
+            "detail": "Actions affect trust and learning."
+          },
+          "pictures": [
+            "sport",
+            "court",
+            "shuttle"
+          ]
+        },
+        {
+          "title": "A new attitude",
+          "points": [
+            "A change of heart means changed feelings and choices."
+          ],
+          "narration": "चेंज ऑफ हार्ट का मतलब दिल का सचमुच बदलना नहीं है। यहां सोच और व्यवहार बदलने की बात है। अगर पहले कोई हार से डरता था और फिर सीखने को अहम समझने लगे, तो उसका नजरिया बदला है। असली बदलाव अगले फैसले में दिखाई देता है। पहले और बाद का एक छोटा चार्ट बनाओ। पहले में जीत के प्रति प्रभात का नजरिया लिखो। बाद में सीखने और निष्पक्ष खेल से जुड़ी समझ लिखो। तुलना में फर्क स्पष्ट दिखना चाहिए।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "A new attitude",
+            "detail": "A change of heart means changed feelings and choices."
+          },
+          "pictures": [
+            "court",
+            "shuttle",
+            "fair-play"
+          ]
+        },
+        {
+          "title": "Sportsmanship",
+          "points": [
+            "Respect opponents and accept results."
+          ],
+          "narration": "स्पोर्ट्समैनशिप में नियम, दूसरे खिलाड़ी का सम्मान और अपनी गलतियों को स्वीकार करना शामिल है। जीतने वाला हाथ मिला सकता है और हारने वाला अच्छे खेल की तारीफ कर सकता है। इससे मुकाबला कम नहीं होता। खेल का माहौल बेहतर होता है और दोनों खिलाड़ी सीखते हैं। अगर विपक्षी अच्छा शॉट खेले तो उसकी तारीफ करना अपने खेल को कम नहीं करता। हम विरोधी के कौशल का सम्मान कर सकते हैं। अगली बार खेलने की इच्छा भी इसी सम्मान से बनी रहती है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Sportsmanship",
+            "detail": "Respect opponents and accept results."
+          },
+          "pictures": [
+            "shuttle",
+            "fair-play",
+            "sport"
+          ]
+        },
+        {
+          "title": "Growth mindset",
+          "points": [
+            "Use setbacks as feedback."
+          ],
+          "narration": "अगर सर्विस बार बार गलत जा रही है तो खुद को बेकार खिलाड़ी मत कहो। सोचो कि किस चीज की प्रैक्टिस चाहिए। अगले मैच के लिए छोटा सा लक्ष्य बनाओ। स्कोर के अलावा सुधार पर नजर रखने से हार भी सीखने का मौका बन सकती है। नया कौशल सीखते समय अपनी पिछली कोशिश से तुलना करो। क्या आज की सर्विस कल से थोड़ी बेहतर थी? यह सुधार का छोटा प्रमाण है। दूसरे खिलाड़ी की जीत से तुम्हारा सीखना बंद नहीं होता।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Growth mindset",
+            "detail": "Use setbacks as feedback."
+          },
+          "pictures": [
+            "fair-play",
+            "sport",
+            "court"
+          ]
+        },
+        {
+          "title": "Reading the title",
+          "points": [
+            "Connect the title to the character's behaviour."
+          ],
+          "narration": "कहानी का टाइटल लिखते समय पहले उसका अर्थ बताओ। फिर प्रभात के पहले और बाद के व्यवहार की तुलना करो। जवाब में सूर्य के नजरिए का जिक्र भी कर सकते हो। आखिर में समझाओ कि बदलाव से खेल और दोस्ती दोनों के बारे में क्या सीख मिलती है। टाइटल के उत्तर को तीन हिस्सों में बांटो। शुरुआत में अर्थ, बीच में किरदार के व्यवहार का संकेत, और अंत में सीख। सिर्फ कहानी का नाम दोहराना व्याख्या नहीं है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Reading the title",
+            "detail": "Connect the title to the character's behaviour."
+          },
+          "pictures": [
+            "sport",
+            "court",
+            "shuttle"
+          ]
+        },
+        {
+          "title": "A fair match",
+          "points": [
+            "Make an honest decision even when nobody notices."
+          ],
+          "narration": "सोचो स्कूल में दो टीमों का मैच चल रहा है। एक खिलाड़ी की गेंद लाइन के बाहर जाती है, लेकिन रेफरी ने नहीं देखा। उसके पास दो रास्ते हैं। वह चुप रहकर पॉइंट ले सकता है या खुद सही बात बता सकता है। अगर वह सच बताता है तो एक पॉइंट कम हो सकता है, लेकिन मैच निष्पक्ष रहता है। अगर वह गलती छुपाता है तो दूसरे खिलाड़ी को गलत नुकसान होता है। अब अपने शब्दों में बताओ कि इस स्थिति में स्पोर्ट्समैनशिप कौन सी है। एक जवाब हो सकता है कि सही फैसला स्कोर से ज्यादा महत्वपूर्ण है। यह कहानी के मुख्य विचार को वास्तविक खेल से जोड़ता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "A fair match",
+            "detail": "Make an honest decision even when nobody notices."
+          },
+          "pictures": [
+            "court",
+            "shuttle",
+            "fair-play"
+          ]
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "It protects trust and gives each player an equal chance."
+          ],
+          "narration": "नियम सबके लिए समान हों तो हर खिलाड़ी को सही मौका मिलता है। बेईमानी से स्कोर जीतने पर भी भरोसा खो सकता है। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Practice 1",
+            "detail": "It protects trust and gives each player an equal chance."
+          },
+          "pictures": [
+            "court",
+            "shuttle",
+            "fair-play"
+          ],
+          "exercise": {
+            "questionHindi": "फेयर प्ले क्यों जरूरी है?",
+            "prompt": "Why is fair play important?",
+            "answer": "It protects trust and gives each player an equal chance.",
+            "answerHindi": "नियम सबके लिए समान हों तो हर खिलाड़ी को सही मौका मिलता है। बेईमानी से स्कोर जीतने पर भी भरोसा खो सकता है। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।"
+          },
+          "quiz": {
+            "question": "Why is fair play important?",
+            "answer": "It protects trust and gives each player an equal chance."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "A meaningful change in attitude and behaviour."
+          ],
+          "narration": "इसका मतलब सोच और व्यवहार में असली बदलाव है। सिर्फ बोलना काफी नहीं, अगली हरकत से बदलाव दिखना चाहिए। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Practice 2",
+            "detail": "A meaningful change in attitude and behaviour."
+          },
+          "pictures": [
+            "shuttle",
+            "fair-play",
+            "sport"
+          ],
+          "exercise": {
+            "questionHindi": "चेंज ऑफ हार्ट का अर्थ क्या है?",
+            "prompt": "What is a change of heart?",
+            "answer": "A meaningful change in attitude and behaviour.",
+            "answerHindi": "इसका मतलब सोच और व्यवहार में असली बदलाव है। सिर्फ बोलना काफी नहीं, अगली हरकत से बदलाव दिखना चाहिए। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।"
+          },
+          "quiz": {
+            "question": "What is a change of heart?",
+            "answer": "A meaningful change in attitude and behaviour."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "Prabhat focuses on winning; Surya values enjoyment and fair play."
+          ],
+          "narration": "प्रभात परिणाम पर ज्यादा ध्यान देता है। सूर्य खेल की खुशी को समझता है। तुलना में दोनों किरदारों का नजरिया बताना जरूरी है। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Practice 3",
+            "detail": "Prabhat focuses on winning; Surya values enjoyment and fair play."
+          },
+          "pictures": [
+            "fair-play",
+            "sport",
+            "court"
+          ],
+          "exercise": {
+            "questionHindi": "प्रभात और सूर्य की सोच में फर्क बताओ।",
+            "prompt": "Compare Prabhat and Surya.",
+            "answer": "Prabhat focuses on winning; Surya values enjoyment and fair play.",
+            "answerHindi": "प्रभात परिणाम पर ज्यादा ध्यान देता है। सूर्य खेल की खुशी को समझता है। तुलना में दोनों किरदारों का नजरिया बताना जरूरी है। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।"
+          },
+          "quiz": {
+            "question": "Compare Prabhat and Surya.",
+            "answer": "Prabhat focuses on winning; Surya values enjoyment and fair play."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Recall the key ideas and complete the practice."
+          ],
+          "narration": "आज हमने प्रभात और सूर्य की अलग सोच की तुलना की। मोटिवेशन, ईमानदारी, फेयर प्ले और स्पोर्ट्समैनशिप के अर्थ समझे। कोई खिलाड़ी हार से सीखकर अगली बार सुधार कर सकता है। टाइटल हमें सोच और व्यवहार में बदलाव का संकेत देता है। अब स्क्रीन के मुख्य बिंदुओं को देखकर अपनी नोटबुक में तीन जरूरी शब्द और उनके अर्थ लिखो। फिर आज के पाठ से एक ऐसा विचार चुनो जिसे तुम किसी दोस्त को समझा सकते हो। बिना वीडियो देखे दो वाक्य बोलकर अपनी समझ जांचो। अगर किसी शब्द का अर्थ साफ नहीं है तो नोट्स खोलकर उसे फिर पढ़ो। पाठ के अभ्यास सवाल अपने शब्दों में हल करो। मूल पाठ को साथ में पढ़ना मत भूलना।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Recap and revision",
+            "detail": "Recall the key ideas and complete the practice."
+          },
+          "pictures": [
+            "court",
+            "shuttle",
+            "fair-play"
+          ]
+        }
+      ],
+      "study": {
+        "summary": "NOVA guided revision: Change of Heart. Read the assigned text alongside the lesson.",
+        "sections": [
+          {
+            "title": "Winning and playing",
+            "body": "Winning matters less than playing honestly."
+          },
+          {
+            "title": "Fair play",
+            "body": "Follow the same rules even when losing."
+          },
+          {
+            "title": "Character motivation",
+            "body": "Motivation explains why a character acts."
+          },
+          {
+            "title": "Cause and effect",
+            "body": "Actions affect trust and learning."
+          },
+          {
+            "title": "A new attitude",
+            "body": "A change of heart means changed feelings and choices."
+          },
+          {
+            "title": "Sportsmanship",
+            "body": "Respect opponents and accept results."
+          },
+          {
+            "title": "Growth mindset",
+            "body": "Use setbacks as feedback."
+          },
+          {
+            "title": "Reading the title",
+            "body": "Connect the title to the character's behaviour."
+          },
+          {
+            "title": "A fair match",
+            "body": "Make an honest decision even when nobody notices."
+          },
+          {
+            "title": "Practice 1",
+            "body": "It protects trust and gives each player an equal chance."
+          },
+          {
+            "title": "Practice 2",
+            "body": "A meaningful change in attitude and behaviour."
+          },
+          {
+            "title": "Practice 3",
+            "body": "Prabhat focuses on winning; Surya values enjoyment and fair play."
+          },
+          {
+            "title": "Recap and revision",
+            "body": "Recall the key ideas and complete the practice."
+          }
+        ],
+        "practice": [
+          {
+            "question": "Why is fair play important?",
+            "answer": "It protects trust and gives each player an equal chance."
+          },
+          {
+            "question": "What is a change of heart?",
+            "answer": "A meaningful change in attitude and behaviour."
+          },
+          {
+            "question": "Compare Prabhat and Surya.",
+            "answer": "Prabhat focuses on winning; Surya values enjoyment and fair play."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-6-English-Poorvi-The Kites",
+    "key": "g06-auto-eng-09",
+    "grade": 6,
+    "subject": "English",
+    "chapter": "Culture and Tradition",
+    "topic": "The Kites",
+    "targetSeconds": 600,
+    "story": {
+      "title": "The Kites",
+      "scenes": [
+        {
+          "title": "Look up at the sky",
+          "points": [
+            "The poem celebrates kites and imaginative flight."
+          ],
+          "narration": "सोचो साफ आसमान में रंग बिरंगी पतंगें दिखाई दे रही हैं। कोई पतंग ऊंची जाती है और कोई हवा में धीरे घूमती है। द काइट्स पोएम में इस दृश्य से कल्पना जुड़ती है। हमें पढ़कर समझना है कि स्पीकर को पतंग देखकर कैसा अनुभव होता है। आसमान के दृश्य में केवल एक पतंग नहीं बल्कि हवा और रंग का संबंध भी सोचो। किसी कविता में दृश्य को शब्दों से समझने का तरीका आगे की व्याख्या की शुरुआत करता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Look up at the sky",
+            "detail": "The poem celebrates kites and imaginative flight."
+          },
+          "pictures": [
+            "kite",
+            "landscape",
+            "book"
+          ]
+        },
+        {
+          "title": "Point of view",
+          "points": [
+            "The speaker's viewpoint shapes the poem."
+          ],
+          "narration": "पोएम में कौन देख रहा है और कौन सोच रहा है, यह पहचानना जरूरी है। पतंग को नीचे खड़े व्यक्ति का नजरिया अलग हो सकता है। अगर कोई कल्पना में आसमान से दुनिया देखे तो दृश्य बदल जाएगा। यही पॉइंट ऑफ व्यू का दिलचस्प पहलू है। एक फोटोग्राफ दूसरे कोण से लेने पर अलग दृश्य दिखाता है। इसी तरह किसी कहानी या कविता का नजरिया तय करता है कि पाठक किन चीजों को महसूस कर सकता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Point of view",
+            "detail": "The speaker's viewpoint shapes the poem."
+          },
+          "pictures": [
+            "landscape",
+            "book",
+            "kite"
+          ]
+        },
+        {
+          "title": "Sensory language",
+          "points": [
+            "Words of colour, movement and height create imagery."
+          ],
+          "narration": "इमेजरी के लिए रंग, गति और ऊंचाई के शब्द बहुत काम आते हैं। अपने उदाहरण में सोचो कि एक पीली पतंग नीले आसमान में घूम रही है। हमें सचमुच कोई तस्वीर नहीं दिखाने पर भी मन में दृश्य बनता है। इसे पढ़ने का आनंद कहते हैं। दृश्य को याद करते समय केवल रंग की बात मत करो। गति और दूरी को भी पहचानो। कौन सी चीज पास है और कौन सी ऊपर दूर दिखाई देती है? इससे इमेज अधिक स्पष्ट बनती है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Sensory language",
+            "detail": "Words of colour, movement and height create imagery."
+          },
+          "pictures": [
+            "book",
+            "kite",
+            "landscape"
+          ]
+        },
+        {
+          "title": "Simile",
+          "points": [
+            "A simile compares using like or as."
+          ],
+          "narration": "सिमिली में दो चीजों की तुलना लाइक या ऐज जैसे शब्दों से होती है। हमारा नया उदाहरण है काइट फ्लोटेड लाइक अ लीफ। पतंग और पत्ता एक चीज नहीं हैं, लेकिन हल्की गति में समानता सोची गई है। तुलना से वर्णन ज्यादा साफ होता है। सिमिली में तुलना किसी एक खास समानता पर आधारित होती है। पतंग हल्की है और पत्ता भी हवा में हिल सकता है। हर अर्थ में दोनों बराबर नहीं हैं। यही तुलना की सीमा समझना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Simile",
+            "detail": "A simile compares using like or as."
+          },
+          "pictures": [
+            "kite",
+            "landscape",
+            "book"
+          ]
+        },
+        {
+          "title": "Imagination",
+          "points": [
+            "Poetry can express wishes beyond everyday reality."
+          ],
+          "narration": "कभी कभी इंसान किसी दृश्य को देखकर अपने मन में ऐसी बात सोचता है जो सचमुच हो नहीं रही होती। पतंग देखकर उड़ने की कल्पना करना ऐसा ही अनुभव है। पोएम पढ़ते समय पहचानो कि कौन सा हिस्सा वास्तविक दृश्य है और कौन सा कल्पना से बना है। वास्तविक और काल्पनिक अनुभव अलग लिख सकते हो। वास्तविक दृश्य में पतंग आसमान में है। कल्पना में स्पीकर खुद उड़ने की बात सोच सकता है। इससे पोएम का भाव और स्पष्ट होता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Imagination",
+            "detail": "Poetry can express wishes beyond everyday reality."
+          },
+          "pictures": [
+            "landscape",
+            "book",
+            "kite"
+          ]
+        },
+        {
+          "title": "Vocabulary",
+          "points": [
+            "Soar, flutter, breeze and string describe kites."
+          ],
+          "narration": "सोर का अर्थ ऊंचा उड़ना हो सकता है। फ्लटर हल्की फड़फड़ाती गति बताता है। ब्रीज हल्की हवा है। स्ट्रिंग यहां धागा हो सकता है। हर शब्द को पतंग से जुड़े अपने वाक्य में इस्तेमाल करो। इस तरह अर्थ रटने की जगह समझ आएगा। एक ही शब्द का अर्थ अलग जगह बदल सकता है। स्ट्रिंग कंप्यूटर में भी एक शब्द है लेकिन यहां पतंग के धागे का अर्थ अधिक उचित है। आसपास के शब्दों से सही अर्थ चुनो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Vocabulary",
+            "detail": "Soar, flutter, breeze and string describe kites."
+          },
+          "pictures": [
+            "book",
+            "kite",
+            "landscape"
+          ]
+        },
+        {
+          "title": "Safety and setting",
+          "points": [
+            "Enjoy kites in a safe open space away from power lines."
+          ],
+          "narration": "पतंग के बारे में पढ़ना और खुले सुरक्षित मैदान में पतंग देखना मजेदार है। लेकिन बिजली के तारों के पास या असुरक्षित छत पर पतंग उड़ाना खतरनाक हो सकता है। अपनी कल्पना में खुली जगह का दृश्य रखो। कविता की खुशी को सुरक्षित व्यवहार से जोड़ सकते हैं। सुरक्षित जगह चुनने की बात कविता के अर्थ से अलग एक व्यावहारिक नियम है। कविता का उत्तर देते समय उसके दृश्य पर ध्यान रखो। असली गतिविधि में सुरक्षा का ध्यान भी रखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Safety and setting",
+            "detail": "Enjoy kites in a safe open space away from power lines."
+          },
+          "pictures": [
+            "kite",
+            "landscape",
+            "book"
+          ]
+        },
+        {
+          "title": "Expressive writing",
+          "points": [
+            "Combine precise description and feeling."
+          ],
+          "narration": "किसी आसमान के दृश्य पर तीन वाक्य बनाने की कोशिश करो। पहले रंग या जगह बताओ। फिर गति का वर्णन करो। तीसरे में अपना एहसास लिखो। इस तरीके से छोटा सा विवरण भी जीवंत हो सकता है। पाठ से लाइन कॉपी करने की बजाय अपने शब्द इस्तेमाल करो। किसी दृश्य का वर्णन पढ़कर पूछो कि तुम्हें क्या दिखाई दिया। अगर तस्वीर साफ नहीं बनी तो एक उचित विशेषण या क्रिया बदलकर वाक्य को फिर पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Expressive writing",
+            "detail": "Combine precise description and feeling."
+          },
+          "pictures": [
+            "landscape",
+            "book",
+            "kite"
+          ]
+        },
+        {
+          "title": "Imagine a kite view",
+          "points": [
+            "Distinguish a real observation from a creative wish."
+          ],
+          "narration": "अब एक छोटा राइटिंग टास्क सोचो। पहले वाक्य में कहो कि आसमान में एक नारंगी पतंग उड़ रही है। दूसरे वाक्य में कल्पना करो कि अगर तुम पतंग की तरह ऊपर होते तो नीचे क्या दिखाई देता। शायद घर छोटे आकार में और रास्ते लंबी लकीरों की तरह दिखते। पहले वाक्य की बात एक सामान्य दृश्य है। दूसरे में लेखक की कल्पना है। दोनों मिलकर एक छोटा रचनात्मक पैराग्राफ बना सकते हैं। तुलना के लिए अपने उदाहरण में कोई नया शब्द जोड़ो, जैसे आसमान में पतंग हल्के पत्ते जैसी घूम रही है। इससे दृश्य और भावना दोनों को भाषा में व्यक्त करना आता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Imagine a kite view",
+            "detail": "Distinguish a real observation from a creative wish."
+          },
+          "pictures": [
+            "kite",
+            "landscape",
+            "book"
+          ]
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "It compares two things using like or as."
+          ],
+          "narration": "दो अलग चीजों की किसी समानता के आधार पर तुलना करती है। लाइक या ऐज शब्द सहायक होते हैं। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Practice 1",
+            "detail": "It compares two things using like or as."
+          },
+          "pictures": [
+            "kite",
+            "landscape",
+            "book"
+          ],
+          "exercise": {
+            "questionHindi": "सिमिली क्या करती है?",
+            "prompt": "What does a simile do?",
+            "answer": "It compares two things using like or as.",
+            "answerHindi": "दो अलग चीजों की किसी समानता के आधार पर तुलना करती है। लाइक या ऐज शब्द सहायक होते हैं। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।"
+          },
+          "quiz": {
+            "question": "What does a simile do?",
+            "answer": "It compares two things using like or as."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "It helps the reader imagine colours, motion and scenes."
+          ],
+          "narration": "शब्दों से दिमाग में दृश्य बनता है। पतंग के रंग और उसकी गति से अनुभव स्पष्ट हो सकता है। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Practice 2",
+            "detail": "It helps the reader imagine colours, motion and scenes."
+          },
+          "pictures": [
+            "landscape",
+            "book",
+            "kite"
+          ],
+          "exercise": {
+            "questionHindi": "इमेजरी क्यों उपयोगी है?",
+            "prompt": "Why is imagery useful?",
+            "answer": "It helps the reader imagine colours, motion and scenes.",
+            "answerHindi": "शब्दों से दिमाग में दृश्य बनता है। पतंग के रंग और उसकी गति से अनुभव स्पष्ट हो सकता है। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।"
+          },
+          "quiz": {
+            "question": "Why is imagery useful?",
+            "answer": "It helps the reader imagine colours, motion and scenes."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "The wish or imagined experience of flying with the kites."
+          ],
+          "narration": "पतंगों को देखकर खुद उड़ने या ऊपर से दुनिया देखने की कल्पना से। सटीक संकेत पाठ में खोजो। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Practice 3",
+            "detail": "The wish or imagined experience of flying with the kites."
+          },
+          "pictures": [
+            "book",
+            "kite",
+            "landscape"
+          ],
+          "exercise": {
+            "questionHindi": "स्पीकर की कल्पना किससे जुड़ी है?",
+            "prompt": "What is the speaker's imagination?",
+            "answer": "The wish or imagined experience of flying with the kites.",
+            "answerHindi": "पतंगों को देखकर खुद उड़ने या ऊपर से दुनिया देखने की कल्पना से। सटीक संकेत पाठ में खोजो। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।"
+          },
+          "quiz": {
+            "question": "What is the speaker's imagination?",
+            "answer": "The wish or imagined experience of flying with the kites."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Recall the key ideas and complete the practice."
+          ],
+          "narration": "आज हमने पतंगों के दृश्य से जुड़ी इमेजरी, पॉइंट ऑफ व्यू, सिमिली और कल्पना को समझा। पतंग की गति तथा रंग का वर्णन अपने शब्दों में कर सकते हो। कविता का स्पीकर अपनी इच्छा या अनुभव अभिव्यक्त कर सकता है। अब स्क्रीन के मुख्य बिंदुओं को देखकर अपनी नोटबुक में तीन जरूरी शब्द और उनके अर्थ लिखो। फिर आज के पाठ से एक ऐसा विचार चुनो जिसे तुम किसी दोस्त को समझा सकते हो। बिना वीडियो देखे दो वाक्य बोलकर अपनी समझ जांचो। अगर किसी शब्द का अर्थ साफ नहीं है तो नोट्स खोलकर उसे फिर पढ़ो। पाठ के अभ्यास सवाल अपने शब्दों में हल करो। मूल पाठ को साथ में पढ़ना मत भूलना।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Recap and revision",
+            "detail": "Recall the key ideas and complete the practice."
+          },
+          "pictures": [
+            "kite",
+            "landscape",
+            "book"
+          ]
+        }
+      ],
+      "study": {
+        "summary": "NOVA guided revision: The Kites. Read the assigned text alongside the lesson.",
+        "sections": [
+          {
+            "title": "Look up at the sky",
+            "body": "The poem celebrates kites and imaginative flight."
+          },
+          {
+            "title": "Point of view",
+            "body": "The speaker's viewpoint shapes the poem."
+          },
+          {
+            "title": "Sensory language",
+            "body": "Words of colour, movement and height create imagery."
+          },
+          {
+            "title": "Simile",
+            "body": "A simile compares using like or as."
+          },
+          {
+            "title": "Imagination",
+            "body": "Poetry can express wishes beyond everyday reality."
+          },
+          {
+            "title": "Vocabulary",
+            "body": "Soar, flutter, breeze and string describe kites."
+          },
+          {
+            "title": "Safety and setting",
+            "body": "Enjoy kites in a safe open space away from power lines."
+          },
+          {
+            "title": "Expressive writing",
+            "body": "Combine precise description and feeling."
+          },
+          {
+            "title": "Imagine a kite view",
+            "body": "Distinguish a real observation from a creative wish."
+          },
+          {
+            "title": "Practice 1",
+            "body": "It compares two things using like or as."
+          },
+          {
+            "title": "Practice 2",
+            "body": "It helps the reader imagine colours, motion and scenes."
+          },
+          {
+            "title": "Practice 3",
+            "body": "The wish or imagined experience of flying with the kites."
+          },
+          {
+            "title": "Recap and revision",
+            "body": "Recall the key ideas and complete the practice."
+          }
+        ],
+        "practice": [
+          {
+            "question": "What does a simile do?",
+            "answer": "It compares two things using like or as."
+          },
+          {
+            "question": "Why is imagery useful?",
+            "answer": "It helps the reader imagine colours, motion and scenes."
+          },
+          {
+            "question": "What is the speaker's imagination?",
+            "answer": "The wish or imagined experience of flying with the kites."
+          }
+        ]
+      }
+    }
   }
 ]

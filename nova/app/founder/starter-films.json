@@ -536,5 +536,71 @@
         "sha256": "b46994841f859bbb7b9e115577eb9952166e148f18315cff6cb853db4d446675"
       }
     ]
+  },
+  "nova-6-English-Poorvi-Change of Heart": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 560.533333,
+    "bytes": 6678800,
+    "sha256": "4ce656c95b140004ea7b56d2f6d9d9d464b0af9b27b6f5ffd927f4d8ff3696ed",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-05/film-00.part",
+        "bytes": 1572864,
+        "sha256": "4c25be49514d75a5614b506975343344b4ba031814ff0dedd6ff9474feb2ce72"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-05/film-01.part",
+        "bytes": 1572864,
+        "sha256": "e151831e5e4ffaa63f37b4155f85e57f791c77fb81cd4ccc41aee8a14c34605c"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-05/film-02.part",
+        "bytes": 1572864,
+        "sha256": "6f78f295f8bced50731899030518c52ffcf404b0cd912c413d6371c9fe8343b0"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-05/film-03.part",
+        "bytes": 1572864,
+        "sha256": "b824c327975530132394e1e20571b284ae65a631b6657e62b67156c48c235061"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-05/film-04.part",
+        "bytes": 387344,
+        "sha256": "7e884e4ca49d4eda12870ef8c89679f6114bc9b3cfa660c07fd215e457ec49b3"
+      }
+    ]
+  },
+  "nova-6-English-Poorvi-The Kites": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 535.2,
+    "bytes": 6352671,
+    "sha256": "2ae494ce14bca1f6e3afa3fb79d2daa2cede258bc86ffef0b85356e485f7e20a",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-09/film-00.part",
+        "bytes": 1572864,
+        "sha256": "f2249546279404c96d7c287d9b032179fe350d4ff0fdff9f0ec6bc6a46e33292"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-09/film-01.part",
+        "bytes": 1572864,
+        "sha256": "e076cf1c36fbc212031dce01c9d3a4ab373dddf68ab62db9f36a2e1f76f1f484"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-09/film-02.part",
+        "bytes": 1572864,
+        "sha256": "582cc1f1b4002a4a0213859978bb4f7d01e741c523274cc65b38551fbcb77ee9"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-09/film-03.part",
+        "bytes": 1572864,
+        "sha256": "e1af476aa0590baa259e1e54e80522cfe9fdbaa39daaba4db1900036117915fa"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-09/film-04.part",
+        "bytes": 61215,
+        "sha256": "86752cf03ea3c2cc917cbfde23c28fa780c770337568442a6a559b90c7f6aa04"
+      }
+    ]
   }
 }
