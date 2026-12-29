@@ -82,6 +82,55 @@ def english_picture(d,g):
    line([(cx,cy-15),(cx-85,cy+20),(cx-112,cy-20)],'#75c7d0',14)
    line([(cx,cy-15),(cx+85,cy+20),(cx+112,cy-20)],'#75c7d0',14)
    line([(cx,cy+52),(cx-80,cy+103),(cx+55,cy+103)],'#f4b36a',18);line([(cx,cy+52),(cx+80,cy+103),(cx-55,cy+103)],'#f4b36a',18)
+ elif theme in ('egg','nest','flight','landscape'):
+  box((x+18,y+18,x+392,y+312),'#a2d5ed',22)
+  d.ellipse((x+275,y+37,x+337,y+99),fill='#ffe1a2')
+  d.polygon([(x+26,y+255),(x+154,y+130),(x+265,y+255)],fill='#719caa')
+  d.polygon([(x+160,y+270),(x+290,y+155),(x+390,y+270)],fill='#87b59b')
+  d.rectangle((x+18,y+270,x+392,y+302),fill='#679b73')
+  if theme in ('egg','nest'):
+   d.ellipse((cx-138,cy+23,cx+138,cy+123),fill='#a36d47')
+   for k in range(5):d.arc((cx-130,cy+22+k*8,cx+130,cy+118+k*2),0,180,fill='#e0ad6b',width=4)
+   if theme=='egg':
+    for dx in [-38,32]:oval((cx+dx-35,cy-47,cx+dx+35,cy+45),'#f9edc9')
+   else:
+    oval((cx-66,cy-47,cx+60,cy+48),'#dd9653');oval((cx+10,cy-74,cx+86,cy+2),'#e9a55a')
+    d.polygon([(cx+77,cy-43),(cx+109,cy-29),(cx+77,cy-18)],fill='#ffe295');oval((cx+52,cy-49,cx+60,cy-41),'#20384b')
+  elif theme=='flight':
+   for dx,dy,scale in [(-52,-52,1), (78,-15,.65)]:
+    px,py=cx+dx,cy+dy;d.arc((px-75*scale,py-55*scale,px,py+33*scale),190,355,fill='#324b67',width=8);d.arc((px,py-55*scale,px+75*scale,py+33*scale),185,345,fill='#324b67',width=8)
+ elif theme in ('spice-jars','kitchen','spice-market'):
+  box((x+18,y+18,x+392,y+312),'#f2d8b5',22)
+  d.rectangle((x+18,y+223,x+392,y+300),fill='#ac805b')
+  for dx,col,label in [(-106,'#d5a62d','Turmeric'),(0,'#a66a45','Cumin'),(106,'#814a33','Cinnamon')]:
+   px=cx+dx
+   if theme=='spice-market':
+    oval((px-43,cy-8,px+43,cy+93),'#c39063');oval((px-35,cy,px+35,cy+77),col)
+    for j in range(7):oval((px-22+(j%3)*16,cy+12+(j//3)*19,px-13+(j%3)*16,cy+21+(j//3)*19),'#f1ce9d')
+   else:
+    box((px-42,cy-84,px+42,cy+78),'#f9eed7',8);box((px-36,cy-31,px+36,cy+68),col,7);box((px-45,cy-94,px+45,cy-72),'#5d6a70',5)
+   center(d,(px,cy+110),label,13,'#2d3039',True)
+  if theme=='kitchen':
+   line([(x+30,y+45),(x+380,y+45)],'#96714e',7);d.arc((x+40,y+42,x+100,y+97),0,180,fill='#797f80',width=4)
+ elif theme in ('shuttle','court','fair-play'):
+  box((x+18,y+18,x+392,y+312),'#d6ead9',22)
+  if theme=='court':
+   d.polygon([(x+95,y+80),(x+315,y+80),(x+382,y+290),(x+28,y+290)],fill='#568c7a')
+   for pts in [[(x+95,y+80),(x+315,y+80),(x+382,y+290),(x+28,y+290),(x+95,y+80)],[(x+205,y+80),(x+205,y+290)],[(x+64,y+190),(x+346,y+190)]]:line(pts,'#fcfaf0',4)
+   line([(x+56,y+144),(x+354,y+144)],'#293d4f',7)
+   for j in range(12):line([(x+56+j*27,y+145),(x+56+j*27,y+180)],'#72868f',2)
+  elif theme=='shuttle':
+   d.ellipse((cx-100,cy-96,cx+26,cy+42),outline='#345773',width=12)
+   for j in range(5):line([(cx-83+j*21,cy-80),(cx-83+j*21,cy+24)],'#91a5b1',3)
+   for j in range(5):line([(cx-88,cy-64+j*21),(cx+14,cy-64+j*21)],'#91a5b1',3)
+   line([(cx-9,cy+32),(cx+91,cy+112)],'#345773',16)
+   d.polygon([(cx+85,cy-28),(cx+154,cy-66),(cx+151,cy+8)],fill='#fffdf0');oval((cx+70,cy-36,cx+96,cy-19),'#c69d72')
+  else:
+   for dx,col in [(-78,'#719fce'),(78,'#e6a664')]:
+    oval((cx+dx-31,cy-105,cx+dx+31,cy-43),'#c89167')
+    box((cx+dx-42,cy-37,cx+dx+42,cy+98),col,20)
+   line([(cx-55,cy+5),(cx,cy+23),(cx+55,cy+5)],'#9d6d4d',15)
+   center(d,(cx,cy+126),'Respect • Fair play',19,'#294653',True)
  elif theme=='chair':
   box((cx-85,cy-105,cx+85,cy+8),'#d7a46c',15);box((cx-99,cy+8,cx+99,cy+32),'#e7c499',9)
   line([(cx-78,cy+31),(cx-78,cy+116)],'#bb825b',16);line([(cx+78,cy+31),(cx+78,cy+116)],'#bb825b',16)
@@ -202,6 +251,41 @@ def slide(l,s,i,phase,sec=None):
  d.rounded_rectangle((75,674,1205,679),2,fill='#354961')
  d.rounded_rectangle((75,674,75+1130*(i+1)/len(l['story']['scenes']),679),2,fill=accent)
  return im
+def window_slide(l,s,i,beat,phase='concept'):
+ # Each narration scene has two or three distinct illustrated windows.
+ # Text is always the matching scene's own title and key idea.
+ im=base.copy();d=ImageDraw.Draw(im)
+ palette=['#80e7ce','#a8c9ff','#f5cb80']
+ color=palette[beat%len(palette)]
+ d.rounded_rectangle((45,40,1235,680),24,outline=color,width=2)
+ d.text((75,62),'NOVA  /  CLASS '+str(l['grade'])+'  /  '+l['subject'].upper(),font=font(20,True),fill=color)
+ fitcenter(d,s['title'],640,133,1100,44,'white')
+ d.line((75,172,1205,172),fill='#39526d',width=2)
+ pictures=s.get('pictures') or [s['graphic'].get('picture','book'),'book']
+ theme=pictures[beat%len(pictures)]
+ art=Image.new('RGB',(W,H),'#192d48')
+ english_picture(ImageDraw.Draw(art),{'picture':theme})
+ art=art.crop((110,208,521,539))
+ text=s['exercise']['answer'] if phase=='answer' else s['points'][0]
+ if beat%3==0:
+  art=art.resize((492,396),Image.Resampling.LANCZOS);im.paste(art,(78,187))
+  d.rounded_rectangle((596,222,1193,543),22,fill='#243c56',outline=color,width=2)
+  d.text((625,245),'KEY IDEA',font=font(20,True),fill=color)
+  wrap(d,text,625,306,535,39,'white',True)
+ elif beat%3==1:
+  art=art.resize((450,362),Image.Resampling.LANCZOS);im.paste(art,(730,211))
+  d.rounded_rectangle((85,221,692,538),22,fill='#273d50')
+  d.text((117,246),'REMEMBER',font=font(20,True),fill=color)
+  wrap(d,text,117,304,540,39,'white',True)
+ else:
+  art=art.resize((348,280),Image.Resampling.LANCZOS);im.paste(art,(466,183))
+  d.rounded_rectangle((130,471,1150,611),18,fill='#263e58')
+  fitcenter(d,text,640,540,960,37,'white')
+ d.text((75,651),f'{l["topic"]}  •  Scene {i+1}/{len(l["story"]["scenes"])}',font=font(17,False,l['topic']),fill=muted)
+ d.rounded_rectangle((75,674,1205,679),2,fill='#354961')
+ d.rounded_rectangle((75,674,75+1130*(i+1)/len(l["story"]["scenes"]),679),2,fill=color)
+ return im
+
 def speech(s):
  # Normalize legacy punctuation; only supported Devanagari reaches the voice model.
  s=s.replace('।','।').replace('–',' ').replace('—',' ').replace(';','।').replace('’','').replace('“','').replace('”','')
@@ -238,7 +322,15 @@ def render(l):
    remain=pause
    while remain>0.001:
     interval=min(5,remain);add(slide(l,s,i,'question',math.ceil(remain)),np.zeros(round(interval*SR),np.float32));remain-=interval
-  add(slide(l,s,i,'answer' if 'q' in a else 'concept'),a['a'])
+  # Change the teaching window roughly every 14 seconds without interrupting speech.
+  narration=a['a']; frames=max(1,math.ceil(len(narration)*FPS/SR))
+  beats=min(3,max(1,math.ceil(len(narration)/SR/14)))
+  for beat in range(beats):
+   first=(frames*beat//beats)*SR//FPS
+   last=min(len(narration),(frames*(beat+1)//beats)*SR//FPS)
+   if last>first:
+    im=window_slide(l,s,i,beat,'answer' if 'q' in a else 'concept')
+    add(im,narration[first:last])
  listing.append(listing[-2]);(out/'slides.txt').write_text('\n'.join(listing)+'\n')
  y=np.concatenate(wav);y=y*min(1.,.85/max(float(np.max(np.abs(y))),1e-8))
  with wave.open(str(out/'voice.wav'),'wb') as w:w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((y*32767).astype('<i2').tobytes())

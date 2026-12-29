@@ -9,7 +9,7 @@ import {loadFilm} from './prebuilt-film';
 import {readyFilms,originalScripts} from './starter-library';
 import hinglishSpace from './hinglish-beyond-earth.json' with {type:'json'};
 import { type Row,type Story,type Draft,type VoiceMode,type RenderMode,voiceBytes,mergeRows,validateStory,getLocal,readAllDrafts,putLocal,generateStory,drawScene,renderStory } from './bulk-engine';
-import { notesFor,notesHtml } from './study-notes';
+import { notesFor,notesHtml,englishRevisionNotes } from './study-notes';
 import SubjectNotes from './subject-notes';
 import {generateVideoDraft,openVideoDraftSession,openProviderVideoSession,checkScriptProvider,pronounceableStory,videoPrompt,type VideoDraftSession} from './video-prompt';
 import {pendingSubjectVideos,subjectVideoRows,videoAlreadySaved,runSubjectVideoQueue,QueueBlocked,type QueueItem} from './subject-video-queue';
@@ -359,8 +359,8 @@ export default function BulkFactory({token}:{token:string}){
           <div className="my-2 text-right"><button className="text-sm text-cyan-200 underline" disabled={busy} onClick={()=>C(old=>[...new Set([...old,...group.map(r=>r.id)])])}>Select all {name}</button></div>
           <div className="space-y-2">{[...new Set(group.map(row=>row.book||'Custom topics'))].map(book=><div key={book} className="space-y-2"><h4 className="text-sm font-bold text-violet-200 pt-2">{book}</h4>{group.filter(row=>(row.book||'Custom topics')===book).map(row=>{const d=drafts[row.id];return <div key={row.id} className="flex flex-wrap items-center justify-between gap-2 rounded-lg bg-[#292e48] p-3"><label className="flex gap-2 items-start"><input type="checkbox" checked={chosen.includes(row.id)} disabled={busy} onChange={()=>toggle(row.id)}/><span>{row.topic}<small className="block text-slate-300">{d?.published?'Published':d?.approved?'Approved':d?.video?'Rendered':readyFilms[row.id]?'Full MP4 ready':originalScripts[row.id]?(row.id.startsWith('grammar-')?'Grammar script & notes ready':'Original guided lesson prepared'):d?.story?(likelyFull(d.story)?'Full script candidate':'Short revision draft'):'Script needed'}</small></span></label><button className="text-cyan-200 underline" disabled={busy||!d} onClick={()=>readyFilms[row.id]?void openCompleted(row):view(row)}>Review</button></div>;})}</div>)}</div>
           <SubjectNotes grade={grade} subject={name}
-            entries={classRows.filter(r=>r.subject===name&&drafts[r.id]).map(r=>({id:r.id,title:drafts[r.id].story.title,notes:notesFor(drafts[r.id].story)}))}
-            missing={classRows.filter(r=>r.subject===name&&!drafts[r.id]).map(r=>r.topic)}/>
+            entries={classRows.filter(r=>r.subject===name&&(drafts[r.id]||englishRevisionNotes(r))).map(r=>({id:r.id,title:r.topic,notes:englishRevisionNotes(r)??notesFor(drafts[r.id].story)}))}
+            missing={classRows.filter(r=>r.subject===name&&!drafts[r.id]&&!englishRevisionNotes(r)).map(r=>r.topic)}/>
         </details>;
       }):<p className="text-slate-300">No topics match this filter. Clear search or change subject.</p>}
     </div>

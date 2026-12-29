@@ -31,7 +31,7 @@ def main():
  chars={x[2:] for x in cfg['vocab']['symbols'] if x.startswith('c:')}
  failures=[]
  for idx,lesson in enumerate(lessons):
-  if idx%2!=shard:continue
+  if idx%4!=shard:continue
   films=json.loads((ROOT/'app/founder/starter-films.json').read_text())
   if lesson['id'] in films:print('Already rendered',lesson['topic'],flush=True);continue
   try:
