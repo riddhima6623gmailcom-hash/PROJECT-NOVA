@@ -536,5 +536,104 @@
         "sha256": "b46994841f859bbb7b9e115577eb9952166e148f18315cff6cb853db4d446675"
       }
     ]
+  },
+  "nova-6-English-Poorvi-Spices that Heal Us": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 585.333333,
+    "bytes": 7081032,
+    "sha256": "f04eb3e29475d0d33647bfa3ec0d5857b8e389a77829d973982d435d12575282",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-04/film-00.part",
+        "bytes": 1572864,
+        "sha256": "795a6a606f920c88d95003c9151fad831dbc68fac681739407a05e8303af6657"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-04/film-01.part",
+        "bytes": 1572864,
+        "sha256": "80cb4423073cd67c81dc2ae5de91799a54b25ba019aef81bdee81d8f98adb922"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-04/film-02.part",
+        "bytes": 1572864,
+        "sha256": "9125f77a6c62aa8bf9fe3325a8613e64b06f135bf9b2fc977790057f3cf5e647"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-04/film-03.part",
+        "bytes": 1572864,
+        "sha256": "364499ee3d7aec3010c8327e09bfed3c46c1109abbe0474a0cfde7ed9a22f754"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-04/film-04.part",
+        "bytes": 789576,
+        "sha256": "c371184895fff6601e7b7076b1b5c49337d28be3be172d34e37d49df17a46013"
+      }
+    ]
+  },
+  "nova-6-English-Poorvi-Hamara Bharat—Incredible India!": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 549.667,
+    "bytes": 6725317,
+    "sha256": "19092988d0ebffe19deb4ae6ddb1c35731287935d1aa97d9ced7ff891fcb6219",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-08/film-00.part",
+        "bytes": 1572864,
+        "sha256": "f6ce9031d6fb605e3b8d5afd82ea882cd87bd7150f1e9844932c3a364ade2ea7"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-08/film-01.part",
+        "bytes": 1572864,
+        "sha256": "0b94e327f47835a45f6c1f4e1f2f53ab164cacb448f8d323b0bc9f1a0da6e4c1"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-08/film-02.part",
+        "bytes": 1572864,
+        "sha256": "249267108a4e978f0ab368b89f03d491979c2736457edbb4e432e93635946f42"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-08/film-03.part",
+        "bytes": 1572864,
+        "sha256": "86d5bdab35248f2768d44fcd174a9dcdf846cdb805ee1da391a26d31b2852f64"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-08/film-04.part",
+        "bytes": 433861,
+        "sha256": "dd06bb02fcac1dbc6ba3fa84f95fbf28fa86d7f660e04bc62b89815ea747e66a"
+      }
+    ]
+  },
+  "class6-English-Reading comprehension": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 542.933333,
+    "bytes": 6394914,
+    "sha256": "ec29c9a79ee334700f40182400f66db0a1f2772386930050eae4ee6f5d811568",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-12/film-00.part",
+        "bytes": 1572864,
+        "sha256": "00babae66639614eaecdde100c6cdd7a0e193875406c337daa2c44cdc8d29f86"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-12/film-01.part",
+        "bytes": 1572864,
+        "sha256": "0d99cf493551b9470603bdded99c1e35ea43046ef5568be96647ca77edd96c39"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-12/film-02.part",
+        "bytes": 1572864,
+        "sha256": "59e71c0be99bc3a61b4acb6e20f2fb0fabef7bf04834ec399d6e7ccfcef43c7f"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-12/film-03.part",
+        "bytes": 1572864,
+        "sha256": "9d9f79fd40dc76c8d75aa8b7bd53c5ff9c6486c8de2b55634857c91716f4597c"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-12/film-04.part",
+        "bytes": 103458,
+        "sha256": "da68f85d5dc6871b0c9406df0c39a412b9c1930f91fb2d7aa54157d1ff6d21ab"
+      }
+    ]
   }
 }

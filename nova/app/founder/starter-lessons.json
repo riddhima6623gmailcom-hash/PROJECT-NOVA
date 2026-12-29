@@ -6181,5 +6181,1030 @@
         ]
       }
     }
+  },
+  {
+    "id": "nova-6-English-Poorvi-Spices that Heal Us",
+    "key": "g06-auto-eng-04",
+    "grade": 6,
+    "subject": "English",
+    "chapter": "Nurturing Nature",
+    "topic": "Spices that Heal Us",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Spices that Heal Us",
+      "scenes": [
+        {
+          "title": "A familiar kitchen",
+          "points": [
+            "Spices add flavour and cultural variety to food."
+          ],
+          "narration": "आज हम स्पाइसेज दैट हील अस नाम का इंग्लिश चैप्टर पढ़ने का तरीका सीखेंगे। अगर तुम घर के किचन में अलग अलग रंगों के मसाले देखते हो, तो कुछ की खुशबू और रंग तुम्हें पहचानने में मदद करते होंगे। हल्दी, जीरा और दालचीनी जैसे मसाले कई तरह के खाने में इस्तेमाल होते हैं। इस लेसन में हम इनके बारे में इंग्लिश वोकैबुलरी और इंफॉर्मेशनल रीडिंग समझेंगे। चैप्टर में पारंपरिक ज्ञान से जुड़ी बातें हो सकती हैं, लेकिन हम कोई इलाज या घरेलू नुस्खा नहीं बता रहे। हमारा ध्यान जानकारी पढ़ने, समझने और प्रमाण से अलग करने पर रहेगा।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "spices",
+            "main": "A familiar kitchen",
+            "detail": "Spices add flavour and cultural variety to food."
+          },
+          "pictures": [
+            "kitchen",
+            "spice-jars",
+            "spice-market"
+          ]
+        },
+        {
+          "title": "Turmeric",
+          "points": [
+            "Turmeric is known for its golden-yellow colour."
+          ],
+          "narration": "हल्दी को इंग्लिश में टर्मरिक कहते हैं। किचन में इस्तेमाल होने वाली हल्दी का पीला रंग अक्सर खाने को भी अलग रंग देता है। इंग्लिश में कलर, अरोमा और फ्लेवर जैसे शब्द अलग वर्णन बताते हैं। कलर मतलब रंग, अरोमा मतलब खुशबू और फ्लेवर मतलब खाने का स्वाद और उससे जुड़ा एहसास। जब किसी इंफॉर्मेशनल पैराग्राफ में मसाले का रंग बताया जाए, तो उसे स्वाद के बारे में दावा मत समझो। पढ़ते समय अलग अलग जानकारी को सही श्रेणी में रखना अच्छी रीडिंग स्किल है। अपनी कॉपी में टर्मरिक और उसके रंग का एक साफ वर्णन लिखना।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "spices",
+            "main": "Turmeric",
+            "detail": "Turmeric is known for its golden-yellow colour."
+          },
+          "pictures": [
+            "spice-jars",
+            "kitchen",
+            "book"
+          ]
+        },
+        {
+          "title": "Cumin",
+          "points": [
+            "Cumin is a spice with a distinctive aroma."
+          ],
+          "narration": "जीरे को इंग्लिश में क्यूमिन कहते हैं। यह एक अलग तरह की खुशबू वाला मसाला है और कई खाने में फ्लेवर के लिए उपयोग किया जाता है। पढ़ते समय सेंट और अरोमा जैसे शब्दों को पहचानना सीखो। यदि कोई टेक्स्ट किसी मसाले की खुशबू का वर्णन करता है, तो यह उसकी पहचान में मदद कर सकता है। यह किसी स्वास्थ्य परिणाम का प्रमाण नहीं है। अब सोचो कि तुम किसी नए मसाले के बारे में पहली बार पढ़ रहे हो। उसके नाम, रंग, रूप और सामान्य उपयोग को अलग अलग नोट करने से तुम्हें जानकारी याद रखने में आसानी होगी।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "spices",
+            "main": "Cumin",
+            "detail": "Cumin is a spice with a distinctive aroma."
+          },
+          "pictures": [
+            "spice-market",
+            "spice-jars",
+            "book"
+          ]
+        },
+        {
+          "title": "Cinnamon",
+          "points": [
+            "Cinnamon has a distinctive bark-like form."
+          ],
+          "narration": "दालचीनी को इंग्लिश में सिनमन कहते हैं। कई बार यह लकड़ी जैसी छोटी स्टिक या पाउडर के रूप में दिखाई दे सकती है। यह उदाहरण हमें फॉर्म और टेक्सचर जैसे शब्द समझाता है। फॉर्म का मतलब चीज का रूप, और टेक्सचर का मतलब उसकी सतह का एहसास या रूप है। किसी इंफॉर्मेशनल टेक्स्ट में अगर एक ही चीज के अलग रूप बताए गए हों तो उन्हें अलग समझो, लेकिन नाम को एक ही चीज से जोड़कर रखो। अपने वोकैबुलरी चार्ट में सिनमन के आगे स्टिक या पाउडर जैसे रूप के शब्द लिख सकते हो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "spices",
+            "main": "Cinnamon",
+            "detail": "Cinnamon has a distinctive bark-like form."
+          },
+          "pictures": [
+            "spice-jars",
+            "spice-market",
+            "book"
+          ]
+        },
+        {
+          "title": "Informational writing",
+          "points": [
+            "A heading and details organize information."
+          ],
+          "narration": "इंफॉर्मेशनल टेक्स्ट का प्रमुख काम पाठक को किसी विषय के बारे में जानकारी देना होता है। इसमें कई बार हेडिंग, छोटे पैराग्राफ और उदाहरण मिलते हैं। हेडिंग हमें बताती है कि आगे किस बात पर ध्यान देना है। यदि एक पैराग्राफ में टर्मरिक की पहचान और अगले में क्यूमिन की बात हो, तो दोनों की जानकारी मिलाकर गलत जवाब मत बनाना। रीडिंग के समय हर पैराग्राफ का एक मुख्य विचार लिखो। उसके नीचे दो जरूरी विवरण अपने शब्दों में नोट करो। इससे लंबा चैप्टर छोटे हिस्सों में समझ में आता है और परीक्षा से पहले रिवीजन आसान हो जाती है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "spices",
+            "main": "Informational writing",
+            "detail": "A heading and details organize information."
+          },
+          "pictures": [
+            "book",
+            "spice-jars",
+            "kitchen"
+          ]
+        },
+        {
+          "title": "Traditional knowledge",
+          "points": [
+            "A reported tradition is not proof of a cure."
+          ],
+          "narration": "ट्रेडिशनल नॉलेज का मतलब किसी समुदाय में समय के साथ साझा किया जाने वाला ज्ञान और अनुभव हो सकता है। किसी इंफॉर्मेशनल चैप्टर में बताया जा सकता है कि लोग कोई चीज लंबे समय से उपयोग करते आए हैं। इससे किसी बीमारी का इलाज साबित नहीं हो जाता। यह फर्क पढ़ने और समझने के लिए बहुत महत्वपूर्ण है। अगर कोई दावा स्वास्थ्य के बारे में हो तो उसे जांचने के लिए उपयुक्त वैज्ञानिक प्रमाण और विशेषज्ञ की जानकारी जरूरी हो सकती है। अपनी ओर से कोई खुराक या नुस्खा मत बनाना। हमारा प्रश्न इंग्लिश के टेक्स्ट में परंपरा और प्रमाण वाली भाषा पहचानना है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "spices",
+            "main": "Traditional knowledge",
+            "detail": "A reported tradition is not proof of a cure."
+          },
+          "pictures": [
+            "book",
+            "spice-market",
+            "kitchen"
+          ]
+        },
+        {
+          "title": "Context clues",
+          "points": [
+            "Nearby words can help explain a difficult word."
+          ],
+          "narration": "कॉण्टेक्स्ट क्लू यानी किसी नए शब्द के आसपास दिए हुए संकेत। उदाहरण के लिए अगर वाक्य में लिखा हो कि एक स्पाइस ने खाने को खुशबूदार बना दिया, तो फ्रेग्रेंट का अर्थ खुशबू से जुड़ा होने का अनुमान लगाया जा सकता है। पहले वाक्य की बाकी जानकारी पढ़ो, फिर कठिन शब्द की संभावित मीनिंग सोचो। जरूरत होने पर डिक्शनरी में उसे जांचो। सिर्फ पहले से पहचाने शब्द पर भरोसा करने के बजाय पूरा वाक्य पढ़ना महत्वपूर्ण है। इस चैप्टर में मसाले, खुशबू, रंग और परंपरा से जुड़े शब्द मिल सकते हैं जिनका अर्थ कॉण्टेक्स्ट से समझना उपयोगी होगा।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "spices",
+            "main": "Context clues",
+            "detail": "Nearby words can help explain a difficult word."
+          },
+          "pictures": [
+            "book",
+            "kitchen",
+            "spice-jars"
+          ]
+        },
+        {
+          "title": "Compare in your own words",
+          "points": [
+            "Compare one shared feature at a time."
+          ],
+          "narration": "दो मसालों की तुलना करने के लिए एक जैसे आधार पर दोनों की जानकारी लिखना अच्छा तरीका है। जैसे अगर तुम रंग की तुलना कर रहे हो तो दोनों के रंग पर बात करो। यदि रूप की तुलना है तो दोनों का रूप बताओ। एक के रंग और दूसरे की अलग विशेषता लिखने से तुलना अस्पष्ट हो सकती है। इसे एक छोटे टेबल में रख सकते हो, नाम, रंग, रूप और उपयोग। वही जानकारी लिखो जो तुम्हें वास्तव में पता है या जो टेक्स्ट में दी गई है। किसी मसाले के बारे में चिकित्सा या इलाज के अप्रत्यक्ष दावे अनुमान से मत जोड़ना।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "spices",
+            "main": "Compare in your own words",
+            "detail": "Compare one shared feature at a time."
+          },
+          "pictures": [
+            "spice-jars",
+            "spice-market",
+            "book"
+          ]
+        },
+        {
+          "title": "Practice: vocabulary",
+          "points": [
+            "Aroma refers to smell or fragrance."
+          ],
+          "narration": "सही जवाब खुशबू है। अरोमा आम तौर पर किसी चीज की महक का वर्णन करता है। किचन में मसालों की खुशबू की बात करते समय यह उपयोगी शब्द है। अब अपने उत्तर में इसे एक छोटे वाक्य से समझा सकते हो। जैसे अ स्पाइस हैज अ डिस्टिंक्ट अरोमा। इसका अर्थ है उस मसाले की अलग पहचान वाली खुशबू है। यह वाक्य किसी बीमारी या इलाज के बारे में नहीं बोलता। केवल एक वर्णन देता है। ऐसे छोटे उदाहरण वोकैबुलरी और संदर्भ दोनों को समझने में मदद करते हैं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "spices",
+            "main": "Practice: vocabulary",
+            "detail": "Aroma refers to smell or fragrance."
+          },
+          "pictures": [
+            "kitchen",
+            "spice-jars",
+            "book"
+          ],
+          "exercise": {
+            "questionHindi": "अरोमा का संबंध रंग से है, आवाज से है या खुशबू से?",
+            "prompt": "What does aroma refer to: colour, sound or fragrance?",
+            "answer": "Fragrance or smell.",
+            "answerHindi": "सही जवाब खुशबू है। अरोमा आम तौर पर किसी चीज की महक का वर्णन करता है। किचन में मसालों की खुशबू की बात करते समय यह उपयोगी शब्द है। अब अपने उत्तर में इसे एक छोटे वाक्य से समझा सकते हो। जैसे अ स्पाइस हैज अ डिस्टिंक्ट अरोमा। इसका अर्थ है उस मसाले की अलग पहचान वाली खुशबू है। यह वाक्य किसी बीमारी या इलाज के बारे में नहीं बोलता। केवल एक वर्णन देता है। ऐसे छोटे उदाहरण वोकैबुलरी और संदर्भ दोनों को समझने में मदद करते हैं।"
+          },
+          "quiz": {
+            "question": "What does aroma refer to: colour, sound or fragrance?",
+            "answer": "Fragrance or smell."
+          }
+        },
+        {
+          "title": "Practice: identify the main idea",
+          "points": [
+            "A main idea summarizes a paragraph."
+          ],
+          "narration": "इसका मुख्य विचार है जीरे का परिचय और उसका वर्णन। नाम, रूप और खुशबू प्रमुख विचार के समर्थन में दिए विवरण हैं। अगर कोई पैराग्राफ तीन तथ्य बताता है तो मुख्य विचार में हर तथ्य को फिर से लिखना जरूरी नहीं। उसे एक छोटी स्पष्ट लाइन में रखो। इसके बाद जरूरत के हिसाब से दो या तीन विवरण लिख सकते हो। यही समरी बनाने की स्किल है। किताब के हर पैराग्राफ के लिए यह अभ्यास करो। जब परीक्षाओं में मुख्य विचार पूछा जाए तो जवाब ज्यादा व्यवस्थित तरीके से दे सकोगे।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "spices",
+            "main": "Practice: identify the main idea",
+            "detail": "A main idea summarizes a paragraph."
+          },
+          "pictures": [
+            "spice-jars",
+            "book",
+            "spice-market"
+          ],
+          "exercise": {
+            "questionHindi": "अगर पैराग्राफ जीरे के नाम, रूप और खुशबू के बारे में है, तो उसका मुख्य विचार क्या हो सकता है?",
+            "prompt": "What is the main idea of a paragraph naming and describing cumin?",
+            "answer": "The paragraph introduces and describes cumin.",
+            "answerHindi": "इसका मुख्य विचार है जीरे का परिचय और उसका वर्णन। नाम, रूप और खुशबू प्रमुख विचार के समर्थन में दिए विवरण हैं। अगर कोई पैराग्राफ तीन तथ्य बताता है तो मुख्य विचार में हर तथ्य को फिर से लिखना जरूरी नहीं। उसे एक छोटी स्पष्ट लाइन में रखो। इसके बाद जरूरत के हिसाब से दो या तीन विवरण लिख सकते हो। यही समरी बनाने की स्किल है। किताब के हर पैराग्राफ के लिए यह अभ्यास करो। जब परीक्षाओं में मुख्य विचार पूछा जाए तो जवाब ज्यादा व्यवस्थित तरीके से दे सकोगे।"
+          },
+          "quiz": {
+            "question": "What is the main idea of a paragraph naming and describing cumin?",
+            "answer": "The paragraph introduces and describes cumin."
+          }
+        },
+        {
+          "title": "Practice: evidence",
+          "points": [
+            "Tradition and verified evidence are different."
+          ],
+          "narration": "नहीं। किसी उपयोग की परंपरा और उपचार के प्रमाण में अंतर होता है। परंपरा का वर्णन पढ़ना हमें सांस्कृतिक जानकारी दे सकता है। बीमारी के इलाज के बारे में सही निष्कर्ष के लिए अलग तरीके का प्रमाण चाहिए। इस जवाब में हमें कोई नुस्खा नहीं देना है। केवल यह बताना है कि सूचना का प्रकार क्या है। यह क्रिटिकल रीडिंग की स्किल है। किसी भी चैप्टर में अगर दावा पढ़ो, तो यह पहचानना सीखो कि लेखक अनुभव बता रहा है, कोई तथ्य बता रहा है, या कोई ऐसा निष्कर्ष दे रहा है जिसे जांचने की जरूरत है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "spices",
+            "main": "Practice: evidence",
+            "detail": "Tradition and verified evidence are different."
+          },
+          "pictures": [
+            "book",
+            "spice-jars",
+            "kitchen"
+          ],
+          "exercise": {
+            "questionHindi": "कोई टेक्स्ट कहता है कि लोग एक चीज का पारंपरिक उपयोग करते आए हैं। क्या उससे इलाज साबित होता है?",
+            "prompt": "Does a description of traditional use prove a medical treatment?",
+            "answer": "No. A treatment claim needs appropriate evidence.",
+            "answerHindi": "नहीं। किसी उपयोग की परंपरा और उपचार के प्रमाण में अंतर होता है। परंपरा का वर्णन पढ़ना हमें सांस्कृतिक जानकारी दे सकता है। बीमारी के इलाज के बारे में सही निष्कर्ष के लिए अलग तरीके का प्रमाण चाहिए। इस जवाब में हमें कोई नुस्खा नहीं देना है। केवल यह बताना है कि सूचना का प्रकार क्या है। यह क्रिटिकल रीडिंग की स्किल है। किसी भी चैप्टर में अगर दावा पढ़ो, तो यह पहचानना सीखो कि लेखक अनुभव बता रहा है, कोई तथ्य बता रहा है, या कोई ऐसा निष्कर्ष दे रहा है जिसे जांचने की जरूरत है।"
+          },
+          "quiz": {
+            "question": "Does a description of traditional use prove a medical treatment?",
+            "answer": "No. A treatment claim needs appropriate evidence."
+          }
+        },
+        {
+          "title": "Recap",
+          "points": [
+            "Name, describe, compare and check information."
+          ],
+          "narration": "आज हम तीन परिचित इंग्लिश शब्दों से मिले, टर्मरिक, क्यूमिन और सिनमन। हमने अरोमा, फ्लेवर और टेक्सचर का फर्क सीखा। फिर इंफॉर्मेशनल टेक्स्ट में हेडिंग, मुख्य विचार और सपोर्टिंग डिटेल्स पहचानने का अभ्यास किया। अपनी कॉपी में हर मसाले का इंग्लिश नाम लिखो और एक सुरक्षित वर्णन जोड़ो। अब किताब का चैप्टर पढ़कर उसके प्रत्येक महत्वपूर्ण पैराग्राफ का एक लाइन का सार अपने शब्दों में लिखो। जहां पारंपरिक उपयोग का जिक्र हो, उसे उसी रूप में समझो। यह तरीका किसी भी इंफॉर्मेशनल चैप्टर को पढ़ने में तुम्हारी मदद करेगा।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "spices",
+            "main": "Recap",
+            "detail": "Name, describe, compare and check information."
+          },
+          "pictures": [
+            "kitchen",
+            "spice-market",
+            "book"
+          ]
+        }
+      ],
+      "study": {
+        "summary": "NOVA guided revision: Spices that Heal Us. Read the assigned text alongside the lesson.",
+        "sections": [
+          {
+            "title": "A familiar kitchen",
+            "body": "Spices add flavour and cultural variety to food."
+          },
+          {
+            "title": "Turmeric",
+            "body": "Turmeric is known for its golden-yellow colour."
+          },
+          {
+            "title": "Cumin",
+            "body": "Cumin is a spice with a distinctive aroma."
+          },
+          {
+            "title": "Cinnamon",
+            "body": "Cinnamon has a distinctive bark-like form."
+          },
+          {
+            "title": "Informational writing",
+            "body": "A heading and details organize information."
+          },
+          {
+            "title": "Traditional knowledge",
+            "body": "A reported tradition is not proof of a cure."
+          },
+          {
+            "title": "Context clues",
+            "body": "Nearby words can help explain a difficult word."
+          },
+          {
+            "title": "Compare in your own words",
+            "body": "Compare one shared feature at a time."
+          },
+          {
+            "title": "Practice: vocabulary",
+            "body": "Aroma refers to smell or fragrance."
+          },
+          {
+            "title": "Practice: identify the main idea",
+            "body": "A main idea summarizes a paragraph."
+          },
+          {
+            "title": "Practice: evidence",
+            "body": "Tradition and verified evidence are different."
+          },
+          {
+            "title": "Recap",
+            "body": "Name, describe, compare and check information."
+          }
+        ],
+        "practice": [
+          {
+            "question": "What does aroma refer to: colour, sound or fragrance?",
+            "answer": "Fragrance or smell."
+          },
+          {
+            "question": "What is the main idea of a paragraph naming and describing cumin?",
+            "answer": "The paragraph introduces and describes cumin."
+          },
+          {
+            "question": "Does a description of traditional use prove a medical treatment?",
+            "answer": "No. A treatment claim needs appropriate evidence."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-6-English-Poorvi-Hamara Bharat—Incredible India!",
+    "key": "g06-auto-eng-08",
+    "grade": 6,
+    "subject": "English",
+    "chapter": "Culture and Tradition",
+    "topic": "Hamara Bharat—Incredible India!",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Hamara Bharat—Incredible India!",
+      "scenes": [
+        {
+          "title": "Many traditions",
+          "points": [
+            "India has diverse regional traditions and creative practices."
+          ],
+          "narration": "भारत में अलग अलग जगहों पर भाषाएं, पहनावे, त्योहार और कलाएं देखने को मिलती हैं। इस पाठ में हमें विविधता की खूबसूरती समझनी है। हर परंपरा को सम्मान से पढ़ो। किसी एक उदाहरण को पूरे राज्य या पूरे समुदाय की पहचान मान लेना ठीक नहीं होगा। अपनी कक्षा में भी लोग अलग भाषाएं बोल सकते हैं और अलग घरों से आ सकते हैं। विविधता को समझने के लिए उनसे सम्मान से सीखना अच्छा है। एक व्यक्ति का अनुभव सबके जैसा होना जरूरी नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "culture",
+            "main": "Many traditions",
+            "detail": "India has diverse regional traditions and creative practices."
+          },
+          "pictures": [
+            "culture",
+            "craft",
+            "book"
+          ]
+        },
+        {
+          "title": "Craft and community",
+          "points": [
+            "Craft involves skills, materials and cultural transmission."
+          ],
+          "narration": "क्राफ्ट यानी हाथ से बनाई गई कोई कलात्मक या उपयोगी चीज। मिट्टी के बर्तन, बुनाई और कढ़ाई अपने सामान्य उदाहरण हैं। कारीगर सामग्री को समझता है और अभ्यास से कौशल बढ़ाता है। कई परंपराएं परिवार और समुदाय के माध्यम से अगली पीढ़ी तक पहुंचती हैं। कारीगर के काम को देखकर केवल तैयार चीज मत देखो। सोचो कि सामग्री चुनने, डिजाइन बनाने और छोटी गलतियां सुधारने के लिए कितना कौशल लगता है। यही बात कला के मूल्य को समझाती है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "culture",
+            "main": "Craft and community",
+            "detail": "Craft involves skills, materials and cultural transmission."
+          },
+          "pictures": [
+            "craft",
+            "book",
+            "culture"
+          ]
+        },
+        {
+          "title": "Diversity and unity",
+          "points": [
+            "Different traditions can coexist with mutual respect."
+          ],
+          "narration": "डाइवर्सिटी का अर्थ विविधता है। यूनिटी का अर्थ एकता है। एकता का मतलब सबका बिल्कुल एक जैसा होना नहीं है। स्कूल में अलग पसंद वाले बच्चे एक दूसरे के साथ पढ़ सकते हैं। उसी तरह अलग सांस्कृतिक परंपराओं का सम्मान करते हुए लोग साथ रह सकते हैं। एकता और समानता को एक ही शब्द मत समझो। अलग विचार वाले लोग भी सम्मान और सहयोग से एक काम कर सकते हैं। स्कूल का समूह कार्य इसका परिचित उदाहरण है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "culture",
+            "main": "Diversity and unity",
+            "detail": "Different traditions can coexist with mutual respect."
+          },
+          "pictures": [
+            "book",
+            "culture",
+            "craft"
+          ]
+        },
+        {
+          "title": "Compare without stereotypes",
+          "points": [
+            "Compare specific practices without ranking cultures."
+          ],
+          "narration": "मान लो दो जगहों की कला में अलग रंग या सामग्री इस्तेमाल होती है। तुलना में बताओ कि दोनों में क्या समान है और क्या अलग। एक को बेहतर और दूसरे को कमजोर कहने की जरूरत नहीं। किसी समुदाय के सभी लोगों के बारे में एक ही निष्कर्ष भी मत निकालो। तुलना की एक टेबल सोचो जिसमें पहली पंक्ति सामग्री हो और दूसरी डिजाइन। दोनों कलाओं की जानकारी लिखो। यह तरीका बिना मूल्य निर्णय के समानता और अंतर दिखाता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "culture",
+            "main": "Compare without stereotypes",
+            "detail": "Compare specific practices without ranking cultures."
+          },
+          "pictures": [
+            "culture",
+            "craft",
+            "book"
+          ]
+        },
+        {
+          "title": "Text features",
+          "points": [
+            "Headings and examples help organise information."
+          ],
+          "narration": "इस तरह के इन्फॉर्मेशनल पाठ में अलग अलग हिस्से हो सकते हैं। प्रत्येक हिस्से का विषय पहचानो। फिर उसके नीचे दो मुख्य बातें नोट करो। अगर कोई नाम या स्थान दिया है तो उसकी सही स्पेलिंग पाठ से जांचो। यही तरीका रिवीजन को आसान बनाता है। अगर पाठ में कई क्षेत्रों के उदाहरण हों तो उनके नाम और उदाहरण अलग लिखो। ध्यान रखो कि सही जानकारी उसी क्षेत्र से जोड़ी जाए जिसे पाठ में बताया गया है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "culture",
+            "main": "Text features",
+            "detail": "Headings and examples help organise information."
+          },
+          "pictures": [
+            "craft",
+            "book",
+            "culture"
+          ]
+        },
+        {
+          "title": "Vocabulary in context",
+          "points": [
+            "Tradition, heritage and artisan are useful terms."
+          ],
+          "narration": "ट्रेडिशन वह परंपरा है जो समय के साथ चली आती है। हेरिटेज में विरासत के विचार शामिल हैं। आर्टिजन एक कुशल कारीगर होता है। अगर किसी वाक्य में कलाकार और उसके काम की बात है तो आसपास के शब्द अर्थ समझने में मदद करेंगे। वर्ड फैमिली के बारे में भी सोचो। ट्रेडिशन और ट्रेडिशनल जुड़े हुए शब्द हैं। आर्ट और आर्टिजन भी संबंधित हैं। हालांकि उनका इस्तेमाल अलग होता है, ये संबंध अर्थ सीखने में मदद करते हैं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "culture",
+            "main": "Vocabulary in context",
+            "detail": "Tradition, heritage and artisan are useful terms."
+          },
+          "pictures": [
+            "book",
+            "culture",
+            "craft"
+          ]
+        },
+        {
+          "title": "Respectful description",
+          "points": [
+            "Describe people and practices accurately."
+          ],
+          "narration": "जब किसी कला का विवरण लिखो तो रंग, आकार, सामग्री और प्रक्रिया के बारे में जो तथ्य पता हों वही लिखो। किसी अनजान परंपरा पर अनुमान मत लगाओ। सवाल पूछना सीखने का हिस्सा है। अपने शब्दों में साफ और सम्मानजनक वाक्य बनाना जरूरी है। किसी कला के बारे में नहीं जानते तो पहले सवाल पूछो। यह किस सामग्री से बनती है? कलाकार किस तरीके का उपयोग करता है? सटीक सवाल बेहतर विवरण तैयार करने में मदद करते हैं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "culture",
+            "main": "Respectful description",
+            "detail": "Describe people and practices accurately."
+          },
+          "pictures": [
+            "culture",
+            "craft",
+            "book"
+          ]
+        },
+        {
+          "title": "Your own paragraph",
+          "points": [
+            "Use a topic sentence, details and a conclusion."
+          ],
+          "narration": "इंडिया की डाइवर्सिटी पर पैराग्राफ लिखना हो तो शुरुआत में एक मुख्य विचार लिखो। फिर अपने अनुभव से दो छोटे उदाहरण जोड़ो। आखिर में बताओ कि विविधता का सम्मान क्यों जरूरी है। उदाहरण और मुख्य विचार एक दूसरे से जुड़े होने चाहिए। लिखने के बाद देखो कि दूसरे उदाहरण का संबंध पहले वाक्य से है या नहीं। यदि संबंध नहीं है तो उसे हटाओ या समझाने वाला वाक्य जोड़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "culture",
+            "main": "Your own paragraph",
+            "detail": "Use a topic sentence, details and a conclusion."
+          },
+          "pictures": [
+            "craft",
+            "book",
+            "culture"
+          ]
+        },
+        {
+          "title": "A classroom display",
+          "points": [
+            "Describe two crafts with curiosity and respect."
+          ],
+          "narration": "मान लो तुम्हारे स्कूल में कला का प्रदर्शन लगा है। एक मेज पर मिट्टी की चीजें रखी हैं और दूसरी पर धागे से बने डिजाइन। दोनों में कलाकार का कौशल है। पहले काम में आकार और सामग्री पर ध्यान जाता है। दूसरे में रंग, टांके और पैटर्न दिखते हैं। एक बच्चा कहता है कि दोनों बहुत अलग हैं, इसलिए तुलना नहीं हो सकती। तुम उसे समझा सकते हो कि भिन्नता के साथ समानता भी देख सकते हैं। दोनों कला में मेहनत, योजना और अनुभव जरूरी हो सकते हैं। इस नए उदाहरण से समझो कि भारत की परंपराओं के बारे में भी हम सटीक और सम्मानजनक जानकारी लिख सकते हैं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "culture",
+            "main": "A classroom display",
+            "detail": "Describe two crafts with curiosity and respect."
+          },
+          "pictures": [
+            "culture",
+            "craft",
+            "book"
+          ]
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "The presence of varied traditions, languages or practices."
+          ],
+          "narration": "विभिन्न चीजों का साथ होना। यहां भाषा, कला और परंपराओं के अलग अलग रूपों की बात है। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "culture",
+            "main": "Practice 1",
+            "detail": "The presence of varied traditions, languages or practices."
+          },
+          "pictures": [
+            "culture",
+            "craft",
+            "book"
+          ],
+          "exercise": {
+            "questionHindi": "डाइवर्सिटी का अर्थ क्या है?",
+            "prompt": "What is diversity?",
+            "answer": "The presence of varied traditions, languages or practices.",
+            "answerHindi": "विभिन्न चीजों का साथ होना। यहां भाषा, कला और परंपराओं के अलग अलग रूपों की बात है। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।"
+          },
+          "quiz": {
+            "question": "What is diversity?",
+            "answer": "The presence of varied traditions, languages or practices."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "A skilled maker of crafted objects."
+          ],
+          "narration": "किसी कला या हाथ के काम में कुशल व्यक्ति। उसके कौशल और काम का आदर करना चाहिए। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "culture",
+            "main": "Practice 2",
+            "detail": "A skilled maker of crafted objects."
+          },
+          "pictures": [
+            "craft",
+            "book",
+            "culture"
+          ],
+          "exercise": {
+            "questionHindi": "आर्टिजन किसे कहते हैं?",
+            "prompt": "Who is an artisan?",
+            "answer": "A skilled maker of crafted objects.",
+            "answerHindi": "किसी कला या हाथ के काम में कुशल व्यक्ति। उसके कौशल और काम का आदर करना चाहिए। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।"
+          },
+          "quiz": {
+            "question": "Who is an artisan?",
+            "answer": "A skilled maker of crafted objects."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "Describe specific similarities and differences without ranking communities."
+          ],
+          "narration": "समानता और अंतर बताओ। लोगों के बारे में गलत सामान्य निष्कर्ष मत बनाओ और किसी परंपरा को कमतर मत समझो। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "culture",
+            "main": "Practice 3",
+            "detail": "Describe specific similarities and differences without ranking communities."
+          },
+          "pictures": [
+            "book",
+            "culture",
+            "craft"
+          ],
+          "exercise": {
+            "questionHindi": "परंपराओं की तुलना सम्मान से कैसे करें?",
+            "prompt": "How can we compare traditions respectfully?",
+            "answer": "Describe specific similarities and differences without ranking communities.",
+            "answerHindi": "समानता और अंतर बताओ। लोगों के बारे में गलत सामान्य निष्कर्ष मत बनाओ और किसी परंपरा को कमतर मत समझो। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।"
+          },
+          "quiz": {
+            "question": "How can we compare traditions respectfully?",
+            "answer": "Describe specific similarities and differences without ranking communities."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Recall the key ideas and complete the practice."
+          ],
+          "narration": "आज हमने भारत की विविधता, कला और परंपराओं के बारे में पढ़ा। विविधता का सम्मान करना और लोगों को एक जैसे मानकर निष्कर्ष न निकालना महत्वपूर्ण है। कारीगर का कौशल, सामग्री और डिजाइन समझे। किसी संस्कृति की जानकारी सटीक और सम्मानजनक शब्दों में लिखना सीखो। अब स्क्रीन के मुख्य बिंदुओं को देखकर अपनी नोटबुक में तीन जरूरी शब्द और उनके अर्थ लिखो। फिर आज के पाठ से एक ऐसा विचार चुनो जिसे तुम किसी दोस्त को समझा सकते हो। बिना वीडियो देखे दो वाक्य बोलकर अपनी समझ जांचो। अगर किसी शब्द का अर्थ साफ नहीं है तो नोट्स खोलकर उसे फिर पढ़ो। पाठ के अभ्यास सवाल अपने शब्दों में हल करो। मूल पाठ को साथ में पढ़ना मत भूलना।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "culture",
+            "main": "Recap and revision",
+            "detail": "Recall the key ideas and complete the practice."
+          },
+          "pictures": [
+            "culture",
+            "craft",
+            "book"
+          ]
+        }
+      ],
+      "study": {
+        "summary": "NOVA guided revision: Hamara Bharat—Incredible India!. Read the assigned text alongside the lesson.",
+        "sections": [
+          {
+            "title": "Many traditions",
+            "body": "India has diverse regional traditions and creative practices."
+          },
+          {
+            "title": "Craft and community",
+            "body": "Craft involves skills, materials and cultural transmission."
+          },
+          {
+            "title": "Diversity and unity",
+            "body": "Different traditions can coexist with mutual respect."
+          },
+          {
+            "title": "Compare without stereotypes",
+            "body": "Compare specific practices without ranking cultures."
+          },
+          {
+            "title": "Text features",
+            "body": "Headings and examples help organise information."
+          },
+          {
+            "title": "Vocabulary in context",
+            "body": "Tradition, heritage and artisan are useful terms."
+          },
+          {
+            "title": "Respectful description",
+            "body": "Describe people and practices accurately."
+          },
+          {
+            "title": "Your own paragraph",
+            "body": "Use a topic sentence, details and a conclusion."
+          },
+          {
+            "title": "A classroom display",
+            "body": "Describe two crafts with curiosity and respect."
+          },
+          {
+            "title": "Practice 1",
+            "body": "The presence of varied traditions, languages or practices."
+          },
+          {
+            "title": "Practice 2",
+            "body": "A skilled maker of crafted objects."
+          },
+          {
+            "title": "Practice 3",
+            "body": "Describe specific similarities and differences without ranking communities."
+          },
+          {
+            "title": "Recap and revision",
+            "body": "Recall the key ideas and complete the practice."
+          }
+        ],
+        "practice": [
+          {
+            "question": "What is diversity?",
+            "answer": "The presence of varied traditions, languages or practices."
+          },
+          {
+            "question": "Who is an artisan?",
+            "answer": "A skilled maker of crafted objects."
+          },
+          {
+            "question": "How can we compare traditions respectfully?",
+            "answer": "Describe specific similarities and differences without ranking communities."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "class6-English-Reading comprehension",
+    "key": "g06-auto-eng-12",
+    "grade": 6,
+    "subject": "English",
+    "chapter": "Reading comprehension",
+    "topic": "Reading comprehension",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Reading comprehension",
+      "scenes": [
+        {
+          "title": "Read with a purpose",
+          "points": [
+            "Preview a passage, then read for meaning."
+          ],
+          "narration": "रीडिंग कॉम्प्रिहेंशन का मतलब केवल शब्द पढ़ लेना नहीं है। हमें समझना है कि लेखक क्या बता रहा है। पहले शीर्षक देखो और अनुमान बनाओ। फिर पूरा हिस्सा पढ़ो। आखिर में सवाल देखकर जरूरी जानकारी खोजो। हर सवाल का जवाब उसी पैराग्राफ की एक लाइन में नहीं मिलता। पूरे पाठ को पढ़ने के बाद हर शब्द का अर्थ पूछने की जरूरत नहीं होती। पहले सामान्य अर्थ समझो। फिर उन शब्दों पर ध्यान दो जिनके बिना सवाल का जवाब नहीं मिल सकता।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Read with a purpose",
+            "detail": "Preview a passage, then read for meaning."
+          },
+          "pictures": [
+            "book",
+            "cards",
+            "letter"
+          ]
+        },
+        {
+          "title": "An original passage",
+          "points": [
+            "A school library opens a reading corner."
+          ],
+          "narration": "एक नया उदाहरण सुनो। स्कूल की लाइब्रेरी में खाली कोना था। बच्चों ने वहां किताबें रखने की योजना बनाई। उन्होंने अलग विषयों की किताबों के लिए छोटे लेबल बनाए। सप्ताह के अंत में अधिक बच्चे वहां पढ़ने आए। शिक्षक ने बच्चों की योजना और सहयोग की तारीफ की। अब इसी उदाहरण को दो भागों में बांटो। शुरुआत में समस्या है खाली कोना। आगे उसका समाधान है बच्चों की योजना। इस क्रम को पहचानने से घटनाएं और मुख्य विचार याद रहते हैं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "An original passage",
+            "detail": "A school library opens a reading corner."
+          },
+          "pictures": [
+            "cards",
+            "letter",
+            "book"
+          ]
+        },
+        {
+          "title": "Literal questions",
+          "points": [
+            "Literal answers are directly stated."
+          ],
+          "narration": "अगर पूछा जाए कि बच्चों ने लेबल किसके लिए बनाए, जवाब सीधे अनुच्छेद में है। उन्होंने अलग विषयों की किताबों के लिए लेबल बनाए। लिटरल सवाल में जानकारी ढूंढकर अपने शब्दों में छोटा जवाब लिख सकते हो। नया तथ्य जोड़ने की जरूरत नहीं होती। अगर सवाल पूछा जाए शिक्षक ने किसकी तारीफ की, तो उत्तर में बच्चों के सहयोग और योजना का उल्लेख होगा। सीधे सवाल में सही जानकारी छोटी और स्पष्ट रखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Literal questions",
+            "detail": "Literal answers are directly stated."
+          },
+          "pictures": [
+            "letter",
+            "book",
+            "cards"
+          ]
+        },
+        {
+          "title": "Inference questions",
+          "points": [
+            "Infer by combining clues and reasoning."
+          ],
+          "narration": "अगर पूछा जाए कि अधिक बच्चे कोने में क्यों आए, तो हमें संकेतों से समझना होगा। शायद किताबें ढूंढना आसान हो गया और जगह पढ़ने के लिए आकर्षक बनी। यह इन्फरेंस है। इसे पक्का तथ्य मत कहो, क्योंकि अनुच्छेद में कारण सीधे नहीं लिखा हुआ है। अगर दो अनुमान संभव हों तो वह अनुमान चुनो जिसके पीछे ज्यादा संकेत हैं। हो सकता है कि केवल नई जगह होने से बच्चे आए हों, लेकिन लेबल और योजना का संकेत भी महत्वपूर्ण है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Inference questions",
+            "detail": "Infer by combining clues and reasoning."
+          },
+          "pictures": [
+            "book",
+            "cards",
+            "letter"
+          ]
+        },
+        {
+          "title": "Main idea",
+          "points": [
+            "The main idea unifies supporting details."
+          ],
+          "narration": "इस छोटे पैराग्राफ की मुख्य बात सिर्फ लेबल बनाना नहीं है। बच्चों ने मिलकर लाइब्रेरी का एक कोना पढ़ने के लिए उपयोगी बनाया। लेबल और शिक्षक की तारीफ इस मुख्य विचार के समर्थन में जानकारी हैं। मुख्य विचार ऐसा वाक्य है जो पूरे हिस्से को समेटता है। मुख्य विचार को बहुत छोटा करके लाइब्रेरी लिखना सही नहीं क्योंकि वह केवल विषय है। मुख्य विचार एक पूरा कथन होना चाहिए जो बताता है कि लाइब्रेरी में क्या बदला।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Main idea",
+            "detail": "The main idea unifies supporting details."
+          },
+          "pictures": [
+            "cards",
+            "letter",
+            "book"
+          ]
+        },
+        {
+          "title": "Context clues",
+          "points": [
+            "Use nearby words to infer unfamiliar meanings."
+          ],
+          "narration": "मान लो कॉर्नर शब्द नहीं समझ आया। आसपास खाली जगह और लाइब्रेरी की बात पढ़ो। इससे पता चलता है कि यहां किसी जगह का एक हिस्सा बताया गया है। कॉन्टेक्स्ट क्लू अर्थ का अनुमान लगाने में मदद करता है। जरूरत पड़े तो बाद में डिक्शनरी से जांचो। कॉन्टेक्स्ट का अनुमान हमेशा सही नहीं होता। किसी शब्द का कई अर्थ हो सकता है। आसपास के वाक्य और शब्द की भूमिका देखकर जांचो कि चुना गया अर्थ सही बैठता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Context clues",
+            "detail": "Use nearby words to infer unfamiliar meanings."
+          },
+          "pictures": [
+            "letter",
+            "book",
+            "cards"
+          ]
+        },
+        {
+          "title": "Evidence",
+          "points": [
+            "Support an answer with relevant textual information."
+          ],
+          "narration": "जवाब में कारण या उदाहरण देना हो तो वही जानकारी चुनो जो सवाल से जुड़ी हो। जैसे सहयोग का प्रमाण है कि बच्चों ने मिलकर योजना बनाई और लेबल तैयार किए। पूरे पैराग्राफ को कॉपी करने की जरूरत नहीं है। सही संकेत का छोटा उल्लेख काफी है। एविडेंस चुनने के बाद एक कारण जोड़ो कि वह तुम्हारे जवाब का समर्थन कैसे करता है। इससे उत्तर केवल शब्दों की नकल नहीं रह जाता बल्कि समझ की बात दिखाता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Evidence",
+            "detail": "Support an answer with relevant textual information."
+          },
+          "pictures": [
+            "book",
+            "cards",
+            "letter"
+          ]
+        },
+        {
+          "title": "Check your answer",
+          "points": [
+            "Respond to the question rather than copying the whole passage."
+          ],
+          "narration": "सवाल के पहले शब्द पर ध्यान दो। हू व्यक्ति पूछता है, व्हेन समय पूछता है और व्हाई कारण पूछता है। जवाब लिखने के बाद पढ़ो कि क्या वह सच में वही जानकारी देता है। अगर जवाब बहुत लंबा है तो गैर जरूरी बात हटाकर सही वाक्य रहने दो। आखिरी बार जवाब पढ़कर देखो कि कोई जरूरी जानकारी छूट तो नहीं गई। स्पेलिंग और वाक्य के अंत में विराम चिन्ह भी जांचो। इससे उत्तर पढ़ने वाले के लिए साफ हो जाता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Check your answer",
+            "detail": "Respond to the question rather than copying the whole passage."
+          },
+          "pictures": [
+            "cards",
+            "letter",
+            "book"
+          ]
+        },
+        {
+          "title": "Try a second passage",
+          "points": [
+            "Find explicit details and make a supported inference."
+          ],
+          "narration": "एक और छोटा मौलिक पैराग्राफ सुनो। सुबह मीरा ने स्कूल के पौधों के पास सूखी मिट्टी देखी। उसने शिक्षक को बताया। शिक्षक की मदद से कक्षा ने पानी देने का समय तय किया। कुछ दिन बाद बच्चों ने पौधों में नए पत्ते देखे। अब सवाल है कि मीरा ने सुबह क्या देखा? इसका सीधा उत्तर सूखी मिट्टी है। अगला सवाल है कि कक्षा ने साथ मिलकर काम किया इसका प्रमाण क्या है? बच्चों ने शिक्षक की मदद से पानी देने का समय तय किया। अगर पूछा जाए कि मीरा किस तरह की छात्रा लगती है, तो ध्यान देने वाली कह सकते हैं क्योंकि उसने समस्या पहचानी और शिक्षक को बताया। यह एक इन्फरेंस है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Try a second passage",
+            "detail": "Find explicit details and make a supported inference."
+          },
+          "pictures": [
+            "book",
+            "cards",
+            "letter"
+          ]
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "Books grouped by subject."
+          ],
+          "narration": "अलग विषयों की किताबों के लिए। यह सीधा उत्तर अनुच्छेद में बताया गया है। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Practice 1",
+            "detail": "Books grouped by subject."
+          },
+          "pictures": [
+            "book",
+            "cards",
+            "letter"
+          ],
+          "exercise": {
+            "questionHindi": "बच्चों ने किस चीज के लिए लेबल बनाए?",
+            "prompt": "What did students label?",
+            "answer": "Books grouped by subject.",
+            "answerHindi": "अलग विषयों की किताबों के लिए। यह सीधा उत्तर अनुच्छेद में बताया गया है। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।"
+          },
+          "quiz": {
+            "question": "What did students label?",
+            "answer": "Books grouped by subject."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "Students worked together to make a useful reading corner."
+          ],
+          "narration": "बच्चों ने मिलकर पढ़ने का उपयोगी कोना बनाया। बाकी विवरण इसी विचार का समर्थन करते हैं। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Practice 2",
+            "detail": "Students worked together to make a useful reading corner."
+          },
+          "pictures": [
+            "cards",
+            "letter",
+            "book"
+          ],
+          "exercise": {
+            "questionHindi": "अनुच्छेद का मुख्य विचार क्या है?",
+            "prompt": "What is the passage's main idea?",
+            "answer": "Students worked together to make a useful reading corner.",
+            "answerHindi": "बच्चों ने मिलकर पढ़ने का उपयोगी कोना बनाया। बाकी विवरण इसी विचार का समर्थन करते हैं। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।"
+          },
+          "quiz": {
+            "question": "What is the passage's main idea?",
+            "answer": "Students worked together to make a useful reading corner."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "The corner may have made books easier to find and reading more inviting."
+          ],
+          "narration": "संभव है किताबें ढूंढना आसान हो गया हो और जगह पढ़ने के लिए अच्छी लगी हो। यह अनुमान है। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Practice 3",
+            "detail": "The corner may have made books easier to find and reading more inviting."
+          },
+          "pictures": [
+            "letter",
+            "book",
+            "cards"
+          ],
+          "exercise": {
+            "questionHindi": "ज्यादा बच्चे वहां क्यों आए होंगे?",
+            "prompt": "Why might more students visit?",
+            "answer": "The corner may have made books easier to find and reading more inviting.",
+            "answerHindi": "संभव है किताबें ढूंढना आसान हो गया हो और जगह पढ़ने के लिए अच्छी लगी हो। यह अनुमान है। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।"
+          },
+          "quiz": {
+            "question": "Why might more students visit?",
+            "answer": "The corner may have made books easier to find and reading more inviting."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Recall the key ideas and complete the practice."
+          ],
+          "narration": "आज हमने अनुच्छेद को उद्देश्य से पढ़ा। लिटरल सवाल और इन्फरेंस में फर्क जाना। मुख्य विचार, सपोर्टिंग डिटेल, कॉन्टेक्स्ट क्लू और एविडेंस का अभ्यास किया। उत्तर को सवाल के प्रकार से मिलाकर जांचना भी सीख लिया। अब स्क्रीन के मुख्य बिंदुओं को देखकर अपनी नोटबुक में तीन जरूरी शब्द और उनके अर्थ लिखो। फिर आज के पाठ से एक ऐसा विचार चुनो जिसे तुम किसी दोस्त को समझा सकते हो। बिना वीडियो देखे दो वाक्य बोलकर अपनी समझ जांचो। अगर किसी शब्द का अर्थ साफ नहीं है तो नोट्स खोलकर उसे फिर पढ़ो। पाठ के अभ्यास सवाल अपने शब्दों में हल करो। मूल पाठ को साथ में पढ़ना मत भूलना।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Recap and revision",
+            "detail": "Recall the key ideas and complete the practice."
+          },
+          "pictures": [
+            "book",
+            "cards",
+            "letter"
+          ]
+        }
+      ],
+      "study": {
+        "summary": "NOVA guided revision: Reading comprehension. Read the assigned text alongside the lesson.",
+        "sections": [
+          {
+            "title": "Read with a purpose",
+            "body": "Preview a passage, then read for meaning."
+          },
+          {
+            "title": "An original passage",
+            "body": "A school library opens a reading corner."
+          },
+          {
+            "title": "Literal questions",
+            "body": "Literal answers are directly stated."
+          },
+          {
+            "title": "Inference questions",
+            "body": "Infer by combining clues and reasoning."
+          },
+          {
+            "title": "Main idea",
+            "body": "The main idea unifies supporting details."
+          },
+          {
+            "title": "Context clues",
+            "body": "Use nearby words to infer unfamiliar meanings."
+          },
+          {
+            "title": "Evidence",
+            "body": "Support an answer with relevant textual information."
+          },
+          {
+            "title": "Check your answer",
+            "body": "Respond to the question rather than copying the whole passage."
+          },
+          {
+            "title": "Try a second passage",
+            "body": "Find explicit details and make a supported inference."
+          },
+          {
+            "title": "Practice 1",
+            "body": "Books grouped by subject."
+          },
+          {
+            "title": "Practice 2",
+            "body": "Students worked together to make a useful reading corner."
+          },
+          {
+            "title": "Practice 3",
+            "body": "The corner may have made books easier to find and reading more inviting."
+          },
+          {
+            "title": "Recap and revision",
+            "body": "Recall the key ideas and complete the practice."
+          }
+        ],
+        "practice": [
+          {
+            "question": "What did students label?",
+            "answer": "Books grouped by subject."
+          },
+          {
+            "question": "What is the passage's main idea?",
+            "answer": "Students worked together to make a useful reading corner."
+          },
+          {
+            "question": "Why might more students visit?",
+            "answer": "The corner may have made books easier to find and reading more inviting."
+          }
+        ]
+      }
+    }
   }
 ]
