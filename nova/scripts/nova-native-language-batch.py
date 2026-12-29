@@ -6,7 +6,7 @@ def main():
  shard=int(sys.argv[1]);work=Path(sys.argv[2]);model=Path(sys.argv[3]).resolve()
  work.mkdir(parents=True,exist_ok=True)
  lessons=json.loads((ROOT/'content/native-language-batch.json').read_text())
- assert len(lessons)==10 and len({l['id'] for l in lessons})==10
+ assert len(lessons)==22 and len({l['id'] for l in lessons})==22
  failures=[]
  for idx,l in enumerate(lessons):
   if idx%4!=shard:continue
