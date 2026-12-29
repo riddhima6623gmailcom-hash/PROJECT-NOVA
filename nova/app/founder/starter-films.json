@@ -1229,5 +1229,137 @@
         "sha256": "e4a43e0db0fe700374f759a2cf4af81a64d7499755eb8436ee40142fbb6efe67"
       }
     ]
+  },
+  "class6-science-example": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 600.6,
+    "bytes": 7319964,
+    "sha256": "07c61aead577269849595deeb1bf2ed464d10f53722d51ebac293c962f4912f4",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-00/film-00.part",
+        "bytes": 1572864,
+        "sha256": "ad4ab3130afdcbeb1606bd693d754573e72a3de4e0e1e496c01f47c1f91969e7"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-00/film-01.part",
+        "bytes": 1572864,
+        "sha256": "a5214a7b3b11fd45cbf3f069d515ad31a2ed51919a6980e4fa2725b6fc448a50"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-00/film-02.part",
+        "bytes": 1572864,
+        "sha256": "e66ba8723f1a1b1f0562d599191ec52cf8d6e7e3ffee54c484afff09989dec4a"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-00/film-03.part",
+        "bytes": 1572864,
+        "sha256": "ca9536835f8de74868874a444229e75f9dab8ac40b843cb51d8c500628e07a5f"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-00/film-04.part",
+        "bytes": 1028508,
+        "sha256": "e97e0c0449d510639980ed3a69571f1af34f4df2f70d829674f292ebda4b2ce1"
+      }
+    ]
+  },
+  "class6-Science-Measurement of Length and Motion": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 596.6,
+    "bytes": 6906858,
+    "sha256": "766d3d0db4f8a1bf363d2c954cc66f1ef17456128455ea97c0acfaa163a42af4",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-04/film-00.part",
+        "bytes": 1572864,
+        "sha256": "1d4e93b760a60d9fbafa004b63b60942d3f52f01589eab0fd9ab0f2ad56d776e"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-04/film-01.part",
+        "bytes": 1572864,
+        "sha256": "d181139a88facb856bdacf42d492aa000a45e4e85bbe30138b14b7d4c18f9e4c"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-04/film-02.part",
+        "bytes": 1572864,
+        "sha256": "55e86a5e0c353fc98023f7c7f0ae9c2d68ecb55fd5f3dafa400b380b607803fe"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-04/film-03.part",
+        "bytes": 1572864,
+        "sha256": "a7104375cd9e35834517b4853bde0b36bc82232f0ab1e143e3e4dd94bdcdcfdc"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-04/film-04.part",
+        "bytes": 615402,
+        "sha256": "776451cebe49734fa7e2155555978cd0dc68113b608903a87846b0ba11ecbe97"
+      }
+    ]
+  },
+  "class6-Science-Methods of Separation in Everyday Life": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 596.4,
+    "bytes": 7205304,
+    "sha256": "e7c8d48222b7dd5bb4474041d818e0373fa913013bae1b46b4a7d563e834d233",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-08/film-00.part",
+        "bytes": 1572864,
+        "sha256": "4f4c4dda55ab0a8895ecb6652f068a97195a22a806d177e2bc1619cb12e4ee87"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-08/film-01.part",
+        "bytes": 1572864,
+        "sha256": "c416507230c47865790d8255429b777cca689be2cf589e6bbfece9d9b249ac9c"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-08/film-02.part",
+        "bytes": 1572864,
+        "sha256": "5fcc7df7023968626a9d32638a871bfba68cf416bdd426639787b9457ddfd19d"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-08/film-03.part",
+        "bytes": 1572864,
+        "sha256": "e74bad0be9d827c81aa7eb3c1f4ea719ffc8065777c624cbdb011d226c8bf100"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-08/film-04.part",
+        "bytes": 913848,
+        "sha256": "85d47db7767bcc017bfcd128d7a9c01feb653f2d1c2b5e4e67e89fd34b13cff9"
+      }
+    ]
+  },
+  "class6-Science-Living Creatures": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 600.4,
+    "bytes": 7041485,
+    "sha256": "c50e3da6d263aa32b0d5930221665c60b3c23c8441dd2993e8f19d273cb05de6",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-12/film-00.part",
+        "bytes": 1572864,
+        "sha256": "9f4672a74ab9c2b0fd38530b2ebd48a12e2d36778c094134e3fe1855ae030a46"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-12/film-01.part",
+        "bytes": 1572864,
+        "sha256": "db48f5756d996a819a6540f468d91f4718cb5a1ef0649acef33ece213ecad502"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-12/film-02.part",
+        "bytes": 1572864,
+        "sha256": "0456e33a6b23b006d0ed26b20167042d34857bd1539ba6b99f3a726b3e7e0f9f"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-12/film-03.part",
+        "bytes": 1572864,
+        "sha256": "5e6bd788edda1b90ecf855ab4415985913dc8576e2a40f5b19c34306f7f72469"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-12/film-04.part",
+        "bytes": 750029,
+        "sha256": "b55cf117ee332014db2c0590ed5943ab8a56647e05d10d4e1f68946ed6595465"
+      }
+    ]
   }
 }

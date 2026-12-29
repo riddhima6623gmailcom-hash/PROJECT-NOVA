@@ -13664,5 +13664,1505 @@
         ]
       }
     }
+  },
+  {
+    "id": "class6-science-example",
+    "key": "g06-auto-sci-00",
+    "grade": 6,
+    "subject": "Science",
+    "chapter": "The Wonderful World of Science",
+    "topic": "The Wonderful World of Science",
+    "targetSeconds": 600,
+    "story": {
+      "title": "The Wonderful World of Science",
+      "scenes": [
+        {
+          "title": "Science begins with curiosity",
+          "points": [
+            "Science uses questions and evidence to understand the world."
+          ],
+          "narration": "सोचो बारिश के बाद सड़क पर पानी की छोटी छोटी बूंदें क्यों दिखाई देती हैं। ऐसे सवालों से साइंस शुरू हो सकती है। साइंस में हम केवल अनुमान नहीं लगाते, ध्यान से देखते हैं, सवाल पूछते हैं और सबूत की मदद से अपनी समझ बनाते हैं। हर दिन के अनुभव से नई सीख मिल सकती है। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "investigate",
+            "main": "Science begins with curiosity",
+            "detail": "Science uses questions and evidence to understand the world."
+          },
+          "pictures": [
+            "investigate",
+            "observation",
+            "evidence"
+          ],
+          "visualExample": "Notice → Question → Test → Explain"
+        },
+        {
+          "title": "Observation",
+          "points": [
+            "An observation records what you notice, not your explanation."
+          ],
+          "narration": "खिड़की के पास रखे पौधे के पत्ते हरे हैं। यह ऑब्जर्वेशन है। पौधा इसलिए हरा है क्योंकि उसे ज्यादा पानी मिला, यह एक अनुमान हो सकता है। दोनों में फर्क रखना जरूरी है। हम देखी गई बात और उसके संभावित कारण को अलग अलग लिखते हैं। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "investigate",
+            "main": "Observation",
+            "detail": "An observation records what you notice, not your explanation."
+          },
+          "pictures": [
+            "observation",
+            "evidence",
+            "investigate"
+          ],
+          "visualExample": "Observation: The leaf is green."
+        },
+        {
+          "title": "Questions and predictions",
+          "points": [
+            "A prediction is a testable expectation."
+          ],
+          "narration": "मान लो दो कागज हैं, एक फ्लैट और एक मोड़कर रखा गया है। हम पूछ सकते हैं कि कौन सा कागज हवा में अलग ढंग से चलता है। पहले एक प्रेडिक्शन बनाओ और कारण सोचो। प्रेडिक्शन पक्का तथ्य नहीं है। उसे उचित जांच से परख सकते हैं। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "investigate",
+            "main": "Questions and predictions",
+            "detail": "A prediction is a testable expectation."
+          },
+          "pictures": [
+            "evidence",
+            "investigate",
+            "observation"
+          ],
+          "visualExample": "What might happen if the paper is folded?"
+        },
+        {
+          "title": "Fair comparison",
+          "points": [
+            "Change one factor where possible and keep others similar."
+          ],
+          "narration": "दो छोटे पौधों के उदाहरण में एक चीज की तुलना करनी हो तो बाकी स्थितियों को समान रखने की कोशिश करते हैं। पौधों की किस्म, मिट्टी और देखभाल में भी फर्क है तो परिणाम का कारण पहचानना मुश्किल हो सकता है। फेयर टेस्ट में अनावश्यक बदलाव कम करते हैं। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "investigate",
+            "main": "Fair comparison",
+            "detail": "Change one factor where possible and keep others similar."
+          },
+          "pictures": [
+            "investigate",
+            "observation",
+            "evidence"
+          ],
+          "visualExample": "Change one factor; keep the comparison fair."
+        },
+        {
+          "title": "Evidence and measurements",
+          "points": [
+            "Record numbers, observations and units accurately."
+          ],
+          "narration": "अगर हम किसी डिब्बे की लंबाई मापते हैं तो सिर्फ लंबा लिखने की बजाय रूलर से संख्या और यूनिट लिख सकते हैं। पांच सेंटीमीटर और दस सेंटीमीटर के बीच का फर्क स्पष्ट है। डेट और समय का रिकॉर्ड भी जांच को दोहराने में मदद कर सकता है। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "investigate",
+            "main": "Evidence and measurements",
+            "detail": "Record numbers, observations and units accurately."
+          },
+          "pictures": [
+            "observation",
+            "evidence",
+            "investigate"
+          ],
+          "visualExample": "Length = 10 cm (example measurement)"
+        },
+        {
+          "title": "Patterns and explanations",
+          "points": [
+            "Use observed patterns to propose explanations."
+          ],
+          "narration": "यदि कई दिनों में कोई बदलाव बार बार दिखाई देता है तो हम उसमें पैटर्न खोज सकते हैं। लेकिन एक ही उदाहरण देखकर हर जगह वही नियम मान लेना सही नहीं है। एक्सप्लेनेशन को उपलब्ध जानकारी से जोड़ो और दूसरी संभावनाओं के बारे में भी सोचो। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "investigate",
+            "main": "Patterns and explanations",
+            "detail": "Use observed patterns to propose explanations."
+          },
+          "pictures": [
+            "evidence",
+            "investigate",
+            "observation"
+          ],
+          "visualExample": "A repeated observation may reveal a pattern."
+        },
+        {
+          "title": "Learning from unexpected results",
+          "points": [
+            "Unexpected results can suggest a new question."
+          ],
+          "narration": "कभी किसी टेस्ट का परिणाम प्रेडिक्शन जैसा नहीं होता। इसका मतलब जरूरी नहीं कि विद्यार्थी ने खराब काम किया है। हो सकता है अनुमान गलत था या टेस्ट में कोई दूसरा फैक्टर बदल गया। रिकॉर्ड को ध्यान से देखो और अगली बार जांच बेहतर बनाने का तरीका सोचो। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "investigate",
+            "main": "Learning from unexpected results",
+            "detail": "Unexpected results can suggest a new question."
+          },
+          "pictures": [
+            "investigate",
+            "observation",
+            "evidence"
+          ],
+          "visualExample": "Prediction ≠ result? Investigate why."
+        },
+        {
+          "title": "Science and everyday life",
+          "points": [
+            "Use scientific thinking with care and safety."
+          ],
+          "narration": "साइंस का उपयोग मौसम समझने, सामग्री चुनने और चीजों की माप लेने में होता है। घर में अनजान पदार्थ मिलाने या बिजली से प्रयोग करने की जरूरत नहीं है। शिक्षक की निगरानी में सुरक्षित गतिविधियां चुनो। सवाल पूछना और सही जानकारी जांचना साइंस का हिस्सा है। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "investigate",
+            "main": "Science and everyday life",
+            "detail": "Use scientific thinking with care and safety."
+          },
+          "pictures": [
+            "observation",
+            "evidence",
+            "investigate"
+          ],
+          "visualExample": "Ask safely; use evidence."
+        },
+        {
+          "title": "A science notebook",
+          "points": [
+            "Record question, prediction, observation and evidence."
+          ],
+          "narration": "एक नया सुरक्षित उदाहरण सोचो। एक कागज पर पानी की एक बूंद दिखाई देती है। हमारा सवाल है कि कागज की दो अलग किस्में पानी को अलग तरह से सोखती हैं या नहीं। पहले हम संभावित परिणाम लिखते हैं। समान आकार के कागज और समान मात्रा के पानी की तुलना करने की योजना बनाते हैं। फिर देखते हैं कि कौन सा कागज ज्यादा गीला दिखाई देता है। यदि अलग परिणाम मिलता है तो नोट करते हैं। इस चर्चा में हमने कोई परिणाम पहले से तय नहीं किया है। सही नतीजा वास्तविक सुरक्षित जांच से मिलेगा। यही साइंस में सबूत का महत्व है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "investigate",
+            "main": "A science notebook",
+            "detail": "Record question, prediction, observation and evidence."
+          },
+          "pictures": [
+            "investigate",
+            "observation",
+            "evidence"
+          ],
+          "visualExample": "Notice → Question → Test → Explain"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "The cup is warm."
+          ],
+          "narration": "कप गर्म है वह देखी या महसूस की गई बात है। किसी ने उसे गर्म किया यह कारण के बारे में अनुमान हो सकता है। गर्म चीज को छूकर टेस्ट मत करो, सुरक्षित जानकारी से समझो। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "investigate",
+            "main": "Practice 1",
+            "detail": "The cup is warm."
+          },
+          "pictures": [
+            "investigate",
+            "observation",
+            "evidence"
+          ],
+          "exercise": {
+            "questionHindi": "कप गर्म है या किसी ने गर्म किया था, इनमें से कौन ऑब्जर्वेशन है?",
+            "prompt": "Which is an observation: the cup is warm, or it was heated?",
+            "answer": "The cup is warm.",
+            "answerHindi": "कप गर्म है वह देखी या महसूस की गई बात है। किसी ने उसे गर्म किया यह कारण के बारे में अनुमान हो सकता है। गर्म चीज को छूकर टेस्ट मत करो, सुरक्षित जानकारी से समझो। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।"
+          },
+          "quiz": {
+            "question": "Which is an observation: the cup is warm, or it was heated?",
+            "answer": "The cup is warm."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "A testable expectation about what may happen."
+          ],
+          "narration": "जांच से पहले संभावित परिणाम की उम्मीद। यह अंतिम प्रमाण नहीं है। टेस्ट के नतीजे से अनुमान को मिलाते हैं। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "investigate",
+            "main": "Practice 2",
+            "detail": "A testable expectation about what may happen."
+          },
+          "pictures": [
+            "investigate",
+            "observation",
+            "evidence"
+          ],
+          "exercise": {
+            "questionHindi": "प्रेडिक्शन क्या होता है?",
+            "prompt": "What is a prediction?",
+            "answer": "A testable expectation about what may happen.",
+            "answerHindi": "जांच से पहले संभावित परिणाम की उम्मीद। यह अंतिम प्रमाण नहीं है। टेस्ट के नतीजे से अनुमान को मिलाते हैं। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।"
+          },
+          "quiz": {
+            "question": "What is a prediction?",
+            "answer": "A testable expectation about what may happen."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "To better isolate the effect of the factor being tested."
+          ],
+          "narration": "जिस फैक्टर की जांच कर रहे हैं उसका असर बेहतर पहचानने के लिए। बहुत चीजें साथ बदलें तो कारण पता करना कठिन होगा। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "investigate",
+            "main": "Practice 3",
+            "detail": "To better isolate the effect of the factor being tested."
+          },
+          "pictures": [
+            "investigate",
+            "observation",
+            "evidence"
+          ],
+          "exercise": {
+            "questionHindi": "फेयर टेस्ट में बाकी स्थितियां समान रखने का कारण क्या है?",
+            "prompt": "Why keep most factors similar in a comparison?",
+            "answer": "To better isolate the effect of the factor being tested.",
+            "answerHindi": "जिस फैक्टर की जांच कर रहे हैं उसका असर बेहतर पहचानने के लिए। बहुत चीजें साथ बदलें तो कारण पता करना कठिन होगा। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।"
+          },
+          "quiz": {
+            "question": "Why keep most factors similar in a comparison?",
+            "answer": "To better isolate the effect of the factor being tested."
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "Record it honestly and examine the possible reasons."
+          ],
+          "narration": "नतीजा ईमानदारी से दर्ज करो। देखो कि अनुमान या प्रक्रिया में सुधार चाहिए। डेटा को अपने अनुमान के हिसाब से मत बदलो। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "investigate",
+            "main": "Practice 4",
+            "detail": "Record it honestly and examine the possible reasons."
+          },
+          "pictures": [
+            "investigate",
+            "observation",
+            "evidence"
+          ],
+          "exercise": {
+            "questionHindi": "नतीजा अनुमान से अलग हो तो क्या करना चाहिए?",
+            "prompt": "If the result differs from prediction, what should you do?",
+            "answer": "Record it honestly and examine the possible reasons.",
+            "answerHindi": "नतीजा ईमानदारी से दर्ज करो। देखो कि अनुमान या प्रक्रिया में सुधार चाहिए। डेटा को अपने अनुमान के हिसाब से मत बदलो। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।"
+          },
+          "quiz": {
+            "question": "If the result differs from prediction, what should you do?",
+            "answer": "Record it honestly and examine the possible reasons."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Recall key ideas, diagrams, examples and safe study habits."
+          ],
+          "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "investigate",
+            "main": "Revision checklist",
+            "detail": "Recall • Explain • Check"
+          },
+          "pictures": [
+            "investigate",
+            "observation",
+            "evidence"
+          ],
+          "visualExample": "Recall → Explain → Check"
+        }
+      ],
+      "study": {
+        "summary": "NOVA Class 6 Science • The Wonderful World of Science. Original revision guide: use your prescribed textbook alongside this lesson.",
+        "sections": [
+          {
+            "title": "Science begins with curiosity",
+            "body": "Science uses questions and evidence to understand the world.\nExample: Notice → Question → Test → Explain"
+          },
+          {
+            "title": "Observation",
+            "body": "An observation records what you notice, not your explanation.\nExample: Observation: The leaf is green."
+          },
+          {
+            "title": "Questions and predictions",
+            "body": "A prediction is a testable expectation.\nExample: What might happen if the paper is folded?"
+          },
+          {
+            "title": "Fair comparison",
+            "body": "Change one factor where possible and keep others similar.\nExample: Change one factor; keep the comparison fair."
+          },
+          {
+            "title": "Evidence and measurements",
+            "body": "Record numbers, observations and units accurately.\nExample: Length = 10 cm (example measurement)"
+          },
+          {
+            "title": "Patterns and explanations",
+            "body": "Use observed patterns to propose explanations.\nExample: A repeated observation may reveal a pattern."
+          },
+          {
+            "title": "Learning from unexpected results",
+            "body": "Unexpected results can suggest a new question.\nExample: Prediction ≠ result? Investigate why."
+          },
+          {
+            "title": "Science and everyday life",
+            "body": "Use scientific thinking with care and safety.\nExample: Ask safely; use evidence."
+          },
+          {
+            "title": "A science notebook",
+            "body": "Record question, prediction, observation and evidence."
+          }
+        ],
+        "practice": [
+          {
+            "question": "Which is an observation: the cup is warm, or it was heated?",
+            "answer": "The cup is warm."
+          },
+          {
+            "question": "What is a prediction?",
+            "answer": "A testable expectation about what may happen."
+          },
+          {
+            "question": "Why keep most factors similar in a comparison?",
+            "answer": "To better isolate the effect of the factor being tested."
+          },
+          {
+            "question": "If the result differs from prediction, what should you do?",
+            "answer": "Record it honestly and examine the possible reasons."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "class6-Science-Measurement of Length and Motion",
+    "key": "g06-auto-sci-04",
+    "grade": 6,
+    "subject": "Science",
+    "chapter": "Measurement of Length and Motion",
+    "topic": "Measurement of Length and Motion",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Measurement of Length and Motion",
+      "scenes": [
+        {
+          "title": "Why measure?",
+          "points": [
+            "Measurement lets people compare using numbers and units."
+          ],
+          "narration": "अगर दो विद्यार्थी एक मेज को हाथ से नापें तो दोनों का जवाब अलग हो सकता है क्योंकि उनके हाथ अलग आकार के हैं। मापने के लिए हमें ऐसी यूनिट चाहिए जिसका अर्थ सबके लिए समान हो। लंबाई माप में संख्या और यूनिट दोनों जरूरी हैं। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "length",
+            "main": "Why measure?",
+            "detail": "Measurement lets people compare using numbers and units."
+          },
+          "pictures": [
+            "length",
+            "motion",
+            "curve"
+          ],
+          "visualExample": "Number + unit = measurement"
+        },
+        {
+          "title": "Standard units",
+          "points": [
+            "Metre is the SI unit of length; cm and km are convenient scales."
+          ],
+          "narration": "लंबाई की स्टैंडर्ड यूनिट मीटर है। छोटी लंबाई के लिए सेंटीमीटर और मिलीमीटर उपयोगी हैं, लंबी दूरी के लिए किलोमीटर। एक मीटर में सौ सेंटीमीटर और एक किलोमीटर में हजार मीटर होते हैं। सही यूनिट चुनने से माप लिखना आसान होता है। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "length",
+            "main": "Standard units",
+            "detail": "Metre is the SI unit of length; cm and km are convenient scales."
+          },
+          "pictures": [
+            "motion",
+            "curve",
+            "length"
+          ],
+          "visualExample": "1 m = 100 cm; 1 km = 1000 m"
+        },
+        {
+          "title": "Using a ruler",
+          "points": [
+            "Align the starting point with a mark and read at eye level."
+          ],
+          "narration": "रूलर का जीरो मार्क वस्तु के एक छोर से मिलाओ। दूसरे छोर के सामने वाला निशान पढ़ो। आंख को सीधा उस निशान के ऊपर रखो ताकि गलत कोण से रीडिंग लेने की गलती कम हो। वस्तु और रूलर को स्थिर रखना भी जरूरी है। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "length",
+            "main": "Using a ruler",
+            "detail": "Align the starting point with a mark and read at eye level."
+          },
+          "pictures": [
+            "curve",
+            "length",
+            "motion"
+          ],
+          "visualExample": "Start at 0 cm; read the end mark."
+        },
+        {
+          "title": "Broken zero mark",
+          "points": [
+            "Length is final reading minus initial reading."
+          ],
+          "narration": "अगर रूलर का जीरो हिस्सा टूटा है तो किसी साफ मार्क से नाप शुरू कर सकते हो। मान लो एक छोर दो सेंटीमीटर पर और दूसरा नौ सेंटीमीटर पर है। लंबाई नौ में से दो घटाकर सात सेंटीमीटर है। केवल अंतिम रीडिंग लिखना गलत होगा। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "length",
+            "main": "Broken zero mark",
+            "detail": "Length is final reading minus initial reading."
+          },
+          "pictures": [
+            "length",
+            "motion",
+            "curve"
+          ],
+          "visualExample": "9 cm − 2 cm = 7 cm"
+        },
+        {
+          "title": "Curved lengths",
+          "points": [
+            "A flexible thread can follow a curved outline, then be measured."
+          ],
+          "narration": "सीधी वस्तु को सीधा रूलर से नापना आसान है। कर्व लाइन के लिए एक धागे को रास्ते पर बिना खींचे रख सकते हैं। फिर धागे की संबंधित लंबाई सीधी करके रूलर से नापी जाती है। यह अनुमानित माप है और सावधानी से करने पर गलती कम हो सकती है। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "length",
+            "main": "Curved lengths",
+            "detail": "A flexible thread can follow a curved outline, then be measured."
+          },
+          "pictures": [
+            "motion",
+            "curve",
+            "length"
+          ],
+          "visualExample": "Curve → thread → ruler"
+        },
+        {
+          "title": "Rest and motion",
+          "points": [
+            "Motion is a change in position relative to a reference point."
+          ],
+          "narration": "बस में बैठा विद्यार्थी सीट के मुकाबले स्थिर है लेकिन सड़क के पास खड़े पेड़ के मुकाबले उसकी स्थिति बदलती है। इसलिए रेस्ट और मोशन समझने के लिए रेफरेंस पॉइंट जरूरी है। केवल किसी वस्तु को देखकर हर स्थिति में उसका रेस्ट या मोशन तय नहीं कर सकते। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "length",
+            "main": "Rest and motion",
+            "detail": "Motion is a change in position relative to a reference point."
+          },
+          "pictures": [
+            "curve",
+            "length",
+            "motion"
+          ],
+          "visualExample": "Passenger relative to seat / roadside tree"
+        },
+        {
+          "title": "Types of motion",
+          "points": [
+            "Rectilinear, circular and oscillatory motion describe different paths or patterns."
+          ],
+          "narration": "सीधी लाइन में चलती वस्तु रेक्टिलीनियर मोशन का उदाहरण है। घूमते पंखे का एक पॉइंट सर्कुलर मोशन दिखा सकता है। झूले की आगे पीछे गति ऑसिलेटरी मोशन है। कई वास्तविक वस्तुओं में एक से ज्यादा प्रकार की गति साथ हो सकती है। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "length",
+            "main": "Types of motion",
+            "detail": "Rectilinear, circular and oscillatory motion describe different paths or patterns."
+          },
+          "pictures": [
+            "length",
+            "motion",
+            "curve"
+          ],
+          "visualExample": "Straight / circular / to-and-fro"
+        },
+        {
+          "title": "Measure carefully",
+          "points": [
+            "Record the value, unit and relevant measuring method."
+          ],
+          "narration": "माप दर्ज करते समय नंबर के साथ यूनिट लिखो। रूलर के निशान कितने छोटे हैं, उसकी भी सीमा होती है। एक ही माप को सावधानी से दोहराने से गलत रीडिंग पहचान सकते हो। सड़क पर खड़े होकर या चलती मशीन के पास मापने की कोशिश मत करो। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "length",
+            "main": "Measure carefully",
+            "detail": "Record the value, unit and relevant measuring method."
+          },
+          "pictures": [
+            "motion",
+            "curve",
+            "length"
+          ],
+          "visualExample": "Record: 7 cm; start 2 cm, end 9 cm."
+        },
+        {
+          "title": "Measure two objects",
+          "points": [
+            "Compare measurements with the same unit."
+          ],
+          "narration": "एक क्लास की काल्पनिक एक्टिविटी में एक पेंसिल की शुरुआत रूलर के एक सेंटीमीटर मार्क पर और अंत बारह सेंटीमीटर पर है। लंबाई ग्यारह सेंटीमीटर है। दूसरी वस्तु की रीडिंग जीरो से आठ सेंटीमीटर है। उसकी लंबाई आठ सेंटीमीटर है। दोनों में सही फर्क तीन सेंटीमीटर है। हमने सीधे अंतिम निशान नहीं तुलना किए बल्कि पहले वास्तविक लंबाई निकाली। अपने नोटबुक में शुरुआत, अंत, लंबाई और यूनिट के लिए अलग कॉलम बना सकते हो। इस तरीके से गलत माप जल्दी पहचान में आ सकती है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "length",
+            "main": "Measure two objects",
+            "detail": "Compare measurements with the same unit."
+          },
+          "pictures": [
+            "length",
+            "motion",
+            "curve"
+          ],
+          "visualExample": "Number + unit = measurement"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "200 cm."
+          ],
+          "narration": "एक मीटर में सौ सेंटीमीटर होते हैं। दो को सौ से गुणा करने पर दो सौ सेंटीमीटर मिलते हैं। संख्या के साथ यूनिट लिखना जरूरी है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "length",
+            "main": "Practice 1",
+            "detail": "200 cm."
+          },
+          "pictures": [
+            "length",
+            "motion",
+            "curve"
+          ],
+          "exercise": {
+            "questionHindi": "दो मीटर को सेंटीमीटर में बदलो।",
+            "prompt": "Convert 2 metres to centimetres.",
+            "answer": "200 cm.",
+            "answerHindi": "एक मीटर में सौ सेंटीमीटर होते हैं। दो को सौ से गुणा करने पर दो सौ सेंटीमीटर मिलते हैं। संख्या के साथ यूनिट लिखना जरूरी है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।"
+          },
+          "quiz": {
+            "question": "Convert 2 metres to centimetres.",
+            "answer": "200 cm."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "8 cm."
+          ],
+          "narration": "ग्यारह में से तीन घटाते हैं। आठ सेंटीमीटर उत्तर है। शुरुआती निशान जीरो नहीं था इसलिए केवल ग्यारह लिखना सही नहीं होगा। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "length",
+            "main": "Practice 2",
+            "detail": "8 cm."
+          },
+          "pictures": [
+            "length",
+            "motion",
+            "curve"
+          ],
+          "exercise": {
+            "questionHindi": "रूलर पर शुरुआत तीन और अंत ग्यारह सेंटीमीटर है। लंबाई क्या होगी?",
+            "prompt": "A ruler reads 3 cm to 11 cm. Find the length.",
+            "answer": "8 cm.",
+            "answerHindi": "ग्यारह में से तीन घटाते हैं। आठ सेंटीमीटर उत्तर है। शुरुआती निशान जीरो नहीं था इसलिए केवल ग्यारह लिखना सही नहीं होगा। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।"
+          },
+          "quiz": {
+            "question": "A ruler reads 3 cm to 11 cm. Find the length.",
+            "answer": "8 cm."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "Oscillatory motion."
+          ],
+          "narration": "ऑसिलेटरी मोशन। यह एक स्थिति के आसपास आगे पीछे गति का उदाहरण है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "length",
+            "main": "Practice 3",
+            "detail": "Oscillatory motion."
+          },
+          "pictures": [
+            "length",
+            "motion",
+            "curve"
+          ],
+          "exercise": {
+            "questionHindi": "झूले की आगे पीछे गति किस प्रकार का मोशन है?",
+            "prompt": "Which motion does a swing show?",
+            "answer": "Oscillatory motion.",
+            "answerHindi": "ऑसिलेटरी मोशन। यह एक स्थिति के आसपास आगे पीछे गति का उदाहरण है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।"
+          },
+          "quiz": {
+            "question": "Which motion does a swing show?",
+            "answer": "Oscillatory motion."
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "Yes, relative to the seat."
+          ],
+          "narration": "हां, अगर सीट के मुकाबले उसकी स्थिति नहीं बदल रही है। लेकिन सड़क के मुकाबले वह चल सकता है। रेफरेंस पॉइंट जरूरी है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "length",
+            "main": "Practice 4",
+            "detail": "Yes, relative to the seat."
+          },
+          "pictures": [
+            "length",
+            "motion",
+            "curve"
+          ],
+          "exercise": {
+            "questionHindi": "बस में सीट पर बैठा व्यक्ति सीट के मुकाबले रेस्ट में है क्या?",
+            "prompt": "Is a seated passenger at rest relative to the bus seat?",
+            "answer": "Yes, relative to the seat.",
+            "answerHindi": "हां, अगर सीट के मुकाबले उसकी स्थिति नहीं बदल रही है। लेकिन सड़क के मुकाबले वह चल सकता है। रेफरेंस पॉइंट जरूरी है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।"
+          },
+          "quiz": {
+            "question": "Is a seated passenger at rest relative to the bus seat?",
+            "answer": "Yes, relative to the seat."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Recall key ideas, diagrams, examples and safe study habits."
+          ],
+          "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "length",
+            "main": "Revision checklist",
+            "detail": "Recall • Explain • Check"
+          },
+          "pictures": [
+            "length",
+            "motion",
+            "curve"
+          ],
+          "visualExample": "Recall → Explain → Check"
+        }
+      ],
+      "study": {
+        "summary": "NOVA Class 6 Science • Measurement of Length and Motion. Original revision guide: use your prescribed textbook alongside this lesson.",
+        "sections": [
+          {
+            "title": "Why measure?",
+            "body": "Measurement lets people compare using numbers and units.\nExample: Number + unit = measurement"
+          },
+          {
+            "title": "Standard units",
+            "body": "Metre is the SI unit of length; cm and km are convenient scales.\nExample: 1 m = 100 cm; 1 km = 1000 m"
+          },
+          {
+            "title": "Using a ruler",
+            "body": "Align the starting point with a mark and read at eye level.\nExample: Start at 0 cm; read the end mark."
+          },
+          {
+            "title": "Broken zero mark",
+            "body": "Length is final reading minus initial reading.\nExample: 9 cm − 2 cm = 7 cm"
+          },
+          {
+            "title": "Curved lengths",
+            "body": "A flexible thread can follow a curved outline, then be measured.\nExample: Curve → thread → ruler"
+          },
+          {
+            "title": "Rest and motion",
+            "body": "Motion is a change in position relative to a reference point.\nExample: Passenger relative to seat / roadside tree"
+          },
+          {
+            "title": "Types of motion",
+            "body": "Rectilinear, circular and oscillatory motion describe different paths or patterns.\nExample: Straight / circular / to-and-fro"
+          },
+          {
+            "title": "Measure carefully",
+            "body": "Record the value, unit and relevant measuring method.\nExample: Record: 7 cm; start 2 cm, end 9 cm."
+          },
+          {
+            "title": "Measure two objects",
+            "body": "Compare measurements with the same unit."
+          }
+        ],
+        "practice": [
+          {
+            "question": "Convert 2 metres to centimetres.",
+            "answer": "200 cm."
+          },
+          {
+            "question": "A ruler reads 3 cm to 11 cm. Find the length.",
+            "answer": "8 cm."
+          },
+          {
+            "question": "Which motion does a swing show?",
+            "answer": "Oscillatory motion."
+          },
+          {
+            "question": "Is a seated passenger at rest relative to the bus seat?",
+            "answer": "Yes, relative to the seat."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "class6-Science-Methods of Separation in Everyday Life",
+    "key": "g06-auto-sci-08",
+    "grade": 6,
+    "subject": "Science",
+    "chapter": "Methods of Separation in Everyday Life",
+    "topic": "Methods of Separation in Everyday Life",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Methods of Separation in Everyday Life",
+      "scenes": [
+        {
+          "title": "Why separate mixtures?",
+          "points": [
+            "Separation uses differences in components' properties."
+          ],
+          "narration": "मान लो रेत और छोटे पत्थर एक साथ मिल गए हैं। यदि हमें अलग सामग्री चाहिए तो उनके आकार में फर्क का उपयोग कर सकते हैं। मिक्सचर में एक से ज्यादा पदार्थ साथ होते हैं। अलग करने की विधि चुनने के लिए पहले घटकों और उनके गुणों को पहचानना जरूरी है। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "separation",
+            "main": "Why separate mixtures?",
+            "detail": "Separation uses differences in components' properties."
+          },
+          "pictures": [
+            "separation",
+            "sieve",
+            "filter"
+          ],
+          "visualExample": "Mixture → identify property → choose method"
+        },
+        {
+          "title": "Handpicking",
+          "points": [
+            "Handpicking removes visible pieces manually when suitable."
+          ],
+          "narration": "किसी मिश्रण में थोड़े बड़े अलग टुकड़े नजर आ रहे हों तो हाथ से अलग करना आसान हो सकता है। इसे हैंडपिकिंग कहते हैं। बहुत छोटे या बहुत ज्यादा कण हों तो यह तरीका मुश्किल हो सकता है। अनजान या खतरनाक चीजों को हाथ नहीं लगाना चाहिए। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "separation",
+            "main": "Handpicking",
+            "detail": "Handpicking removes visible pieces manually when suitable."
+          },
+          "pictures": [
+            "sieve",
+            "filter",
+            "separation"
+          ],
+          "visualExample": "Larger visible pieces → handpicking"
+        },
+        {
+          "title": "Threshing and winnowing",
+          "points": [
+            "Threshing separates grain from stalks; winnowing uses air and weight differences."
+          ],
+          "narration": "थ्रेशिंग में कटे हुए अनाज से दानों को अलग किया जाता है। विनोइंग में हवा हल्के भूसे को भारी दानों से अलग करने में उपयोगी हो सकती है। ये प्रक्रियाएं अलग हैं। खेत की मशीनों और भारी उपकरणों का संचालन बच्चों को नहीं करना चाहिए। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "separation",
+            "main": "Threshing and winnowing",
+            "detail": "Threshing separates grain from stalks; winnowing uses air and weight differences."
+          },
+          "pictures": [
+            "filter",
+            "separation",
+            "sieve"
+          ],
+          "visualExample": "Threshing: grain from stalks; winnowing: chaff from grain"
+        },
+        {
+          "title": "Sieving",
+          "points": [
+            "Sieving separates particles by size."
+          ],
+          "narration": "छलनी में छोटे छेद होते हैं। छोटे कण नीचे निकल सकते हैं और बड़े कण ऊपर रह सकते हैं। सिविंग में कणों के आकार का फर्क उपयोग होता है। यदि दोनों पदार्थ के कण समान आकार के हैं तो यह तरीका उतना उपयोगी नहीं होगा। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "separation",
+            "main": "Sieving",
+            "detail": "Sieving separates particles by size."
+          },
+          "pictures": [
+            "separation",
+            "sieve",
+            "filter"
+          ],
+          "visualExample": "Small particles pass; larger ones stay."
+        },
+        {
+          "title": "Sedimentation and decantation",
+          "points": [
+            "Heavy insoluble particles may settle; liquid can be poured off carefully."
+          ],
+          "narration": "मिट्टी और पानी के मिश्रण को शांत रखने पर कुछ भारी कण नीचे बैठ सकते हैं। इसे सेडिमेंटेशन कहते हैं। ऊपर का पानी सावधानी से अलग करना डिकैन्टेशन है। ऊपर का पानी साफ दिखे फिर भी वह पीने के लिए सुरक्षित हो, ऐसा मानना गलत हो सकता है। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "separation",
+            "main": "Sedimentation and decantation",
+            "detail": "Heavy insoluble particles may settle; liquid can be poured off carefully."
+          },
+          "pictures": [
+            "sieve",
+            "filter",
+            "separation"
+          ],
+          "visualExample": "Settle → carefully pour off liquid"
+        },
+        {
+          "title": "Filtration",
+          "points": [
+            "A filter can retain insoluble particles while liquid passes through."
+          ],
+          "narration": "फिल्टर में उचित छोटे छेद होते हैं। चाय की पत्तियों और पानी के उदाहरण में पत्तियां फिल्टर पर रह सकती हैं। घुले हुए पदार्थ सामान्य फिल्टर से अलग नहीं होते। फिल्ट्रेशन के बाद पानी पीने के लिए सुरक्षित होने की गारंटी भी नहीं होती। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "separation",
+            "main": "Filtration",
+            "detail": "A filter can retain insoluble particles while liquid passes through."
+          },
+          "pictures": [
+            "filter",
+            "separation",
+            "sieve"
+          ],
+          "visualExample": "Filter retains particles; liquid passes."
+        },
+        {
+          "title": "Evaporation and magnetic separation",
+          "points": [
+            "Use evaporation for some dissolved solids and magnets for suitable magnetic materials."
+          ],
+          "narration": "नमक वाले पानी में नमक घुला होता है। पानी के इवैपोरेशन से सॉलिड नमक पीछे रह सकता है। गर्मी वाले प्रयोग शिक्षक के डेमो तक सीमित रखो। दूसरी तरफ आयरन और रेत के कुछ मिश्रणों में मैग्नेटिक प्रॉपर्टी का उपयोग हो सकता है। तरीका पदार्थ पर निर्भर है। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "separation",
+            "main": "Evaporation and magnetic separation",
+            "detail": "Use evaporation for some dissolved solids and magnets for suitable magnetic materials."
+          },
+          "pictures": [
+            "separation",
+            "sieve",
+            "filter"
+          ],
+          "visualExample": "Dissolved salt → evaporation; suitable iron → magnet"
+        },
+        {
+          "title": "Choose a method",
+          "points": [
+            "Use the property that distinguishes the mixture's components."
+          ],
+          "narration": "अगर फर्क आकार का है तो सिविंग सोचो। अगर अघुलनशील कण लिक्विड में हैं तो फिल्ट्रेशन उपयुक्त हो सकता है। अगर एक पदार्थ मैग्नेटिक है तो मैग्नेट मदद कर सकता है। एक जटिल मिश्रण में कई स्टेप की जरूरत भी हो सकती है। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "separation",
+            "main": "Choose a method",
+            "detail": "Use the property that distinguishes the mixture's components."
+          },
+          "pictures": [
+            "sieve",
+            "filter",
+            "separation"
+          ],
+          "visualExample": "Size • insolubility • magnetism • evaporation"
+        },
+        {
+          "title": "Plan a two-step separation",
+          "points": [
+            "Choose suitable methods for an invented mixture."
+          ],
+          "narration": "कल्पना करो एक मिश्रण में बड़े साफ पत्थर, रेत और आयरन के टुकड़े हैं। सबसे पहले बड़े पत्थरों को उपयुक्त सुरक्षित तरीके से अलग करने की योजना बन सकती है। यदि बाकी रेत और आयरन के टुकड़ों में मैग्नेटिक प्रॉपर्टी का फर्क है तो शिक्षक मैग्नेट से आयरन अलग करने का डेमो दिखा सकते हैं। यहां हमने एक ही तरीका हर चीज के लिए नहीं चुना। पहले मिश्रण की जानकारी देखी और फिर हर घटक के गुण का उपयोग किया। वास्तविक अनजान पदार्थ के साथ खुद प्रयोग करने की जरूरत नहीं है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "separation",
+            "main": "Plan a two-step separation",
+            "detail": "Choose suitable methods for an invented mixture."
+          },
+          "pictures": [
+            "separation",
+            "sieve",
+            "filter"
+          ],
+          "visualExample": "Mixture → identify property → choose method"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "Sieving, if their sizes differ sufficiently."
+          ],
+          "narration": "सिविंग। छोटे कण उचित छेद से गुजरते हैं और बड़े ऊपर रह सकते हैं। समान आकार हों तो विधि प्रभावी नहीं होगी। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "separation",
+            "main": "Practice 1",
+            "detail": "Sieving, if their sizes differ sufficiently."
+          },
+          "pictures": [
+            "separation",
+            "sieve",
+            "filter"
+          ],
+          "exercise": {
+            "questionHindi": "अलग आकार के कणों को किस विधि से अलग कर सकते हैं?",
+            "prompt": "Which method separates particles of different sizes?",
+            "answer": "Sieving, if their sizes differ sufficiently.",
+            "answerHindi": "सिविंग। छोटे कण उचित छेद से गुजरते हैं और बड़े ऊपर रह सकते हैं। समान आकार हों तो विधि प्रभावी नहीं होगी। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।"
+          },
+          "quiz": {
+            "question": "Which method separates particles of different sizes?",
+            "answer": "Sieving, if their sizes differ sufficiently."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "Filtration."
+          ],
+          "narration": "फिल्ट्रेशन। पत्तियां फिल्टर पर रुक सकती हैं जबकि लिक्विड निकलता है। गर्म चाय का टेस्ट बच्चों को खुद नहीं करना चाहिए। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "separation",
+            "main": "Practice 2",
+            "detail": "Filtration."
+          },
+          "pictures": [
+            "separation",
+            "sieve",
+            "filter"
+          ],
+          "exercise": {
+            "questionHindi": "चाय की पत्तियों को लिक्विड से अलग करने की विधि कौन सी है?",
+            "prompt": "Which method removes insoluble tea leaves from liquid?",
+            "answer": "Filtration.",
+            "answerHindi": "फिल्ट्रेशन। पत्तियां फिल्टर पर रुक सकती हैं जबकि लिक्विड निकलता है। गर्म चाय का टेस्ट बच्चों को खुद नहीं करना चाहिए। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।"
+          },
+          "quiz": {
+            "question": "Which method removes insoluble tea leaves from liquid?",
+            "answer": "Filtration."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "No, dissolved salt typically passes with the water."
+          ],
+          "narration": "नहीं। घुला नमक सामान्य फिल्टर के साथ पानी में गुजर सकता है। किसी घुले पदार्थ के लिए अलग तरीका चाहिए। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "separation",
+            "main": "Practice 3",
+            "detail": "No, dissolved salt typically passes with the water."
+          },
+          "pictures": [
+            "separation",
+            "sieve",
+            "filter"
+          ],
+          "exercise": {
+            "questionHindi": "क्या साधारण फिल्टर घुले नमक को पानी से अलग कर सकता है?",
+            "prompt": "Can an ordinary filter remove dissolved salt?",
+            "answer": "No, dissolved salt typically passes with the water.",
+            "answerHindi": "नहीं। घुला नमक सामान्य फिल्टर के साथ पानी में गुजर सकता है। किसी घुले पदार्थ के लिए अलग तरीका चाहिए। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।"
+          },
+          "quiz": {
+            "question": "Can an ordinary filter remove dissolved salt?",
+            "answer": "No, dissolved salt typically passes with the water."
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "Magnetic attraction."
+          ],
+          "narration": "मैग्नेटिक अट्रैक्शन। आयरन को कई साधारण मैग्नेट आकर्षित कर सकते हैं। सुरक्षित उपकरण शिक्षक के साथ इस्तेमाल करें। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "separation",
+            "main": "Practice 4",
+            "detail": "Magnetic attraction."
+          },
+          "pictures": [
+            "separation",
+            "sieve",
+            "filter"
+          ],
+          "exercise": {
+            "questionHindi": "आयरन और रेत में आयरन अलग करने में कौन सा गुण मदद करता है?",
+            "prompt": "Which property helps separate iron from sand?",
+            "answer": "Magnetic attraction.",
+            "answerHindi": "मैग्नेटिक अट्रैक्शन। आयरन को कई साधारण मैग्नेट आकर्षित कर सकते हैं। सुरक्षित उपकरण शिक्षक के साथ इस्तेमाल करें। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।"
+          },
+          "quiz": {
+            "question": "Which property helps separate iron from sand?",
+            "answer": "Magnetic attraction."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Recall key ideas, diagrams, examples and safe study habits."
+          ],
+          "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "separation",
+            "main": "Revision checklist",
+            "detail": "Recall • Explain • Check"
+          },
+          "pictures": [
+            "separation",
+            "sieve",
+            "filter"
+          ],
+          "visualExample": "Recall → Explain → Check"
+        }
+      ],
+      "study": {
+        "summary": "NOVA Class 6 Science • Methods of Separation in Everyday Life. Original revision guide: use your prescribed textbook alongside this lesson.",
+        "sections": [
+          {
+            "title": "Why separate mixtures?",
+            "body": "Separation uses differences in components' properties.\nExample: Mixture → identify property → choose method"
+          },
+          {
+            "title": "Handpicking",
+            "body": "Handpicking removes visible pieces manually when suitable.\nExample: Larger visible pieces → handpicking"
+          },
+          {
+            "title": "Threshing and winnowing",
+            "body": "Threshing separates grain from stalks; winnowing uses air and weight differences.\nExample: Threshing: grain from stalks; winnowing: chaff from grain"
+          },
+          {
+            "title": "Sieving",
+            "body": "Sieving separates particles by size.\nExample: Small particles pass; larger ones stay."
+          },
+          {
+            "title": "Sedimentation and decantation",
+            "body": "Heavy insoluble particles may settle; liquid can be poured off carefully.\nExample: Settle → carefully pour off liquid"
+          },
+          {
+            "title": "Filtration",
+            "body": "A filter can retain insoluble particles while liquid passes through.\nExample: Filter retains particles; liquid passes."
+          },
+          {
+            "title": "Evaporation and magnetic separation",
+            "body": "Use evaporation for some dissolved solids and magnets for suitable magnetic materials.\nExample: Dissolved salt → evaporation; suitable iron → magnet"
+          },
+          {
+            "title": "Choose a method",
+            "body": "Use the property that distinguishes the mixture's components.\nExample: Size • insolubility • magnetism • evaporation"
+          },
+          {
+            "title": "Plan a two-step separation",
+            "body": "Choose suitable methods for an invented mixture."
+          }
+        ],
+        "practice": [
+          {
+            "question": "Which method separates particles of different sizes?",
+            "answer": "Sieving, if their sizes differ sufficiently."
+          },
+          {
+            "question": "Which method removes insoluble tea leaves from liquid?",
+            "answer": "Filtration."
+          },
+          {
+            "question": "Can an ordinary filter remove dissolved salt?",
+            "answer": "No, dissolved salt typically passes with the water."
+          },
+          {
+            "question": "Which property helps separate iron from sand?",
+            "answer": "Magnetic attraction."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "class6-Science-Living Creatures",
+    "key": "g06-auto-sci-12",
+    "grade": 6,
+    "subject": "Science",
+    "chapter": "Living Creatures",
+    "topic": "Living Creatures",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Living Creatures",
+      "scenes": [
+        {
+          "title": "Compare living and nonliving",
+          "points": [
+            "Life is recognised through a combination of characteristics."
+          ],
+          "narration": "आज हम जीवित और निर्जीव चीजों के फर्क को उदाहरणों से समझेंगे। पौधा और खिलौना कार दोनों में कुछ बदलाव दिखाई दे सकता है। लेकिन पौधे में आंतरिक वृद्धि और कई लाइफ प्रोसेस होती हैं। खिलौना कार का चलना मोटर से होता है। केवल एक फीचर पर फैसला मत करो। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Compare living and nonliving",
+            "detail": "Life is recognised through a combination of characteristics."
+          },
+          "pictures": [
+            "life",
+            "life-cycle",
+            "germination"
+          ],
+          "visualExample": "Compare multiple characteristics."
+        },
+        {
+          "title": "Dormant seeds",
+          "points": [
+            "Dormant living seeds may show little visible activity."
+          ],
+          "narration": "बीज लंबे समय तक शांत दिखाई दे सकता है। उसे देखकर तुरंत निर्जीव नहीं मान सकते। उचित परिस्थितियों में जीवित बीज जर्मिनेट कर सकता है। बीज की किस्म और हालत का भी असर होता है। हर बीज को अंकुरित होना ही है, ऐसा दावा सही नहीं होगा। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Dormant seeds",
+            "detail": "Dormant living seeds may show little visible activity."
+          },
+          "pictures": [
+            "life-cycle",
+            "germination",
+            "life"
+          ],
+          "visualExample": "Dormant seed ≠ necessarily nonliving"
+        },
+        {
+          "title": "Stimulus and response",
+          "points": [
+            "A stimulus is a change to which an organism can respond."
+          ],
+          "narration": "रोशनी, तापमान या दूसरी परिस्थितियों में बदलाव एक स्टिम्युलस हो सकता है। किसी जीव का उस बदलाव के प्रति व्यवहार या वृद्धि बदलना रिस्पॉन्स का उदाहरण हो सकता है। सभी जीव एक ही तरह की प्रतिक्रिया नहीं दिखाते। जीव को नुकसान पहुंचाकर प्रतिक्रिया जांचना जरूरी नहीं। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Stimulus and response",
+            "detail": "A stimulus is a change to which an organism can respond."
+          },
+          "pictures": [
+            "germination",
+            "life",
+            "life-cycle"
+          ],
+          "visualExample": "Stimulus → response"
+        },
+        {
+          "title": "Plant growth",
+          "points": [
+            "Plants develop over time and respond to conditions."
+          ],
+          "narration": "अंकुर से पौधे में नई पत्तियां विकसित हो सकती हैं। पौधे की ग्रोथ में रोशनी, पानी, तापमान और उसकी किस्म जैसे फैक्टर जुड़ सकते हैं। केवल एक दिन का निरीक्षण पूरी ग्रोथ नहीं दिखाता। समय के साथ सुरक्षित फोटो या माप की मदद से बदलाव नोट कर सकते हैं। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Plant growth",
+            "detail": "Plants develop over time and respond to conditions."
+          },
+          "pictures": [
+            "life",
+            "life-cycle",
+            "germination"
+          ],
+          "visualExample": "Observe change over time."
+        },
+        {
+          "title": "Life cycle differences",
+          "points": [
+            "Different organisms have different stages of development."
+          ],
+          "narration": "पौधे, तितली और अन्य जीवों के लाइफ साइकल अलग हो सकते हैं। तितली में अंडा, लार्वा, प्यूपा और एडल्ट सामान्य चरण हैं। बहुत सारे जीवों का लाइफ साइकल बिल्कुल ऐसा नहीं होता। प्रत्येक उदाहरण को सही जीव से जोड़ना जरूरी है। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Life cycle differences",
+            "detail": "Different organisms have different stages of development."
+          },
+          "pictures": [
+            "life-cycle",
+            "germination",
+            "life"
+          ],
+          "visualExample": "Butterfly: egg → larva → pupa → adult"
+        },
+        {
+          "title": "Energy use",
+          "points": [
+            "Living organisms use energy to maintain their life processes."
+          ],
+          "narration": "जीवों के शरीर में कई काम चलते रहते हैं। सेल्स ऊर्जा के उपयोग से जुड़े काम करते हैं। पौधे और जानवर सामग्री तथा ऊर्जा अलग तरीकों से प्राप्त कर सकते हैं। निर्जीव मशीन भी ऊर्जा उपयोग कर सकती है, लेकिन इससे वह जीवित शरीर नहीं बन जाती। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Energy use",
+            "detail": "Living organisms use energy to maintain their life processes."
+          },
+          "pictures": [
+            "germination",
+            "life",
+            "life-cycle"
+          ],
+          "visualExample": "Energy use alone does not prove life."
+        },
+        {
+          "title": "Evidence from more than one feature",
+          "points": [
+            "Explain a conclusion with multiple observations."
+          ],
+          "narration": "मान लो कोई चीज बढ़ती दिखाई देती है। हमें पूछना चाहिए कि क्या यह आंतरिक ग्रोथ है या सिर्फ बाहर से सामग्री बढ़ रही है। क्या उसमें अन्य लाइफ प्रोसेस भी हैं। निष्कर्ष के लिए अलग प्रमाणों को साथ देखना ज्यादा अच्छा है। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Evidence from more than one feature",
+            "detail": "Explain a conclusion with multiple observations."
+          },
+          "pictures": [
+            "life",
+            "life-cycle",
+            "germination"
+          ],
+          "visualExample": "Growth + response + life processes"
+        },
+        {
+          "title": "Protect living organisms",
+          "points": [
+            "Observe respectfully and avoid harmful tests."
+          ],
+          "narration": "किसी कीड़े को बंद करना या जानवर को डराना साइंस सीखने के लिए जरूरी नहीं है। सुरक्षित दूरी से देखना, उचित किताब या तस्वीर से सीखना और अभिभावक या शिक्षक से पूछना अच्छा तरीका है। जीवित चीजों का सम्मान वैज्ञानिक निरीक्षण का हिस्सा है। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Protect living organisms",
+            "detail": "Observe respectfully and avoid harmful tests."
+          },
+          "pictures": [
+            "life-cycle",
+            "germination",
+            "life"
+          ],
+          "visualExample": "Observe safely; do not harm."
+        },
+        {
+          "title": "An observation log",
+          "points": [
+            "Use evidence from a safe example over time."
+          ],
+          "narration": "एक छात्र स्कूल के पौधे को दूर से सुरक्षित तरीके से देखता है। पहले दिन नई छोटी पत्ती दिखाई देती है। कुछ दिनों बाद वह पत्ती आकार में बढ़ सकती है और दूसरी पत्ती भी विकसित हो सकती है। छात्र तारीख के साथ जो दिखाई दिया वही नोट करता है। वह इस परिणाम से यह दावा नहीं करता कि हर पौधा हर जगह उसी दर से बढ़ता है। तुलना के लिए पौधे की किस्म और पर्यावरण भी महत्वपूर्ण हो सकते हैं। इस तरह ग्रोथ, समय, निरीक्षण और सबूत का संबंध समझ आता है। किसी पौधे को काटने या उखाड़ने की जरूरत नहीं है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "An observation log",
+            "detail": "Use evidence from a safe example over time."
+          },
+          "pictures": [
+            "life",
+            "life-cycle",
+            "germination"
+          ],
+          "visualExample": "Compare multiple characteristics."
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "No; it may germinate under suitable conditions."
+          ],
+          "narration": "नहीं। वह डॉर्मेंट हो सकता है। यदि जीवित और उपयुक्त परिस्थितियों में है तो अंकुर निकल सकता है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Practice 1",
+            "detail": "No; it may germinate under suitable conditions."
+          },
+          "pictures": [
+            "life",
+            "life-cycle",
+            "germination"
+          ],
+          "exercise": {
+            "questionHindi": "क्या शांत दिखाई देने वाला बीज हमेशा मृत होता है?",
+            "prompt": "Is a dormant seed always dead?",
+            "answer": "No; it may germinate under suitable conditions.",
+            "answerHindi": "नहीं। वह डॉर्मेंट हो सकता है। यदि जीवित और उपयुक्त परिस्थितियों में है तो अंकुर निकल सकता है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।"
+          },
+          "quiz": {
+            "question": "Is a dormant seed always dead?",
+            "answer": "No; it may germinate under suitable conditions."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "A change that an organism can respond to."
+          ],
+          "narration": "ऐसा बदलाव जिसके प्रति जीव प्रतिक्रिया दिखा सकता है। उदाहरण में रोशनी जैसी पर्यावरण की स्थितियां आती हैं। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Practice 2",
+            "detail": "A change that an organism can respond to."
+          },
+          "pictures": [
+            "life",
+            "life-cycle",
+            "germination"
+          ],
+          "exercise": {
+            "questionHindi": "स्टिम्युलस क्या होता है?",
+            "prompt": "What is a stimulus?",
+            "answer": "A change that an organism can respond to.",
+            "answerHindi": "ऐसा बदलाव जिसके प्रति जीव प्रतिक्रिया दिखा सकता है। उदाहरण में रोशनी जैसी पर्यावरण की स्थितियां आती हैं। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।"
+          },
+          "quiz": {
+            "question": "What is a stimulus?",
+            "answer": "A change that an organism can respond to."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "Egg, larva, pupa, adult."
+          ],
+          "narration": "एग, लार्वा, प्यूपा और एडल्ट। अलग जीवों की वृद्धि का क्रम अलग हो सकता है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Practice 3",
+            "detail": "Egg, larva, pupa, adult."
+          },
+          "pictures": [
+            "life",
+            "life-cycle",
+            "germination"
+          ],
+          "exercise": {
+            "questionHindi": "तितली के लाइफ साइकल के सामान्य चरण बताओ।",
+            "prompt": "Name the stages of a butterfly life cycle.",
+            "answer": "Egg, larva, pupa, adult.",
+            "answerHindi": "एग, लार्वा, प्यूपा और एडल्ट। अलग जीवों की वृद्धि का क्रम अलग हो सकता है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।"
+          },
+          "quiz": {
+            "question": "Name the stages of a butterfly life cycle.",
+            "answer": "Egg, larva, pupa, adult."
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "No."
+          ],
+          "narration": "नहीं। ऊर्जा उपयोग अकेला जीवित होने का प्रमाण नहीं है। कई लाइफ प्रोसेस को साथ देखना पड़ता है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Practice 4",
+            "detail": "No."
+          },
+          "pictures": [
+            "life",
+            "life-cycle",
+            "germination"
+          ],
+          "exercise": {
+            "questionHindi": "क्या बैटरी की ऊर्जा लेने वाली मशीन जीवित होती है?",
+            "prompt": "Does energy use by a machine make it alive?",
+            "answer": "No.",
+            "answerHindi": "नहीं। ऊर्जा उपयोग अकेला जीवित होने का प्रमाण नहीं है। कई लाइफ प्रोसेस को साथ देखना पड़ता है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।"
+          },
+          "quiz": {
+            "question": "Does energy use by a machine make it alive?",
+            "answer": "No."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Recall key ideas, diagrams, examples and safe study habits."
+          ],
+          "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "life",
+            "main": "Revision checklist",
+            "detail": "Recall • Explain • Check"
+          },
+          "pictures": [
+            "life",
+            "life-cycle",
+            "germination"
+          ],
+          "visualExample": "Recall → Explain → Check"
+        }
+      ],
+      "study": {
+        "summary": "NOVA Class 6 Science • Living Creatures. Original revision guide: use your prescribed textbook alongside this lesson.",
+        "sections": [
+          {
+            "title": "Compare living and nonliving",
+            "body": "Life is recognised through a combination of characteristics.\nExample: Compare multiple characteristics."
+          },
+          {
+            "title": "Dormant seeds",
+            "body": "Dormant living seeds may show little visible activity.\nExample: Dormant seed ≠ necessarily nonliving"
+          },
+          {
+            "title": "Stimulus and response",
+            "body": "A stimulus is a change to which an organism can respond.\nExample: Stimulus → response"
+          },
+          {
+            "title": "Plant growth",
+            "body": "Plants develop over time and respond to conditions.\nExample: Observe change over time."
+          },
+          {
+            "title": "Life cycle differences",
+            "body": "Different organisms have different stages of development.\nExample: Butterfly: egg → larva → pupa → adult"
+          },
+          {
+            "title": "Energy use",
+            "body": "Living organisms use energy to maintain their life processes.\nExample: Energy use alone does not prove life."
+          },
+          {
+            "title": "Evidence from more than one feature",
+            "body": "Explain a conclusion with multiple observations.\nExample: Growth + response + life processes"
+          },
+          {
+            "title": "Protect living organisms",
+            "body": "Observe respectfully and avoid harmful tests.\nExample: Observe safely; do not harm."
+          },
+          {
+            "title": "An observation log",
+            "body": "Use evidence from a safe example over time."
+          }
+        ],
+        "practice": [
+          {
+            "question": "Is a dormant seed always dead?",
+            "answer": "No; it may germinate under suitable conditions."
+          },
+          {
+            "question": "What is a stimulus?",
+            "answer": "A change that an organism can respond to."
+          },
+          {
+            "question": "Name the stages of a butterfly life cycle.",
+            "answer": "Egg, larva, pupa, adult."
+          },
+          {
+            "question": "Does energy use by a machine make it alive?",
+            "answer": "No."
+          }
+        ]
+      }
+    }
   }
 ]
