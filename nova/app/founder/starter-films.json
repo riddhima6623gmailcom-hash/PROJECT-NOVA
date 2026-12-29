@@ -437,5 +437,38 @@
         "sha256": "26e8f6e678d10600f490cd2eb6116087745a169ac10dda096392beb4bc1a8ed2"
       }
     ]
+  },
+  "nova-6-English-Poorvi-A Friend’s Prayer": {
+    "revision": "hinglish-female-v3",
+    "durationSeconds": 564.8,
+    "bytes": 6957241,
+    "sha256": "62f1034bffe096c7c0115146662518cd7298b9f0bad29a6f55353615dc300371",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-00/film-00.part",
+        "bytes": 1572864,
+        "sha256": "f5b5f7f7686424e1eafbe1301500ab2aa32964664a35d61b84886a487d879466"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-00/film-01.part",
+        "bytes": 1572864,
+        "sha256": "02303ca2e6855f088e2505e956992345698b457e372d10c88c5eebf53b84d613"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-00/film-02.part",
+        "bytes": 1572864,
+        "sha256": "cdda34f464f18b6767b86929f4951d2ad5ba8588a41d2b88fd1f0ab202b460a4"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-00/film-03.part",
+        "bytes": 1572864,
+        "sha256": "f841d2ca1a10247354e5d14c4baca26ed1032f21b39891ddfa415bb21615a5cc"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-00/film-04.part",
+        "bytes": 665785,
+        "sha256": "ce09107778c6df0016378f832228575a87ce92673d4a31ec09d3876e43b7c0b0"
+      }
+    ]
   }
 }
