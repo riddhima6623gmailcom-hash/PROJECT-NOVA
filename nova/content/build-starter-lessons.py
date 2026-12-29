@@ -430,6 +430,7 @@ add(12,'Matrices','The Matrix Control Room','formula',[
 ('Row by column','[3 2] times column [4; 5].','22','पंक्ति में तीन और दो हैं। स्तंभ में चार और पाँच। गुणन करके एक संख्या निकालो।','तीन गुणा चार बारह और दो गुणा पाँच दस। बारह और दस का जोड़ बाईस। परिणाम एक गुणा एक है।',{'main':'3 × 4 + 2 × 5 = 22','detail':'Dot product'}),
 ('Transpose','Transpose [1 2 3; 4 5 6].','[1 4; 2 5; 3 6]','एक, दो, तीन की पहली पंक्ति और चार, पाँच, छह की दूसरी पंक्ति का परिवर्तित आव्यूह बनाओ।','पहली नई पंक्ति एक, चार। दूसरी दो, पाँच। तीसरी तीन, छह। मूल के स्तंभ नई पंक्तियाँ बन गए।',{'main':'[1 4 ; 2 5 ; 3 6]','detail':'Order becomes 3 × 2'}),
 ('Control room recap','A=[2 3; 4 5]. Find A multiplied by I₂.','[2 3; 4 5]','दो गुणा दो के आव्यूह को उसी आकार के तत्समक आव्यूह से गुणा करो। परिणाम क्या होगा?','मूल आव्यूह ही मिलेगा। हर पंक्ति का पहला स्तंभ पहले सदस्य को चुनता है और दूसरा स्तंभ दूसरे सदस्य को। दो, तीन, चार, पाँच अपरिवर्तित हैं।',{'main':'A I₂ = A','detail':'Identity preserves A'})])
+lessons.extend(json.loads((ROOT/'content/english-dew.json').read_text()))
 out=Path(os.environ['NOVA_STARTER_OUTPUT']) if os.environ.get('NOVA_STARTER_OUTPUT') else ROOT/'app/founder/starter-lessons.json'
 out.parent.mkdir(parents=True,exist_ok=True)
 out.write_text(json.dumps(lessons,ensure_ascii=False,indent=2)+'\n')
