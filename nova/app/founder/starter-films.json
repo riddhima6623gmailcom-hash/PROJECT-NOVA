@@ -2000,5 +2000,23 @@
         "sha256": "80f97f0340f58ab506c396f51a5efb516c43bec0ae513ad5cff17f888e099a2d"
       }
     ]
+  },
+  "grammar-gu-06-09": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 260.4,
+    "bytes": 2229098,
+    "sha256": "d13a0c16255f152528b4174f78e820664eb1a37d20653a793deccc9b534aeb19",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-gu-09/film-00.part",
+        "bytes": 1572864,
+        "sha256": "72a06a77d85537419ad47d5d1d892826081bcd7cdfc3c721c4d901a388de445b"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-gu-09/film-01.part",
+        "bytes": 656234,
+        "sha256": "3587ababc5bd42dd879b69202a0ca54153344a0fd058f6b5f326bf0acc702afb"
+      }
+    ]
   }
 }
