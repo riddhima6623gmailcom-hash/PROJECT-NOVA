@@ -148,6 +148,61 @@ def english_picture(d,g):
   box((cx-125,cy+90,cx+125,cy+112),'#d8a97d',4);box((cx-34,cy-96,cx+34,cy+90),'#e7c8a5',4)
   d.polygon([(cx,cy-134),(cx-34,cy-96),(cx+34,cy-96)],fill='#e7c8a5')
   d.polygon([(cx+70,cy+72),(cx+52,cy+35),(cx+70,cy+4),(cx+92,cy+42)],fill='#f7b45b')
+ elif theme in ('grammar-cards','compare','word-web','timeline','story-path','paragraph','pencil','proofread','dialogue','magnify','poem'):
+  # Original learning diagrams for language skills, with legible labels.
+  dark='#263f57'; ink='#223e54'; paper='#f4e9c9'; mint='#91d5b7'; blue='#a4cce7'; rose='#e8a9a8'
+  def label(t,px,py,size=20,c=ink):center(d,(px,py),t,size,c,True)
+  if theme=='grammar-cards':
+   for j,(t,c) in enumerate([('WORD',mint),('ROLE',blue),('USE',paper)]):
+    yy=cy-102+j*70;box((cx-125,yy,cx+125,yy+56),c,10);label(t,cx,yy+28,20)
+  elif theme=='compare':
+   for dx,t,c in [(-92,'A',mint),(92,'B',rose)]:
+    box((cx+dx-70,cy-90,cx+dx+70,cy+85),c,15);label(t,cx+dx,cy-51,36)
+    for j in range(3):line([(cx+dx-48,cy-5+j*25),(cx+dx+48,cy-5+j*25)],ink,4)
+   label('COMPARE',cx,cy+119,22,'white')
+  elif theme=='word-web':
+   nodes=[(cx-100,cy-65,'FORM'),(cx+100,cy-65,'MEANING'),(cx-100,cy+82,'USE'),(cx+100,cy+82,'SOUND')]
+   for px,py,t in nodes:line([(cx,cy+5),(px,py)],blue,5)
+   for px,py,t in nodes:
+    box((px-65,py-25,px+65,py+25),mint,9);label(t,px,py,16)
+   oval((cx-43,cy-39,cx+43,cy+47),paper);label('WORD',cx,cy+4,18)
+  elif theme in ('timeline','story-path'):
+   words=['PAST','NOW','NEXT'] if theme=='timeline' else ['START','PROBLEM','END']
+   line([(cx-140,cy+12),(cx+140,cy+12)],blue,7)
+   for j,t in enumerate(words):
+    px=cx-120+j*120;oval((px-22,cy-10,px+22,cy+34),mint if j!=1 else paper)
+    label(t,px,cy+73,17,'white')
+   for j,px in enumerate([cx-60,cx+60]):d.polygon([(px-9,cy),(px+8,cy+12),(px-9,cy+24)],fill=blue)
+   label('ORDER' if theme=='timeline' else 'PLOT',cx,cy-73,29,'white')
+  elif theme in ('paragraph','poem'):
+   box((cx-120,cy-120,cx+120,cy+120),paper,13)
+   if theme=='paragraph':
+    for j, (t,c) in enumerate([('MAIN IDEA',mint),('DETAIL',blue),('DETAIL',blue),('CLOSE',rose)]):
+     yy=cy-100+j*49;box((cx-97,yy,cx+97,yy+38),c,7);label(t,cx,yy+19,16)
+   else:
+    label('POEM',cx,cy-87,24)
+    for j,w in enumerate([140,115,140,95]):
+     yy=cy-35+j*28;line([(cx-78,yy),(cx-78+w,yy)],ink,5)
+    oval((cx+55,cy-44,cx+66,cy-33),rose);oval((cx+55,cy+12,cx+66,cy+23),rose)
+  elif theme in ('pencil','proofread'):
+   box((cx-119,cy-109,cx+98,cy+112),paper,13)
+   for j in range(5):line([(cx-84,cy-63+j*30),(cx+67,cy-63+j*30)],'#72939c',4)
+   if theme=='pencil':
+    d.polygon([(cx+27,cy+66),(cx+123,cy-90),(cx+148,cy-73),(cx+52,cy+83)],fill='#f4bb65')
+    d.polygon([(cx+27,cy+66),(cx+52,cy+83),(cx+15,cy+100)],fill=ink)
+   else:
+    for j in range(3):
+     yy=cy-58+j*30;line([(cx+17,yy),(cx+29,yy+12),(cx+56,yy-15)],'#29946b',5)
+    label('CHECK',cx,cy+91,20)
+  elif theme=='dialogue':
+   box((cx-166,cy-109,cx+42,cy-11),mint,20);d.polygon([(cx-130,cy-13),(cx-105,cy-13),(cx-135,cy+15)],fill=mint)
+   box((cx-35,cy+22,cx+166,cy+118),blue,20);d.polygon([(cx+105,cy+22),(cx+136,cy+22),(cx+142,cy-3)],fill=blue)
+   label('IDEA',cx-62,cy-60,23);label('RESPONSE',cx+65,cy+70,21)
+  else:
+   box((cx-145,cy-90,cx+59,cy+83),paper,15)
+   for j in range(4):line([(cx-115,cy-55+j*34),(cx+24,cy-55+j*34)],ink,4)
+   oval((cx-5,cy-54,cx+128,cy+79),blue);d.ellipse((cx+4,cy-45,cx+119,cy+70),outline=ink,width=8)
+   line([(cx+104,cy+57),(cx+155,cy+111)],ink,15);label('CLUE',cx+61,cy+13,22)
  elif theme=='clock':
   oval((cx-105,cy-105,cx+105,cy+105),'#f7efda')
   for i in range(12):
@@ -266,7 +321,7 @@ def window_slide(l,s,i,beat,phase='concept'):
  art=Image.new('RGB',(W,H),'#192d48')
  english_picture(ImageDraw.Draw(art),{'picture':theme})
  art=art.crop((110,208,521,539))
- text=s['exercise']['answer'] if phase=='answer' else s['points'][0]
+ text=s['exercise']['answer'] if phase=='answer' else (s.get('visualExample',s['points'][0]) if beat%3==1 else s['points'][0])
  if beat%3==0:
   art=art.resize((492,396),Image.Resampling.LANCZOS);im.paste(art,(78,187))
   d.rounded_rectangle((596,222,1193,543),22,fill='#243c56',outline=color,width=2)
@@ -275,7 +330,7 @@ def window_slide(l,s,i,beat,phase='concept'):
  elif beat%3==1:
   art=art.resize((450,362),Image.Resampling.LANCZOS);im.paste(art,(730,211))
   d.rounded_rectangle((85,221,692,538),22,fill='#273d50')
-  d.text((117,246),'REMEMBER',font=font(20,True),fill=color)
+  d.text((117,246),('EXAMPLE' if phase!='answer' and s.get('visualExample') else 'REMEMBER'),font=font(20,True),fill=color)
   wrap(d,text,117,304,540,39,'white',True)
  else:
   art=art.resize((348,280),Image.Resampling.LANCZOS);im.paste(art,(466,183))
