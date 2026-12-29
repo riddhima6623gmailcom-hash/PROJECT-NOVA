@@ -13664,5 +13664,1130 @@
         ]
       }
     }
+  },
+  {
+    "id": "nova-6-Science-Curiosity-Mindful Eating: A Path to a Healthy Body",
+    "key": "g06-auto-sci-02",
+    "grade": 6,
+    "subject": "Science",
+    "chapter": "Mindful Eating: A Path to a Healthy Body",
+    "topic": "Mindful Eating: A Path to a Healthy Body",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Mindful Eating: A Path to a Healthy Body",
+      "scenes": [
+        {
+          "title": "Food and daily life",
+          "points": [
+            "Food provides energy and materials needed by the body."
+          ],
+          "narration": "हम रोज अलग तरह का खाना खाते हैं। खाना शरीर को ऊर्जा और बढ़ने तथा काम करने के लिए जरूरी चीजें देता है। इस पाठ का उद्देश्य भोजन के बारे में वैज्ञानिक समझ बनाना है। किसी एक भोजन को जादुई नहीं मानना और अपनी पसंद या संस्कृति के आधार पर दूसरों के भोजन का मजाक नहीं बनाना जरूरी है। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Food and daily life",
+            "detail": "Food provides energy and materials needed by the body."
+          },
+          "pictures": [
+            "food",
+            "nutrients",
+            "label"
+          ],
+          "visualExample": "Food supports everyday activities."
+        },
+        {
+          "title": "Carbohydrates and fats",
+          "points": [
+            "Carbohydrates and fats supply energy; fats also have other roles."
+          ],
+          "narration": "कार्बोहाइड्रेट शरीर को ऊर्जा देने वाले न्यूट्रिएंट में से एक हैं। चावल, रोटी और कई अनाज में कार्बोहाइड्रेट होते हैं। फैट भी ऊर्जा देता है और शरीर के कई कामों में भूमिका निभाता है। अलग खाने में एक से ज्यादा न्यूट्रिएंट हो सकते हैं। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Carbohydrates and fats",
+            "detail": "Carbohydrates and fats supply energy; fats also have other roles."
+          },
+          "pictures": [
+            "nutrients",
+            "label",
+            "food"
+          ],
+          "visualExample": "Grains and other foods contain nutrients."
+        },
+        {
+          "title": "Proteins",
+          "points": [
+            "Proteins support growth and repair."
+          ],
+          "narration": "प्रोटीन शरीर की वृद्धि और ऊतकों की मरम्मत के लिए जरूरी पोषक तत्वों में शामिल हैं। दाल, बीन्स, दूध, अंडे और अन्य खाने में प्रोटीन मिल सकता है। किसी एक चीज में केवल प्रोटीन ही हो ऐसा जरूरी नहीं है। उदाहरण के लिए दाल में अन्य पोषक तत्व भी होते हैं। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Proteins",
+            "detail": "Proteins support growth and repair."
+          },
+          "pictures": [
+            "label",
+            "food",
+            "nutrients"
+          ],
+          "visualExample": "Protein sources vary across diets."
+        },
+        {
+          "title": "Vitamins and minerals",
+          "points": [
+            "Vitamins and minerals support normal body functions."
+          ],
+          "narration": "विटामिन और मिनरल शरीर के सामान्य कामों में अलग भूमिकाएं निभाते हैं। विभिन्न खाने में अलग पोषक तत्व होते हैं। फल, सब्जियां, अनाज और अन्य खाद्य पदार्थ अलग योगदान दे सकते हैं। किसी पोषक तत्व की कमी या बीमारी में खुद से इलाज तय करना सही नहीं है। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Vitamins and minerals",
+            "detail": "Vitamins and minerals support normal body functions."
+          },
+          "pictures": [
+            "food",
+            "nutrients",
+            "label"
+          ],
+          "visualExample": "Varied foods provide different nutrients."
+        },
+        {
+          "title": "Fibre and water",
+          "points": [
+            "Fibre and water have important roles in normal body function."
+          ],
+          "narration": "फाइबर कई पौधों से मिलने वाले खाने में होता है और सामान्य पाचन में भूमिका निभाता है। पानी भी शरीर के सामान्य कामों के लिए आवश्यक है। शरीर की जरूरतें उम्र, गतिविधि और परिस्थितियों के अनुसार अलग होती हैं। यहां हम विज्ञान का सिद्धांत समझ रहे हैं, कोई व्यक्तिगत भोजन योजना नहीं बना रहे। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Fibre and water",
+            "detail": "Fibre and water have important roles in normal body function."
+          },
+          "pictures": [
+            "nutrients",
+            "label",
+            "food"
+          ],
+          "visualExample": "Fibre + water: normal body functions"
+        },
+        {
+          "title": "Variety and food culture",
+          "points": [
+            "Food variety can include different cultural choices."
+          ],
+          "narration": "अलग घरों में अलग तरह के खाने बनाए जाते हैं। कोई चावल खाता है, कोई रोटी, कोई इडली या ढोकला। भोजन के नाम देखकर यह तय नहीं करना चाहिए कि किसी का खाना अच्छा या बुरा है। पोषक तत्वों की विविधता और भोजन की उपलब्धता पर सोचो। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Variety and food culture",
+            "detail": "Food variety can include different cultural choices."
+          },
+          "pictures": [
+            "label",
+            "food",
+            "nutrients"
+          ],
+          "visualExample": "Different meals can provide a variety of nutrients."
+        },
+        {
+          "title": "Food labels and hygiene",
+          "points": [
+            "Food labels convey information; hygiene helps protect food."
+          ],
+          "narration": "पैकेट पर लिखी सामग्री, तारीख और स्टोरेज की जानकारी पढ़ना उपयोगी स्किल है। खाने से पहले हाथ धोना और खाना साफ तरीके से रखना सामान्य स्वच्छता के उदाहरण हैं। एक्सपायरी डेट और पैकेट की हालत के बारे में संदेह हो तो जिम्मेदार बड़े व्यक्ति से पूछो। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Food labels and hygiene",
+            "detail": "Food labels convey information; hygiene helps protect food."
+          },
+          "pictures": [
+            "food",
+            "nutrients",
+            "label"
+          ],
+          "visualExample": "Read ingredients and storage instructions."
+        },
+        {
+          "title": "Mindful habits",
+          "points": [
+            "Notice food, enjoy meals and respect individual needs."
+          ],
+          "narration": "माइंडफुल ईटिंग का सामान्य विचार खाने पर ध्यान देना और अपने अनुभव को समझना है। इसे वजन या खाने पर सख्त पाबंदी लगाने से मत जोड़ो। हर विद्यार्थी की जरूरत अलग हो सकती है। भूख और खाने के बारे में चिंता हो तो किसी भरोसेमंद बड़े या योग्य विशेषज्ञ से बात करना अच्छा है। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Mindful habits",
+            "detail": "Notice food, enjoy meals and respect individual needs."
+          },
+          "pictures": [
+            "nutrients",
+            "label",
+            "food"
+          ],
+          "visualExample": "Enjoy food; avoid judging others."
+        },
+        {
+          "title": "Compare fictional meals",
+          "points": [
+            "Recognise different nutrient sources without prescribing a diet."
+          ],
+          "narration": "एक क्लास की एक्टिविटी में अलग घरों के कुछ काल्पनिक भोजन के नाम लिखे गए। एक में चावल और दाल है, दूसरे में रोटी और सब्जी है, तीसरे में इडली और सांभर है। इनमें मौजूद सामग्री के आधार पर अलग न्यूट्रिएंट के स्रोत पहचानने की कोशिश करते हैं। इसका उद्देश्य किसी बच्चे की प्लेट को रैंक करना नहीं है। अलग संस्कृति, उपलब्धता और व्यक्तिगत जरूरतों के कारण खाना अलग हो सकता है। हम साइंस के विचार समझ सकते हैं और खाने के बारे में सम्मानजनक भाषा इस्तेमाल कर सकते हैं। अपनी किताब के पोषक तत्वों के चार्ट से तुलना करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Compare fictional meals",
+            "detail": "Recognise different nutrient sources without prescribing a diet."
+          },
+          "pictures": [
+            "food",
+            "nutrients",
+            "label"
+          ],
+          "visualExample": "Food supports everyday activities."
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "Protein is one nutrient involved in growth and repair."
+          ],
+          "narration": "प्रोटीन। दाल और अन्य अलग खाद्य पदार्थ इसके स्रोत हो सकते हैं। एक भोजन में कई पोषक तत्व भी हो सकते हैं। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Practice 1",
+            "detail": "Protein is one nutrient involved in growth and repair."
+          },
+          "pictures": [
+            "food",
+            "nutrients",
+            "label"
+          ],
+          "exercise": {
+            "questionHindi": "ग्रोथ और रिपेयर में कौन सा न्यूट्रिएंट भूमिका निभाता है?",
+            "prompt": "Which nutrient supports growth and repair?",
+            "answer": "Protein is one nutrient involved in growth and repair.",
+            "answerHindi": "प्रोटीन। दाल और अन्य अलग खाद्य पदार्थ इसके स्रोत हो सकते हैं। एक भोजन में कई पोषक तत्व भी हो सकते हैं। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।"
+          },
+          "quiz": {
+            "question": "Which nutrient supports growth and repair?",
+            "answer": "Protein is one nutrient involved in growth and repair."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "Foods provide different nutrients and functions."
+          ],
+          "narration": "क्योंकि खाने में अलग पोषक तत्व और शरीर में अलग भूमिकाएं हो सकती हैं। इसे किसी व्यक्ति की पसंद की आलोचना से नहीं जोड़ना चाहिए। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Practice 2",
+            "detail": "Foods provide different nutrients and functions."
+          },
+          "pictures": [
+            "food",
+            "nutrients",
+            "label"
+          ],
+          "exercise": {
+            "questionHindi": "अलग तरह के खाद्य पदार्थों के बारे में क्यों पढ़ते हैं?",
+            "prompt": "Why learn about different food groups?",
+            "answer": "Foods provide different nutrients and functions.",
+            "answerHindi": "क्योंकि खाने में अलग पोषक तत्व और शरीर में अलग भूमिकाएं हो सकती हैं। इसे किसी व्यक्ति की पसंद की आलोचना से नहीं जोड़ना चाहिए। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।"
+          },
+          "quiz": {
+            "question": "Why learn about different food groups?",
+            "answer": "Foods provide different nutrients and functions."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "Ingredients, date and storage information."
+          ],
+          "narration": "इंग्रीडिएंट्स, तारीख और स्टोरेज की जानकारी। इसे जिम्मेदार बड़े व्यक्ति की मदद से पढ़ सकते हैं। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Practice 3",
+            "detail": "Ingredients, date and storage information."
+          },
+          "pictures": [
+            "food",
+            "nutrients",
+            "label"
+          ],
+          "exercise": {
+            "questionHindi": "फूड पैकेट का लेबल क्या बता सकता है?",
+            "prompt": "What can a packaged-food label tell us?",
+            "answer": "Ingredients, date and storage information.",
+            "answerHindi": "इंग्रीडिएंट्स, तारीख और स्टोरेज की जानकारी। इसे जिम्मेदार बड़े व्यक्ति की मदद से पढ़ सकते हैं। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।"
+          },
+          "quiz": {
+            "question": "What can a packaged-food label tell us?",
+            "answer": "Ingredients, date and storage information."
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "No; health concerns need appropriate advice."
+          ],
+          "narration": "नहीं। भोजन में पोषक तत्व होते हैं लेकिन कोई एक खाना हर बीमारी का इलाज नहीं है। स्वास्थ्य की समस्या में योग्य मदद जरूरी है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Practice 4",
+            "detail": "No; health concerns need appropriate advice."
+          },
+          "pictures": [
+            "food",
+            "nutrients",
+            "label"
+          ],
+          "exercise": {
+            "questionHindi": "क्या एक प्रकार का खाना सब स्वास्थ्य समस्याओं का इलाज है?",
+            "prompt": "Should one food be treated as a cure for all health problems?",
+            "answer": "No; health concerns need appropriate advice.",
+            "answerHindi": "नहीं। भोजन में पोषक तत्व होते हैं लेकिन कोई एक खाना हर बीमारी का इलाज नहीं है। स्वास्थ्य की समस्या में योग्य मदद जरूरी है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।"
+          },
+          "quiz": {
+            "question": "Should one food be treated as a cure for all health problems?",
+            "answer": "No; health concerns need appropriate advice."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Recall key ideas, diagrams, examples and safe study habits."
+          ],
+          "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Revision checklist",
+            "detail": "Recall • Explain • Check"
+          },
+          "pictures": [
+            "food",
+            "nutrients",
+            "label"
+          ],
+          "visualExample": "Recall → Explain → Check"
+        }
+      ],
+      "study": {
+        "summary": "NOVA Class 6 Science • Mindful Eating: A Path to a Healthy Body. Original revision guide: use your prescribed textbook alongside this lesson.",
+        "sections": [
+          {
+            "title": "Food and daily life",
+            "body": "Food provides energy and materials needed by the body.\nExample: Food supports everyday activities."
+          },
+          {
+            "title": "Carbohydrates and fats",
+            "body": "Carbohydrates and fats supply energy; fats also have other roles.\nExample: Grains and other foods contain nutrients."
+          },
+          {
+            "title": "Proteins",
+            "body": "Proteins support growth and repair.\nExample: Protein sources vary across diets."
+          },
+          {
+            "title": "Vitamins and minerals",
+            "body": "Vitamins and minerals support normal body functions.\nExample: Varied foods provide different nutrients."
+          },
+          {
+            "title": "Fibre and water",
+            "body": "Fibre and water have important roles in normal body function.\nExample: Fibre + water: normal body functions"
+          },
+          {
+            "title": "Variety and food culture",
+            "body": "Food variety can include different cultural choices.\nExample: Different meals can provide a variety of nutrients."
+          },
+          {
+            "title": "Food labels and hygiene",
+            "body": "Food labels convey information; hygiene helps protect food.\nExample: Read ingredients and storage instructions."
+          },
+          {
+            "title": "Mindful habits",
+            "body": "Notice food, enjoy meals and respect individual needs.\nExample: Enjoy food; avoid judging others."
+          },
+          {
+            "title": "Compare fictional meals",
+            "body": "Recognise different nutrient sources without prescribing a diet."
+          }
+        ],
+        "practice": [
+          {
+            "question": "Which nutrient supports growth and repair?",
+            "answer": "Protein is one nutrient involved in growth and repair."
+          },
+          {
+            "question": "Why learn about different food groups?",
+            "answer": "Foods provide different nutrients and functions."
+          },
+          {
+            "question": "What can a packaged-food label tell us?",
+            "answer": "Ingredients, date and storage information."
+          },
+          {
+            "question": "Should one food be treated as a cure for all health problems?",
+            "answer": "No; health concerns need appropriate advice."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "class6-Science-Temperature and its Measurement",
+    "key": "g06-auto-sci-06",
+    "grade": 6,
+    "subject": "Science",
+    "chapter": "Temperature and its Measurement",
+    "topic": "Temperature and its Measurement",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Temperature and its Measurement",
+      "scenes": [
+        {
+          "title": "Hot and cold",
+          "points": [
+            "Temperature describes how hot or cold something is."
+          ],
+          "narration": "कभी पानी ठंडा और कभी गर्म लगता है। तापमान हमें गर्म या ठंडा होने की मात्रा के बारे में संख्या देता है। केवल हाथ से अंदाजा हमेशा भरोसेमंद नहीं होता। गर्म वस्तु को छूना खतरनाक भी हो सकता है। तापमान मापने के लिए सही उपकरण इस्तेमाल करते हैं। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "temperature",
+            "main": "Hot and cold",
+            "detail": "Temperature describes how hot or cold something is."
+          },
+          "pictures": [
+            "temperature",
+            "scale",
+            "chart"
+          ],
+          "visualExample": "Temperature is measured with a thermometer."
+        },
+        {
+          "title": "Why sensations can differ",
+          "points": [
+            "Touch is subjective; use an appropriate thermometer."
+          ],
+          "narration": "अगर एक हाथ पहले ठंडी जगह में था और दूसरा सामान्य जगह में, तो समान वातावरण अलग महसूस हो सकता है। उदाहरण से पता चलता है कि महसूस करना तुलना के लिए पर्याप्त नहीं है। हम वास्तविक टेस्ट में गर्म या ठंडी चीजों को छूकर जोखिम नहीं लेते। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "temperature",
+            "main": "Why sensations can differ",
+            "detail": "Touch is subjective; use an appropriate thermometer."
+          },
+          "pictures": [
+            "scale",
+            "chart",
+            "temperature"
+          ],
+          "visualExample": "Feeling ≠ reliable measurement"
+        },
+        {
+          "title": "Temperature scales",
+          "points": [
+            "Celsius is commonly used in school measurements."
+          ],
+          "narration": "डिग्री सेल्सियस तापमान लिखने की आम यूनिट है। जैसे बीस डिग्री सेल्सियस एक संभावित तापमान की रीडिंग है। दूसरे स्केल भी होते हैं। संख्या के साथ स्केल लिखना जरूरी है वरना बीस किस यूनिट में है यह साफ नहीं होगा। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "temperature",
+            "main": "Temperature scales",
+            "detail": "Celsius is commonly used in school measurements."
+          },
+          "pictures": [
+            "chart",
+            "temperature",
+            "scale"
+          ],
+          "visualExample": "20 °C"
+        },
+        {
+          "title": "Digital clinical thermometer",
+          "points": [
+            "Clinical thermometers are designed for body temperature."
+          ],
+          "narration": "क्लिनिकल थर्मामीटर शरीर का तापमान मापने के लिए बनाया जाता है। डिजिटल उपकरण की स्क्रीन पर रीडिंग दिखाई दे सकती है। उपकरण के निर्देश और किसी भरोसेमंद बड़े की मदद जरूरी है। शरीर के तापमान से बीमारी की खुद जांच या इलाज तय नहीं करना चाहिए। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "temperature",
+            "main": "Digital clinical thermometer",
+            "detail": "Clinical thermometers are designed for body temperature."
+          },
+          "pictures": [
+            "temperature",
+            "scale",
+            "chart"
+          ],
+          "visualExample": "Clinical: body temperature"
+        },
+        {
+          "title": "Laboratory thermometer",
+          "points": [
+            "Use a suitable lab thermometer under teacher supervision."
+          ],
+          "narration": "लैब थर्मामीटर प्रयोग में पदार्थ का तापमान मापने के लिए अलग रेंज में बनाया जा सकता है। उपकरण की रेंज और निर्देश देखना जरूरी है। मर्करी वाले टूटने योग्य उपकरण से बच्चों को प्रयोग नहीं करना चाहिए। डिजिटल या सुरक्षित स्कूल उपकरण शिक्षक की निगरानी में इस्तेमाल करें। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "temperature",
+            "main": "Laboratory thermometer",
+            "detail": "Use a suitable lab thermometer under teacher supervision."
+          },
+          "pictures": [
+            "scale",
+            "chart",
+            "temperature"
+          ],
+          "visualExample": "Laboratory: appropriate temperature range"
+        },
+        {
+          "title": "Read a scale",
+          "points": [
+            "Identify the interval and read the indicated mark."
+          ],
+          "narration": "अगर किसी चित्र में दस से बीस तक पांच बराबर हिस्से हैं, तो हर हिस्सा दो डिग्री सेल्सियस का है। रीडिंग लेते समय पहले निशानों का अंतर समझो। सही दिशा से निशान पढ़ो। डिजिटल स्क्रीन में संख्या और यूनिट दोनों देखो। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "temperature",
+            "main": "Read a scale",
+            "detail": "Identify the interval and read the indicated mark."
+          },
+          "pictures": [
+            "chart",
+            "temperature",
+            "scale"
+          ],
+          "visualExample": "10 → 12 → 14 → 16 → 18 → 20 °C"
+        },
+        {
+          "title": "Temperature and heat",
+          "points": [
+            "Temperature and thermal energy are related but not identical."
+          ],
+          "narration": "एक बड़े बर्तन और छोटे कप में पानी का तापमान समान हो सकता है। लेकिन पानी की मात्रा अलग है। तापमान अकेले कुल थर्मल एनर्जी नहीं बताता। इस उम्र में जरूरी फर्क समझो कि तापमान गर्मी या ठंडक की माप है और ऊर्जा की अवधारणा उससे संबंधित लेकिन अलग है। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "temperature",
+            "main": "Temperature and heat",
+            "detail": "Temperature and thermal energy are related but not identical."
+          },
+          "pictures": [
+            "temperature",
+            "scale",
+            "chart"
+          ],
+          "visualExample": "Same temperature; different amounts of water."
+        },
+        {
+          "title": "Record safely",
+          "points": [
+            "Use appropriate equipment and record the scale and value."
+          ],
+          "narration": "रीडिंग का नंबर, यूनिट और उपकरण का प्रकार नोट करो। अगर शिक्षक तापमान में बदलाव का डेमो दिखाते हैं तो पहले और बाद की रीडिंग अलग लिख सकते हो। बच्चों को उबलते पानी, आग या गर्म उपकरण से खुद प्रयोग नहीं करना चाहिए। सुरक्षा सबसे पहले है। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "temperature",
+            "main": "Record safely",
+            "detail": "Use appropriate equipment and record the scale and value."
+          },
+          "pictures": [
+            "scale",
+            "chart",
+            "temperature"
+          ],
+          "visualExample": "Record value + scale + conditions."
+        },
+        {
+          "title": "Read a temperature chart",
+          "points": [
+            "Use numbers and units to compare fictional readings."
+          ],
+          "narration": "एक काल्पनिक चार्ट में सुबह क्लासरूम की रीडिंग बाईस डिग्री सेल्सियस और दोपहर में छब्बीस डिग्री सेल्सियस है। तुलना में दोपहर की रीडिंग चार डिग्री अधिक है। यह मत लिखो कि सुबह दोपहर से चार गुना ठंडी थी। सेल्सियस में यह केवल तापमान का अंतर है। इसी चार्ट में रीडिंग के समय और जगह भी लिख सकते हैं ताकि तुलना स्पष्ट हो। असली तापमान बदलने के कई कारण हो सकते हैं। बिना जांच कोई कारण निश्चित मत मानो। इस तरह स्केल, तुलना और सही रिकॉर्ड का अभ्यास होता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "temperature",
+            "main": "Read a temperature chart",
+            "detail": "Use numbers and units to compare fictional readings."
+          },
+          "pictures": [
+            "temperature",
+            "scale",
+            "chart"
+          ],
+          "visualExample": "Temperature is measured with a thermometer."
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "Touch can be misleading and may be unsafe."
+          ],
+          "narration": "महसूस करना अलग अलग हो सकता है और गर्म वस्तु को छूना खतरनाक हो सकता है। सही उपकरण संख्या और स्केल के साथ माप देता है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "temperature",
+            "main": "Practice 1",
+            "detail": "Touch can be misleading and may be unsafe."
+          },
+          "pictures": [
+            "temperature",
+            "scale",
+            "chart"
+          ],
+          "exercise": {
+            "questionHindi": "तापमान के लिए हाथ की जगह थर्मामीटर क्यों इस्तेमाल करते हैं?",
+            "prompt": "Why use a thermometer rather than touch?",
+            "answer": "Touch can be misleading and may be unsafe.",
+            "answerHindi": "महसूस करना अलग अलग हो सकता है और गर्म वस्तु को छूना खतरनाक हो सकता है। सही उपकरण संख्या और स्केल के साथ माप देता है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।"
+          },
+          "quiz": {
+            "question": "Why use a thermometer rather than touch?",
+            "answer": "Touch can be misleading and may be unsafe."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "Degree Celsius."
+          ],
+          "narration": "डिग्री सेल्सियस। नंबर के साथ यूनिट लिखना जरूरी है ताकि रीडिंग का अर्थ स्पष्ट हो। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "temperature",
+            "main": "Practice 2",
+            "detail": "Degree Celsius."
+          },
+          "pictures": [
+            "temperature",
+            "scale",
+            "chart"
+          ],
+          "exercise": {
+            "questionHindi": "डिग्री सी किस तापमान स्केल का संकेत है?",
+            "prompt": "What unit is shown as °C?",
+            "answer": "Degree Celsius.",
+            "answerHindi": "डिग्री सेल्सियस। नंबर के साथ यूनिट लिखना जरूरी है ताकि रीडिंग का अर्थ स्पष्ट हो। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।"
+          },
+          "quiz": {
+            "question": "What unit is shown as °C?",
+            "answer": "Degree Celsius."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "A clinical thermometer."
+          ],
+          "narration": "क्लिनिकल थर्मामीटर। इसका इस्तेमाल निर्देश और जिम्मेदार बड़े की मदद से करना चाहिए। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "temperature",
+            "main": "Practice 3",
+            "detail": "A clinical thermometer."
+          },
+          "pictures": [
+            "temperature",
+            "scale",
+            "chart"
+          ],
+          "exercise": {
+            "questionHindi": "शरीर के तापमान के लिए कौन सा थर्मामीटर डिजाइन किया जाता है?",
+            "prompt": "Which thermometer is designed for body temperature?",
+            "answer": "A clinical thermometer.",
+            "answerHindi": "क्लिनिकल थर्मामीटर। इसका इस्तेमाल निर्देश और जिम्मेदार बड़े की मदद से करना चाहिए। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।"
+          },
+          "quiz": {
+            "question": "Which thermometer is designed for body temperature?",
+            "answer": "A clinical thermometer."
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "2 °C."
+          ],
+          "narration": "बीस में से दस घटाने पर दस मिलता है। इसे पांच से भाग देने पर दो डिग्री सेल्सियस मिलता है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "temperature",
+            "main": "Practice 4",
+            "detail": "2 °C."
+          },
+          "pictures": [
+            "temperature",
+            "scale",
+            "chart"
+          ],
+          "exercise": {
+            "questionHindi": "दस से बीस डिग्री के बीच पांच बराबर भाग हैं। एक भाग कितना है?",
+            "prompt": "Five equal intervals from 10 to 20 °C; one interval?",
+            "answer": "2 °C.",
+            "answerHindi": "बीस में से दस घटाने पर दस मिलता है। इसे पांच से भाग देने पर दो डिग्री सेल्सियस मिलता है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।"
+          },
+          "quiz": {
+            "question": "Five equal intervals from 10 to 20 °C; one interval?",
+            "answer": "2 °C."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Recall key ideas, diagrams, examples and safe study habits."
+          ],
+          "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "temperature",
+            "main": "Revision checklist",
+            "detail": "Recall • Explain • Check"
+          },
+          "pictures": [
+            "temperature",
+            "scale",
+            "chart"
+          ],
+          "visualExample": "Recall → Explain → Check"
+        }
+      ],
+      "study": {
+        "summary": "NOVA Class 6 Science • Temperature and its Measurement. Original revision guide: use your prescribed textbook alongside this lesson.",
+        "sections": [
+          {
+            "title": "Hot and cold",
+            "body": "Temperature describes how hot or cold something is.\nExample: Temperature is measured with a thermometer."
+          },
+          {
+            "title": "Why sensations can differ",
+            "body": "Touch is subjective; use an appropriate thermometer.\nExample: Feeling ≠ reliable measurement"
+          },
+          {
+            "title": "Temperature scales",
+            "body": "Celsius is commonly used in school measurements.\nExample: 20 °C"
+          },
+          {
+            "title": "Digital clinical thermometer",
+            "body": "Clinical thermometers are designed for body temperature.\nExample: Clinical: body temperature"
+          },
+          {
+            "title": "Laboratory thermometer",
+            "body": "Use a suitable lab thermometer under teacher supervision.\nExample: Laboratory: appropriate temperature range"
+          },
+          {
+            "title": "Read a scale",
+            "body": "Identify the interval and read the indicated mark.\nExample: 10 → 12 → 14 → 16 → 18 → 20 °C"
+          },
+          {
+            "title": "Temperature and heat",
+            "body": "Temperature and thermal energy are related but not identical.\nExample: Same temperature; different amounts of water."
+          },
+          {
+            "title": "Record safely",
+            "body": "Use appropriate equipment and record the scale and value.\nExample: Record value + scale + conditions."
+          },
+          {
+            "title": "Read a temperature chart",
+            "body": "Use numbers and units to compare fictional readings."
+          }
+        ],
+        "practice": [
+          {
+            "question": "Why use a thermometer rather than touch?",
+            "answer": "Touch can be misleading and may be unsafe."
+          },
+          {
+            "question": "What unit is shown as °C?",
+            "answer": "Degree Celsius."
+          },
+          {
+            "question": "Which thermometer is designed for body temperature?",
+            "answer": "A clinical thermometer."
+          },
+          {
+            "question": "Five equal intervals from 10 to 20 °C; one interval?",
+            "answer": "2 °C."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "class6-Science-Nature's Treasures",
+    "key": "g06-auto-sci-10",
+    "grade": 6,
+    "subject": "Science",
+    "chapter": "Nature’s Treasures",
+    "topic": "Nature’s Treasures",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Nature’s Treasures",
+      "scenes": [
+        {
+          "title": "Natural resources",
+          "points": [
+            "Natural resources come from the environment and support life and human activities."
+          ],
+          "narration": "प्रकृति से हवा, पानी, मिट्टी, पौधे, मेटल के स्रोत और सूर्य की ऊर्जा जैसी चीजें मिलती हैं। इन्हें नैचरल रिसोर्सेज कह सकते हैं। कुछ जीवों की जरूरत हैं और कुछ हमारे दैनिक काम में उपयोग होती हैं। इन संसाधनों का सही समझदारी से उपयोग करना महत्वपूर्ण है। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "Natural resources",
+            "detail": "Natural resources come from the environment and support life and human activities."
+          },
+          "pictures": [
+            "nature",
+            "resources",
+            "soil"
+          ],
+          "visualExample": "Air • water • soil • sunlight • minerals"
+        },
+        {
+          "title": "Air",
+          "points": [
+            "Air is a mixture of gases and supports many life processes."
+          ],
+          "narration": "हवा में अलग तरह की गैसें होती हैं। ऑक्सीजन कई जीवों के रेस्पिरेशन में भूमिका निभाती है। कार्बन डाइऑक्साइड हरे पौधों की फोटोसिंथेसिस में एक जरूरी पदार्थ है। हवा केवल एक गैस नहीं है। धुआं और प्रदूषण हवा की गुणवत्ता खराब कर सकते हैं। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "Air",
+            "detail": "Air is a mixture of gases and supports many life processes."
+          },
+          "pictures": [
+            "resources",
+            "soil",
+            "nature"
+          ],
+          "visualExample": "Air is a mixture of gases."
+        },
+        {
+          "title": "Water",
+          "points": [
+            "Water is essential for life; usable clean water is not equally available everywhere."
+          ],
+          "narration": "पानी जीवों के शरीर और पर्यावरण में अनेक भूमिकाएं निभाता है। धरती पर बहुत पानी होने के बावजूद इस्तेमाल करने योग्य साफ पानी सभी जगह समान मात्रा में नहीं मिलता। साफ पानी के स्रोतों की रक्षा करना, रिसाव की सूचना देना और पानी का जिम्मेदार उपयोग करना उपयोगी है। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "Water",
+            "detail": "Water is essential for life; usable clean water is not equally available everywhere."
+          },
+          "pictures": [
+            "soil",
+            "nature",
+            "resources"
+          ],
+          "visualExample": "Protect accessible clean water."
+        },
+        {
+          "title": "Soil",
+          "points": [
+            "Soil supports plant growth and contains interacting components."
+          ],
+          "narration": "मिट्टी में खनिज कण, जैविक सामग्री, हवा और पानी जैसे घटक हो सकते हैं। अलग मिट्टियां अलग गुण दिखाती हैं। पौधों की जड़ें मिट्टी से जुड़ी रहती हैं और कई जीव मिट्टी में रहते हैं। मिट्टी की ऊपरी परत कटाव से प्रभावित हो सकती है। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "Soil",
+            "detail": "Soil supports plant growth and contains interacting components."
+          },
+          "pictures": [
+            "nature",
+            "resources",
+            "soil"
+          ],
+          "visualExample": "Soil = mineral particles + organic matter + air + water"
+        },
+        {
+          "title": "Forests and biodiversity",
+          "points": [
+            "Forests support habitats and ecological processes."
+          ],
+          "narration": "जंगल अनेक जीवों के रहने की जगह हो सकते हैं। पौधे हवा, पानी के चक्र और मिट्टी से जुड़े कई प्राकृतिक कामों में भूमिका निभाते हैं। जंगल को केवल लकड़ी का स्रोत समझना अधूरा है। अलग वन और स्थानीय पर्यावरण की जरूरतें अलग हो सकती हैं। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "Forests and biodiversity",
+            "detail": "Forests support habitats and ecological processes."
+          },
+          "pictures": [
+            "resources",
+            "soil",
+            "nature"
+          ],
+          "visualExample": "Forests provide habitats."
+        },
+        {
+          "title": "Renewable resources",
+          "points": [
+            "Renewable resources can replenish on relevant time scales."
+          ],
+          "narration": "सूरज की ऊर्जा और हवा से मिलने वाली ऊर्जा के स्रोत ऐसे उदाहरण हैं जिन्हें मानव समय के पैमाने पर फिर उपलब्ध माना जाता है। लेकिन नवीकरणीय संसाधन का उपयोग भी जिम्मेदारी से करना चाहिए। जंगल और पानी का दोबारा उपलब्ध होना उनकी स्थानीय स्थितियों पर निर्भर कर सकता है। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "Renewable resources",
+            "detail": "Renewable resources can replenish on relevant time scales."
+          },
+          "pictures": [
+            "soil",
+            "nature",
+            "resources"
+          ],
+          "visualExample": "Sunlight / wind: renewable energy sources"
+        },
+        {
+          "title": "Nonrenewable resources",
+          "points": [
+            "Fossil fuels and many mineral resources replenish extremely slowly."
+          ],
+          "narration": "कोयला और पेट्रोलियम जैसे फॉसिल फ्यूल बनने में बहुत लंबा समय लग सकता है। तेजी से उपयोग करने पर वे मानव समय के पैमाने पर दोबारा नहीं बनते। इसलिए नॉन रिन्यूएबल संसाधन कहलाते हैं। इनके उपयोग से पर्यावरण पर प्रभाव भी हो सकता है। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "Nonrenewable resources",
+            "detail": "Fossil fuels and many mineral resources replenish extremely slowly."
+          },
+          "pictures": [
+            "nature",
+            "resources",
+            "soil"
+          ],
+          "visualExample": "Coal and petroleum: nonrenewable"
+        },
+        {
+          "title": "Conservation",
+          "points": [
+            "Reduce waste, repair and reuse when safe, and protect ecosystems."
+          ],
+          "narration": "किसी वस्तु को सही तरीके से इस्तेमाल करना, मरम्मत करना और जरूरत के अनुसार दोबारा उपयोग करना कचरा घटाने में मदद कर सकता है। रिसायकलिंग की स्थानीय व्यवस्था अलग हो सकती है। प्राकृतिक स्रोत साफ रखना और जिम्मेदार उपयोग करना कंजर्वेशन के उदाहरण हैं। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "Conservation",
+            "detail": "Reduce waste, repair and reuse when safe, and protect ecosystems."
+          },
+          "pictures": [
+            "resources",
+            "soil",
+            "nature"
+          ],
+          "visualExample": "Reduce waste • reuse safely • conserve"
+        },
+        {
+          "title": "A responsible school",
+          "points": [
+            "Identify a resource, its use and a conservation action."
+          ],
+          "narration": "एक स्कूल में बच्चे रिसोर्सेज का छोटा चार्ट बनाते हैं। पानी पीने और साफ सफाई के काम आता है। वे लीक होता नल देखकर जिम्मेदार व्यक्ति को बताते हैं। कागज पौधों से जुड़े संसाधन और उत्पादन प्रक्रिया से बनता है। उपयोग किए जा चुके साफ कागज की खाली तरफ ड्राफ्ट लिख सकते हैं। स्कूल के आसपास पौधों को सुरक्षित रखना बायो डाइवर्सिटी के लिए मददगार हो सकता है। इन कामों में किसी व्यक्ति को दोष देने की बजाय जिम्मेदार व्यवस्था पर ध्यान देते हैं। छोटे उदाहरण हमें संसाधनों की जरूरत और उनके संरक्षण का संबंध समझाते हैं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "A responsible school",
+            "detail": "Identify a resource, its use and a conservation action."
+          },
+          "pictures": [
+            "nature",
+            "resources",
+            "soil"
+          ],
+          "visualExample": "Air • water • soil • sunlight • minerals"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "No, it is a mixture of gases."
+          ],
+          "narration": "नहीं। हवा कई गैसों का मिश्रण है। अलग गैसों की भूमिका अलग हो सकती है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "Practice 1",
+            "detail": "No, it is a mixture of gases."
+          },
+          "pictures": [
+            "nature",
+            "resources",
+            "soil"
+          ],
+          "exercise": {
+            "questionHindi": "क्या हवा केवल एक गैस होती है?",
+            "prompt": "Is air a single gas?",
+            "answer": "No, it is a mixture of gases.",
+            "answerHindi": "नहीं। हवा कई गैसों का मिश्रण है। अलग गैसों की भूमिका अलग हो सकती है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।"
+          },
+          "quiz": {
+            "question": "Is air a single gas?",
+            "answer": "No, it is a mixture of gases."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "Sunlight or wind."
+          ],
+          "narration": "सूर्य की ऊर्जा या हवा ऊर्जा के नवीकरणीय स्रोत के उदाहरण हैं। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "Practice 2",
+            "detail": "Sunlight or wind."
+          },
+          "pictures": [
+            "nature",
+            "resources",
+            "soil"
+          ],
+          "exercise": {
+            "questionHindi": "एक रिन्यूएबल एनर्जी सोर्स बताओ।",
+            "prompt": "Give one renewable energy source.",
+            "answer": "Sunlight or wind.",
+            "answerHindi": "सूर्य की ऊर्जा या हवा ऊर्जा के नवीकरणीय स्रोत के उदाहरण हैं। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।"
+          },
+          "quiz": {
+            "question": "Give one renewable energy source.",
+            "answer": "Sunlight or wind."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "They form far more slowly than human use."
+          ],
+          "narration": "इनके बनने में बहुत लंबा समय लगता है, इसलिए मानव उपयोग की गति पर जल्दी दोबारा उपलब्ध नहीं होते। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "Practice 3",
+            "detail": "They form far more slowly than human use."
+          },
+          "pictures": [
+            "nature",
+            "resources",
+            "soil"
+          ],
+          "exercise": {
+            "questionHindi": "कोयला और पेट्रोलियम नॉन रिन्यूएबल क्यों हैं?",
+            "prompt": "Why are coal and petroleum nonrenewable?",
+            "answer": "They form far more slowly than human use.",
+            "answerHindi": "इनके बनने में बहुत लंबा समय लगता है, इसलिए मानव उपयोग की गति पर जल्दी दोबारा उपलब्ध नहीं होते। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।"
+          },
+          "quiz": {
+            "question": "Why are coal and petroleum nonrenewable?",
+            "answer": "They form far more slowly than human use."
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "It supports plant growth and habitats and can be lost through erosion."
+          ],
+          "narration": "मिट्टी पौधों की वृद्धि और कई जीवों की रहने की जगह को समर्थन देती है। मिट्टी की ऊपरी परत का कटाव नुकसान पहुंचा सकता है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "Practice 4",
+            "detail": "It supports plant growth and habitats and can be lost through erosion."
+          },
+          "pictures": [
+            "nature",
+            "resources",
+            "soil"
+          ],
+          "exercise": {
+            "questionHindi": "मिट्टी की रक्षा क्यों जरूरी है?",
+            "prompt": "Why protect soil?",
+            "answer": "It supports plant growth and habitats and can be lost through erosion.",
+            "answerHindi": "मिट्टी पौधों की वृद्धि और कई जीवों की रहने की जगह को समर्थन देती है। मिट्टी की ऊपरी परत का कटाव नुकसान पहुंचा सकता है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।"
+          },
+          "quiz": {
+            "question": "Why protect soil?",
+            "answer": "It supports plant growth and habitats and can be lost through erosion."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Recall key ideas, diagrams, examples and safe study habits."
+          ],
+          "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "Revision checklist",
+            "detail": "Recall • Explain • Check"
+          },
+          "pictures": [
+            "nature",
+            "resources",
+            "soil"
+          ],
+          "visualExample": "Recall → Explain → Check"
+        }
+      ],
+      "study": {
+        "summary": "NOVA Class 6 Science • Nature’s Treasures. Original revision guide: use your prescribed textbook alongside this lesson.",
+        "sections": [
+          {
+            "title": "Natural resources",
+            "body": "Natural resources come from the environment and support life and human activities.\nExample: Air • water • soil • sunlight • minerals"
+          },
+          {
+            "title": "Air",
+            "body": "Air is a mixture of gases and supports many life processes.\nExample: Air is a mixture of gases."
+          },
+          {
+            "title": "Water",
+            "body": "Water is essential for life; usable clean water is not equally available everywhere.\nExample: Protect accessible clean water."
+          },
+          {
+            "title": "Soil",
+            "body": "Soil supports plant growth and contains interacting components.\nExample: Soil = mineral particles + organic matter + air + water"
+          },
+          {
+            "title": "Forests and biodiversity",
+            "body": "Forests support habitats and ecological processes.\nExample: Forests provide habitats."
+          },
+          {
+            "title": "Renewable resources",
+            "body": "Renewable resources can replenish on relevant time scales.\nExample: Sunlight / wind: renewable energy sources"
+          },
+          {
+            "title": "Nonrenewable resources",
+            "body": "Fossil fuels and many mineral resources replenish extremely slowly.\nExample: Coal and petroleum: nonrenewable"
+          },
+          {
+            "title": "Conservation",
+            "body": "Reduce waste, repair and reuse when safe, and protect ecosystems.\nExample: Reduce waste • reuse safely • conserve"
+          },
+          {
+            "title": "A responsible school",
+            "body": "Identify a resource, its use and a conservation action."
+          }
+        ],
+        "practice": [
+          {
+            "question": "Is air a single gas?",
+            "answer": "No, it is a mixture of gases."
+          },
+          {
+            "question": "Give one renewable energy source.",
+            "answer": "Sunlight or wind."
+          },
+          {
+            "question": "Why are coal and petroleum nonrenewable?",
+            "answer": "They form far more slowly than human use."
+          },
+          {
+            "question": "Why protect soil?",
+            "answer": "It supports plant growth and habitats and can be lost through erosion."
+          }
+        ]
+      }
+    }
   }
 ]

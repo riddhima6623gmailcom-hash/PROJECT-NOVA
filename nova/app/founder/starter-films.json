@@ -1229,5 +1229,104 @@
         "sha256": "e4a43e0db0fe700374f759a2cf4af81a64d7499755eb8436ee40142fbb6efe67"
       }
     ]
+  },
+  "nova-6-Science-Curiosity-Mindful Eating: A Path to a Healthy Body": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 600.733333,
+    "bytes": 7657353,
+    "sha256": "6570b278ffcbd3136dcf5c084203545f81fa3c1ebbc993b57f87b1dfa45ec71a",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-02/film-00.part",
+        "bytes": 1572864,
+        "sha256": "78bb337720f2f7c2a60315266c33bb8fbe80dafd93e3673d69156067497a843e"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-02/film-01.part",
+        "bytes": 1572864,
+        "sha256": "f0276885b31ea5c19a56a7481a2111076a4eadba03a5b6f0a2d21442b6aae330"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-02/film-02.part",
+        "bytes": 1572864,
+        "sha256": "7a1df51082d2891952eb96517ceebac6bf17e0ad4cf0230ad8c3cb87041b54ba"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-02/film-03.part",
+        "bytes": 1572864,
+        "sha256": "a17e24f4c038e0b748325171c0ef0552bcba8c022bcc847a75223ba337a14539"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-02/film-04.part",
+        "bytes": 1365897,
+        "sha256": "2573c8921fb8f63133b9fc9dd18142483893811926adb2fc77f21d11de3586e3"
+      }
+    ]
+  },
+  "class6-Science-Temperature and its Measurement": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 599.333333,
+    "bytes": 6902752,
+    "sha256": "94fd4faf1dc705d795aac3499297b36dbb5bc52c3328263d97dc5cb85822350a",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-06/film-00.part",
+        "bytes": 1572864,
+        "sha256": "3e85ce40c94639df61c0d4ab91b2a7d054ec99473e6dcd1701b23a2c8dfab0b4"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-06/film-01.part",
+        "bytes": 1572864,
+        "sha256": "3cc424f564549678cefe96b01ebe9e7b801a3c320e7941027f1fab2d148f8674"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-06/film-02.part",
+        "bytes": 1572864,
+        "sha256": "12d138d6308513b26467f605dc7bc8b7d438379a70540da569bbff8e472ee9e1"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-06/film-03.part",
+        "bytes": 1572864,
+        "sha256": "d6b812fb679aefd4a31555d32473341e1005c98f2b66a1f06bf3a2b09e2bf9a0"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-06/film-04.part",
+        "bytes": 611296,
+        "sha256": "7187ce831ab4aaf08bec9668fcda3009c4eaa54c79160066a5c4d14f1c83af49"
+      }
+    ]
+  },
+  "class6-Science-Nature's Treasures": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 599.467,
+    "bytes": 6939218,
+    "sha256": "66da6f9ca32c87ab5ca892218c943f09c12483c0eec91254aa154327288e87a7",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-10/film-00.part",
+        "bytes": 1572864,
+        "sha256": "f32193d49effe994bce4afaf6a2269f0be6df2c5ac3cb31e097ddcbce5062d09"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-10/film-01.part",
+        "bytes": 1572864,
+        "sha256": "5b701abb41c8a134842f4f58e5fe796f5cb7fd1a002d96f5b19d6fb426583fae"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-10/film-02.part",
+        "bytes": 1572864,
+        "sha256": "f0c2ebc3257d2133e8cba78b508c3d64ef726e188e2fbf95d1e05a9d822028cb"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-10/film-03.part",
+        "bytes": 1572864,
+        "sha256": "076279f660b958f6f12715f520d6f41cdc5d51a99d5c3ae3e345f6ccabf1e5db"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-sci-10/film-04.part",
+        "bytes": 647762,
+        "sha256": "936a9fec1af9be65356ff76d6d343a2ca4457eb259be10f1749cf80b03836abf"
+      }
+    ]
   }
 }
