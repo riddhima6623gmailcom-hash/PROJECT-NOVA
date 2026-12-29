@@ -18,10 +18,30 @@ cfg=json.loads((root/'config.json').read_text())
 vocab={s[2:]:i for i,s in enumerate(cfg['vocab']['symbols']) if s.startswith('c:')}
 so=ort.SessionOptions();so.intra_op_num_threads=2;so.inter_op_num_threads=1
 models={x:ort.InferenceSession(str(root/'onnx'/f'{x}.onnx'),sess_options=so,providers=['CPUExecutionProvider']) for x in ['text_encoder','flow_decoder','vocoder']}
-def generate(text,voice):
+def natural_chunks(text):
+    """Keep complete sentences, splitting only unusually long comma clauses."""
+    sentences=[s.strip() for s in re.findall(r'[^।!?\.]+[।!?\.]?',text) if s.strip()]
+    chunks=[]
+    for sentence in sentences:
+        if len(sentence)>180 and ',' in sentence:
+            part=''
+            for clause in re.findall(r'[^,]+,?',sentence):
+                clause=clause.strip()
+                if part and len(part+' '+clause)>140:
+                    chunks.append(part)
+                    part=clause
+                else:
+                    part=(part+' '+clause).strip()
+            if part:chunks.append(part)
+        else:chunks.append(sentence)
+    return chunks
+
+def generate(text,voice,profile='standard'):
     text=unicodedata.normalize('NFC',text)
     pieces=[]
     chunks=[s.strip() for s in re.findall(r'[^।!?\.]+[।!?\.]?',text) if s.strip()]
+    natural=profile=='natural-hinglish'
+    if natural:chunks=natural_chunks(text)
     for index,chunk in enumerate(chunks):
         chunk=chunk.strip()
         if not chunk:continue
@@ -38,7 +58,7 @@ def generate(text,voice):
         mask=np.zeros((1,1,pad),dtype=np.float32);mask[:,:,:n]=1
         rng=np.random.default_rng(int.from_bytes(hashlib.sha256(chunk.encode()).digest()[:4],'little'))
         x=rng.standard_normal(m.shape,dtype=np.float32)*np.float32(.667)
-        steps=6
+        steps=10 if natural else 6
         for step in range(steps):
             v=models['flow_decoder'].run(None,{'x':x,'mask':mask,'mu':m,'t':np.asarray([step/steps],dtype=np.float32),'cond':cond})[0]
             x=x+np.float32(1/steps)*v
@@ -51,10 +71,19 @@ def generate(text,voice):
         for j,frame in enumerate(frames):
             y[j*256:j*256+1024]+=frame;env[j*256:j*256+1024]+=window**2
         y=(y[512:-512]/np.maximum(env[512:-512],1e-11)).astype(np.float32)
-        fade=min(120,len(y)//2)
+        fade=min(240 if natural else 120,len(y)//2)
         if fade:
             ramp=np.linspace(0,1,fade,dtype=np.float32);y[:fade]*=ramp;y[-fade:]*=ramp[::-1]
         gap=2400 if index==len(chunks)-1 else 6720 if chunk.endswith('?') else 4800 if chunk.endswith('!') else 4080
+        if natural:
+            # Gently balance sentence levels without aggressive automatic gain.
+            active=y[np.abs(y)>.008]
+            rms=float(np.sqrt(np.mean(active**2))) if active.size else 0.
+            if rms>1e-6:
+                gain=float(np.clip(.12/rms,.85,1.18))
+                y=y*min(gain,.90/max(float(np.max(np.abs(y))),1e-8))
+            # A brief clause pause and a more intentional question pause.
+            gap=2640 if index==len(chunks)-1 else 7920 if chunk.endswith('?') else 3360 if chunk.endswith(',') else 5280
         pieces.extend([y,np.zeros(gap,dtype=np.float32)])
     if not pieces:raise ValueError('No narration')
     y=np.concatenate(pieces);active=y[np.abs(y)>.008]

@@ -11,7 +11,7 @@ grades=set(map(int,sys.argv[3].split(','))) if len(sys.argv)>3 else set(range(1,
 spec=importlib.util.spec_from_file_location('voice',ROOT/'scripts/nova-batch-voice.py')
 voice=importlib.util.module_from_spec(spec);spec.loader.exec_module(voice)
 SR=24000; FPS=15; W,H=1280,720
-VOICE_REVISION='hinglish-female-v3'
+VOICE_REVISION='hinglish-female-v4-natural'
 accent='#6ff2cb'; muted='#b6cce5'; yellow='#ffd580'
 def sha(b):return hashlib.sha256(b).hexdigest()
 def font(size,bold=False,text=''):
@@ -205,7 +205,7 @@ def slide(l,s,i,phase,sec=None):
 def speech(s):
  # Normalize legacy punctuation; only supported Devanagari reaches the voice model.
  s=s.replace('।','।').replace('–',' ').replace('—',' ').replace(';','।').replace('’','').replace('“','').replace('”','')
- return voice.generate(s,'female')
+ return voice.generate(s,'female',profile='natural-hinglish')
 def render(l):
  key=l['key']; story=l['story']; out=WORK/(key+'-'+VOICE_REVISION);out.mkdir(exist_ok=True)
  audio=[]
