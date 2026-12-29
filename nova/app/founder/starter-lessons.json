@@ -9627,5 +9627,739 @@
         ]
       }
     }
+  },
+  {
+    "id": "nova-6-English-Language skills-Vocabulary",
+    "key": "g06-auto-eng-16",
+    "grade": 6,
+    "subject": "English",
+    "chapter": "Vocabulary",
+    "topic": "Vocabulary",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Vocabulary",
+      "scenes": [
+        {
+          "title": "Words and meanings",
+          "points": [
+            "Learn meaning and usage together."
+          ],
+          "narration": "वोकैबुलरी का मतलब शब्दों का ज्ञान है। सिर्फ हिंदी अनुवाद याद करना पर्याप्त नहीं होता। किसी शब्द को किस वाक्य में इस्तेमाल करेंगे यह भी समझना है। जैसे ब्राइट का अर्थ रोशनी वाला या बुद्धिमान भी हो सकता है। संदर्भ से अर्थ बदल सकता है। अब स्क्रीन पर दिए छोटे उदाहरण को ध्यान से पढ़ो। पहले अपना अनुमान बनाओ कि उसमें कौन सी बात समझाई जा रही है। फिर अभी बताए हुए नियम से उसे मिलाओ। इस तुलना से परिभाषा का वास्तविक उपयोग समझ आता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Words and meanings",
+            "detail": "Learn meaning and usage together."
+          },
+          "pictures": [
+            "word-web",
+            "magnify",
+            "book"
+          ],
+          "visualExample": "bright: shining / clever"
+        },
+        {
+          "title": "Synonyms",
+          "points": [
+            "Synonyms have similar meanings, not always identical usage."
+          ],
+          "narration": "हैप्पी और ग्लैड करीब अर्थ वाले शब्द हैं। बिग और लार्ज भी कई जगह समान हैं। लेकिन हर जगह एक शब्द को दूसरे से बदलना सही नहीं होगा। अ बिग डिसीजन स्वाभाविक है, अ लार्ज डिसीजन कम स्वाभाविक लगता है। इस्तेमाल को ध्यान से सीखो। अपने नोटबुक में दो अलग उदाहरण लिखकर उनके बीच का फर्क बताओ। सिर्फ शब्द की पहचान नहीं, उसकी वजह भी लिखने की कोशिश करो। यदि उदाहरण बदल जाए तो जांचो कि वही नियम उस नए वाक्य में सही बैठता है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Synonyms",
+            "detail": "Synonyms have similar meanings, not always identical usage."
+          },
+          "pictures": [
+            "magnify",
+            "book",
+            "word-web"
+          ],
+          "visualExample": "happy ≈ glad"
+        },
+        {
+          "title": "Antonyms",
+          "points": [
+            "Antonyms have opposite meanings."
+          ],
+          "narration": "अर्ली का विपरीत लेट, ओपन का क्लोज्ड और काइंड का अनकाइंड हो सकता है। कुछ शब्द अलग अलग अर्थ रखते हैं इसलिए उनका अपोजिट भी संदर्भ से तय होता है। लाइट का विपरीत हेवी वजन के लिए और डार्क रोशनी के लिए हो सकता है। एक मिनट के लिए सोचो कि तुम्हें यह बात किसी छोटे विद्यार्थी को समझानी है। लंबी परिभाषा की जगह सरल उदाहरण चुनो और बताओ कि कौन सी बात उसे सही बनाती है। अपने उदाहरण को स्क्रीन के उदाहरण से मिलाकर देखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Antonyms",
+            "detail": "Antonyms have opposite meanings."
+          },
+          "pictures": [
+            "book",
+            "word-web",
+            "magnify"
+          ],
+          "visualExample": "early ↔ late"
+        },
+        {
+          "title": "Prefixes",
+          "points": [
+            "A prefix is added before a word or root."
+          ],
+          "narration": "अनहैप्पी में अन शुरू में जुड़कर अर्थ बदलता है। रीराइट का री फिर से करने का संकेत देता है। अन और री प्रीफिक्स के उदाहरण हैं। हर शब्द के पहले मनचाहा प्रीफिक्स लगाकर नया शब्द नहीं बना सकते। सही शब्द और उपयोग की जांच करो। इस उदाहरण को पढ़ते हुए पहले पूरे वाक्य का अर्थ समझो। फिर जरूरी शब्दों या हिस्सों पर ध्यान दो। कोई छोटा बदलाव करने पर अर्थ या व्याकरण बदलता है या नहीं, यह जांचने से तुम्हारी समझ और मजबूत होगी।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Prefixes",
+            "detail": "A prefix is added before a word or root."
+          },
+          "pictures": [
+            "word-web",
+            "magnify",
+            "book"
+          ],
+          "visualExample": "unhappy / rewrite"
+        },
+        {
+          "title": "Suffixes",
+          "points": [
+            "A suffix is added at the end and may change meaning or word class."
+          ],
+          "narration": "हेल्प से हेल्पफुल में फुल जुड़ता है। टीच से टीचर में अर जुड़ता है। क्विक से क्विकली में ली जुड़ता है। इन उदाहरणों में शब्द का अर्थ या वाक्य में काम बदलता है। वर्ड फैमिली सीखने से कई शब्दों का संबंध समझ आता है। अब अपने आसपास से मिलता हुआ एक नया वाक्य या स्थिति सोचो। उसे पहले बताए नियम से जांचो। किताब के उदाहरण को केवल याद कर लेने की बजाय अपने बनाए उदाहरण के साथ प्रयोग करना अधिक उपयोगी होता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Suffixes",
+            "detail": "A suffix is added at the end and may change meaning or word class."
+          },
+          "pictures": [
+            "magnify",
+            "book",
+            "word-web"
+          ],
+          "visualExample": "help → helpful → helpfully"
+        },
+        {
+          "title": "Collocations",
+          "points": [
+            "Some words naturally occur together."
+          ],
+          "narration": "मेक अ डिसीजन एक प्रचलित शब्द जोड़ी है। डू अ डिसीजन मानक उपयोग नहीं है। टेक अ ब्रेक और स्ट्रॉन्ग विंड भी इसी तरह सामान्य हैं। वोकैबुलरी सीखते समय केवल अलग शब्द नहीं बल्कि उनकी स्वाभाविक जोड़ियां भी नोट करो। इस अवधारणा का उपयोग करते समय अक्सर दो विकल्प सही जैसे लग सकते हैं। पहले वाक्य का उद्देश्य और संदर्भ समझो। फिर सबसे उपयुक्त विकल्प चुनकर उसकी वजह बताओ। सही उत्तर के साथ स्पष्ट कारण रखना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Collocations",
+            "detail": "Some words naturally occur together."
+          },
+          "pictures": [
+            "book",
+            "word-web",
+            "magnify"
+          ],
+          "visualExample": "make a decision / take a break"
+        },
+        {
+          "title": "Word notebook",
+          "points": [
+            "Record meaning, one example and a related word."
+          ],
+          "narration": "नोटबुक में नया शब्द, उसका अर्थ और अपना नया वाक्य लिखो। अगर समान अर्थ या उल्टा अर्थ याद आता है तो जोड़ो। उच्चारण भी सही से सुनकर बोलने का अभ्यास करो। हर शब्द को एक नई स्थिति में उपयोग करने से वह याद रहता है। स्क्रीन के उदाहरण को नोटबुक में लिखने के बाद उसमें एक छोटा बदलाव करके नया उदाहरण बनाओ। ध्यान दो कि नया उदाहरण पहले जैसा नियम दिखाता है या अलग अवधारणा। यदि गलती आए तो मूल नियम दोबारा पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Word notebook",
+            "detail": "Record meaning, one example and a related word."
+          },
+          "pictures": [
+            "word-web",
+            "magnify",
+            "book"
+          ],
+          "visualExample": "word → meaning → example"
+        },
+        {
+          "title": "Recall and apply",
+          "points": [
+            "Test yourself by using a word without looking."
+          ],
+          "narration": "आज पांच नए शब्द पढ़े तो बाद में अर्थ छुपाकर खुद याद करो। फिर हर शब्द से एक वाक्य बोलो। सिर्फ सूची देखकर पहचान लेना और बिना सूची के अर्थ इस्तेमाल कर पाना अलग स्किल हैं। छोटी नियमित प्रैक्टिस अधिक उपयोगी हो सकती है। अब आज की इस स्किल का एक छोटा चेक करो। बिना स्क्रीन देखे अपने शब्दों में नियम समझाने की कोशिश करो। फिर स्क्रीन पर वापस देखकर जांचो कि कोई जरूरी बात छूट गई है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Recall and apply",
+            "detail": "Test yourself by using a word without looking."
+          },
+          "pictures": [
+            "magnify",
+            "book",
+            "word-web"
+          ],
+          "visualExample": "Recall without looking; write a sentence."
+        },
+        {
+          "title": "Your personal word bank",
+          "points": [
+            "Learn a new word through meaning, usage, related forms and recall."
+          ],
+          "narration": "एक शब्द चुनते हैं केयर। इससे केयरफुल और केयरफुली जैसे शब्द मिलते हैं। केयरफुल का अर्थ सावधानी से काम करने वाला हो सकता है। अ केयरफुल रीडर में व्यक्ति का वर्णन है। रीड केयरफुली में काम का तरीका बताया गया है। अब इसका विपरीत केयरलेस सोचो। यहां एक ही वर्ड फैमिली से कई अर्थ और रूप मिले। अपनी नोटबुक में पांच कॉलम बनाओ। वर्ड, मीनिंग, एग्जांपल, रिलेटेड वर्ड और चेक। चेक में खुद तय करो कि शब्द बिना सहायता के उपयोग कर पाए या नहीं। यह एक छोटा वोकैबुलरी सिस्टम है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Your personal word bank",
+            "detail": "Learn a new word through meaning, usage, related forms and recall."
+          },
+          "pictures": [
+            "word-web",
+            "magnify",
+            "book"
+          ],
+          "visualExample": "bright: shining / clever"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "Happy."
+          ],
+          "narration": "हैप्पी और ग्लैड दोनों खुशी का भाव बताते हैं। लेट समय से संबंधित है। इसलिए हैप्पी सही जवाब है। समान शब्द हमेशा हर वाक्य में बदलने योग्य नहीं होते। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Practice 1",
+            "detail": "Happy."
+          },
+          "pictures": [
+            "word-web",
+            "magnify",
+            "book"
+          ],
+          "exercise": {
+            "questionHindi": "ग्लैड का समान अर्थ वाला शब्द हैप्पी या लेट?",
+            "prompt": "Choose a synonym of glad: happy or late?",
+            "answer": "Happy.",
+            "answerHindi": "हैप्पी और ग्लैड दोनों खुशी का भाव बताते हैं। लेट समय से संबंधित है। इसलिए हैप्पी सही जवाब है। समान शब्द हमेशा हर वाक्य में बदलने योग्य नहीं होते। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।"
+          },
+          "quiz": {
+            "question": "Choose a synonym of glad: happy or late?",
+            "answer": "Happy."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "Late."
+          ],
+          "narration": "लेट। अर्ली यानी समय से पहले या जल्दी, लेट यानी देर से। द बस अराइव्ड अर्ली और द बस अराइव्ड लेट के अर्थ अलग हैं। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Practice 2",
+            "detail": "Late."
+          },
+          "pictures": [
+            "word-web",
+            "magnify",
+            "book"
+          ],
+          "exercise": {
+            "questionHindi": "अर्ली का उल्टा अर्थ क्या है?",
+            "prompt": "What is an antonym of early?",
+            "answer": "Late.",
+            "answerHindi": "लेट। अर्ली यानी समय से पहले या जल्दी, लेट यानी देर से। द बस अराइव्ड अर्ली और द बस अराइव्ड लेट के अर्थ अलग हैं। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।"
+          },
+          "quiz": {
+            "question": "What is an antonym of early?",
+            "answer": "Late."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "Rewrite."
+          ],
+          "narration": "री लगाते हैं और रीराइट बनता है। री यहां फिर से का अर्थ देता है। जैसे रीडू का मतलब कोई काम फिर से करना हो सकता है। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Practice 3",
+            "detail": "Rewrite."
+          },
+          "pictures": [
+            "word-web",
+            "magnify",
+            "book"
+          ],
+          "exercise": {
+            "questionHindi": "राइट के पहले कौन सा प्रीफिक्स लगाकर फिर लिखने का अर्थ बनेगा?",
+            "prompt": "Add a prefix to write to mean write again.",
+            "answer": "Rewrite.",
+            "answerHindi": "री लगाते हैं और रीराइट बनता है। री यहां फिर से का अर्थ देता है। जैसे रीडू का मतलब कोई काम फिर से करना हो सकता है। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।"
+          },
+          "quiz": {
+            "question": "Add a prefix to write to mean write again.",
+            "answer": "Rewrite."
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "Make a decision."
+          ],
+          "narration": "मेक अ डिसीजन प्रचलित कॉलोकेशन है। डू अ डिसीजन नहीं। शब्दों की प्राकृतिक जोड़ी सीखना बोलने और लिखने की फ्लुएंसी में मदद करता है। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Practice 4",
+            "detail": "Make a decision."
+          },
+          "pictures": [
+            "word-web",
+            "magnify",
+            "book"
+          ],
+          "exercise": {
+            "questionHindi": "मेक अ डिसीजन या डू अ डिसीजन, सही शब्द जोड़ी चुनो।",
+            "prompt": "Choose: make / do a decision.",
+            "answer": "Make a decision.",
+            "answerHindi": "मेक अ डिसीजन प्रचलित कॉलोकेशन है। डू अ डिसीजन नहीं। शब्दों की प्राकृतिक जोड़ी सीखना बोलने और लिखने की फ्लुएंसी में मदद करता है। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।"
+          },
+          "quiz": {
+            "question": "Choose: make / do a decision.",
+            "answer": "Make a decision."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Review the rules, apply them to new examples and check your work."
+          ],
+          "narration": "अब पूरे लेसन का छोटा रिवीजन करो। स्क्रीन पर दिख रहे मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के लिए एक अपना उदाहरण बनाओ और बताओ कि वह उस नियम से कैसे जुड़ा है। आज के नोट्स में मुश्किल शब्दों के अर्थ भी लिखो। प्रैक्टिस सवाल हल करके अपने मुकाबले में खुद की समझ बढ़ाओ। यदि कोई जवाब गलत हुआ है तो सिर्फ सही उत्तर मत रटो, उसका कारण समझो। फिर अपने स्कूल की निर्धारित किताब से संबंधित अभ्यास पढ़कर उन्हें हल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Revision checklist",
+            "detail": "Recall • Apply • Check"
+          },
+          "pictures": [
+            "word-web",
+            "magnify",
+            "book"
+          ],
+          "visualExample": "Recall → Apply → Check"
+        }
+      ],
+      "study": {
+        "summary": "Build vocabulary by understanding meaning, usage and word relationships.",
+        "sections": [
+          {
+            "title": "Synonyms and antonyms",
+            "body": "Synonyms have similar meanings (happy/glad); antonyms have opposite meanings (early/late). They may not fit every context."
+          },
+          {
+            "title": "Prefixes and suffixes",
+            "body": "Unhappy: un- changes meaning; helpful: -ful forms an adjective; rewrite: re- means again."
+          },
+          {
+            "title": "Collocations",
+            "body": "Common word combinations: make a decision, take a break, strong wind."
+          },
+          {
+            "title": "Word notebook",
+            "body": "Record the word, meaning, a sentence, related words and pronunciation. Review by recalling without looking."
+          }
+        ],
+        "practice": [
+          {
+            "question": "Antonym of generous?",
+            "answer": "Stingy or ungenerous."
+          },
+          {
+            "question": "Add a prefix to possible to mean not possible.",
+            "answer": "Impossible."
+          },
+          {
+            "question": "Make or do a decision?",
+            "answer": "Make a decision."
+          },
+          {
+            "question": "Choose a synonym of glad: happy or late?",
+            "answer": "Happy."
+          },
+          {
+            "question": "What is an antonym of early?",
+            "answer": "Late."
+          },
+          {
+            "question": "Add a prefix to write to mean write again.",
+            "answer": "Rewrite."
+          },
+          {
+            "question": "Choose: make / do a decision.",
+            "answer": "Make a decision."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "class6-English-Poetry appreciation",
+    "key": "g06-auto-eng-20",
+    "grade": 6,
+    "subject": "English",
+    "chapter": "Poetry appreciation",
+    "topic": "Poetry appreciation",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Poetry appreciation",
+      "scenes": [
+        {
+          "title": "Poem and speaker",
+          "points": [
+            "The speaker is the voice of a poem, not necessarily its author."
+          ],
+          "narration": "पोएट्री पढ़ते समय सबसे पहले देखो कि कौन बोल रहा है। स्पीकर पोएम की आवाज है। जरूरी नहीं कि वह सीधे कवि ही हो। कभी एक बच्चा, प्रकृति की कोई चीज या कल्पना का किरदार बोल सकता है। स्पीकर की भावना शब्दों से समझने की कोशिश करो। अब स्क्रीन पर दिए छोटे उदाहरण को ध्यान से पढ़ो। पहले अपना अनुमान बनाओ कि उसमें कौन सी बात समझाई जा रही है। फिर अभी बताए हुए नियम से उसे मिलाओ। इस तुलना से परिभाषा का वास्तविक उपयोग समझ आता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Poem and speaker",
+            "detail": "The speaker is the voice of a poem, not necessarily its author."
+          },
+          "pictures": [
+            "kite",
+            "poem",
+            "landscape"
+          ],
+          "visualExample": "Who is speaking in the poem?"
+        },
+        {
+          "title": "Topic and theme",
+          "points": [
+            "The topic is the subject; theme is a larger idea."
+          ],
+          "narration": "किसी पोएम का टॉपिक रेन हो सकता है। थीम नई शुरुआत या प्रकृति की सुंदरता हो सकती है। एक शब्द टॉपिक बताता है लेकिन थीम अक्सर एक पूरा विचार होता है। अपनी थीम पाठ के संकेत से समझाओ, किसी भी कविता पर एक जैसा नैतिक संदेश मत थोपो। अपने नोटबुक में दो अलग उदाहरण लिखकर उनके बीच का फर्क बताओ। सिर्फ शब्द की पहचान नहीं, उसकी वजह भी लिखने की कोशिश करो। यदि उदाहरण बदल जाए तो जांचो कि वही नियम उस नए वाक्य में सही बैठता है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Topic and theme",
+            "detail": "The topic is the subject; theme is a larger idea."
+          },
+          "pictures": [
+            "poem",
+            "landscape",
+            "kite"
+          ],
+          "visualExample": "Topic: rain / theme: renewal"
+        },
+        {
+          "title": "Imagery",
+          "points": [
+            "Imagery creates a sensory experience."
+          ],
+          "narration": "द कूल विंड एंड द सॉफ्ट साउंड ऑफ रेन अपना बनाया उदाहरण है। इसमें हवा का स्पर्श और बारिश की आवाज महसूस हो सकती है। इमेजरी सिर्फ देखने की तस्वीर नहीं है। आवाज, गंध, स्वाद और स्पर्श के शब्द भी अनुभव बना सकते हैं। एक मिनट के लिए सोचो कि तुम्हें यह बात किसी छोटे विद्यार्थी को समझानी है। लंबी परिभाषा की जगह सरल उदाहरण चुनो और बताओ कि कौन सी बात उसे सही बनाती है। अपने उदाहरण को स्क्रीन के उदाहरण से मिलाकर देखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Imagery",
+            "detail": "Imagery creates a sensory experience."
+          },
+          "pictures": [
+            "landscape",
+            "kite",
+            "poem"
+          ],
+          "visualExample": "the cool wind and soft rain"
+        },
+        {
+          "title": "Rhyme",
+          "points": [
+            "Rhyme is similarity of sound, often at line endings."
+          ],
+          "narration": "लाइट और नाइट के अंत में समान आवाज आती है। डे और वे भी राइम कर सकते हैं। राइम केवल समान स्पेलिंग से तय नहीं होती। बोलकर सुनो। कुछ कविताओं में साफ राइम होता है और कुछ में नहीं। दोनों तरह की कविता अर्थपूर्ण हो सकती हैं। इस उदाहरण को पढ़ते हुए पहले पूरे वाक्य का अर्थ समझो। फिर जरूरी शब्दों या हिस्सों पर ध्यान दो। कोई छोटा बदलाव करने पर अर्थ या व्याकरण बदलता है या नहीं, यह जांचने से तुम्हारी समझ और मजबूत होगी।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Rhyme",
+            "detail": "Rhyme is similarity of sound, often at line endings."
+          },
+          "pictures": [
+            "kite",
+            "poem",
+            "landscape"
+          ],
+          "visualExample": "light / night"
+        },
+        {
+          "title": "Rhythm",
+          "points": [
+            "Rhythm is a pattern of sound, stress and movement."
+          ],
+          "narration": "रिदम सुनने का पैटर्न है। किसी लाइन को बोलते समय कुछ शब्दों पर जोर और कुछ जगह हल्का विराम आता है। हर कविता का नियमित मीटर होना जरूरी नहीं। अपनी पोएम धीरे पढ़ो और महसूस करो कि उसकी आवाज अर्थ और मूड के साथ कैसे काम करती है। अब अपने आसपास से मिलता हुआ एक नया वाक्य या स्थिति सोचो। उसे पहले बताए नियम से जांचो। किताब के उदाहरण को केवल याद कर लेने की बजाय अपने बनाए उदाहरण के साथ प्रयोग करना अधिक उपयोगी होता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Rhythm",
+            "detail": "Rhythm is a pattern of sound, stress and movement."
+          },
+          "pictures": [
+            "poem",
+            "landscape",
+            "kite"
+          ],
+          "visualExample": "Read aloud and listen for stress."
+        },
+        {
+          "title": "Simile",
+          "points": [
+            "A simile makes a comparison using like or as."
+          ],
+          "narration": "द मून वॉज लाइक अ लैम्प अपना बनाया उदाहरण है। चांद और लैम्प अलग चीजें हैं लेकिन रोशनी देने की समानता है। लाइक तुलना का संकेत है। हर लाइक वाला वाक्य सिमिली नहीं होता। आई लाइक म्यूजिक में लाइक पसंद बताता है, तुलना नहीं। इस अवधारणा का उपयोग करते समय अक्सर दो विकल्प सही जैसे लग सकते हैं। पहले वाक्य का उद्देश्य और संदर्भ समझो। फिर सबसे उपयुक्त विकल्प चुनकर उसकी वजह बताओ। सही उत्तर के साथ स्पष्ट कारण रखना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Simile",
+            "detail": "A simile makes a comparison using like or as."
+          },
+          "pictures": [
+            "landscape",
+            "kite",
+            "poem"
+          ],
+          "visualExample": "The moon was like a lamp."
+        },
+        {
+          "title": "Personification",
+          "points": [
+            "Personification attributes human qualities to nonhuman things."
+          ],
+          "narration": "द विंड व्हिस्पर्ड एक नया उदाहरण है। हवा असल में इंसान की तरह बात नहीं करती। लेखक उसकी हल्की आवाज को फुसफुसाने से जोड़ रहा है। इससे दृश्य में भावना या गति आ सकती है। ऐसे शब्दों का अर्थ संदर्भ में समझना जरूरी है। स्क्रीन के उदाहरण को नोटबुक में लिखने के बाद उसमें एक छोटा बदलाव करके नया उदाहरण बनाओ। ध्यान दो कि नया उदाहरण पहले जैसा नियम दिखाता है या अलग अवधारणा। यदि गलती आए तो मूल नियम दोबारा पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Personification",
+            "detail": "Personification attributes human qualities to nonhuman things."
+          },
+          "pictures": [
+            "kite",
+            "poem",
+            "landscape"
+          ],
+          "visualExample": "The wind whispered."
+        },
+        {
+          "title": "Evidence and interpretation",
+          "points": [
+            "Explain an idea and show what in the poem supports it."
+          ],
+          "narration": "अगर तुम्हें लगता है पोएम शांत है तो शब्दों से वजह बताओ। धीमी हवा या हल्की आवाज जैसा संकेत हो सकता है। अपने पाठ के उदाहरण देखो। सिर्फ मुझे अच्छी लगी कहना व्यक्तिगत पसंद है, व्याख्या नहीं। एक विचार और उसके समर्थन में सही संकेत देना सीखो। अब आज की इस स्किल का एक छोटा चेक करो। बिना स्क्रीन देखे अपने शब्दों में नियम समझाने की कोशिश करो। फिर स्क्रीन पर वापस देखकर जांचो कि कोई जरूरी बात छूट गई है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Evidence and interpretation",
+            "detail": "Explain an idea and show what in the poem supports it."
+          },
+          "pictures": [
+            "poem",
+            "landscape",
+            "kite"
+          ],
+          "visualExample": "Idea + textual evidence + explanation"
+        },
+        {
+          "title": "Original two-line poem",
+          "points": [
+            "Analyse an invented couplet for image, sound and feeling."
+          ],
+          "narration": "हम अपना छोटा सा नया उदाहरण बनाते हैं। द गार्डन वेक्स इन मॉर्निंग लाइट। अ बर्ड बिगिन्स इट्स डेली फ्लाइट। ये दो लाइन किसी किताब की कविता से नहीं ली गई हैं। लाइट और फ्लाइट राइम करते हैं। गार्डन वेक्स बोलकर गार्डन को जागने की मानव जैसी क्रिया मिली है। सुबह की रोशनी और पक्षी की उड़ान दृश्य बनाते हैं। इससे नई शुरुआत का एहसास आ सकता है। यह संभावित थीम है क्योंकि सुबह और उड़ान के संकेत हैं। अब इसी तरीके से अपनी निर्धारित कविता को पढ़कर एक इमेज, एक साउंड और एक थीम खोजो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Original two-line poem",
+            "detail": "Analyse an invented couplet for image, sound and feeling."
+          },
+          "pictures": [
+            "kite",
+            "poem",
+            "landscape"
+          ],
+          "visualExample": "Who is speaking in the poem?"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "Personification."
+          ],
+          "narration": "पर्सोनिफिकेशन। हवा को इंसान जैसी हरकत फुसफुसाना दी गई है। यह भाषा हल्की आवाज का अनुभव बना सकती है। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Practice 1",
+            "detail": "Personification."
+          },
+          "pictures": [
+            "kite",
+            "poem",
+            "landscape"
+          ],
+          "exercise": {
+            "questionHindi": "द विंड व्हिस्पर्ड में कौन सा पोएटिक डिवाइस है?",
+            "prompt": "Device: The wind whispered.",
+            "answer": "Personification.",
+            "answerHindi": "पर्सोनिफिकेशन। हवा को इंसान जैसी हरकत फुसफुसाना दी गई है। यह भाषा हल्की आवाज का अनुभव बना सकती है। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।"
+          },
+          "quiz": {
+            "question": "Device: The wind whispered.",
+            "answer": "Personification."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "Day and play."
+          ],
+          "narration": "डे और प्ले। दोनों के अंत में समान ध्वनि है। ट्री की अंतिम आवाज अलग है। शब्दों को बोलकर तुलना करो। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Practice 2",
+            "detail": "Day and play."
+          },
+          "pictures": [
+            "kite",
+            "poem",
+            "landscape"
+          ],
+          "exercise": {
+            "questionHindi": "डे, प्ले और ट्री में कौन से दो शब्द राइम करते हैं?",
+            "prompt": "Which words rhyme: day, play, tree?",
+            "answer": "Day and play.",
+            "answerHindi": "डे और प्ले। दोनों के अंत में समान ध्वनि है। ट्री की अंतिम आवाज अलग है। शब्दों को बोलकर तुलना करो। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।"
+          },
+          "quiz": {
+            "question": "Which words rhyme: day, play, tree?",
+            "answer": "Day and play."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "Simile."
+          ],
+          "narration": "सिमिली। बोट और लीफ की तुलना लाइक से है। दोनों हवा या पानी में हल्की गति कर सकते हैं। यह एक विशेष समानता बताती है। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Practice 3",
+            "detail": "Simile."
+          },
+          "pictures": [
+            "kite",
+            "poem",
+            "landscape"
+          ],
+          "exercise": {
+            "questionHindi": "द बोट फ्लोटेड लाइक अ लीफ में कौन सा डिवाइस है?",
+            "prompt": "Device: The boat floated like a leaf.",
+            "answer": "Simile.",
+            "answerHindi": "सिमिली। बोट और लीफ की तुलना लाइक से है। दोनों हवा या पानी में हल्की गति कर सकते हैं। यह एक विशेष समानता बताती है। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।"
+          },
+          "quiz": {
+            "question": "Device: The boat floated like a leaf.",
+            "answer": "Simile."
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "Topic is the subject; theme is a larger idea."
+          ],
+          "narration": "टॉपिक बताता है कि पोएम किस विषय पर है। थीम उस विषय से विकसित बड़े विचार को समझाती है। उदाहरण में रेन टॉपिक और नई शुरुआत एक संभावित थीम हो सकती है। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Practice 4",
+            "detail": "Topic is the subject; theme is a larger idea."
+          },
+          "pictures": [
+            "kite",
+            "poem",
+            "landscape"
+          ],
+          "exercise": {
+            "questionHindi": "टॉपिक और थीम में क्या अंतर है?",
+            "prompt": "Difference between topic and theme?",
+            "answer": "Topic is the subject; theme is a larger idea.",
+            "answerHindi": "टॉपिक बताता है कि पोएम किस विषय पर है। थीम उस विषय से विकसित बड़े विचार को समझाती है। उदाहरण में रेन टॉपिक और नई शुरुआत एक संभावित थीम हो सकती है। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।"
+          },
+          "quiz": {
+            "question": "Difference between topic and theme?",
+            "answer": "Topic is the subject; theme is a larger idea."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Review the rules, apply them to new examples and check your work."
+          ],
+          "narration": "अब पूरे लेसन का छोटा रिवीजन करो। स्क्रीन पर दिख रहे मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के लिए एक अपना उदाहरण बनाओ और बताओ कि वह उस नियम से कैसे जुड़ा है। आज के नोट्स में मुश्किल शब्दों के अर्थ भी लिखो। प्रैक्टिस सवाल हल करके अपने मुकाबले में खुद की समझ बढ़ाओ। यदि कोई जवाब गलत हुआ है तो सिर्फ सही उत्तर मत रटो, उसका कारण समझो। फिर अपने स्कूल की निर्धारित किताब से संबंधित अभ्यास पढ़कर उन्हें हल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "kite",
+            "main": "Revision checklist",
+            "detail": "Recall • Apply • Check"
+          },
+          "pictures": [
+            "kite",
+            "poem",
+            "landscape"
+          ],
+          "visualExample": "Recall → Apply → Check"
+        }
+      ],
+      "study": {
+        "summary": "Read poetry for meaning, sound, imagery and emotional effect.",
+        "sections": [
+          {
+            "title": "Speaker and theme",
+            "body": "The speaker is the voice in the poem, not automatically the poet. Theme is a larger idea supported by the text."
+          },
+          {
+            "title": "Imagery and sound",
+            "body": "Imagery appeals to the senses; rhyme is a similarity of sounds, often at line ends. Rhythm is a pattern of sound and stress."
+          },
+          {
+            "title": "Figurative language",
+            "body": "Simile: 'The moon is like a lamp.' Personification: 'The wind whispered.' Both are original examples."
+          },
+          {
+            "title": "Interpretation",
+            "body": "Give your idea and explain which word, image or textual detail supports it. Use the prescribed poem for evidence."
+          }
+        ],
+        "practice": [
+          {
+            "question": "Device in 'The wind whispered'?",
+            "answer": "Personification."
+          },
+          {
+            "question": "Which pair rhymes: play, day, book?",
+            "answer": "Play and day."
+          },
+          {
+            "question": "Difference between topic and theme?",
+            "answer": "Topic is what the poem discusses; theme is its deeper message."
+          },
+          {
+            "question": "Device: The wind whispered.",
+            "answer": "Personification."
+          },
+          {
+            "question": "Which words rhyme: day, play, tree?",
+            "answer": "Day and play."
+          },
+          {
+            "question": "Device: The boat floated like a leaf.",
+            "answer": "Simile."
+          },
+          {
+            "question": "Difference between topic and theme?",
+            "answer": "Topic is the subject; theme is a larger idea."
+          }
+        ]
+      }
+    }
   }
 ]

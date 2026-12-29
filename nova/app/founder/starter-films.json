@@ -866,5 +866,71 @@
         "sha256": "b779087f2a79c4afa68c766a1c6f24e78cc296154ffc8a80f9f0b48117083f70"
       }
     ]
+  },
+  "nova-6-English-Language skills-Vocabulary": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 592.667,
+    "bytes": 6685130,
+    "sha256": "6dac30786e62e1b33b94f19a570ccb2aa77c1eebc576e44f9db41382f8b0d880",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-16/film-00.part",
+        "bytes": 1572864,
+        "sha256": "aca1aec93373c4297ca80533aa2d3001ff98b21ae85052ea22a38d143bc6b9de"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-16/film-01.part",
+        "bytes": 1572864,
+        "sha256": "44aa39e7ece48c48cd51dbac95268f71d8a7d16ba02b464ceec0a9c2ba7446f6"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-16/film-02.part",
+        "bytes": 1572864,
+        "sha256": "5154d19c414d8772d64f4e94daa4c87ae4b743f88087da519533bd977cc07278"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-16/film-03.part",
+        "bytes": 1572864,
+        "sha256": "d21ca084b9f3fab4b3fc873c8d2c1b4077777d2446a7a4bb2429c9d8fcc946ef"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-16/film-04.part",
+        "bytes": 393674,
+        "sha256": "3924621b129c058e8182402386ef573ab9c4e3fb77bbd5baeff0c9a49b3827b6"
+      }
+    ]
+  },
+  "class6-English-Poetry appreciation": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 597.733333,
+    "bytes": 6754917,
+    "sha256": "ba45cf343c0f35e7dc43a2afd94decf26c568c2109a2c8742b0ca3d70dc3cbdd",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-20/film-00.part",
+        "bytes": 1572864,
+        "sha256": "6af017d49b8626a38a26425c8ad39d002a83944081be88ac2b14ed07609e4eed"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-20/film-01.part",
+        "bytes": 1572864,
+        "sha256": "2e1c508fea227fc9eac696f7bd417851d0e0e8a81fe3b0a7ca76daac394ab236"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-20/film-02.part",
+        "bytes": 1572864,
+        "sha256": "cf05de06555fef053a48ade5f62ed44345e8311b456d0414bde8fd788edbc132"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-20/film-03.part",
+        "bytes": 1572864,
+        "sha256": "65efc4d998862e0b50fe734b24944b7ddabfb2dce0bfb0b22e8d3e41a39bdfd9"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-20/film-04.part",
+        "bytes": 463461,
+        "sha256": "d3750c74cc3fc13bff1768176804e40d57eee1fcedbce414ad2f35d19a58a971"
+      }
+    ]
   }
 }
