@@ -536,5 +536,104 @@
         "sha256": "b46994841f859bbb7b9e115577eb9952166e148f18315cff6cb853db4d446675"
       }
     ]
+  },
+  "nova-6-English-Poorvi-What a Bird Thought": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 575.2,
+    "bytes": 6846217,
+    "sha256": "316be54695a17290175b729b4dc862cf8c0af59927ea3d7970d73362bc4d24b2",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-03/film-00.part",
+        "bytes": 1572864,
+        "sha256": "f84d7297ebff55ece24c52569fc4bed7aa674336b821f8043cc65018d2a288db"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-03/film-01.part",
+        "bytes": 1572864,
+        "sha256": "dbf3b2d556a00715c1686ae8da81a4f1755ae1bda79b941762b852b9920f2d04"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-03/film-02.part",
+        "bytes": 1572864,
+        "sha256": "a9068679ec3e762a98d9c717ba6eb21d18552b59217583e25f9f81667689aee0"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-03/film-03.part",
+        "bytes": 1572864,
+        "sha256": "d747098f13c1ca62898c01952b7240348909efec4d71e0ba1962a3b3a043ead7"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-03/film-04.part",
+        "bytes": 554761,
+        "sha256": "5aef46923f3bb9a524e14bfb24dd89d89f761a1022e469650a2d43ef0c6851f9"
+      }
+    ]
+  },
+  "nova-6-English-Poorvi-Yoga—A Way of Life": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 538.6,
+    "bytes": 6576864,
+    "sha256": "6b9266df657bc51a776f76ecb2e993d809a9171ada560dbc00f269a7c5ae6cce",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-07/film-00.part",
+        "bytes": 1572864,
+        "sha256": "0a73f90bf5f8d86e6300c22242c40cedffc0924be4c812af135f21639c288ee0"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-07/film-01.part",
+        "bytes": 1572864,
+        "sha256": "916c2a4d2d2d9e87665eef5453bb971a2d10cb765ad8c2d36cbd26c827f5c8cf"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-07/film-02.part",
+        "bytes": 1572864,
+        "sha256": "ddf13662d3a41b55b7f5ccc159d3bedafd7d2570972e454caa23a50182e47fe5"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-07/film-03.part",
+        "bytes": 1572864,
+        "sha256": "d1d2b4a1e3f2f1b104fb22551e065ffeb868ecf0fb9c02e385ea215617914dcb"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-07/film-04.part",
+        "bytes": 285408,
+        "sha256": "5e6fc40dd98c832771c84de31970a26ba2dbc6eedf9e7400b8a5cd0b8f348e0e"
+      }
+    ]
+  },
+  "nova-6-English-Poorvi-National War Memorial": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 536.467,
+    "bytes": 6364942,
+    "sha256": "12dd2ee66700405d280923078fa97099782d54282bcf256e382727b60f0d5f1d",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-11/film-00.part",
+        "bytes": 1572864,
+        "sha256": "8ffef1ecc11a9a896aab65828783034c237a3768247bf6545c58515cdbd3d3ad"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-11/film-01.part",
+        "bytes": 1572864,
+        "sha256": "e0981f414770bbafe03ecf873d70a91c8b0639a13e31d100d03a764e572e3c2a"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-11/film-02.part",
+        "bytes": 1572864,
+        "sha256": "bd6195236d9ea39b6f89dae8347a813fbef8347b552fcaed8d2f0488d22c53e2"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-11/film-03.part",
+        "bytes": 1572864,
+        "sha256": "0a212ec873ea8489981c2758ad91e2678e00ba39342cbb95a6078fa468d059fd"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-11/film-04.part",
+        "bytes": 73486,
+        "sha256": "b779087f2a79c4afa68c766a1c6f24e78cc296154ffc8a80f9f0b48117083f70"
+      }
+    ]
   }
 }

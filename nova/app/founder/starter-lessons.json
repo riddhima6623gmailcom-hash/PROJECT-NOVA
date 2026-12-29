@@ -6181,5 +6181,1030 @@
         ]
       }
     }
+  },
+  {
+    "id": "nova-6-English-Poorvi-What a Bird Thought",
+    "key": "g06-auto-eng-03",
+    "grade": 6,
+    "subject": "English",
+    "chapter": "Nurturing Nature",
+    "topic": "What a Bird Thought",
+    "targetSeconds": 600,
+    "story": {
+      "title": "What a Bird Thought",
+      "scenes": [
+        {
+          "title": "A world that grows",
+          "points": [
+            "A young bird's view changes as it explores."
+          ],
+          "narration": "आज व्हॉट अ बर्ड थॉट नाम की पोएम समझते हैं। सोचो, कोई बच्चा पहली बार अपने घर से बाहर किसी बड़े पार्क में जाता है। पहले उसे अपना कमरा ही बहुत बड़ा लगता था, पर अब उसे अलग दुनिया दिखाई देती है। यह हमारा अपना उदाहरण है। पोएम में एक छोटे पक्षी के अनुभवों की मदद से नजरिये का ऐसा ही बदलाव समझ आता है। अपना ध्यान पक्षी की सोच पर रखना। वह शुरुआत में क्या समझता होगा और नए अनुभव से उसकी समझ कैसे बड़ी हो सकती है? आज हम पर्सपेक्टिव, इमेजरी, सीक्वेंस और थीम सीखेंगे।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bird",
+            "main": "A world that grows",
+            "detail": "A young bird's view changes as it explores."
+          },
+          "pictures": [
+            "egg",
+            "nest",
+            "flight"
+          ]
+        },
+        {
+          "title": "Perspective",
+          "points": [
+            "Perspective is how a character sees the world."
+          ],
+          "narration": "पर्सपेक्टिव का मतलब किसी चीज को देखने और समझने का नजरिया है। एक छोटे पक्षी का अनुभव एक बड़े इंसान के अनुभव से अलग होगा। वह जिन जगहों और चीजों से परिचित होता है, उनके आधार पर अपनी दुनिया के बारे में सोच सकता है। अपनी कल्पना में ऐसा दृश्य बनाओ जहां एक छोटा बच्चा सिर्फ अपनी गली पहचानता है और फिर शहर के दूसरे हिस्से के बारे में जानता है। नया अनुभव उसके पुराने विचार को बदल सकता है। पोएम पढ़ते समय पहचानो कि स्पीकर की समझ कब बदलती है और बदलाव का संकेत कहां मिलता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bird",
+            "main": "Perspective",
+            "detail": "Perspective is how a character sees the world."
+          },
+          "pictures": [
+            "nest",
+            "landscape",
+            "book"
+          ]
+        },
+        {
+          "title": "From small to wider",
+          "points": [
+            "New places can change an earlier belief."
+          ],
+          "narration": "कविता में अंडे, घोंसले और बाहर की दुनिया से जुड़े व्यापक विचार आते हैं। यह क्रम हमें दिखाता है कि किसी जीव का अनुभव पहले सीमित और बाद में विस्तृत हो सकता है। एक अंडे के अंदर की जगह और खुले आसमान की तुलना सोचो। दोनों एक दूसरे से बहुत अलग हैं। पोएम के वास्तविक शब्द अपनी किताब में पढ़ना, क्योंकि हम यहां उसका पाठ नहीं दोहरा रहे। हम यह समझ रहे हैं कि कवि छोटे और बड़े स्थानों के जरिए बढ़ती समझ को कैसे व्यक्त कर सकता है। इसे सीखने और जिज्ञासा के विचार से जोड़कर देखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bird",
+            "main": "From small to wider",
+            "detail": "New places can change an earlier belief."
+          },
+          "pictures": [
+            "egg",
+            "nest",
+            "flight"
+          ]
+        },
+        {
+          "title": "Imagery",
+          "points": [
+            "Imagery helps us picture a scene."
+          ],
+          "narration": "इमेजरी एक पोएटिक टेक्नीक है जिसमें शब्द हमारे मन में कोई तस्वीर, आवाज या अनुभव बना सकते हैं। जैसे हमारे बनाए हुए उदाहरण में कहें कि सुबह नीला आसमान खुला था और हल्की हवा चल रही थी। इसे पढ़कर मन में एक दृश्य बन सकता है। पक्षी की दुनिया से जुड़ी पोएम में भी स्थान और अनुभवों के वर्णन पर ध्यान देना उपयोगी होगा। कोई चित्र दिखना और कोई इमेजरी पढ़ना अलग चीजें हैं, लेकिन दोनों समझने में मदद कर सकते हैं। किताब में ऐसा वर्णन ढूंढो जिससे तुम्हें पक्षी की छोटी या बड़ी दुनिया महसूस होती है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bird",
+            "main": "Imagery",
+            "detail": "Imagery helps us picture a scene."
+          },
+          "pictures": [
+            "landscape",
+            "bird",
+            "book"
+          ]
+        },
+        {
+          "title": "First-person voice",
+          "points": [
+            "First person uses I, me or my."
+          ],
+          "narration": "फर्स्ट पर्सन वॉइस में कोई स्पीकर अपने अनुभव के बारे में मैं या मेरा जैसे शब्दों का उपयोग करके बता सकता है। इंग्लिश में आई, मी और माय इसके उदाहरण हैं। थर्ड पर्सन में हम ही, शी, या दे जैसे शब्दों से किसी और के अनुभव के बारे में बोल सकते हैं। जब पोएम किसी पक्षी के नजरिये से अनुभव दिखाती है, तो पाठक उसकी सोच के करीब पहुंच सकता है। अब अपनी किताब में स्पीकर को पहचानने वाले शब्द ढूंढो। उन शब्दों की मदद से बताओ कि अनुभव किसका है और पाठक उसे किस तरह जानता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bird",
+            "main": "First-person voice",
+            "detail": "First person uses I, me or my."
+          },
+          "pictures": [
+            "bird",
+            "book",
+            "nest"
+          ]
+        },
+        {
+          "title": "Sequence",
+          "points": [
+            "Sequence means events in a meaningful order."
+          ],
+          "narration": "सीक्वेंस का अर्थ है चीजों का क्रम। कई बार कविता में जगह और अनुभव बदलते हैं, जिससे हम शुरुआत, बीच और आगे होने वाले बदलाव का संबंध समझते हैं। एक नया उदाहरण लो। पहले तुम अपनी क्लास में एक पौधे को देखते हो, फिर स्कूल के गार्डन में जाते हो और आखिर में एक बड़े जंगल की तस्वीर देखते हो। इन अनुभवों का क्रम प्रकृति के बारे में तुम्हारी समझ बढ़ा सकता है। जब पोएम के अलग हिस्से पढ़ो, तो हर हिस्से में स्पीकर क्या देखता या समझता है, यह नोट करना। इससे कविता की प्रोग्रेशन समझ आएगी।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bird",
+            "main": "Sequence",
+            "detail": "Sequence means events in a meaningful order."
+          },
+          "pictures": [
+            "egg",
+            "nest",
+            "landscape"
+          ]
+        },
+        {
+          "title": "Curiosity",
+          "points": [
+            "Curiosity is the wish to know more."
+          ],
+          "narration": "क्यूरियोसिटी का मतलब नई बात जानने की इच्छा। कोई चीज पहली बार दिखे तो सवाल उठना बिल्कुल सामान्य है। जैसे अगर आसमान में अलग रंग दिखाई दें तो तुम सोच सकते हो कि ये कब और क्यों दिखाई देते हैं। इसी तरह किसी कहानी या पोएम के कैरेक्टर की खोज उसके बारे में नई समझ दे सकती है। क्यूरियोसिटी का मतलब बिना सोचे किसी खतरे में जाना नहीं होता। सुरक्षित तरीके से देखना, पूछना और सीखना जरूरी है। पक्षी के अनुभव के संदर्भ में जिज्ञासा और दुनिया को जानने का आइडिया सोचो और बताओ कि यह पोएम की थीम से कैसे जुड़ता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bird",
+            "main": "Curiosity",
+            "detail": "Curiosity is the wish to know more."
+          },
+          "pictures": [
+            "flight",
+            "landscape",
+            "book"
+          ]
+        },
+        {
+          "title": "Explain the theme",
+          "points": [
+            "A theme is the broad idea of a poem."
+          ],
+          "narration": "इस पोएम का महत्वपूर्ण विचार यह हो सकता है कि अनुभव से हमारी समझ बढ़ती है। थीम बताते समय केवल लिख देना कि पोएम पक्षी के बारे में है, काफी नहीं होगा। वह तो विषय है। थीम में तुम बता सकते हो कि पक्षी की दुनिया के अनुभवों में बदलाव सीखने और बदलते नजरिये को दिखाता है। फिर अपनी किताब से किसी प्रासंगिक हिस्से का अर्थ अपने शब्दों में समझाओ। अगर तुम्हें कोई और उचित विचार दिखाई देता है तो उसका कारण भी लिख सकते हो। याद रखो कि कविता का पूरा पाठ कॉपी करने के बजाय अपनी समझ दिखाने पर ध्यान दो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bird",
+            "main": "Explain the theme",
+            "detail": "A theme is the broad idea of a poem."
+          },
+          "pictures": [
+            "nest",
+            "flight",
+            "book"
+          ]
+        },
+        {
+          "title": "Practice: perspective",
+          "points": [
+            "A new experience changes what we know."
+          ],
+          "narration": "यहां पर्सपेक्टिव बदलता है क्योंकि कैरेक्टर को नया अनुभव मिलता है। पहले वह केवल सीमित जगह से परिचित था। अब उसे उससे अलग जगह और चीजें दिखाई देती हैं। यदि एग्जाम में क्यों पूछा जाए तो यही कारण लिखना। एक ही शब्द का जवाब छोटा हो सकता है, लेकिन कारण जोड़ने पर उत्तर स्पष्ट होता है। यह जरूरी नहीं कि नए अनुभव से हर पुराना विचार पूरी तरह गलत हो जाए। कई बार हमारी पुरानी जानकारी के साथ नई जानकारी जुड़ती है और हमारी समझ ज्यादा विस्तृत बनती है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bird",
+            "main": "Practice: perspective",
+            "detail": "A new experience changes what we know."
+          },
+          "pictures": [
+            "egg",
+            "flight",
+            "landscape"
+          ],
+          "exercise": {
+            "questionHindi": "अगर कोई कैरेक्टर पहले एक छोटी जगह को पूरी दुनिया समझता है और फिर बाहर जाता है, तो क्या बदलता है?",
+            "prompt": "What changes when a character encounters a wider world?",
+            "answer": "Its perspective or understanding.",
+            "answerHindi": "यहां पर्सपेक्टिव बदलता है क्योंकि कैरेक्टर को नया अनुभव मिलता है। पहले वह केवल सीमित जगह से परिचित था। अब उसे उससे अलग जगह और चीजें दिखाई देती हैं। यदि एग्जाम में क्यों पूछा जाए तो यही कारण लिखना। एक ही शब्द का जवाब छोटा हो सकता है, लेकिन कारण जोड़ने पर उत्तर स्पष्ट होता है। यह जरूरी नहीं कि नए अनुभव से हर पुराना विचार पूरी तरह गलत हो जाए। कई बार हमारी पुरानी जानकारी के साथ नई जानकारी जुड़ती है और हमारी समझ ज्यादा विस्तृत बनती है।"
+          },
+          "quiz": {
+            "question": "What changes when a character encounters a wider world?",
+            "answer": "Its perspective or understanding."
+          }
+        },
+        {
+          "title": "Practice: imagery",
+          "points": [
+            "Descriptive words create a mental picture."
+          ],
+          "narration": "सही जवाब इमेजरी है। वर्णन हमें अपने मन में एक दृश्य बनाने में मदद करता है। इमेजरी सिर्फ देखने वाली तस्वीर तक सीमित नहीं है। कोई राइटर आवाज, खुशबू या दूसरे अनुभव का वर्णन भी कर सकता है। हमारे उदाहरण में नीले आसमान और धूप का वर्णन देखने से संबंधित है। अब अपनी किताब में ऐसे शब्द ढूंढो जो तुम्हें दृश्य का अनुभव देते हैं। उनके आगे लिखो कि वह कौन सा अनुभव पैदा करते हैं। इससे पोएम की भाषा के बारे में तुम्हारा उत्तर ज्यादा ठोस बनेगा।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bird",
+            "main": "Practice: imagery",
+            "detail": "Descriptive words create a mental picture."
+          },
+          "pictures": [
+            "landscape",
+            "flight",
+            "book"
+          ],
+          "exercise": {
+            "questionHindi": "नीला आसमान और चमकती धूप का वर्णन पढ़ने से मन में तस्वीर बनती है। इस टेक्नीक का नाम क्या है?",
+            "prompt": "Which device helps readers imagine a blue sky and sunlight?",
+            "answer": "Imagery.",
+            "answerHindi": "सही जवाब इमेजरी है। वर्णन हमें अपने मन में एक दृश्य बनाने में मदद करता है। इमेजरी सिर्फ देखने वाली तस्वीर तक सीमित नहीं है। कोई राइटर आवाज, खुशबू या दूसरे अनुभव का वर्णन भी कर सकता है। हमारे उदाहरण में नीले आसमान और धूप का वर्णन देखने से संबंधित है। अब अपनी किताब में ऐसे शब्द ढूंढो जो तुम्हें दृश्य का अनुभव देते हैं। उनके आगे लिखो कि वह कौन सा अनुभव पैदा करते हैं। इससे पोएम की भाषा के बारे में तुम्हारा उत्तर ज्यादा ठोस बनेगा।"
+          },
+          "quiz": {
+            "question": "Which device helps readers imagine a blue sky and sunlight?",
+            "answer": "Imagery."
+          }
+        },
+        {
+          "title": "Practice: first person",
+          "points": [
+            "I and my indicate first person."
+          ],
+          "narration": "यह फर्स्ट पर्सन का उदाहरण है क्योंकि आई बोलने वाले के अपने अनुभव को दिखाता है। अब इसकी तुलना शी सीज अ ट्री से करो। यहां हम किसी दूसरे व्यक्ति के बारे में बात कर रहे हैं। इस फर्क को समझने से पोएम का स्पीकर पहचानना आसान होता है। एग्जाम में फर्स्ट पर्सन का केवल नाम नहीं, जरूरत पड़ने पर आई या माय जैसे प्रोनाउन का उल्लेख भी करो। ध्यान रखो कि फर्स्ट पर्सन वॉइस में लिखा हुआ हर अनुभव जरूरी नहीं कि पोएट की अपनी वास्तविक जीवन की घटना हो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bird",
+            "main": "Practice: first person",
+            "detail": "I and my indicate first person."
+          },
+          "pictures": [
+            "bird",
+            "tree",
+            "book"
+          ],
+          "exercise": {
+            "questionHindi": "आई सी अ ट्री एक वाक्य है। इसमें कौन सी पर्सन वॉइस दिखाई देती है?",
+            "prompt": "Is 'I see a tree' first person or third person?",
+            "answer": "First person.",
+            "answerHindi": "यह फर्स्ट पर्सन का उदाहरण है क्योंकि आई बोलने वाले के अपने अनुभव को दिखाता है। अब इसकी तुलना शी सीज अ ट्री से करो। यहां हम किसी दूसरे व्यक्ति के बारे में बात कर रहे हैं। इस फर्क को समझने से पोएम का स्पीकर पहचानना आसान होता है। एग्जाम में फर्स्ट पर्सन का केवल नाम नहीं, जरूरत पड़ने पर आई या माय जैसे प्रोनाउन का उल्लेख भी करो। ध्यान रखो कि फर्स्ट पर्सन वॉइस में लिखा हुआ हर अनुभव जरूरी नहीं कि पोएट की अपनी वास्तविक जीवन की घटना हो।"
+          },
+          "quiz": {
+            "question": "Is 'I see a tree' first person or third person?",
+            "answer": "First person."
+          }
+        },
+        {
+          "title": "Recap",
+          "points": [
+            "Perspective, imagery, sequence and theme."
+          ],
+          "narration": "आज के लेसन के बाद अपनी कॉपी में एक छोटा डायग्राम बनाओ जिसमें अंडा, घोंसला और खुली दुनिया जैसे तीन विचार हों। हर भाग के नीचे अपने शब्दों में लिखो कि नई जगह का अनुभव किसी की समझ में क्या बदलाव ला सकता है। अब अपनी किताब में पोएम पढ़ो और उस क्रम की तुलना टेक्स्ट में दिए अनुभवों से करो। हमने पर्सपेक्टिव, इमेजरी, फर्स्ट पर्सन और थीम सीखी है। अगली कविता में इन्हीं सवालों का उपयोग करना। कौन बोल रहा है, क्या अनुभव है, शब्द क्या दिखाते हैं और बड़ा संदेश क्या है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bird",
+            "main": "Recap",
+            "detail": "Perspective, imagery, sequence and theme."
+          },
+          "pictures": [
+            "egg",
+            "nest",
+            "flight"
+          ]
+        }
+      ],
+      "study": {
+        "summary": "NOVA guided revision: What a Bird Thought. Read the assigned text alongside the lesson.",
+        "sections": [
+          {
+            "title": "A world that grows",
+            "body": "A young bird's view changes as it explores."
+          },
+          {
+            "title": "Perspective",
+            "body": "Perspective is how a character sees the world."
+          },
+          {
+            "title": "From small to wider",
+            "body": "New places can change an earlier belief."
+          },
+          {
+            "title": "Imagery",
+            "body": "Imagery helps us picture a scene."
+          },
+          {
+            "title": "First-person voice",
+            "body": "First person uses I, me or my."
+          },
+          {
+            "title": "Sequence",
+            "body": "Sequence means events in a meaningful order."
+          },
+          {
+            "title": "Curiosity",
+            "body": "Curiosity is the wish to know more."
+          },
+          {
+            "title": "Explain the theme",
+            "body": "A theme is the broad idea of a poem."
+          },
+          {
+            "title": "Practice: perspective",
+            "body": "A new experience changes what we know."
+          },
+          {
+            "title": "Practice: imagery",
+            "body": "Descriptive words create a mental picture."
+          },
+          {
+            "title": "Practice: first person",
+            "body": "I and my indicate first person."
+          },
+          {
+            "title": "Recap",
+            "body": "Perspective, imagery, sequence and theme."
+          }
+        ],
+        "practice": [
+          {
+            "question": "What changes when a character encounters a wider world?",
+            "answer": "Its perspective or understanding."
+          },
+          {
+            "question": "Which device helps readers imagine a blue sky and sunlight?",
+            "answer": "Imagery."
+          },
+          {
+            "question": "Is 'I see a tree' first person or third person?",
+            "answer": "First person."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-6-English-Poorvi-Yoga—A Way of Life",
+    "key": "g06-auto-eng-07",
+    "grade": 6,
+    "subject": "English",
+    "chapter": "Sports and Wellness",
+    "topic": "Yoga—A Way of Life",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Yoga—A Way of Life",
+      "scenes": [
+        {
+          "title": "More than a word",
+          "points": [
+            "Yoga is presented as a practice involving movement, breathing and awareness."
+          ],
+          "narration": "योग को कई लोग केवल एक आसन के नाम से जोड़ते हैं। लेकिन इस पाठ में हमें योग के व्यापक विचार पर ध्यान देना है। इसमें शरीर की गतिविधि, सांस और ध्यान से जुड़े शब्द आ सकते हैं। अंग्रेजी का पाठ समझना हमारा लक्ष्य है, कोई मेडिकल इलाज सीखना नहीं। किसी नए शब्द को लेकर पहले पाठ का संदर्भ पढ़ना जरूरी है। शब्द के सामान्य अर्थ और पाठ में उसके इस्तेमाल में अंतर हो सकता है। अपनी नोटबुक में दोनों को जोड़कर लिखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "yoga",
+            "main": "More than a word",
+            "detail": "Yoga is presented as a practice involving movement, breathing and awareness."
+          },
+          "pictures": [
+            "yoga",
+            "book",
+            "clock"
+          ]
+        },
+        {
+          "title": "Informational text",
+          "points": [
+            "Informational texts explain ideas and may use headings."
+          ],
+          "narration": "कहानी में आम तौर पर किरदार और घटनाएं होती हैं। इन्फॉर्मेशनल टेक्स्ट का उद्देश्य किसी विषय के बारे में जानकारी देना होता है। इसमें परिभाषा, अलग हिस्से, उदाहरण और कारण मिल सकते हैं। शीर्षक पढ़कर अनुमान लगाओ कि आगे किस विषय की जानकारी मिलेगी। किसी इन्फॉर्मेशनल टेक्स्ट की शुरुआत अक्सर विषय का परिचय देती है। आगे के पैराग्राफ उसकी अलग बातें स्पष्ट करते हैं। पढ़ते समय हर हिस्से को एक सवाल के रूप में देख सकते हो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "yoga",
+            "main": "Informational text",
+            "detail": "Informational texts explain ideas and may use headings."
+          },
+          "pictures": [
+            "book",
+            "clock",
+            "yoga"
+          ]
+        },
+        {
+          "title": "Key vocabulary",
+          "points": [
+            "Awareness, balance, routine and practice have distinct meanings."
+          ],
+          "narration": "अवेयरनेस का मतलब किसी चीज पर ध्यान या समझ होना है। बैलेंस का मतलब संतुलन हो सकता है। रूटीन वह काम है जो नियमित ढंग से होता है। प्रैक्टिस का अर्थ अभ्यास है। इन शब्दों का अर्थ वाक्य के अनुसार समझो, सिर्फ एक अनुवाद याद मत करो। शब्द को वाक्य में उपयोग करके देखो। जैसे एक नियमित पढ़ने की रूटीन है। यहां रूटीन का अर्थ कोई एक काम नहीं बल्कि नियमित ढंग से होने वाले कामों का क्रम है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "yoga",
+            "main": "Key vocabulary",
+            "detail": "Awareness, balance, routine and practice have distinct meanings."
+          },
+          "pictures": [
+            "clock",
+            "yoga",
+            "book"
+          ]
+        },
+        {
+          "title": "A way of life",
+          "points": [
+            "A phrase can describe regular choices and attitudes."
+          ],
+          "narration": "अ वे ऑफ लाइफ का अर्थ जीवन जीने का एक तरीका है। कोई व्यक्ति अगर समय पर पढ़ना, आराम करना और दूसरों से सम्मान से बात करना अपना सामान्य व्यवहार बनाता है तो यह उसकी दिनचर्या का हिस्सा है। टाइटल के शब्द इसी तरह बड़े विचार की ओर इशारा करते हैं। जीवन का तरीका केवल एक बार किया गया काम नहीं है। किसी काम को नियमित रूप से करने और उसे महत्व देने में फर्क है। टाइटल की व्याख्या में इस फर्क पर ध्यान दो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "yoga",
+            "main": "A way of life",
+            "detail": "A phrase can describe regular choices and attitudes."
+          },
+          "pictures": [
+            "yoga",
+            "book",
+            "clock"
+          ]
+        },
+        {
+          "title": "Claim and evidence",
+          "points": [
+            "Separate a statement from reliable supporting evidence."
+          ],
+          "narration": "अगर किसी लेख में कोई दावा हो तो पूछो कि उसके समर्थन में क्या जानकारी है। कोई परंपरा महत्वपूर्ण हो सकती है लेकिन वह अपने आप किसी इलाज को साबित नहीं करती। इस पाठ का उत्तर लिखते समय लेखक की बात और अपनी राय में फर्क रखना सीखो। अगर कोई लेखक अनुभव बताता है, यह उसके अनुभव की जानकारी है। इससे सभी लोगों के लिए एक ही परिणाम तय नहीं होता। तथ्य और राय में यह अंतर पढ़ाई में काम आता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "yoga",
+            "main": "Claim and evidence",
+            "detail": "Separate a statement from reliable supporting evidence."
+          },
+          "pictures": [
+            "book",
+            "clock",
+            "yoga"
+          ]
+        },
+        {
+          "title": "Main idea",
+          "points": [
+            "Identify the central message rather than listing details."
+          ],
+          "narration": "किसी पैराग्राफ में पांच उदाहरण हो सकते हैं, लेकिन उसका मुख्य विचार एक होता है। योग के बारे में पढ़ते समय पहले देखो कि पैराग्राफ किस बात को समझा रहा है। फिर एक या दो उदाहरण चुनो जो उस मुख्य विचार को साफ करते हैं। हर पैराग्राफ के बाद किताब बंद करके बताओ कि उसमें मुख्य बात क्या थी। अगर जवाब में कई असंबंधित बातें आ रही हैं तो फिर से पढ़ो और एक मुख्य विचार चुनो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "yoga",
+            "main": "Main idea",
+            "detail": "Identify the central message rather than listing details."
+          },
+          "pictures": [
+            "clock",
+            "yoga",
+            "book"
+          ]
+        },
+        {
+          "title": "Sequence and connectors",
+          "points": [
+            "Words such as first, also and therefore connect ideas."
+          ],
+          "narration": "फर्स्ट, नेक्स्ट और ऑल्सो जैसे शब्द लेख में जानकारी का क्रम बताते हैं। देरफोर कारण और निष्कर्ष को जोड़ सकता है। इन्हें पहचानने से लंबा लेख छोटे हिस्सों में समझ आता है। अपने नोट्स में हर पैराग्राफ के लिए एक छोटा शीर्षक लिख सकते हो। कनेक्टर शब्द हटाने पर कभी कभी वाक्यों के बीच का रिश्ता समझ नहीं आता। उन्हें देखकर पहचानो कि लेखक दूसरा उदाहरण दे रहा है, क्रम बता रहा है या निष्कर्ष निकाल रहा है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "yoga",
+            "main": "Sequence and connectors",
+            "detail": "Words such as first, also and therefore connect ideas."
+          },
+          "pictures": [
+            "yoga",
+            "book",
+            "clock"
+          ]
+        },
+        {
+          "title": "Summarise responsibly",
+          "points": [
+            "Summarise the text without adding unsupported benefits."
+          ],
+          "narration": "सारांश लिखते समय अपने शब्द इस्तेमाल करो। विषय बताओ, फिर पाठ के दो या तीन मुख्य विचार लिखो। कोई नई बीमारी या इलाज का दावा मत जोड़ो। जिस बात का आधार पाठ में न हो उसे तथ्य की तरह लिखने से जवाब गलत हो सकता है। सारांश में नई जानकारी बनाना जरूरी नहीं। जो बात पाठ में महत्वपूर्ण है उसे सरल शब्दों में रखना ही अच्छा सारांश है। यह स्किल हर विषय की पढ़ाई में उपयोगी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "yoga",
+            "main": "Summarise responsibly",
+            "detail": "Summarise the text without adding unsupported benefits."
+          },
+          "pictures": [
+            "book",
+            "clock",
+            "yoga"
+          ]
+        },
+        {
+          "title": "Read a short example",
+          "points": [
+            "Identify topic, detail and claim in an invented paragraph."
+          ],
+          "narration": "मान लो किसी स्कूल की सूचना में लिखा है कि बच्चों को पढ़ाई और आराम के लिए एक नियमित समय बनाने के बारे में चर्चा हुई। शिक्षक ने कहा कि हर व्यक्ति की जरूरत अलग हो सकती है। यह एक नया उदाहरण है। इसका मुख्य विचार नियमित दिनचर्या पर चर्चा करना है। शिक्षक का वाक्य बताता है कि सभी की जरूरत एक जैसी नहीं है। अगर कोई विद्यार्थी इसका सारांश बनाकर लिखे कि एक ही रूटीन सबके लिए सही है, तो वह जानकारी बदल देगा। सही सारांश में मूल बात और उसकी सीमा दोनों रखना जरूरी है। यही सावधानी किसी इन्फॉर्मेशनल लेख को पढ़ने में मदद करती है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "yoga",
+            "main": "Read a short example",
+            "detail": "Identify topic, detail and claim in an invented paragraph."
+          },
+          "pictures": [
+            "yoga",
+            "book",
+            "clock"
+          ]
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "A regular pattern of activities."
+          ],
+          "narration": "ऐसे कामों का क्रम जो नियमित रूप से होते हैं। उदाहरण के लिए पढ़ाई और आराम के लिए तय समय। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "yoga",
+            "main": "Practice 1",
+            "detail": "A regular pattern of activities."
+          },
+          "pictures": [
+            "yoga",
+            "book",
+            "clock"
+          ],
+          "exercise": {
+            "questionHindi": "रूटीन शब्द का मतलब क्या है?",
+            "prompt": "What does routine mean?",
+            "answer": "A regular pattern of activities.",
+            "answerHindi": "ऐसे कामों का क्रम जो नियमित रूप से होते हैं। उदाहरण के लिए पढ़ाई और आराम के लिए तय समय। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।"
+          },
+          "quiz": {
+            "question": "What does routine mean?",
+            "answer": "A regular pattern of activities."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "To explain a topic clearly with organised information."
+          ],
+          "narration": "किसी विषय के बारे में साफ जानकारी देना। इसमें शीर्षक, परिभाषा और उदाहरण उपयोगी होते हैं। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "yoga",
+            "main": "Practice 2",
+            "detail": "To explain a topic clearly with organised information."
+          },
+          "pictures": [
+            "book",
+            "clock",
+            "yoga"
+          ],
+          "exercise": {
+            "questionHindi": "इन्फॉर्मेशनल राइटिंग का उद्देश्य क्या है?",
+            "prompt": "What is the purpose of informational writing?",
+            "answer": "To explain a topic clearly with organised information.",
+            "answerHindi": "किसी विषय के बारे में साफ जानकारी देना। इसमें शीर्षक, परिभाषा और उदाहरण उपयोगी होते हैं। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।"
+          },
+          "quiz": {
+            "question": "What is the purpose of informational writing?",
+            "answer": "To explain a topic clearly with organised information."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "Check reliable evidence; do not assume a tradition proves a treatment."
+          ],
+          "narration": "दावे और सबूत में फर्क समझो। बिना सही विश्वसनीय जानकारी के किसी इलाज की गारंटी मत मानो। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "yoga",
+            "main": "Practice 3",
+            "detail": "Check reliable evidence; do not assume a tradition proves a treatment."
+          },
+          "pictures": [
+            "clock",
+            "yoga",
+            "book"
+          ],
+          "exercise": {
+            "questionHindi": "स्वास्थ्य से जुड़ा दावा पढ़कर क्या करना चाहिए?",
+            "prompt": "How should you handle a health claim?",
+            "answer": "Check reliable evidence; do not assume a tradition proves a treatment.",
+            "answerHindi": "दावे और सबूत में फर्क समझो। बिना सही विश्वसनीय जानकारी के किसी इलाज की गारंटी मत मानो। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।"
+          },
+          "quiz": {
+            "question": "How should you handle a health claim?",
+            "answer": "Check reliable evidence; do not assume a tradition proves a treatment."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Recall the key ideas and complete the practice."
+          ],
+          "narration": "आज हमने योग को इन्फॉर्मेशनल टेक्स्ट की तरह पढ़ा। मुख्य विचार, शब्दों के अर्थ, कनेक्टर और दावा तथा प्रमाण का अंतर समझा। वे ऑफ लाइफ नियमित व्यवहार के व्यापक विचार से जुड़ता है। पाठ का सारांश बनाते वक्त नई स्वास्थ्य संबंधी बातें मत जोड़ना। अब स्क्रीन के मुख्य बिंदुओं को देखकर अपनी नोटबुक में तीन जरूरी शब्द और उनके अर्थ लिखो। फिर आज के पाठ से एक ऐसा विचार चुनो जिसे तुम किसी दोस्त को समझा सकते हो। बिना वीडियो देखे दो वाक्य बोलकर अपनी समझ जांचो। अगर किसी शब्द का अर्थ साफ नहीं है तो नोट्स खोलकर उसे फिर पढ़ो। पाठ के अभ्यास सवाल अपने शब्दों में हल करो। मूल पाठ को साथ में पढ़ना मत भूलना।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "yoga",
+            "main": "Recap and revision",
+            "detail": "Recall the key ideas and complete the practice."
+          },
+          "pictures": [
+            "yoga",
+            "book",
+            "clock"
+          ]
+        }
+      ],
+      "study": {
+        "summary": "NOVA guided revision: Yoga—A Way of Life. Read the assigned text alongside the lesson.",
+        "sections": [
+          {
+            "title": "More than a word",
+            "body": "Yoga is presented as a practice involving movement, breathing and awareness."
+          },
+          {
+            "title": "Informational text",
+            "body": "Informational texts explain ideas and may use headings."
+          },
+          {
+            "title": "Key vocabulary",
+            "body": "Awareness, balance, routine and practice have distinct meanings."
+          },
+          {
+            "title": "A way of life",
+            "body": "A phrase can describe regular choices and attitudes."
+          },
+          {
+            "title": "Claim and evidence",
+            "body": "Separate a statement from reliable supporting evidence."
+          },
+          {
+            "title": "Main idea",
+            "body": "Identify the central message rather than listing details."
+          },
+          {
+            "title": "Sequence and connectors",
+            "body": "Words such as first, also and therefore connect ideas."
+          },
+          {
+            "title": "Summarise responsibly",
+            "body": "Summarise the text without adding unsupported benefits."
+          },
+          {
+            "title": "Read a short example",
+            "body": "Identify topic, detail and claim in an invented paragraph."
+          },
+          {
+            "title": "Practice 1",
+            "body": "A regular pattern of activities."
+          },
+          {
+            "title": "Practice 2",
+            "body": "To explain a topic clearly with organised information."
+          },
+          {
+            "title": "Practice 3",
+            "body": "Check reliable evidence; do not assume a tradition proves a treatment."
+          },
+          {
+            "title": "Recap and revision",
+            "body": "Recall the key ideas and complete the practice."
+          }
+        ],
+        "practice": [
+          {
+            "question": "What does routine mean?",
+            "answer": "A regular pattern of activities."
+          },
+          {
+            "question": "What is the purpose of informational writing?",
+            "answer": "To explain a topic clearly with organised information."
+          },
+          {
+            "question": "How should you handle a health claim?",
+            "answer": "Check reliable evidence; do not assume a tradition proves a treatment."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-6-English-Poorvi-National War Memorial",
+    "key": "g06-auto-eng-11",
+    "grade": 6,
+    "subject": "English",
+    "chapter": "Culture and Tradition",
+    "topic": "National War Memorial",
+    "targetSeconds": 600,
+    "story": {
+      "title": "National War Memorial",
+      "scenes": [
+        {
+          "title": "A place of remembrance",
+          "points": [
+            "The memorial honours service and sacrifice."
+          ],
+          "narration": "नेशनल वॉर मेमोरियल नई दिल्ली में एक स्मरण स्थल है। इस विषय पर पढ़ते समय हमारा ध्यान सम्मान, याद और शांति पर है। ऐसी जगह लोगों को उन व्यक्तियों के योगदान को याद करने का अवसर देती है जिनकी सेवा को समाज महत्वपूर्ण मानता है। स्मारक के बारे में पढ़ते हुए सोचो कि लोग किसी योगदान को सार्वजनिक रूप से याद क्यों रखना चाहते हैं। याद रखना समाज को अपने इतिहास और जिम्मेदारियों पर सोचने का अवसर देता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "memorial",
+            "main": "A place of remembrance",
+            "detail": "The memorial honours service and sacrifice."
+          },
+          "pictures": [
+            "memorial",
+            "landscape",
+            "book"
+          ]
+        },
+        {
+          "title": "Meaning of memorial",
+          "points": [
+            "A memorial preserves public memory and respect."
+          ],
+          "narration": "मेमोरियल का मतलब स्मारक हो सकता है। किसी व्यक्ति या घटना की स्मृति को बनाए रखने के लिए स्मारक बनाया जाता है। एक स्कूल में भी किसी सम्मानित शिक्षक की स्मृति में एक छोटा कोना हो सकता है। जगह का उद्देश्य केवल उसकी इमारत से ज्यादा महत्वपूर्ण है। किसी वस्तु की कीमत और उसका भावनात्मक महत्व अलग हो सकते हैं। एक साधारण यादगार वस्तु भी किसी व्यक्ति के लिए महत्वपूर्ण हो सकती है। स्मारक की भावना समझने में यह उदाहरण मदद करता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "memorial",
+            "main": "Meaning of memorial",
+            "detail": "A memorial preserves public memory and respect."
+          },
+          "pictures": [
+            "landscape",
+            "book",
+            "memorial"
+          ]
+        },
+        {
+          "title": "Symbolism",
+          "points": [
+            "Names and flames can stand for memory and continuity."
+          ],
+          "narration": "सिंबल वह चीज है जो किसी बड़े विचार की ओर इशारा करती है। स्मारक पर लिखे नाम याद और व्यक्तिगत पहचान का संकेत हो सकते हैं। एक जलती लौ निरंतर स्मरण का प्रतीक मानी जा सकती है। पोएम में ऐसे प्रतीकों का असर समझने की कोशिश करो। अगर किसी स्मारक में नाम हैं तो वे अलग व्यक्तियों को याद करने का अवसर देते हैं। यदि लौ का जिक्र है तो उसके भाव पर सोचो। प्रतीक समझने के लिए पूरा संदर्भ पढ़ना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "memorial",
+            "main": "Symbolism",
+            "detail": "Names and flames can stand for memory and continuity."
+          },
+          "pictures": [
+            "book",
+            "memorial",
+            "landscape"
+          ]
+        },
+        {
+          "title": "Respectful tone",
+          "points": [
+            "A solemn tone expresses seriousness and respect."
+          ],
+          "narration": "टोन से हमें लेखक के नजरिए का पता चलता है। इस विषय में गरिमा और सम्मान का भाव महत्वपूर्ण है। अगर हम किसी स्मारक पर शांत खड़े होते हैं तो यह सम्मान दिखाने का एक तरीका हो सकता है। पोएम के शब्दों से ऐसा भाव कैसे बनता है, ध्यान दो। किसी खुशी वाले विज्ञापन की भाषा और एक स्मरण संदेश की भाषा अलग होती है। लेखक का टोन उसके उद्देश्य के अनुसार बदलता है। इसे समझकर पाठ की भावना पहचानो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "memorial",
+            "main": "Respectful tone",
+            "detail": "A solemn tone expresses seriousness and respect."
+          },
+          "pictures": [
+            "memorial",
+            "landscape",
+            "book"
+          ]
+        },
+        {
+          "title": "Gratitude and peace",
+          "points": [
+            "Remembrance invites thoughtful gratitude and reflection on peace."
+          ],
+          "narration": "ग्रैटिट्यूड का अर्थ आभार है। जब हम किसी की सेवा को याद करते हैं तो उसके योगदान का महत्व समझते हैं। साथ ही शांति का मूल्य भी सोच सकते हैं। पाठ को प्रतियोगिता या हिंसा की चर्चा बनाने की बजाय स्मरण के मुख्य विचार से जोड़ना उचित है। सम्मान प्रकट करने के कई शांत तरीके हो सकते हैं। ध्यान से सुनना, स्मारक के नियम मानना और दूसरों के प्रति संवेदनशील रहना ऐसे कुछ उदाहरण हैं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "memorial",
+            "main": "Gratitude and peace",
+            "detail": "Remembrance invites thoughtful gratitude and reflection on peace."
+          },
+          "pictures": [
+            "landscape",
+            "book",
+            "memorial"
+          ]
+        },
+        {
+          "title": "Vocabulary",
+          "points": [
+            "Sacrifice, honour, remembrance and tribute carry distinct meanings."
+          ],
+          "narration": "सैक्रिफाइस का अर्थ त्याग हो सकता है। ऑनर सम्मान बताता है। रिमेंबरेंस याद रखने की क्रिया है। ट्रिब्यूट किसी के योगदान के प्रति सम्मान का प्रदर्शन हो सकता है। हर शब्द को अपने अलग वाक्य में लिखो ताकि उनके बीच का अंतर स्पष्ट हो। शब्दों में थोड़ा अंतर होता है। ऑनर एक सम्मान है और ट्रिब्यूट उस सम्मान को व्यक्त करने का तरीका हो सकता है। अपने वाक्यों में अर्थ जांचकर सही शब्द उपयोग करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "memorial",
+            "main": "Vocabulary",
+            "detail": "Sacrifice, honour, remembrance and tribute carry distinct meanings."
+          },
+          "pictures": [
+            "book",
+            "memorial",
+            "landscape"
+          ]
+        },
+        {
+          "title": "Poetry and public places",
+          "points": [
+            "Poetry can express feelings associated with real places."
+          ],
+          "narration": "कभी हम किसी वास्तविक जगह के बारे में जानकारी पढ़ते हैं। कविता उस जगह से जुड़ी भावना और विचार भी दिखा सकती है। इसलिए स्मारक की जानकारी और कवि की भावनात्मक अभिव्यक्ति अलग चीजें हैं। दोनों से हमें पाठ को समझने में मदद मिलती है। इन्फॉर्मेशनल लेख स्थान और अर्थ के बारे में तथ्य दे सकता है। पोएम उन बातों के साथ पाठक की भावना भी जोड़ सकती है। दोनों को पढ़ते समय अलग सवाल पूछे जा सकते हैं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "memorial",
+            "main": "Poetry and public places",
+            "detail": "Poetry can express feelings associated with real places."
+          },
+          "pictures": [
+            "memorial",
+            "landscape",
+            "book"
+          ]
+        },
+        {
+          "title": "Writing a thoughtful answer",
+          "points": [
+            "Explain the central message with precise words."
+          ],
+          "narration": "अगर पूछा जाए कि स्मारक क्यों महत्वपूर्ण है तो अपने उत्तर में स्मरण और सम्मान का अर्थ बताओ। फिर पाठ से कोई उपयुक्त संकेत चुनो। आखिर में लोगों की याद और शांति से उसका संबंध स्पष्ट करो। बिना पुष्टि के ऐतिहासिक जानकारी जोड़ने की जरूरत नहीं है। जवाब में गंभीर भाषा रखना और सरल शब्द इस्तेमाल करना दोनों संभव हैं। जो बात पाठ में स्पष्ट है उसे सटीक तरीके से लिखो। अतिरिक्त ऐतिहासिक दावों की जरूरत नहीं है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "memorial",
+            "main": "Writing a thoughtful answer",
+            "detail": "Explain the central message with precise words."
+          },
+          "pictures": [
+            "landscape",
+            "book",
+            "memorial"
+          ]
+        },
+        {
+          "title": "Remember with care",
+          "points": [
+            "Explain how a symbolic object communicates a larger idea."
+          ],
+          "narration": "एक नया उदाहरण लो। किसी स्कूल में उन लोगों की याद में एक पेड़ लगाया गया है जिन्होंने स्कूल की सेवा की। पेड़ के पास एक छोटा बोर्ड है जिस पर उनके योगदान के बारे में जानकारी है। पेड़ केवल छाया देने वाली चीज नहीं रह जाता। उस जगह पर वह याद और सम्मान का संकेत बन सकता है। बोर्ड की जानकारी और पेड़ की प्रतीकात्मक भूमिका अलग होते हुए भी जुड़े हुए हैं। इसी तरह किसी स्मारक की चीजों का अर्थ उनके संदर्भ से समझना जरूरी है। कविता में लेखक के सम्मानजनक भाव को पहचानकर अपने शब्दों में समझाने की कोशिश करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "memorial",
+            "main": "Remember with care",
+            "detail": "Explain how a symbolic object communicates a larger idea."
+          },
+          "pictures": [
+            "memorial",
+            "landscape",
+            "book"
+          ]
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "A place or object that preserves memory and honours people or events."
+          ],
+          "narration": "किसी व्यक्ति, योगदान या घटना की स्मृति बनाए रखने वाला स्थान या वस्तु। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "memorial",
+            "main": "Practice 1",
+            "detail": "A place or object that preserves memory and honours people or events."
+          },
+          "pictures": [
+            "memorial",
+            "landscape",
+            "book"
+          ],
+          "exercise": {
+            "questionHindi": "मेमोरियल क्या होता है?",
+            "prompt": "What is a memorial?",
+            "answer": "A place or object that preserves memory and honours people or events.",
+            "answerHindi": "किसी व्यक्ति, योगदान या घटना की स्मृति बनाए रखने वाला स्थान या वस्तु। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।"
+          },
+          "quiz": {
+            "question": "What is a memorial?",
+            "answer": "A place or object that preserves memory and honours people or events."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "Continuing remembrance."
+          ],
+          "narration": "लगातार स्मरण करने का भाव। एक प्रतीक का पूरा अर्थ उसके संदर्भ में समझना चाहिए। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "memorial",
+            "main": "Practice 2",
+            "detail": "Continuing remembrance."
+          },
+          "pictures": [
+            "landscape",
+            "book",
+            "memorial"
+          ],
+          "exercise": {
+            "questionHindi": "लौ किस बात का प्रतीक हो सकती है?",
+            "prompt": "What can a flame symbolise?",
+            "answer": "Continuing remembrance.",
+            "answerHindi": "लगातार स्मरण करने का भाव। एक प्रतीक का पूरा अर्थ उसके संदर्भ में समझना चाहिए। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।"
+          },
+          "quiz": {
+            "question": "What can a flame symbolise?",
+            "answer": "Continuing remembrance."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "Respectful and solemn."
+          ],
+          "narration": "सम्मानजनक और गंभीर टोन। भाषा में गरिमा और संवेदनशीलता होनी चाहिए। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "memorial",
+            "main": "Practice 3",
+            "detail": "Respectful and solemn."
+          },
+          "pictures": [
+            "book",
+            "memorial",
+            "landscape"
+          ],
+          "exercise": {
+            "questionHindi": "स्मरण वाले विषय के लिए कौन सा टोन सही है?",
+            "prompt": "Which tone suits remembrance?",
+            "answer": "Respectful and solemn.",
+            "answerHindi": "सम्मानजनक और गंभीर टोन। भाषा में गरिमा और संवेदनशीलता होनी चाहिए। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।"
+          },
+          "quiz": {
+            "question": "Which tone suits remembrance?",
+            "answer": "Respectful and solemn."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Recall the key ideas and complete the practice."
+          ],
+          "narration": "आज हमने मेमोरियल का उद्देश्य, प्रतीक, सम्मानजनक टोन और स्मरण को समझा। नाम और लौ जैसी चीजें बड़े विचारों का संकेत दे सकती हैं। पोएम किसी वास्तविक जगह से जुड़ी भावना को भी व्यक्त करती है। सवालों के जवाब में सही संदर्भ और सम्मानजनक भाषा रखो। अब स्क्रीन के मुख्य बिंदुओं को देखकर अपनी नोटबुक में तीन जरूरी शब्द और उनके अर्थ लिखो। फिर आज के पाठ से एक ऐसा विचार चुनो जिसे तुम किसी दोस्त को समझा सकते हो। बिना वीडियो देखे दो वाक्य बोलकर अपनी समझ जांचो। अगर किसी शब्द का अर्थ साफ नहीं है तो नोट्स खोलकर उसे फिर पढ़ो। पाठ के अभ्यास सवाल अपने शब्दों में हल करो। मूल पाठ को साथ में पढ़ना मत भूलना।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "memorial",
+            "main": "Recap and revision",
+            "detail": "Recall the key ideas and complete the practice."
+          },
+          "pictures": [
+            "memorial",
+            "landscape",
+            "book"
+          ]
+        }
+      ],
+      "study": {
+        "summary": "NOVA guided revision: National War Memorial. Read the assigned text alongside the lesson.",
+        "sections": [
+          {
+            "title": "A place of remembrance",
+            "body": "The memorial honours service and sacrifice."
+          },
+          {
+            "title": "Meaning of memorial",
+            "body": "A memorial preserves public memory and respect."
+          },
+          {
+            "title": "Symbolism",
+            "body": "Names and flames can stand for memory and continuity."
+          },
+          {
+            "title": "Respectful tone",
+            "body": "A solemn tone expresses seriousness and respect."
+          },
+          {
+            "title": "Gratitude and peace",
+            "body": "Remembrance invites thoughtful gratitude and reflection on peace."
+          },
+          {
+            "title": "Vocabulary",
+            "body": "Sacrifice, honour, remembrance and tribute carry distinct meanings."
+          },
+          {
+            "title": "Poetry and public places",
+            "body": "Poetry can express feelings associated with real places."
+          },
+          {
+            "title": "Writing a thoughtful answer",
+            "body": "Explain the central message with precise words."
+          },
+          {
+            "title": "Remember with care",
+            "body": "Explain how a symbolic object communicates a larger idea."
+          },
+          {
+            "title": "Practice 1",
+            "body": "A place or object that preserves memory and honours people or events."
+          },
+          {
+            "title": "Practice 2",
+            "body": "Continuing remembrance."
+          },
+          {
+            "title": "Practice 3",
+            "body": "Respectful and solemn."
+          },
+          {
+            "title": "Recap and revision",
+            "body": "Recall the key ideas and complete the practice."
+          }
+        ],
+        "practice": [
+          {
+            "question": "What is a memorial?",
+            "answer": "A place or object that preserves memory and honours people or events."
+          },
+          {
+            "question": "What can a flame symbolise?",
+            "answer": "Continuing remembrance."
+          },
+          {
+            "question": "Which tone suits remembrance?",
+            "answer": "Respectful and solemn."
+          }
+        ]
+      }
+    }
   }
 ]
