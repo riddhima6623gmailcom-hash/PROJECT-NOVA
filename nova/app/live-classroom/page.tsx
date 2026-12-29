@@ -7,6 +7,7 @@ import {builtInRows} from '../founder/syllabus';
 import {readyPack} from '../founder/lesson-packs';
 import {originalScripts} from '../founder/starter-library';
 import type {Row,StudyNotes} from '../founder/bulk-engine';
+import {englishRevisionNotes} from '../founder/study-notes';
 import {subjectIndex,subjectLabel,bookIndex} from '../components/syllabus-index';
 import {grammarExtension} from './grammar-extension';
 import {grammarComplete} from './grammar-complete';
@@ -61,7 +62,8 @@ export default function RecordedClassroom(){
  const published=useMemo(()=>new Map(videos.map(v=>[v.lesson_id,v])),[videos]);
  const video=selected?published.get(selected.id):undefined;
  const session=useMemo(()=>selected?prepared(selected):undefined,[selected]);
- const notes=validNotes(video?.study_notes)?video.study_notes:session?.notes;
+ const preparedNotes=selected?englishRevisionNotes(selected):undefined;
+ const notes=preparedNotes??(validNotes(video?.study_notes)?video.study_notes:session?.notes);
  const subjects=useMemo(()=>subjectIndex(rows,grade),[rows,grade]);
  const group=subjects.find(s=>s.name===subject);
  useEffect(()=>{if(route.mode==='notes'&&selected&&!loading){document.getElementById('chapter-notes')?.scrollIntoView({block:'start'});}},[route.mode,selected,loading]);
@@ -73,7 +75,7 @@ export default function RecordedClassroom(){
  {messages.length>0&&<div className="rc-messages" aria-live="polite">{messages.map((m,i)=><article key={i}><p className="rc-question">{m.question}</p><div className="rc-answer"><strong>NOVA · {m.answer.source}</strong><p>{m.answer.summary}</p>{m.answer.steps.length>0&&<ol>{m.answer.steps.map((s,j)=><li key={j}>{s}</li>)}</ol>}{m.answer.example&&<p><b>Example:</b> {m.answer.example}</p>}<p>{m.answer.followUp}</p></div></article>)}</div>}
  <form className="rc-ask" onSubmit={ask}><textarea rows={2} aria-label="Your doubt" maxLength={1600} value={question} onChange={e=>Q(e.target.value)} placeholder="Kya samajh nahi aaya? Ask your question…" required/><button className="nl-primary" disabled={!question.trim()}>Ask →</button></form><p className="rc-help">{route.mode!=='notes'&&'Video pauses when you ask. Resume using the video controls. '}Questions use NOVA's existing knowledge and maths engine; open Ask NOVA for more options.</p></section>
  <section id="chapter-notes" className="rc-notes nl-panel"><div className="rc-section-title"><h2>Chapter notes</h2>{notes&&<button className="rc-link" onClick={()=>downloadNotes(selected,notes)}>Download notes</button>}</div>
- {notes?<><p className="rc-help">{validNotes(video?.study_notes)?'Published lesson notes':'Prepared revision notes'}</p><p>{notes.summary}</p>{notes.sections.map((n,i)=><article key={i}><h3>{n.title}</h3><p>{n.body}</p></article>)}{notes.practice.length>0&&<><h3>Practice &amp; answers</h3>{notes.practice.map((p,i)=><details key={i}><summary>{p.question}</summary><p>{p.answer}</p></details>)}</>}</>:<p>Notes for this chapter have not been prepared yet.</p>}
+ {notes?<><p className="rc-help">{!preparedNotes&&validNotes(video?.study_notes)?'Published lesson notes':'Prepared revision notes'}</p><p>{notes.summary}</p>{notes.sections.map((n,i)=><article key={i}><h3>{n.title}</h3><p>{n.body}</p></article>)}{notes.practice.length>0&&<><h3>Practice &amp; answers</h3>{notes.practice.map((p,i)=><details key={i}><summary>{p.question}</summary><p>{p.answer}</p></details>)}</>}</>:<p>Notes for this chapter have not been prepared yet.</p>}
  <Link className="nl-primary rc-quiz" href={quizPath(grade,selected.id)}>Start chapter quiz →</Link></section></>:<><div className="rc-heading"><div><h1>Video classroom</h1><p>Choose a class, subject and chapter.</p></div><label>Class <select value={grade} onChange={e=>{const next=+e.target.value;Route({grade:next,mode:'class'});S('');history.replaceState(null,'',classroomPath(next));}}>{Array.from({length:12},(_,i)=><option key={i} value={i+1}>Class {i+1}</option>)}</select></label></div>
  {route.topic&&<p>{loading?'Finding your chapter…':'This chapter is not in the current library.'}</p>}
  <div className="rc-subjects">{subjects.map(s=><button key={s.name} className="nl-panel" aria-pressed={subject===s.name} onClick={()=>S(s.name)}><b>{subjectLabel(s.name)}</b><small>{s.topics.length} topics{!loading&&!error?' · '+s.topics.filter(r=>published.has(r.id)).length+' published':''}</small></button>)}</div>
