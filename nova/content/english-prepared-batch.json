@@ -1,0 +1,536 @@
+[
+  {
+    "id": "nova-6-English-Poorvi-A Friend’s Prayer",
+    "key": "g06-auto-eng-00",
+    "grade": 6,
+    "subject": "English",
+    "chapter": "Friendship",
+    "topic": "A Friend’s Prayer",
+    "targetSeconds": 600,
+    "story": {
+      "title": "A Friend’s Prayer — NOVA original lesson",
+      "scenes": [
+        {
+          "title": "What is a caring friend?",
+          "points": [
+            "Friendship starts with care, not rewards."
+          ],
+          "narration": "आज हम अ फ्रेंड्स प्रेयर नाम की पोएम का आइडिया समझेंगे। सोचो, तुम्हारी एक दोस्त को ड्रॉइंग बहुत पसंद है और तुम्हें क्रिकेट। क्या दोस्त बनने के लिए दोनों की पसंद एक जैसी होनी चाहिए? बिल्कुल नहीं। अच्छी दोस्ती में हम दूसरे इंसान को उसकी अपनी पसंद और सोच के साथ स्वीकार करते हैं। पोएम पढ़ते समय देखना कि स्पीकर अपने दोस्त के लिए क्या चाहता है। ध्यान देना कि उसकी इच्छाओं में अपना फायदा पाने की बात ज्यादा है, या दोस्त की खुशी की चिंता ज्यादा है। इसी सवाल से हम पोएम की थीम खोजेंगे।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "What is a caring friend?",
+            "detail": "Friendship starts with care, not rewards."
+          }
+        },
+        {
+          "title": "The speaker and the wish",
+          "points": [
+            "The speaker expresses hopes for a friend."
+          ],
+          "narration": "इंग्लिश पोएट्री में स्पीकर का मतलब है वह आवाज जो हमें पोएम में बोलती हुई महसूस होती है। हर बार यह कहना सही नहीं होगा कि स्पीकर और पोएट बिल्कुल एक ही इंसान हैं। इस पोएम को एक ऐसे स्पीकर की आवाज की तरह पढ़ो जो दोस्ती को खास मानता है। प्रेयर शब्द यहाँ दिल से किसी के लिए अच्छी इच्छा करने का एहसास देता है। कोई इंसान परीक्षा से पहले चाहे कि उसके दोस्त को अपनी तैयारी पर भरोसा रहे। यह एक अच्छी इच्छा है। उस इच्छा में दोस्त के हित को महत्व दिया गया है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "The speaker and the wish",
+            "detail": "The speaker expresses hopes for a friend."
+          }
+        },
+        {
+          "title": "Acceptance and respect",
+          "points": [
+            "Accept someone without forcing them to change."
+          ],
+          "narration": "एक्सेप्टेंस का मतलब किसी व्यक्ति को उसकी अलग पहचान के साथ स्वीकार करना है। मान लो दो दोस्त स्कूल में साथ पढ़ते हैं। एक बहुत बोलता है और दूसरा थोड़ा शांत रहता है। पहला दोस्त अगर दूसरे को हर समय अपने जैसा बनने के लिए कहे तो वह उसे असहज कर सकता है। बेहतर है कि दोनों एक दूसरे की बात सुनें और जब जरूरत हो तो जगह दें। समझने वाली बात यह है कि स्वीकार करने का मतलब हर गलत काम को सही मान लेना नहीं है। अच्छी दोस्ती में हम सम्मान से असहमति भी बता सकते हैं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Acceptance and respect",
+            "detail": "Accept someone without forcing them to change."
+          }
+        },
+        {
+          "title": "Unselfish kindness",
+          "points": [
+            "Care about a friend even without a reward."
+          ],
+          "narration": "अनसेल्फिश शब्द का मतलब है बिना केवल अपने फायदे के बारे में सोचे किसी का भला चाहना। सोचो, तुमने एक क्लासमेट को मुश्किल सवाल समझाया और बदले में कुछ नहीं मांगा। अगले दिन उसी क्लासमेट ने किसी और की मदद की। यहाँ मदद का असर आगे तक पहुंचा। इस तरह का उदाहरण हमें पोएम के भाव को समझने में मदद करता है। कोई दोस्त हमारी हर इच्छा पूरी करे तभी वह अच्छा है, यह सोच ठीक नहीं। रिश्ते में दोनों की भावनाएं मायने रखती हैं। जब स्पीकर किसी दोस्त के लिए अच्छी चीजें चाहता है, तो उसके शब्दों में इस भावना को खोजो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Unselfish kindness",
+            "detail": "Care about a friend even without a reward."
+          }
+        },
+        {
+          "title": "Tone and feeling",
+          "points": [
+            "Tone is the attitude expressed by words."
+          ],
+          "narration": "टोन का अर्थ बोलने या लिखने का भाव है। यह हमें बताता है कि शब्दों के पीछे कैसा एटिट्यूड महसूस होता है। मिसाल के तौर पर किसी दोस्त को कहो, मुझे उम्मीद है कि तुम अपने लक्ष्य तक पहुंचोगे। यह वाक्य मददगार और आशा से भरा लगता है। अब सोचो यदि कोई कहे कि तुम्हें हमेशा मेरी बात माननी होगी। इसमें कंट्रोल करने का भाव आ सकता है। दोनों वाक्यों का असर अलग है। पोएम में स्पीकर की इच्छाओं और शब्दों को देखकर बताना कि टोन केयरिंग है, होपफुल है या कोई और भावना दिखाती है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Tone and feeling",
+            "detail": "Tone is the attitude expressed by words."
+          }
+        },
+        {
+          "title": "Wish and request",
+          "points": [
+            "A wish expresses hope; a request asks someone to act."
+          ],
+          "narration": "विश और रिक्वेस्ट में अंतर समझते हैं। अगर तुम कहो, आई होप यू हैव अ गुड डे, तो तुम किसी के अच्छे दिन की इच्छा कर रहे हो। लेकिन प्लीज हेल्प मी विद दिस क्वेश्चन में किसी से काम करने का अनुरोध है। पहला वाक्य विश है और दूसरा रिक्वेस्ट। प्रेयर में भी अच्छी इच्छा और उम्मीद का भाव हो सकता है। इसे हर बार आदेश मत समझो। पोएम के संदर्भ में यह देखना महत्वपूर्ण है कि स्पीकर दूसरे इंसान से कुछ मांग रहा है या उसके लिए खुशी और सम्मान जैसी चीजों की कामना कर रहा है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Wish and request",
+            "detail": "A wish expresses hope; a request asks someone to act."
+          }
+        },
+        {
+          "title": "Rhyme and sound",
+          "points": [
+            "Similar ending sounds can create rhyme."
+          ],
+          "narration": "अब पोएट्री का एक लैंग्वेज टूल समझते हैं। राइम में शब्दों की अंतिम आवाज मिलती है। जैसे लाइट और नाइट, या प्ले और डे। यह उदाहरण हमने अभी सीखने के लिए बनाए हैं। सिर्फ स्पेलिंग को देखकर फैसला मत करना, शब्द को बोलकर उसकी आवाज सुनना। कभी पोएम में नियमित राइम मिलता है और कभी नहीं। दोनों तरीकों से अच्छी पोएट्री बन सकती है। राइम पोएम के भाव को याद रखने में मदद कर सकता है। जब अपनी किताब में पोएम पढ़ो तो देखना कि कौन से शब्दों की आवाज मिलती है और इसका पढ़ने के अनुभव पर क्या असर पड़ता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Rhyme and sound",
+            "detail": "Similar ending sounds can create rhyme."
+          }
+        },
+        {
+          "title": "Answer with evidence",
+          "points": [
+            "Name a theme, explain it, then support it."
+          ],
+          "narration": "अब एग्जाम का सवाल सोचो, यह पोएम दोस्ती के बारे में क्या सिखाती है? केवल लिखना कि फ्रेंडशिप इज गुड, बहुत सामान्य जवाब होगा। पहले एक साफ आइडिया दो कि सच्ची दोस्ती में सम्मान और दूसरे की खुशी की चिंता होती है। उसके बाद बताओ कि पोएम की इच्छाओं और भावनाओं से यह आइडिया कैसे समझ आता है। अपनी किताब में कोई उपयुक्त बात खोजकर अपने शब्दों में उसका अर्थ समझाओ। यही एविडेंस का उपयोग है। जवाब में एक ही बात बार बार न दो। एक विचार, उसका कारण और टेक्स्ट से संबंध, इन तीन हिस्सों से जवाब मजबूत बनता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Answer with evidence",
+            "detail": "Name a theme, explain it, then support it."
+          }
+        },
+        {
+          "title": "Practice: acceptance",
+          "points": [
+            "Respect different interests."
+          ],
+          "narration": "अगर दोस्त को अलग तरह की किताबें पसंद हैं तो उसे अपनी पसंद चुनने दो। तुम उसकी बात सुन सकते हो और अपनी पसंद भी शेयर कर सकते हो। यह बताता है कि दोस्ती में दोनों की जगह है। यह जवाब इसलिए मजबूत है क्योंकि इसमें एक वास्तविक काम बताया गया है। केवल अच्छे दोस्त बनो कहने के बजाय सुनना और सम्मान देना साफ तरीके हैं। तुम चाहो तो अपने जवाब में ऐसा उदाहरण दे सकते हो जिसमें दोनों दोस्त बारी बारी से अपनी पसंद की एक्टिविटी चुनते हैं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Practice: acceptance",
+            "detail": "Respect different interests."
+          },
+          "exercise": {
+            "questionHindi": "अगर तुम्हारी दोस्त की पसंद तुमसे अलग है, तो उसे सम्मान देने का एक तरीका बताओ।",
+            "prompt": "What can you do when a friend's interests differ from yours?",
+            "answer": "Listen and respect their preferences.",
+            "answerHindi": "अगर दोस्त को अलग तरह की किताबें पसंद हैं तो उसे अपनी पसंद चुनने दो। तुम उसकी बात सुन सकते हो और अपनी पसंद भी शेयर कर सकते हो। यह बताता है कि दोस्ती में दोनों की जगह है। यह जवाब इसलिए मजबूत है क्योंकि इसमें एक वास्तविक काम बताया गया है। केवल अच्छे दोस्त बनो कहने के बजाय सुनना और सम्मान देना साफ तरीके हैं। तुम चाहो तो अपने जवाब में ऐसा उदाहरण दे सकते हो जिसमें दोनों दोस्त बारी बारी से अपनी पसंद की एक्टिविटी चुनते हैं।"
+          },
+          "quiz": {
+            "question": "What can you do when a friend's interests differ from yours?",
+            "answer": "Listen and respect their preferences."
+          }
+        },
+        {
+          "title": "Practice: tone",
+          "points": [
+            "A caring tone shows concern for someone."
+          ],
+          "narration": "यहाँ केयरिंग और होपफुल दोनों उचित शब्द हैं। केयरिंग इसलिए क्योंकि स्पीकर दोस्त की खुशी को महत्व देता है। होपफुल इसलिए क्योंकि वह भविष्य में अच्छी चीज होने की इच्छा करता है। ध्यान रखना कि एग्जाम में टोन का नाम बताने के साथ वजह भी लिखनी है। वही वजह तुम्हारे उत्तर को टेक्स्ट से जोड़ती है। अगर तुमने अपनी किताब में अलग भाव महसूस किया है तो उसे भी उसके शब्दों के आधार पर समझा सकते हो। बस ऐसा भाव मत चुनना जो पढ़े हुए टेक्स्ट से कोई संबंध न रखता हो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Practice: tone",
+            "detail": "A caring tone shows concern for someone."
+          },
+          "exercise": {
+            "questionHindi": "एक स्पीकर अपने दोस्त की खुशी की उम्मीद करता है। उसका टोन कैसा है और क्यों?",
+            "prompt": "Which tone suits a speaker who hopes for a friend's happiness?",
+            "answer": "Caring and hopeful, because the wish concerns the friend.",
+            "answerHindi": "यहाँ केयरिंग और होपफुल दोनों उचित शब्द हैं। केयरिंग इसलिए क्योंकि स्पीकर दोस्त की खुशी को महत्व देता है। होपफुल इसलिए क्योंकि वह भविष्य में अच्छी चीज होने की इच्छा करता है। ध्यान रखना कि एग्जाम में टोन का नाम बताने के साथ वजह भी लिखनी है। वही वजह तुम्हारे उत्तर को टेक्स्ट से जोड़ती है। अगर तुमने अपनी किताब में अलग भाव महसूस किया है तो उसे भी उसके शब्दों के आधार पर समझा सकते हो। बस ऐसा भाव मत चुनना जो पढ़े हुए टेक्स्ट से कोई संबंध न रखता हो।"
+          },
+          "quiz": {
+            "question": "Which tone suits a speaker who hopes for a friend's happiness?",
+            "answer": "Caring and hopeful, because the wish concerns the friend."
+          }
+        },
+        {
+          "title": "Practice: rhyme",
+          "points": [
+            "Rhyme depends on sound."
+          ],
+          "narration": "सही जोड़ी है लाइट और नाइट। दोनों के अंत में आइट की आवाज सुनाई देती है। बुक का अंतिम साउंड अलग है। अब खुद एक नई जोड़ी सोचो। उदाहरण के लिए डे और वे। इन दोनों की राइम सुनकर पहचानो। यह छोटा अभ्यास पोएम में ध्वनि के पैटर्न ढूंढने की स्किल बनाता है। राइम को थीम से अलग समझना भी जरूरी है। राइम आवाज की समानता है, जबकि थीम पोएम के बड़े विचार का नाम है। दोनों मिलकर पोएम की खासियत बन सकते हैं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Practice: rhyme",
+            "detail": "Rhyme depends on sound."
+          },
+          "exercise": {
+            "questionHindi": "लाइट, नाइट और बुक में से कौन से दो शब्द राइम करते हैं?",
+            "prompt": "Which two words rhyme: light, night, book?",
+            "answer": "Light and night.",
+            "answerHindi": "सही जोड़ी है लाइट और नाइट। दोनों के अंत में आइट की आवाज सुनाई देती है। बुक का अंतिम साउंड अलग है। अब खुद एक नई जोड़ी सोचो। उदाहरण के लिए डे और वे। इन दोनों की राइम सुनकर पहचानो। यह छोटा अभ्यास पोएम में ध्वनि के पैटर्न ढूंढने की स्किल बनाता है। राइम को थीम से अलग समझना भी जरूरी है। राइम आवाज की समानता है, जबकि थीम पोएम के बड़े विचार का नाम है। दोनों मिलकर पोएम की खासियत बन सकते हैं।"
+          },
+          "quiz": {
+            "question": "Which two words rhyme: light, night, book?",
+            "answer": "Light and night."
+          }
+        },
+        {
+          "title": "Recap and notebook",
+          "points": [
+            "Friendship: acceptance, kindness, hope and respect."
+          ],
+          "narration": "आज हमने स्पीकर, विश, टोन, राइम और थीम के बीच फर्क सीखा। अपने नोटबुक में चार कीवर्ड लिखो, एक्सेप्टेंस, रिस्पेक्ट, काइंडनेस और होप। हर शब्द के आगे अपनी लाइफ का एक सुरक्षित छोटा उदाहरण जोड़ो। फिर किताब से पोएम दोबारा पढ़ो और सोचो कि कौन सा विचार उसके भाव से सबसे ज्यादा जुड़ता है। याद रखना कि किसी कविता का अर्थ समझना केवल शब्दों का मतलब याद करना नहीं है। उसकी भावना, बोलने का तरीका और संदेश भी समझना है। अगली बार जब कोई पोएम पढ़ो, यही तरीका अपनाओ और अपने उत्तर के कारण साफ तरीके से लिखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Recap and notebook",
+            "detail": "Friendship: acceptance, kindness, hope and respect."
+          }
+        }
+      ],
+      "study": {
+        "summary": "Original guided explanation of A Friend’s Prayer, with examples, reading skills and practice. Read the prescribed text alongside this lesson.",
+        "sections": [
+          {
+            "title": "What is a caring friend?",
+            "body": "Friendship starts with care, not rewards."
+          },
+          {
+            "title": "The speaker and the wish",
+            "body": "The speaker expresses hopes for a friend."
+          },
+          {
+            "title": "Acceptance and respect",
+            "body": "Accept someone without forcing them to change."
+          },
+          {
+            "title": "Unselfish kindness",
+            "body": "Care about a friend even without a reward."
+          },
+          {
+            "title": "Tone and feeling",
+            "body": "Tone is the attitude expressed by words."
+          },
+          {
+            "title": "Wish and request",
+            "body": "A wish expresses hope; a request asks someone to act."
+          },
+          {
+            "title": "Rhyme and sound",
+            "body": "Similar ending sounds can create rhyme."
+          },
+          {
+            "title": "Answer with evidence",
+            "body": "Name a theme, explain it, then support it."
+          },
+          {
+            "title": "Practice: acceptance",
+            "body": "Respect different interests."
+          },
+          {
+            "title": "Practice: tone",
+            "body": "A caring tone shows concern for someone."
+          },
+          {
+            "title": "Practice: rhyme",
+            "body": "Rhyme depends on sound."
+          },
+          {
+            "title": "Recap and notebook",
+            "body": "Friendship: acceptance, kindness, hope and respect."
+          }
+        ],
+        "practice": [
+          {
+            "question": "What can you do when a friend's interests differ from yours?",
+            "answer": "Listen and respect their preferences."
+          },
+          {
+            "question": "Which tone suits a speaker who hopes for a friend's happiness?",
+            "answer": "Caring and hopeful, because the wish concerns the friend."
+          },
+          {
+            "question": "Which two words rhyme: light, night, book?",
+            "answer": "Light and night."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-6-English-Poorvi-The Chair",
+    "key": "g06-auto-eng-01",
+    "grade": 6,
+    "subject": "English",
+    "chapter": "Friendship",
+    "topic": "The Chair",
+    "targetSeconds": 600,
+    "story": {
+      "title": "The Chair — NOVA original lesson",
+      "scenes": [
+        {
+          "title": "A chair and a question",
+          "points": [
+            "What makes a friendship real?"
+          ],
+          "narration": "आज हम द चेयर नाम की कहानी का बड़ा आइडिया समझेंगे। क्या ज्यादा लोगों को जानना और ज्यादा अच्छे दोस्त होना बिल्कुल एक बात है? मान लो स्कूल में तुम्हारे साथ बहुत सारे बच्चे खेलते हैं। जब तुम्हें एक कठिन प्रोजेक्ट समझने में मदद चाहिए तब कौन धैर्य से सुनता है? किसी का साथ देना और सिर्फ मौज मस्ती करना दो अलग बातें हो सकती हैं। कहानी में मारियो और उसके दादा की एक चुनौती हमें इसी फर्क पर सोचने का मौका देती है। हम कैरेक्टर, एक्शन, इन्फरेंस और थीम को समझेंगे। कहानी का पूरा टेक्स्ट अपनी किताब से पढ़ना।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "chair",
+            "main": "A chair and a question",
+            "detail": "What makes a friendship real?"
+          }
+        },
+        {
+          "title": "Mario's starting belief",
+          "points": [
+            "A character's belief can change."
+          ],
+          "narration": "कैरेक्टर का मतलब कहानी में आने वाला व्यक्ति या जीव। मारियो शुरू में मानता है कि उसके काफी सारे दोस्त हैं। यह उसकी शुरुआती बिलीफ है। जब किसी कहानी में कैरेक्टर की सोच शुरुआत से अंत तक बदलती है, तो हम उसे कैरेक्टर डेवलपमेंट कह सकते हैं। अपने जीवन में सोचो कि किसी विषय को कठिन मानने के बाद अभ्यास करने से तुम्हारी सोच कैसे बदल सकती है। यह हमारा अपना उदाहरण है। इसी तरीके से कहानी पढ़ते समय मारियो की शुरुआत की राय पर ध्यान दो और फिर देखो कि नया अनुभव उसे दोस्ती के बारे में क्या समझाता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "chair",
+            "main": "Mario's starting belief",
+            "detail": "A character's belief can change."
+          }
+        },
+        {
+          "title": "The challenge as a device",
+          "points": [
+            "A story device reveals behaviour."
+          ],
+          "narration": "दादा की असामान्य चेयर वाली चुनौती कहानी में एक डिवाइस की तरह इस्तेमाल होती है। स्टोरी डिवाइस वह तरीका है जिससे लेखक किसी बात को रोचक बनाकर सामने लाता है। यहाँ चुनौती का उद्देश्य यह दिखाना है कि लोग किसी मुश्किल स्थिति में कैसे प्रतिक्रिया दे सकते हैं। पर ध्यान रखना कि असली जीवन में किसी को गिराकर या शर्मिंदा करके दोस्ती जांचना सही नहीं है। हमें ऐसी चुनौती खुद करके देखने की जरूरत नहीं। सुरक्षित उदाहरण है, तुम्हारी कॉपी छूट गई हो और कोई दोस्त उसे संभालकर तुम्हें लौटाए। इससे मदद करने का व्यवहार समझ आता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "chair",
+            "main": "The challenge as a device",
+            "detail": "A story device reveals behaviour."
+          }
+        },
+        {
+          "title": "Action, not only words",
+          "points": [
+            "Actions give evidence of character."
+          ],
+          "narration": "कहानी में मारियो के आसपास के बच्चों के व्यवहार पर ध्यान दो। कुछ लोग हंसते हैं, जबकि कुछ मदद करते हैं। इससे हमें एक्शन और वर्ड्स का फर्क समझ आता है। कोई कह सकता है कि वह तुम्हारा अच्छा दोस्त है, लेकिन उसका व्यवहार क्या दिखाता है? मान लो तुमने किसी को अपना काम समझाते हुए देखा है। यह एक एक्शन है। उस एक्शन से केयरिंग या हेल्पफुल जैसे कैरेक्टर ट्रेट का अनुमान लग सकता है। लेकिन एक छोटी घटना से किसी इंसान के पूरे स्वभाव पर अंतिम फैसला करना ठीक नहीं। कहानी के संदर्भ और सारे जरूरी संकेत पढ़ना अच्छा तरीका है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "chair",
+            "main": "Action, not only words",
+            "detail": "Actions give evidence of character."
+          }
+        },
+        {
+          "title": "Inference",
+          "points": [
+            "Use clues to infer what is not directly stated."
+          ],
+          "narration": "इन्फरेंस का अर्थ है टेक्स्ट में मौजूद क्लू और अपनी समझ की मदद से ऐसा निष्कर्ष निकालना जो सीधे लिखा न हो। मान लो एक काल्पनिक कहानी में रीना अपने क्लासमेट के लिए अपनी अतिरिक्त पेंसिल देती है और उसे सवाल समझाती है। लेखक ने सीधे नहीं कहा कि रीना हेल्पफुल है, फिर भी उसके एक्शन से ऐसा अनुमान लगाया जा सकता है। अब द चेयर में भी यही तरीका लगाओ। पहले कोई घटना पहचानो, फिर सोचो उससे कैरेक्टर के बारे में क्या संकेत मिलता है। एक अच्छा इन्फरेंस हमेशा किसी क्लू से जुड़ा होना चाहिए, केवल अंदाज नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "chair",
+            "main": "Inference",
+            "detail": "Use clues to infer what is not directly stated."
+          }
+        },
+        {
+          "title": "Contrast",
+          "points": [
+            "Contrast brings differences into focus."
+          ],
+          "narration": "कॉन्ट्रास्ट यानी दो चीजों के बीच फर्क को सामने लाना। कहानी में अलग तरह की प्रतिक्रियाएं देखकर दोस्ती के बारे में मारियो की सोच बदलने लगती है। यह कॉन्ट्रास्ट पाठक के लिए भी उपयोगी है। एक तरफ हंसना और दूसरी तरफ सहायता करना, दोनों व्यवहार अलग भाव दिखा सकते हैं। इस फर्क को समझाते समय सिर्फ एक को अच्छा और दूसरे को बुरा कहकर मत रुकना। यह बताओ कि किस काम से किस व्यक्ति को कैसा असर महसूस हो सकता है। कहानी के आधार पर बात करो और असली जीवन में दोस्तों से खुलकर और सम्मान से बातचीत करने को प्राथमिकता दो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "chair",
+            "main": "Contrast",
+            "detail": "Contrast brings differences into focus."
+          }
+        },
+        {
+          "title": "Cause and effect",
+          "points": [
+            "An experience can lead to a change in belief."
+          ],
+          "narration": "कॉज और इफेक्ट का अर्थ कारण और परिणाम है। कोई घटना होती है और उसके बाद उससे जुड़ा बदलाव आ सकता है। हमारी कहानी के संदर्भ में चुनौती एक महत्वपूर्ण अनुभव बनती है, और उस अनुभव से मारियो दोस्ती के बारे में अलग तरीके से सोचने लगता है। एक मूल उदाहरण देखो। एक छात्र को पहले लगता है कि ग्रुप प्रोजेक्ट में उसका साथी काम नहीं करेगा। जब साथी समय पर जिम्मेदारी पूरी करता है तो छात्र की राय बदल जाती है। यहाँ साथी का काम कारण है और राय बदलना परिणाम। ऐसे संबंध पहचानने से कहानी का प्लॉट समझना आसान होता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "chair",
+            "main": "Cause and effect",
+            "detail": "An experience can lead to a change in belief."
+          }
+        },
+        {
+          "title": "Theme versus plot",
+          "points": [
+            "Plot is what happens; theme is the larger idea."
+          ],
+          "narration": "प्लॉट और थीम में अंतर बहुत जरूरी है। प्लॉट कहानी की घटनाओं का क्रम होता है। थीम उन घटनाओं से निकलने वाला बड़ा विचार है। द चेयर की घटनाओं को फिर से लिख देना हमेशा थीम का जवाब नहीं होगा। यहाँ दोस्ती की गुणवत्ता और मुश्किल समय में सहयोग का विचार महत्वपूर्ण है। एग्जाम में यदि थीम पूछी गई है तो पहले यह बड़ा विचार अपने शब्दों में लिखो। फिर किसी घटना से उसका संबंध बताओ। अगर प्लॉट पूछा गया है तो शुरुआत, बदलाव और नतीजे का संक्षिप्त क्रम दो। प्रश्न के अनुसार जवाब बदलना ही स्मार्ट रीडिंग है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "chair",
+            "main": "Theme versus plot",
+            "detail": "Plot is what happens; theme is the larger idea."
+          }
+        },
+        {
+          "title": "Practice: character clue",
+          "points": [
+            "Helpful actions can show a character trait."
+          ],
+          "narration": "हेल्पफुलनेस एक सही उत्तर है। वह बच्चा दूसरे की परेशानी समझकर सहायता करता है, यह उसका एक्शन है। उत्तर में एक ट्रेट और उसके समर्थन में एक कारण देना बेहतर होगा। ध्यान रखना कि यह एक नया उदाहरण है, द चेयर की कोई अतिरिक्त घटना नहीं। टेक्स्ट के सवाल में अपनी किताब की वास्तविक घटना का उपयोग करो। एक्शन को पहचानकर ट्रेट बताने की स्किल कई कहानियों में काम आएगी। मारियो की कहानी में भी पढ़ते समय लोगों की प्रतिक्रियाओं और उनसे उसे मिलने वाली सीख को जोड़ने की कोशिश करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "chair",
+            "main": "Practice: character clue",
+            "detail": "Helpful actions can show a character trait."
+          },
+          "exercise": {
+            "questionHindi": "यदि कोई बच्चा अपने सहपाठी को मुश्किल सवाल समझाता है, तो उसका कौन सा गुण दिखाई दे सकता है?",
+            "prompt": "Which trait is suggested by a student helping a classmate?",
+            "answer": "Helpfulness, supported by the action.",
+            "answerHindi": "हेल्पफुलनेस एक सही उत्तर है। वह बच्चा दूसरे की परेशानी समझकर सहायता करता है, यह उसका एक्शन है। उत्तर में एक ट्रेट और उसके समर्थन में एक कारण देना बेहतर होगा। ध्यान रखना कि यह एक नया उदाहरण है, द चेयर की कोई अतिरिक्त घटना नहीं। टेक्स्ट के सवाल में अपनी किताब की वास्तविक घटना का उपयोग करो। एक्शन को पहचानकर ट्रेट बताने की स्किल कई कहानियों में काम आएगी। मारियो की कहानी में भी पढ़ते समय लोगों की प्रतिक्रियाओं और उनसे उसे मिलने वाली सीख को जोड़ने की कोशिश करो।"
+          },
+          "quiz": {
+            "question": "Which trait is suggested by a student helping a classmate?",
+            "answer": "Helpfulness, supported by the action."
+          }
+        },
+        {
+          "title": "Practice: plot or theme",
+          "points": [
+            "Friendship quality is a theme."
+          ],
+          "narration": "यह थीम है क्योंकि यह केवल किसी एक घटना का विवरण नहीं देता। यह कहानी से निकलने वाला विचार है जिसे हम अलग परिस्थितियों में भी समझ सकते हैं। प्लॉट में हम बताते कि कौन सी घटनाएं किस क्रम में हुईं। किसी थीम वाले जवाब में ऐसी घटना का उल्लेख उपयोगी हो सकता है जो विचार को स्पष्ट करे। लेकिन केवल पूरी कहानी बताने से प्रश्न का उत्तर पूरा नहीं होता। अपनी अंग्रेजी की कॉपी में एक लाइन में थीम और उसके नीचे दो लाइन में कारण लिखने का अभ्यास करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "chair",
+            "main": "Practice: plot or theme",
+            "detail": "Friendship quality is a theme."
+          },
+          "exercise": {
+            "questionHindi": "सच्ची दोस्ती सिर्फ संख्या से नहीं, सहयोग से समझ आती है। यह प्लॉट है या थीम?",
+            "prompt": "Is the value of supportive friendship a plot or a theme?",
+            "answer": "A theme, because it is a broad idea.",
+            "answerHindi": "यह थीम है क्योंकि यह केवल किसी एक घटना का विवरण नहीं देता। यह कहानी से निकलने वाला विचार है जिसे हम अलग परिस्थितियों में भी समझ सकते हैं। प्लॉट में हम बताते कि कौन सी घटनाएं किस क्रम में हुईं। किसी थीम वाले जवाब में ऐसी घटना का उल्लेख उपयोगी हो सकता है जो विचार को स्पष्ट करे। लेकिन केवल पूरी कहानी बताने से प्रश्न का उत्तर पूरा नहीं होता। अपनी अंग्रेजी की कॉपी में एक लाइन में थीम और उसके नीचे दो लाइन में कारण लिखने का अभ्यास करो।"
+          },
+          "quiz": {
+            "question": "Is the value of supportive friendship a plot or a theme?",
+            "answer": "A theme, because it is a broad idea."
+          }
+        },
+        {
+          "title": "Practice: inference",
+          "points": [
+            "Support every inference with evidence."
+          ],
+          "narration": "सही जवाब किसी खास काम का उल्लेख करेगा। मिसाल के तौर पर एक छात्र ने दूसरे को छूटा हुआ होमवर्क समझाया। यह वाक्य कारण बताता है। सिर्फ मुझे लगता है वह हेल्पफुल है, ऐसा लिखने से एविडेंस नहीं मिलता। जब कोई कहानी पढ़ते हो तो ट्रेट के साथ एक्शन लिखने की आदत बनाओ। कहानी में अगर एक से ज्यादा संकेत दिए हों तो सबसे प्रासंगिक संकेत चुनना। ऐसा करने से तुम्हारे उत्तर में स्पष्टता आती है और तुम्हारा निष्कर्ष टेक्स्ट पर आधारित दिखाई देता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "chair",
+            "main": "Practice: inference",
+            "detail": "Support every inference with evidence."
+          },
+          "exercise": {
+            "questionHindi": "अगर एक कैरेक्टर मुश्किल में किसी और की मदद करता है, तो उसे हेल्पफुल कहने का एविडेंस क्या है?",
+            "prompt": "What evidence could support the inference that someone is helpful?",
+            "answer": "A specific action in which they offer assistance.",
+            "answerHindi": "सही जवाब किसी खास काम का उल्लेख करेगा। मिसाल के तौर पर एक छात्र ने दूसरे को छूटा हुआ होमवर्क समझाया। यह वाक्य कारण बताता है। सिर्फ मुझे लगता है वह हेल्पफुल है, ऐसा लिखने से एविडेंस नहीं मिलता। जब कोई कहानी पढ़ते हो तो ट्रेट के साथ एक्शन लिखने की आदत बनाओ। कहानी में अगर एक से ज्यादा संकेत दिए हों तो सबसे प्रासंगिक संकेत चुनना। ऐसा करने से तुम्हारे उत्तर में स्पष्टता आती है और तुम्हारा निष्कर्ष टेक्स्ट पर आधारित दिखाई देता है।"
+          },
+          "quiz": {
+            "question": "What evidence could support the inference that someone is helpful?",
+            "answer": "A specific action in which they offer assistance."
+          }
+        },
+        {
+          "title": "Recap and notebook",
+          "points": [
+            "Character + action + evidence + theme."
+          ],
+          "narration": "आज की क्लास के आखिर में चार शब्द याद रखो, कैरेक्टर, इन्फरेंस, कॉन्ट्रास्ट और थीम। अपनी नोटबुक में एक छोटा चार्ट बनाओ। पहले कैरेक्टर का नाम, फिर कहानी से उसका कोई महत्वपूर्ण काम, फिर उस काम से मिलने वाला संकेत लिखो। अब नीचे एक लाइन में बताओ कि इस कहानी से दोस्ती के बारे में क्या समझ आया। वास्तविक जीवन में किसी को असुरक्षित चुनौती देकर दोस्ती जांचने की कोशिश नहीं करनी चाहिए। इसके बजाय बात सुनना, सम्मान करना और सहयोग देना ज्यादा उपयोगी है। इस तरह हम कहानी की सीख और इंग्लिश रीडिंग स्किल दोनों को साथ सीखते हैं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "chair",
+            "main": "Recap and notebook",
+            "detail": "Character + action + evidence + theme."
+          }
+        }
+      ],
+      "study": {
+        "summary": "Original guided explanation of The Chair, with examples, reading skills and practice. Read the prescribed text alongside this lesson.",
+        "sections": [
+          {
+            "title": "A chair and a question",
+            "body": "What makes a friendship real?"
+          },
+          {
+            "title": "Mario's starting belief",
+            "body": "A character's belief can change."
+          },
+          {
+            "title": "The challenge as a device",
+            "body": "A story device reveals behaviour."
+          },
+          {
+            "title": "Action, not only words",
+            "body": "Actions give evidence of character."
+          },
+          {
+            "title": "Inference",
+            "body": "Use clues to infer what is not directly stated."
+          },
+          {
+            "title": "Contrast",
+            "body": "Contrast brings differences into focus."
+          },
+          {
+            "title": "Cause and effect",
+            "body": "An experience can lead to a change in belief."
+          },
+          {
+            "title": "Theme versus plot",
+            "body": "Plot is what happens; theme is the larger idea."
+          },
+          {
+            "title": "Practice: character clue",
+            "body": "Helpful actions can show a character trait."
+          },
+          {
+            "title": "Practice: plot or theme",
+            "body": "Friendship quality is a theme."
+          },
+          {
+            "title": "Practice: inference",
+            "body": "Support every inference with evidence."
+          },
+          {
+            "title": "Recap and notebook",
+            "body": "Character + action + evidence + theme."
+          }
+        ],
+        "practice": [
+          {
+            "question": "Which trait is suggested by a student helping a classmate?",
+            "answer": "Helpfulness, supported by the action."
+          },
+          {
+            "question": "Is the value of supportive friendship a plot or a theme?",
+            "answer": "A theme, because it is a broad idea."
+          },
+          {
+            "question": "What evidence could support the inference that someone is helpful?",
+            "answer": "A specific action in which they offer assistance."
+          }
+        ]
+      }
+    }
+  }
+]
