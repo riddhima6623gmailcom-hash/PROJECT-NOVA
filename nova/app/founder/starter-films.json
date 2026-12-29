@@ -866,5 +866,104 @@
         "sha256": "b779087f2a79c4afa68c766a1c6f24e78cc296154ffc8a80f9f0b48117083f70"
       }
     ]
+  },
+  "class6-English-Nouns and pronouns": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 596.533333,
+    "bytes": 6813327,
+    "sha256": "688d2b4547f2bf1c40b6c551681d85d55afe9d429346a2c2970fad4bfae88530",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-13/film-00.part",
+        "bytes": 1572864,
+        "sha256": "bb12b8b7597b4339e4921ff9266a6c0404e2dc4735f14e090029ae5142553352"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-13/film-01.part",
+        "bytes": 1572864,
+        "sha256": "aa0ddc2ca7753006ae474c7736350d8c999d3718904648b5e9da7e770c13a08b"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-13/film-02.part",
+        "bytes": 1572864,
+        "sha256": "bd8973f3d45fd948faee052868a2a51d1dc4523446a212b076bd7ba3a683dd30"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-13/film-03.part",
+        "bytes": 1572864,
+        "sha256": "677710ef204b69d633dc0e4edeef74382e512c23cb829e5cd10ee6fc56593e98"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-13/film-04.part",
+        "bytes": 521871,
+        "sha256": "01b0372b457a2a337b78781f13f877488522600e6d1d2ce73d22f5d538059f18"
+      }
+    ]
+  },
+  "class6-English-Sentence structure": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 589.0,
+    "bytes": 6690313,
+    "sha256": "2b362d5ee16d0dbfddde72c0c06149ae30a53035ff025e29061201a9fcebfce7",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-17/film-00.part",
+        "bytes": 1572864,
+        "sha256": "fbf761aca56e7812ac7315776e07c5bc129441a7be791b4a8009ac534b4ce4eb"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-17/film-01.part",
+        "bytes": 1572864,
+        "sha256": "8a23f5083ba2d594359e1d62067144af8456afa655b764d688d38552d6583ff2"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-17/film-02.part",
+        "bytes": 1572864,
+        "sha256": "13ab535976c8ebfe2048a2dbfdb4faad3301fb0ceebe3bed84b74d86fabdc724"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-17/film-03.part",
+        "bytes": 1572864,
+        "sha256": "c21e2fb237d0f40e2ff031872e3699f93b2ab51ec932ee25920d16b139931843"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-17/film-04.part",
+        "bytes": 398857,
+        "sha256": "adb61051a1439121f221c5426d870e11d964facb77aab136d2e5476b47effc2a"
+      }
+    ]
+  },
+  "class6-English-Story and character analysis": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 598.8,
+    "bytes": 6821435,
+    "sha256": "1415416085cb8376ac1901bf3e04f603a771ba99404187f0f69770a63c0510f8",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-21/film-00.part",
+        "bytes": 1572864,
+        "sha256": "4d405c5a402faa649b5f0a6b67c3b0441800580a0eb523e4b40490853a0c938c"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-21/film-01.part",
+        "bytes": 1572864,
+        "sha256": "0a2f0b104d2e32295aa736b129d217061928de9b36e6bcb1a218d7861115c04e"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-21/film-02.part",
+        "bytes": 1572864,
+        "sha256": "86ba7ba5107f853ec802caf098e0775db5dffe56fb9a426dc6acf5ea25d0c853"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-21/film-03.part",
+        "bytes": 1572864,
+        "sha256": "590eacd2bcba50796f873d886b3c7e06d1ac235216f7db778471bf0b7af53d6d"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-21/film-04.part",
+        "bytes": 529979,
+        "sha256": "b5239b77ba1da94524abe47275a90e5d42a7160a398d5b086e8ca7caf3552cbc"
+      }
+    ]
   }
 }
