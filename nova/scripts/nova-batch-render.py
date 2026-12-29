@@ -142,9 +142,11 @@ def render(l):
    entry[field]=v
   audio.append(entry);print(key,'voice',i+1,flush=True)
  run=sum(len(v)/SR for a in audio for v in a.values());qcount=sum('q' in a for a in audio)
- pause=max(6,min(25,(445-run)/qcount))
+ target=l.get('targetSeconds',445)
+ low,high=(510,720) if target==600 else (420,479)
+ pause=max(6,min(25,(target-run)/max(1,qcount)))
  total=run+qcount*pause
- if not 420<=total<=479:raise ValueError(f'{key}: meaningful narration + guided practice duration {total:.1f}s outside 7–8 minutes; revise lesson')
+ if not low<=total<=high:raise ValueError(f'{key}: meaningful narration + guided practice duration {total:.1f}s outside {low}–{high} seconds; revise lesson')
  wav=[];listing=[];count=0
  def add(im,a):
   nonlocal count
@@ -166,7 +168,7 @@ def render(l):
  movie=out/'film.mp4';duration=len(y)/SR
  subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-f','concat','-safe','0','-i',str(out/'slides.txt'),'-i',str(out/'voice.wav'),'-vf',f'fps={FPS},format=yuv420p','-c:v','libx264','-threads','2','-preset','medium','-crf','23','-maxrate','125k','-bufsize','250k','-c:a','aac','-b:a','64k','-af','highpass=f=65,lowpass=f=10500,acompressor=threshold=0.125:ratio=2:attack=15:release=150','-movflags','+faststart','-t',f'{duration:.6f}',str(movie)],check=True)
  probe=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_format','-show_streams','-of','json',str(movie)]));dur=float(probe['format']['duration'])
- if not 420<=dur<=480 or {s['codec_type'] for s in probe['streams']}!={'audio','video'}:raise ValueError('Bad output duration or streams')
+ if not low<=dur<=high+1 or {s['codec_type'] for s in probe['streams']}!={'audio','video'}:raise ValueError('Bad output duration or streams')
  subprocess.run(['ffmpeg','-v','error','-xerror','-i',str(movie),'-f','null','-'],check=True)
  data=movie.read_bytes()
  if len(data)>10*1024*1024:raise ValueError('Film exceeds 10 MiB budget')
