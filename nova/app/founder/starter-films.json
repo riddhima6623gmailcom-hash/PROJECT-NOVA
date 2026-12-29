@@ -503,5 +503,38 @@
         "sha256": "a3a38ddab7ff0dc9d33e5c4480114fe5f35f98b96a2476c4ef1a99ff6fb09296"
       }
     ]
+  },
+  "nova-6-English-Poorvi-Neem Baba": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 568.0,
+    "bytes": 6981410,
+    "sha256": "029121b13fb37ebe5d4e3a206aadde2f33fa2e26ea55339f7d78ba15982c56cc",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-02/film-00.part",
+        "bytes": 1572864,
+        "sha256": "a98815862ad3c85d2f70e1ca25efbc5af17f240b725529ae1f214cbda01f5344"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-02/film-01.part",
+        "bytes": 1572864,
+        "sha256": "74fe389fd967ffc1512536ec3a5c57996ac703a2d5575ab53246470d271a9684"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-02/film-02.part",
+        "bytes": 1572864,
+        "sha256": "d289c2dbb3fa7944586ac77bde05df8227cec08c1bd389ec4c38380cba115738"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-02/film-03.part",
+        "bytes": 1572864,
+        "sha256": "8a0ee185e1365254d71d1845a54baaaa1233d949728123142d05a9128fe67500"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-02/film-04.part",
+        "bytes": 689954,
+        "sha256": "b46994841f859bbb7b9e115577eb9952166e148f18315cff6cb853db4d446675"
+      }
+    ]
   }
 }

@@ -5914,5 +5914,272 @@
         ]
       }
     }
+  },
+  {
+    "id": "nova-6-English-Poorvi-Neem Baba",
+    "key": "g06-auto-eng-02",
+    "grade": 6,
+    "subject": "English",
+    "chapter": "Nurturing Nature",
+    "topic": "Neem Baba",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Neem Baba — NOVA original lesson",
+      "scenes": [
+        {
+          "title": "Meet Neem Baba",
+          "points": [
+            "A tree becomes a speaking character."
+          ],
+          "narration": "आज की क्लास में हम नीम बाबा नाम का चैप्टर समझेंगे। सोचो, तुम्हारे स्कूल के पास एक बड़ा पेड़ है। रोज बच्चे उसके नीचे थोड़ी देर रुकते हैं। अगर वह पेड़ इंसानों की तरह बात कर पाता तो तुम उससे क्या पूछते? इस चैप्टर में एम्बर की कल्पना हमें एक नीम के पेड़ से बातचीत का अनुभव कराती है। हम देखेंगे कि इस तरह की क्रिएटिव राइटिंग प्रकृति के बारे में जानकारी और भावना दोनों दिखा सकती है। आज हम पर्सोनिफिकेशन, बातचीत, वर्णन, इन्फरेंस और पर्यावरण से जुड़े शब्द सीखेंगे।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "tree",
+            "main": "Meet Neem Baba",
+            "detail": "A tree becomes a speaking character."
+          }
+        },
+        {
+          "title": "A tree as a character",
+          "points": [
+            "Personification gives human qualities to non-human things."
+          ],
+          "narration": "पर्सोनिफिकेशन को आसान भाषा में समझो। जब कोई राइटर पेड़, बादल या हवा जैसी चीज को इंसानों की तरह कोई गुण देता है, तो यह एक लिटरेरी टेक्नीक होती है। जैसे अपने उदाहरण में कह सकते हैं कि सुबह की हवा ने मुझे हैलो कहा। असल में हवा बोलती नहीं है, लेकिन इस तरह का वर्णन हवा को एक दोस्त जैसी भावना देता है। नीम बाबा में कल्पना के माध्यम से पेड़ को एक कैरेक्टर जैसा अनुभव मिलता है। इसे वास्तविक पेड़ की बोलने की शक्ति मत समझना। यह राइटिंग का रोचक तरीका है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "tree",
+            "main": "A tree as a character",
+            "detail": "Personification gives human qualities to non-human things."
+          }
+        },
+        {
+          "title": "Why the dialogue works",
+          "points": [
+            "Dialogue lets readers follow questions and answers."
+          ],
+          "narration": "डायलॉग का मतलब दो या ज्यादा कैरेक्टर्स के बीच बातचीत। राइटर कई बार सीधी जानकारी देने के बजाय सवाल और जवाब का उपयोग करता है। इससे पाठक को भी ऐसा लग सकता है कि वह बातचीत में शामिल है। अपना एक नया उदाहरण लो। एक बच्चा पेड़ से पूछता है कि तुम्हारी छाया में कौन कौन आराम करता है। फिर कल्पना में पेड़ अलग जीवों के बारे में बता सकता है। यह हमारी बनाई हुई एक्टिविटी है, चैप्टर का असली संवाद नहीं। किताब पढ़ते समय पहचानो कि सवाल पूछने से कौन सी जानकारी सामने आती है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "tree",
+            "main": "Why the dialogue works",
+            "detail": "Dialogue lets readers follow questions and answers."
+          }
+        },
+        {
+          "title": "Shade and surroundings",
+          "points": [
+            "Trees can create shaded spaces for living things."
+          ],
+          "narration": "शेड शब्द का मतलब छाया है। जब धूप में एक पेड़ की शाखाएं और पत्तियां बीच में आती हैं, तो नीचे छाया बन सकती है। तुमने पार्क या स्कूल में पेड़ के नीचे लोगों को बैठे देखा होगा। अलग अलग पेड़ों के आकार, पत्तियों और आसपास के स्थान की वजह से छाया भी अलग हो सकती है। इंग्लिश में शेड और शैडो दोनों शब्द सुनने को मिलते हैं। सामान्य तौर पर शेड ऐसी जगह के लिए बोल सकते हैं जहां सीधी धूप कम पहुंचती है। अच्छे वर्णन में बताओ कि कैसी जगह है और कौन उसका उपयोग करता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "tree",
+            "main": "Shade and surroundings",
+            "detail": "Trees can create shaded spaces for living things."
+          }
+        },
+        {
+          "title": "A home for life",
+          "points": [
+            "A tree can support birds, insects and other organisms."
+          ],
+          "narration": "बायोडायवर्सिटी का अर्थ है किसी स्थान पर अलग अलग तरह के जीवों की विविधता। एक पेड़ की शाखा पर पक्षी बैठ सकता है, पत्तियों को कुछ छोटे कीट उपयोग कर सकते हैं, और जमीन के पास दूसरे जीव मिल सकते हैं। हर पेड़ में एक जैसे जीव होंगे, ऐसा जरूरी नहीं। यह जगह और मौसम के अनुसार बदल सकता है। पढ़ते समय यह सोचना सीखो कि प्रकृति की चीजें एक दूसरे से कैसे जुड़ती हैं। इंग्लिश में हैबिटैट शब्द किसी जीव के रहने और जरूरी संसाधन पाने के स्थान के लिए उपयोग किया जाता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "tree",
+            "main": "A home for life",
+            "detail": "A tree can support birds, insects and other organisms."
+          }
+        },
+        {
+          "title": "Observe without guessing",
+          "points": [
+            "Describe what you notice, not what you imagine as fact."
+          ],
+          "narration": "डिस्क्रिप्टिव राइटिंग में हम अपनी ऑब्जरवेशन को शब्दों में बताते हैं। एक पत्ती को देखो और उसके रंग, आकार, किनारों या सतह के बारे में लिखो। जरूरी नहीं कि हर पत्ती एक जैसी हो। तुम्हारा जवाब केवल वही बताए जो तुमने देखा है। अगर कल्पना का इस्तेमाल कर रहे हो तो साफ रखो कि वह कल्पना है। इसी फर्क से हम इंफॉर्मेशन और फिक्शन को अलग समझते हैं। कहानी में नीम बाबा बोल सकता है क्योंकि वह एक क्रिएटिव तरीका है। लेकिन प्रकृति के वास्तविक तथ्यों को समझने के लिए ऑब्जरवेशन और भरोसेमंद जानकारी जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "tree",
+            "main": "Observe without guessing",
+            "detail": "Describe what you notice, not what you imagine as fact."
+          }
+        },
+        {
+          "title": "Respect nature",
+          "points": [
+            "Observe plants without damaging them."
+          ],
+          "narration": "अपने आसपास के पेड़ को ध्यान से देखना एक छोटा सीखने का अभ्यास हो सकता है। सुरक्षित जगह से उसके तने, शाखाओं और पत्तियों पर ध्यान दो। अगर कोई पक्षी दिखे तो दूर से देखो। जानवरों के घोंसले या पेड़ की शाखाओं को परेशान मत करो। पौधों को पहचानने के लिए कभी किसी अज्ञात पत्ती या बीज को मुंह में न डालो। इस तरह की सावधानी प्रकृति के प्रति सम्मान दिखाती है। इंग्लिश में ऑब्जर्व का मतलब ध्यान से देखना और प्रोटेक्ट का मतलब सुरक्षित रखने में मदद करना है। इन शब्दों से अपने वाक्य बनाओ।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "tree",
+            "main": "Respect nature",
+            "detail": "Observe plants without damaging them."
+          }
+        },
+        {
+          "title": "Evidence and claims",
+          "points": [
+            "Traditional uses are not proof of treatment."
+          ],
+          "narration": "किसी पेड़ से जुड़े पारंपरिक ज्ञान के बारे में पढ़ते समय एक और रीडिंग स्किल काम आती है। कोई टेक्स्ट यह बताए कि लोग किसी चीज का उपयोग करते आए हैं, तो वह एक परंपरा का वर्णन है। इससे अपने आप यह साबित नहीं होता कि वह हर व्यक्ति के लिए सुरक्षित है या बीमारी का इलाज है। इस क्लास में हम नीम के बारे में कोई चिकित्सा सलाह नहीं दे रहे हैं। हमारा उद्देश्य इंग्लिश का इंफॉर्मेशनल रीडिंग समझना है। जब कोई दावा दिखे तो पूछना कि किस तरह के प्रमाण से वह जांचा जा सकता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "tree",
+            "main": "Evidence and claims",
+            "detail": "Traditional uses are not proof of treatment."
+          }
+        },
+        {
+          "title": "Practice: personification",
+          "points": [
+            "A tree speaking is personification."
+          ],
+          "narration": "इसका सही जवाब पर्सोनिफिकेशन है। किसी पेड़ को मानव की तरह बोलने का गुण दिया गया है। यह सचमुच पेड़ की आवाज सुनने का दावा नहीं है। लेखक ऐसा करके पाठक को पेड़ से भावनात्मक रूप से जोड़ सकता है। अगर प्रश्न में वजह भी पूछी जाए, तो लिखो कि नॉन ह्यूमन चीज को ह्यूमन क्वालिटी दी गई है। एक दूसरा अपना उदाहरण सोचो, जैसे बादल को उदास दिखाना। ध्यान रखो कि उदाहरण और टेक्नीक का संबंध साफ होना चाहिए। यही एग्जाम के उत्तर को पूरा बनाता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "tree",
+            "main": "Practice: personification",
+            "detail": "A tree speaking is personification."
+          },
+          "exercise": {
+            "questionHindi": "मैंने पेड़ को कहते हुए कल्पना की कि मेरे पास बैठकर आराम करो। यह कौन सी लिटरेरी टेक्नीक है?",
+            "prompt": "Which device imagines a tree speaking like a human?",
+            "answer": "Personification.",
+            "answerHindi": "इसका सही जवाब पर्सोनिफिकेशन है। किसी पेड़ को मानव की तरह बोलने का गुण दिया गया है। यह सचमुच पेड़ की आवाज सुनने का दावा नहीं है। लेखक ऐसा करके पाठक को पेड़ से भावनात्मक रूप से जोड़ सकता है। अगर प्रश्न में वजह भी पूछी जाए, तो लिखो कि नॉन ह्यूमन चीज को ह्यूमन क्वालिटी दी गई है। एक दूसरा अपना उदाहरण सोचो, जैसे बादल को उदास दिखाना। ध्यान रखो कि उदाहरण और टेक्नीक का संबंध साफ होना चाहिए। यही एग्जाम के उत्तर को पूरा बनाता है।"
+          },
+          "quiz": {
+            "question": "Which device imagines a tree speaking like a human?",
+            "answer": "Personification."
+          }
+        },
+        {
+          "title": "Practice: habitat",
+          "points": [
+            "Habitat means a living thing's home environment."
+          ],
+          "narration": "हैबिटैट वह वातावरण है जहां कोई जीव रहता है और अपनी जरूरतों के लिए संसाधन पाता है। उदाहरण के लिए किसी पक्षी को पेड़ों वाला इलाका घोंसला बनाने, आराम करने और आसपास भोजन खोजने में मदद कर सकता है। अलग पक्षियों की जरूरतें अलग हो सकती हैं। इसलिए हैबिटैट का जवाब केवल घोंसला नहीं, बल्कि रहने का पूरा वातावरण समझाकर देना ज्यादा सही है। इंग्लिश में पहले शब्द की डेफिनिशन लिखो और फिर उसके नीचे अपना छोटा उदाहरण जोड़ो। यह वोकैबुलरी याद रखने का अच्छा तरीका है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "tree",
+            "main": "Practice: habitat",
+            "detail": "Habitat means a living thing's home environment."
+          },
+          "exercise": {
+            "questionHindi": "हैबिटैट का क्या अर्थ है? किसी पक्षी के संदर्भ में बताओ।",
+            "prompt": "What is a habitat? Give a bird-related example.",
+            "answer": "An environment where a living thing lives and finds resources.",
+            "answerHindi": "हैबिटैट वह वातावरण है जहां कोई जीव रहता है और अपनी जरूरतों के लिए संसाधन पाता है। उदाहरण के लिए किसी पक्षी को पेड़ों वाला इलाका घोंसला बनाने, आराम करने और आसपास भोजन खोजने में मदद कर सकता है। अलग पक्षियों की जरूरतें अलग हो सकती हैं। इसलिए हैबिटैट का जवाब केवल घोंसला नहीं, बल्कि रहने का पूरा वातावरण समझाकर देना ज्यादा सही है। इंग्लिश में पहले शब्द की डेफिनिशन लिखो और फिर उसके नीचे अपना छोटा उदाहरण जोड़ो। यह वोकैबुलरी याद रखने का अच्छा तरीका है।"
+          },
+          "quiz": {
+            "question": "What is a habitat? Give a bird-related example.",
+            "answer": "An environment where a living thing lives and finds resources."
+          }
+        },
+        {
+          "title": "Practice: fact or imagination",
+          "points": [
+            "Separate a creative device from an observation."
+          ],
+          "narration": "पेड़ की छाया को हम सही स्थिति में देखकर जांच सकते हैं। इसलिए यह एक ऑब्जरवेशन हो सकती है। कहानी में पेड़ का बातचीत करना अलग बात है, वह लेखक की कल्पना और पर्सोनिफिकेशन का हिस्सा है। दोनों को समझने में गलती तब होती है जब हम क्रिएटिव वर्णन को वास्तविक घटना मान लेते हैं। अच्छे पाठक अपनी कल्पना का आनंद भी लेते हैं और तथ्य के प्रमाण पर भी ध्यान देते हैं। अपने उत्तर में दोनों बातों को अलग अलग एक लाइन में लिखो, ताकि अंतर साफ नजर आए।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "tree",
+            "main": "Practice: fact or imagination",
+            "detail": "Separate a creative device from an observation."
+          },
+          "exercise": {
+            "questionHindi": "एक पेड़ के नीचे छाया है और एक पेड़ कहानी में बात कर रहा है। दोनों में फर्क बताओ।",
+            "prompt": "Distinguish a shaded tree from a talking tree in a story.",
+            "answer": "Shade can be observed; the talking tree is imaginative.",
+            "answerHindi": "पेड़ की छाया को हम सही स्थिति में देखकर जांच सकते हैं। इसलिए यह एक ऑब्जरवेशन हो सकती है। कहानी में पेड़ का बातचीत करना अलग बात है, वह लेखक की कल्पना और पर्सोनिफिकेशन का हिस्सा है। दोनों को समझने में गलती तब होती है जब हम क्रिएटिव वर्णन को वास्तविक घटना मान लेते हैं। अच्छे पाठक अपनी कल्पना का आनंद भी लेते हैं और तथ्य के प्रमाण पर भी ध्यान देते हैं। अपने उत्तर में दोनों बातों को अलग अलग एक लाइन में लिखो, ताकि अंतर साफ नजर आए।"
+          },
+          "quiz": {
+            "question": "Distinguish a shaded tree from a talking tree in a story.",
+            "answer": "Shade can be observed; the talking tree is imaginative."
+          }
+        },
+        {
+          "title": "Recap and notebook",
+          "points": [
+            "Dialogue, description, nature and evidence."
+          ],
+          "narration": "आज हमने नीम बाबा के जरिए पांच महत्वपूर्ण स्किल सीखी हैं। पर्सोनिफिकेशन से कल्पना, डायलॉग से बातचीत, डिस्क्रिप्शन से ऑब्जरवेशन, हैबिटैट से जीवों का वातावरण और एविडेंस से तथ्य समझना। अपनी नोटबुक में पेड़ का एक छोटा चित्र बनाओ और उसके आसपास जो चीजें सुरक्षित दूरी से देख सकते हो उनके नाम इंग्लिश में लिखो। अब दो वाक्य बनाओ, एक वास्तविक ऑब्जरवेशन का और दूसरा कल्पना का। दोनों को लेबल करना मत भूलना। किताब का चैप्टर फिर से पढ़ो और सोचो कि बातचीत के तरीके से प्रकृति का विषय तुम्हें कैसे समझ आया।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "tree",
+            "main": "Recap and notebook",
+            "detail": "Dialogue, description, nature and evidence."
+          }
+        }
+      ],
+      "study": {
+        "summary": "An original guided lesson on personification, dialogue, observation and care for nature. Read the prescribed chapter alongside this lesson.",
+        "sections": [
+          {
+            "title": "Meet Neem Baba",
+            "body": "A tree becomes a speaking character."
+          },
+          {
+            "title": "A tree as a character",
+            "body": "Personification gives human qualities to non-human things."
+          },
+          {
+            "title": "Why the dialogue works",
+            "body": "Dialogue lets readers follow questions and answers."
+          },
+          {
+            "title": "Shade and surroundings",
+            "body": "Trees can create shaded spaces for living things."
+          },
+          {
+            "title": "A home for life",
+            "body": "A tree can support birds, insects and other organisms."
+          },
+          {
+            "title": "Observe without guessing",
+            "body": "Describe what you notice, not what you imagine as fact."
+          },
+          {
+            "title": "Respect nature",
+            "body": "Observe plants without damaging them."
+          },
+          {
+            "title": "Evidence and claims",
+            "body": "Traditional uses are not proof of treatment."
+          },
+          {
+            "title": "Practice: personification",
+            "body": "A tree speaking is personification."
+          },
+          {
+            "title": "Practice: habitat",
+            "body": "Habitat means a living thing's home environment."
+          },
+          {
+            "title": "Practice: fact or imagination",
+            "body": "Separate a creative device from an observation."
+          },
+          {
+            "title": "Recap and notebook",
+            "body": "Dialogue, description, nature and evidence."
+          }
+        ],
+        "practice": [
+          {
+            "question": "Which device imagines a tree speaking like a human?",
+            "answer": "Personification."
+          },
+          {
+            "question": "What is a habitat? Give a bird-related example.",
+            "answer": "An environment where a living thing lives and finds resources."
+          },
+          {
+            "question": "Distinguish a shaded tree from a talking tree in a story.",
+            "answer": "Shade can be observed; the talking tree is imaginative."
+          }
+        ]
+      }
+    }
   }
 ]
