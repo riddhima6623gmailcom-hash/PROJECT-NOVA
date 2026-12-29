@@ -1229,5 +1229,434 @@
         "sha256": "e4a43e0db0fe700374f759a2cf4af81a64d7499755eb8436ee40142fbb6efe67"
       }
     ]
+  },
+  "class6-science-example": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 600.6,
+    "bytes": 7319964,
+    "sha256": "07c61aead577269849595deeb1bf2ed464d10f53722d51ebac293c962f4912f4",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5f4d0e99e25c158c8470a01b8ff2a48909c276b5/nova/public/cinema/grade-packs/g06-auto-sci-00/film-00.part",
+        "bytes": 1572864,
+        "sha256": "ad4ab3130afdcbeb1606bd693d754573e72a3de4e0e1e496c01f47c1f91969e7"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5f4d0e99e25c158c8470a01b8ff2a48909c276b5/nova/public/cinema/grade-packs/g06-auto-sci-00/film-01.part",
+        "bytes": 1572864,
+        "sha256": "a5214a7b3b11fd45cbf3f069d515ad31a2ed51919a6980e4fa2725b6fc448a50"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5f4d0e99e25c158c8470a01b8ff2a48909c276b5/nova/public/cinema/grade-packs/g06-auto-sci-00/film-02.part",
+        "bytes": 1572864,
+        "sha256": "e66ba8723f1a1b1f0562d599191ec52cf8d6e7e3ffee54c484afff09989dec4a"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5f4d0e99e25c158c8470a01b8ff2a48909c276b5/nova/public/cinema/grade-packs/g06-auto-sci-00/film-03.part",
+        "bytes": 1572864,
+        "sha256": "ca9536835f8de74868874a444229e75f9dab8ac40b843cb51d8c500628e07a5f"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5f4d0e99e25c158c8470a01b8ff2a48909c276b5/nova/public/cinema/grade-packs/g06-auto-sci-00/film-04.part",
+        "bytes": 1028508,
+        "sha256": "e97e0c0449d510639980ed3a69571f1af34f4df2f70d829674f292ebda4b2ce1"
+      }
+    ]
+  },
+  "class6-Science-Measurement of Length and Motion": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 596.6,
+    "bytes": 6906858,
+    "sha256": "766d3d0db4f8a1bf363d2c954cc66f1ef17456128455ea97c0acfaa163a42af4",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5f4d0e99e25c158c8470a01b8ff2a48909c276b5/nova/public/cinema/grade-packs/g06-auto-sci-04/film-00.part",
+        "bytes": 1572864,
+        "sha256": "1d4e93b760a60d9fbafa004b63b60942d3f52f01589eab0fd9ab0f2ad56d776e"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5f4d0e99e25c158c8470a01b8ff2a48909c276b5/nova/public/cinema/grade-packs/g06-auto-sci-04/film-01.part",
+        "bytes": 1572864,
+        "sha256": "d181139a88facb856bdacf42d492aa000a45e4e85bbe30138b14b7d4c18f9e4c"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5f4d0e99e25c158c8470a01b8ff2a48909c276b5/nova/public/cinema/grade-packs/g06-auto-sci-04/film-02.part",
+        "bytes": 1572864,
+        "sha256": "55e86a5e0c353fc98023f7c7f0ae9c2d68ecb55fd5f3dafa400b380b607803fe"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5f4d0e99e25c158c8470a01b8ff2a48909c276b5/nova/public/cinema/grade-packs/g06-auto-sci-04/film-03.part",
+        "bytes": 1572864,
+        "sha256": "a7104375cd9e35834517b4853bde0b36bc82232f0ab1e143e3e4dd94bdcdcfdc"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5f4d0e99e25c158c8470a01b8ff2a48909c276b5/nova/public/cinema/grade-packs/g06-auto-sci-04/film-04.part",
+        "bytes": 615402,
+        "sha256": "776451cebe49734fa7e2155555978cd0dc68113b608903a87846b0ba11ecbe97"
+      }
+    ]
+  },
+  "class6-Science-Methods of Separation in Everyday Life": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 596.4,
+    "bytes": 7205304,
+    "sha256": "e7c8d48222b7dd5bb4474041d818e0373fa913013bae1b46b4a7d563e834d233",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5f4d0e99e25c158c8470a01b8ff2a48909c276b5/nova/public/cinema/grade-packs/g06-auto-sci-08/film-00.part",
+        "bytes": 1572864,
+        "sha256": "4f4c4dda55ab0a8895ecb6652f068a97195a22a806d177e2bc1619cb12e4ee87"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5f4d0e99e25c158c8470a01b8ff2a48909c276b5/nova/public/cinema/grade-packs/g06-auto-sci-08/film-01.part",
+        "bytes": 1572864,
+        "sha256": "c416507230c47865790d8255429b777cca689be2cf589e6bbfece9d9b249ac9c"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5f4d0e99e25c158c8470a01b8ff2a48909c276b5/nova/public/cinema/grade-packs/g06-auto-sci-08/film-02.part",
+        "bytes": 1572864,
+        "sha256": "5fcc7df7023968626a9d32638a871bfba68cf416bdd426639787b9457ddfd19d"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5f4d0e99e25c158c8470a01b8ff2a48909c276b5/nova/public/cinema/grade-packs/g06-auto-sci-08/film-03.part",
+        "bytes": 1572864,
+        "sha256": "e74bad0be9d827c81aa7eb3c1f4ea719ffc8065777c624cbdb011d226c8bf100"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5f4d0e99e25c158c8470a01b8ff2a48909c276b5/nova/public/cinema/grade-packs/g06-auto-sci-08/film-04.part",
+        "bytes": 913848,
+        "sha256": "85d47db7767bcc017bfcd128d7a9c01feb653f2d1c2b5e4e67e89fd34b13cff9"
+      }
+    ]
+  },
+  "class6-Science-Living Creatures": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 600.4,
+    "bytes": 7041485,
+    "sha256": "c50e3da6d263aa32b0d5930221665c60b3c23c8441dd2993e8f19d273cb05de6",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5f4d0e99e25c158c8470a01b8ff2a48909c276b5/nova/public/cinema/grade-packs/g06-auto-sci-12/film-00.part",
+        "bytes": 1572864,
+        "sha256": "9f4672a74ab9c2b0fd38530b2ebd48a12e2d36778c094134e3fe1855ae030a46"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5f4d0e99e25c158c8470a01b8ff2a48909c276b5/nova/public/cinema/grade-packs/g06-auto-sci-12/film-01.part",
+        "bytes": 1572864,
+        "sha256": "db48f5756d996a819a6540f468d91f4718cb5a1ef0649acef33ece213ecad502"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5f4d0e99e25c158c8470a01b8ff2a48909c276b5/nova/public/cinema/grade-packs/g06-auto-sci-12/film-02.part",
+        "bytes": 1572864,
+        "sha256": "0456e33a6b23b006d0ed26b20167042d34857bd1539ba6b99f3a726b3e7e0f9f"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5f4d0e99e25c158c8470a01b8ff2a48909c276b5/nova/public/cinema/grade-packs/g06-auto-sci-12/film-03.part",
+        "bytes": 1572864,
+        "sha256": "5e6bd788edda1b90ecf855ab4415985913dc8576e2a40f5b19c34306f7f72469"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5f4d0e99e25c158c8470a01b8ff2a48909c276b5/nova/public/cinema/grade-packs/g06-auto-sci-12/film-04.part",
+        "bytes": 750029,
+        "sha256": "b55cf117ee332014db2c0590ed5943ab8a56647e05d10d4e1f68946ed6595465"
+      }
+    ]
+  },
+  "class6-Science-Diversity in the Living World": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 592.333333,
+    "bytes": 6913602,
+    "sha256": "f343382fac54cfbf70343621d75fcdfaa0db87f76d89dff1e28c5a6f870fafdb",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/628b065010a15f27595d07102131f3fecf2b16b6/nova/public/cinema/grade-packs/g06-auto-sci-01/film-00.part",
+        "bytes": 1572864,
+        "sha256": "f6a01c1b1c239be7d3a659c5f1e2a289ead48c97f269380a12b1f6533b6e883c"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/628b065010a15f27595d07102131f3fecf2b16b6/nova/public/cinema/grade-packs/g06-auto-sci-01/film-01.part",
+        "bytes": 1572864,
+        "sha256": "86e81968ad1131c5feeec3bf63b7eca7827b36d4404d0aceb2a89961fba5e3f7"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/628b065010a15f27595d07102131f3fecf2b16b6/nova/public/cinema/grade-packs/g06-auto-sci-01/film-02.part",
+        "bytes": 1572864,
+        "sha256": "c4d383701511ce25b60bca851847b0db236b3523aecfcee5a18fdd00595f1c5a"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/628b065010a15f27595d07102131f3fecf2b16b6/nova/public/cinema/grade-packs/g06-auto-sci-01/film-03.part",
+        "bytes": 1572864,
+        "sha256": "1215775d02d1eab6d03af3626bb693cbfcae8b357f1177ff2b76ba9a65494736"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/628b065010a15f27595d07102131f3fecf2b16b6/nova/public/cinema/grade-packs/g06-auto-sci-01/film-04.part",
+        "bytes": 622146,
+        "sha256": "9203b14346aadf097370b495a225ab47b1684a98c2b9c616e1986286f41ebd03"
+      }
+    ]
+  },
+  "class6-Science-Materials Around Us": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 594.2,
+    "bytes": 6896343,
+    "sha256": "042fd1e2ca5e42b1cff429eddb4021d8c2407c6563f9a92c2e178c2bffb5ffff",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/628b065010a15f27595d07102131f3fecf2b16b6/nova/public/cinema/grade-packs/g06-auto-sci-05/film-00.part",
+        "bytes": 1572864,
+        "sha256": "75f9550757416de85937ae982e3f505d2056d56d79407d90cb1c5caf6f2af007"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/628b065010a15f27595d07102131f3fecf2b16b6/nova/public/cinema/grade-packs/g06-auto-sci-05/film-01.part",
+        "bytes": 1572864,
+        "sha256": "28676cb122ea80c531ee4ebbf2b6c357a1216ac019875e033d7ebc6dda9a6968"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/628b065010a15f27595d07102131f3fecf2b16b6/nova/public/cinema/grade-packs/g06-auto-sci-05/film-02.part",
+        "bytes": 1572864,
+        "sha256": "92671cdfb0d4f8459df3909bc3ba6db3e74977916bab0d81ce25816c5cea9e81"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/628b065010a15f27595d07102131f3fecf2b16b6/nova/public/cinema/grade-packs/g06-auto-sci-05/film-03.part",
+        "bytes": 1572864,
+        "sha256": "bfad27a3dfb15dd929df702482f8dc826d85cfbab8258817c437278519d8892a"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/628b065010a15f27595d07102131f3fecf2b16b6/nova/public/cinema/grade-packs/g06-auto-sci-05/film-04.part",
+        "bytes": 604887,
+        "sha256": "9f1ff717ef3669901f5766c4405790bbaaf11a59cac79dce654ea7b6acc48f3c"
+      }
+    ]
+  },
+  "nova-6-Science-Curiosity-Living Creatures: Exploring their Characteristics": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 600.867,
+    "bytes": 7398547,
+    "sha256": "1c289144cf80b06ffa997f26d03aa4057822214c17d3559360c4386e876a8e5a",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/628b065010a15f27595d07102131f3fecf2b16b6/nova/public/cinema/grade-packs/g06-auto-sci-09/film-00.part",
+        "bytes": 1572864,
+        "sha256": "fbc94761890c371451d558842562a616e97a0c4d720f19262637c6df6179f5fd"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/628b065010a15f27595d07102131f3fecf2b16b6/nova/public/cinema/grade-packs/g06-auto-sci-09/film-01.part",
+        "bytes": 1572864,
+        "sha256": "9493d3a7cdbf10a51ddfc3617285cac8a748718c8b9b71f5bedd0ba978c52d70"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/628b065010a15f27595d07102131f3fecf2b16b6/nova/public/cinema/grade-packs/g06-auto-sci-09/film-02.part",
+        "bytes": 1572864,
+        "sha256": "e46c342e00b6517a2250f4a338dcc0fb063f9d39121d7abe64f602e898e9a34a"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/628b065010a15f27595d07102131f3fecf2b16b6/nova/public/cinema/grade-packs/g06-auto-sci-09/film-03.part",
+        "bytes": 1572864,
+        "sha256": "90344ffb19466e9173e08c54881c8228df3a133d174aeaa46eb006812d753f97"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/628b065010a15f27595d07102131f3fecf2b16b6/nova/public/cinema/grade-packs/g06-auto-sci-09/film-04.part",
+        "bytes": 1107091,
+        "sha256": "edb63c84069b218d59d9762999a9e0190aafd463e4e2a0bd1e78cb6d02bb7d0b"
+      }
+    ]
+  },
+  "nova-6-Science-Curiosity-Mindful Eating: A Path to a Healthy Body": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 600.733333,
+    "bytes": 7657353,
+    "sha256": "6570b278ffcbd3136dcf5c084203545f81fa3c1ebbc993b57f87b1dfa45ec71a",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7907e509e79f9395a960dacbd420d263a0ea4e05/nova/public/cinema/grade-packs/g06-auto-sci-02/film-00.part",
+        "bytes": 1572864,
+        "sha256": "78bb337720f2f7c2a60315266c33bb8fbe80dafd93e3673d69156067497a843e"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7907e509e79f9395a960dacbd420d263a0ea4e05/nova/public/cinema/grade-packs/g06-auto-sci-02/film-01.part",
+        "bytes": 1572864,
+        "sha256": "f0276885b31ea5c19a56a7481a2111076a4eadba03a5b6f0a2d21442b6aae330"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7907e509e79f9395a960dacbd420d263a0ea4e05/nova/public/cinema/grade-packs/g06-auto-sci-02/film-02.part",
+        "bytes": 1572864,
+        "sha256": "7a1df51082d2891952eb96517ceebac6bf17e0ad4cf0230ad8c3cb87041b54ba"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7907e509e79f9395a960dacbd420d263a0ea4e05/nova/public/cinema/grade-packs/g06-auto-sci-02/film-03.part",
+        "bytes": 1572864,
+        "sha256": "a17e24f4c038e0b748325171c0ef0552bcba8c022bcc847a75223ba337a14539"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7907e509e79f9395a960dacbd420d263a0ea4e05/nova/public/cinema/grade-packs/g06-auto-sci-02/film-04.part",
+        "bytes": 1365897,
+        "sha256": "2573c8921fb8f63133b9fc9dd18142483893811926adb2fc77f21d11de3586e3"
+      }
+    ]
+  },
+  "class6-Science-Temperature and its Measurement": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 599.333333,
+    "bytes": 6902752,
+    "sha256": "94fd4faf1dc705d795aac3499297b36dbb5bc52c3328263d97dc5cb85822350a",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7907e509e79f9395a960dacbd420d263a0ea4e05/nova/public/cinema/grade-packs/g06-auto-sci-06/film-00.part",
+        "bytes": 1572864,
+        "sha256": "3e85ce40c94639df61c0d4ab91b2a7d054ec99473e6dcd1701b23a2c8dfab0b4"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7907e509e79f9395a960dacbd420d263a0ea4e05/nova/public/cinema/grade-packs/g06-auto-sci-06/film-01.part",
+        "bytes": 1572864,
+        "sha256": "3cc424f564549678cefe96b01ebe9e7b801a3c320e7941027f1fab2d148f8674"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7907e509e79f9395a960dacbd420d263a0ea4e05/nova/public/cinema/grade-packs/g06-auto-sci-06/film-02.part",
+        "bytes": 1572864,
+        "sha256": "12d138d6308513b26467f605dc7bc8b7d438379a70540da569bbff8e472ee9e1"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7907e509e79f9395a960dacbd420d263a0ea4e05/nova/public/cinema/grade-packs/g06-auto-sci-06/film-03.part",
+        "bytes": 1572864,
+        "sha256": "d6b812fb679aefd4a31555d32473341e1005c98f2b66a1f06bf3a2b09e2bf9a0"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7907e509e79f9395a960dacbd420d263a0ea4e05/nova/public/cinema/grade-packs/g06-auto-sci-06/film-04.part",
+        "bytes": 611296,
+        "sha256": "7187ce831ab4aaf08bec9668fcda3009c4eaa54c79160066a5c4d14f1c83af49"
+      }
+    ]
+  },
+  "class6-Science-Nature's Treasures": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 599.467,
+    "bytes": 6939218,
+    "sha256": "66da6f9ca32c87ab5ca892218c943f09c12483c0eec91254aa154327288e87a7",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7907e509e79f9395a960dacbd420d263a0ea4e05/nova/public/cinema/grade-packs/g06-auto-sci-10/film-00.part",
+        "bytes": 1572864,
+        "sha256": "f32193d49effe994bce4afaf6a2269f0be6df2c5ac3cb31e097ddcbce5062d09"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7907e509e79f9395a960dacbd420d263a0ea4e05/nova/public/cinema/grade-packs/g06-auto-sci-10/film-01.part",
+        "bytes": 1572864,
+        "sha256": "5b701abb41c8a134842f4f58e5fe796f5cb7fd1a002d96f5b19d6fb426583fae"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7907e509e79f9395a960dacbd420d263a0ea4e05/nova/public/cinema/grade-packs/g06-auto-sci-10/film-02.part",
+        "bytes": 1572864,
+        "sha256": "f0c2ebc3257d2133e8cba78b508c3d64ef726e188e2fbf95d1e05a9d822028cb"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7907e509e79f9395a960dacbd420d263a0ea4e05/nova/public/cinema/grade-packs/g06-auto-sci-10/film-03.part",
+        "bytes": 1572864,
+        "sha256": "076279f660b958f6f12715f520d6f41cdc5d51a99d5c3ae3e345f6ccabf1e5db"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7907e509e79f9395a960dacbd420d263a0ea4e05/nova/public/cinema/grade-packs/g06-auto-sci-10/film-04.part",
+        "bytes": 647762,
+        "sha256": "936a9fec1af9be65356ff76d6d343a2ca4457eb259be10f1749cf80b03836abf"
+      }
+    ]
+  },
+  "class6-Science-Exploring Magnets": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 600.533333,
+    "bytes": 7344597,
+    "sha256": "d24aa041e2d36ccf92989e87ce6ea86b4a874fca0f88d7c6295b8e1baa069f2c",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/9e27938f37f8aff49a8a8a793841fcb3600810e1/nova/public/cinema/grade-packs/g06-auto-sci-03/film-00.part",
+        "bytes": 1572864,
+        "sha256": "d441a14afc0240876b78ee5c649dbd2efbd23011e937d97c90ab8431cb0e38a3"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/9e27938f37f8aff49a8a8a793841fcb3600810e1/nova/public/cinema/grade-packs/g06-auto-sci-03/film-01.part",
+        "bytes": 1572864,
+        "sha256": "601be2d9529f5852a3dfb44f8448bd539f894ec5fae2e2d2be98c4c648f489be"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/9e27938f37f8aff49a8a8a793841fcb3600810e1/nova/public/cinema/grade-packs/g06-auto-sci-03/film-02.part",
+        "bytes": 1572864,
+        "sha256": "322ab9ad0444f441fd2993f5ce503af71d13396434543075775265d70a14d4a4"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/9e27938f37f8aff49a8a8a793841fcb3600810e1/nova/public/cinema/grade-packs/g06-auto-sci-03/film-03.part",
+        "bytes": 1572864,
+        "sha256": "b51bcbbf4c04a5602969fd54a278e7ccb6d250672d0990cce254c652a16f3751"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/9e27938f37f8aff49a8a8a793841fcb3600810e1/nova/public/cinema/grade-packs/g06-auto-sci-03/film-04.part",
+        "bytes": 1053141,
+        "sha256": "0a4bd9c04b5160682ffcd01733a67d56b34aef02f8869f22c0335dce99f16125"
+      }
+    ]
+  },
+  "class6-Science-A Journey through States of Water": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 590.133333,
+    "bytes": 6940537,
+    "sha256": "f4915d8956a1c940369a8b997b3eec0745eb7cb28f24d4c4496c7c1bd2c8345c",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/9e27938f37f8aff49a8a8a793841fcb3600810e1/nova/public/cinema/grade-packs/g06-auto-sci-07/film-00.part",
+        "bytes": 1572864,
+        "sha256": "65ed3f6996628333ddae3010d63a842fb36c0f9f9693cfb31f0276d78a2c69f9"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/9e27938f37f8aff49a8a8a793841fcb3600810e1/nova/public/cinema/grade-packs/g06-auto-sci-07/film-01.part",
+        "bytes": 1572864,
+        "sha256": "fb99b74552e1c09c37752a7406474271c1893b217a79221df2faa2e5648d59fa"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/9e27938f37f8aff49a8a8a793841fcb3600810e1/nova/public/cinema/grade-packs/g06-auto-sci-07/film-02.part",
+        "bytes": 1572864,
+        "sha256": "5ed4c51261c0b9a7200fc488ac4b6cccbde4431571a7269a9106639c2166e09a"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/9e27938f37f8aff49a8a8a793841fcb3600810e1/nova/public/cinema/grade-packs/g06-auto-sci-07/film-03.part",
+        "bytes": 1572864,
+        "sha256": "dcfae275fa5648c921a24249f0ab1b0767eb606ab0a6fa49b01c951a779ed5cb"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/9e27938f37f8aff49a8a8a793841fcb3600810e1/nova/public/cinema/grade-packs/g06-auto-sci-07/film-04.part",
+        "bytes": 649081,
+        "sha256": "eecd56a0817466cdc03fbddfd8fcd9c5edfe52c1d649dcc850ce2e035a841a16"
+      }
+    ]
+  },
+  "class6-Science-Mindful Eating": {
+    "revision": "science-hinglish-female-v5-clear",
+    "durationSeconds": 600.667,
+    "bytes": 7307097,
+    "sha256": "3387b93f68c9504a34cb6094511c16ea95342bc5acad7d30cefc1fe415ad5abf",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/9e27938f37f8aff49a8a8a793841fcb3600810e1/nova/public/cinema/grade-packs/g06-auto-sci-11/film-00.part",
+        "bytes": 1572864,
+        "sha256": "d8254718f887ea703c8bd7b2d79f5ac309e03a877297e6ee897ebd9c1a05c1c1"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/9e27938f37f8aff49a8a8a793841fcb3600810e1/nova/public/cinema/grade-packs/g06-auto-sci-11/film-01.part",
+        "bytes": 1572864,
+        "sha256": "107a6380fb1b4e59e389fb3925651ff112bfa442ec5240a443f72ebcc5556c9a"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/9e27938f37f8aff49a8a8a793841fcb3600810e1/nova/public/cinema/grade-packs/g06-auto-sci-11/film-02.part",
+        "bytes": 1572864,
+        "sha256": "5503484b48bae1c9f3f83758c41259fe5d255c3d9a667ec07167b9e17b2b26f5"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/9e27938f37f8aff49a8a8a793841fcb3600810e1/nova/public/cinema/grade-packs/g06-auto-sci-11/film-03.part",
+        "bytes": 1572864,
+        "sha256": "2f0736ea1907653c3b022707b3575b66494fe32ae48f3e9caab688302394a7d1"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/9e27938f37f8aff49a8a8a793841fcb3600810e1/nova/public/cinema/grade-packs/g06-auto-sci-11/film-04.part",
+        "bytes": 1015641,
+        "sha256": "5ffb5dd188af3834454f51f01d387f9f07476744df67802fc33098c8942d5606"
+      }
+    ]
   }
 }
