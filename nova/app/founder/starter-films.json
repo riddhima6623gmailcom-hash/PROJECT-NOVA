@@ -866,5 +866,368 @@
         "sha256": "b779087f2a79c4afa68c766a1c6f24e78cc296154ffc8a80f9f0b48117083f70"
       }
     ]
+  },
+  "nova-6-English-Language skills-Vocabulary": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 592.667,
+    "bytes": 6685130,
+    "sha256": "6dac30786e62e1b33b94f19a570ccb2aa77c1eebc576e44f9db41382f8b0d880",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ea70466bd713f325ebd77ef7438298b89e5c1743/nova/public/cinema/grade-packs/g06-auto-eng-16/film-00.part",
+        "bytes": 1572864,
+        "sha256": "aca1aec93373c4297ca80533aa2d3001ff98b21ae85052ea22a38d143bc6b9de"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ea70466bd713f325ebd77ef7438298b89e5c1743/nova/public/cinema/grade-packs/g06-auto-eng-16/film-01.part",
+        "bytes": 1572864,
+        "sha256": "44aa39e7ece48c48cd51dbac95268f71d8a7d16ba02b464ceec0a9c2ba7446f6"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ea70466bd713f325ebd77ef7438298b89e5c1743/nova/public/cinema/grade-packs/g06-auto-eng-16/film-02.part",
+        "bytes": 1572864,
+        "sha256": "5154d19c414d8772d64f4e94daa4c87ae4b743f88087da519533bd977cc07278"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ea70466bd713f325ebd77ef7438298b89e5c1743/nova/public/cinema/grade-packs/g06-auto-eng-16/film-03.part",
+        "bytes": 1572864,
+        "sha256": "d21ca084b9f3fab4b3fc873c8d2c1b4077777d2446a7a4bb2429c9d8fcc946ef"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ea70466bd713f325ebd77ef7438298b89e5c1743/nova/public/cinema/grade-packs/g06-auto-eng-16/film-04.part",
+        "bytes": 393674,
+        "sha256": "3924621b129c058e8182402386ef573ab9c4e3fb77bbd5baeff0c9a49b3827b6"
+      }
+    ]
+  },
+  "class6-English-Poetry appreciation": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 597.733333,
+    "bytes": 6754917,
+    "sha256": "ba45cf343c0f35e7dc43a2afd94decf26c568c2109a2c8742b0ca3d70dc3cbdd",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ea70466bd713f325ebd77ef7438298b89e5c1743/nova/public/cinema/grade-packs/g06-auto-eng-20/film-00.part",
+        "bytes": 1572864,
+        "sha256": "6af017d49b8626a38a26425c8ad39d002a83944081be88ac2b14ed07609e4eed"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ea70466bd713f325ebd77ef7438298b89e5c1743/nova/public/cinema/grade-packs/g06-auto-eng-20/film-01.part",
+        "bytes": 1572864,
+        "sha256": "2e1c508fea227fc9eac696f7bd417851d0e0e8a81fe3b0a7ca76daac394ab236"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ea70466bd713f325ebd77ef7438298b89e5c1743/nova/public/cinema/grade-packs/g06-auto-eng-20/film-02.part",
+        "bytes": 1572864,
+        "sha256": "cf05de06555fef053a48ade5f62ed44345e8311b456d0414bde8fd788edbc132"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ea70466bd713f325ebd77ef7438298b89e5c1743/nova/public/cinema/grade-packs/g06-auto-eng-20/film-03.part",
+        "bytes": 1572864,
+        "sha256": "65efc4d998862e0b50fe734b24944b7ddabfb2dce0bfb0b22e8d3e41a39bdfd9"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ea70466bd713f325ebd77ef7438298b89e5c1743/nova/public/cinema/grade-packs/g06-auto-eng-20/film-04.part",
+        "bytes": 463461,
+        "sha256": "d3750c74cc3fc13bff1768176804e40d57eee1fcedbce414ad2f35d19a58a971"
+      }
+    ]
+  },
+  "class6-English-Nouns and pronouns": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 596.533333,
+    "bytes": 6813327,
+    "sha256": "688d2b4547f2bf1c40b6c551681d85d55afe9d429346a2c2970fad4bfae88530",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e1ab6bccc2e1960635badacfaa386579cfe832e2/nova/public/cinema/grade-packs/g06-auto-eng-13/film-00.part",
+        "bytes": 1572864,
+        "sha256": "bb12b8b7597b4339e4921ff9266a6c0404e2dc4735f14e090029ae5142553352"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e1ab6bccc2e1960635badacfaa386579cfe832e2/nova/public/cinema/grade-packs/g06-auto-eng-13/film-01.part",
+        "bytes": 1572864,
+        "sha256": "aa0ddc2ca7753006ae474c7736350d8c999d3718904648b5e9da7e770c13a08b"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e1ab6bccc2e1960635badacfaa386579cfe832e2/nova/public/cinema/grade-packs/g06-auto-eng-13/film-02.part",
+        "bytes": 1572864,
+        "sha256": "bd8973f3d45fd948faee052868a2a51d1dc4523446a212b076bd7ba3a683dd30"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e1ab6bccc2e1960635badacfaa386579cfe832e2/nova/public/cinema/grade-packs/g06-auto-eng-13/film-03.part",
+        "bytes": 1572864,
+        "sha256": "677710ef204b69d633dc0e4edeef74382e512c23cb829e5cd10ee6fc56593e98"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e1ab6bccc2e1960635badacfaa386579cfe832e2/nova/public/cinema/grade-packs/g06-auto-eng-13/film-04.part",
+        "bytes": 521871,
+        "sha256": "01b0372b457a2a337b78781f13f877488522600e6d1d2ce73d22f5d538059f18"
+      }
+    ]
+  },
+  "class6-English-Sentence structure": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 589.0,
+    "bytes": 6690313,
+    "sha256": "2b362d5ee16d0dbfddde72c0c06149ae30a53035ff025e29061201a9fcebfce7",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e1ab6bccc2e1960635badacfaa386579cfe832e2/nova/public/cinema/grade-packs/g06-auto-eng-17/film-00.part",
+        "bytes": 1572864,
+        "sha256": "fbf761aca56e7812ac7315776e07c5bc129441a7be791b4a8009ac534b4ce4eb"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e1ab6bccc2e1960635badacfaa386579cfe832e2/nova/public/cinema/grade-packs/g06-auto-eng-17/film-01.part",
+        "bytes": 1572864,
+        "sha256": "8a23f5083ba2d594359e1d62067144af8456afa655b764d688d38552d6583ff2"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e1ab6bccc2e1960635badacfaa386579cfe832e2/nova/public/cinema/grade-packs/g06-auto-eng-17/film-02.part",
+        "bytes": 1572864,
+        "sha256": "13ab535976c8ebfe2048a2dbfdb4faad3301fb0ceebe3bed84b74d86fabdc724"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e1ab6bccc2e1960635badacfaa386579cfe832e2/nova/public/cinema/grade-packs/g06-auto-eng-17/film-03.part",
+        "bytes": 1572864,
+        "sha256": "c21e2fb237d0f40e2ff031872e3699f93b2ab51ec932ee25920d16b139931843"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e1ab6bccc2e1960635badacfaa386579cfe832e2/nova/public/cinema/grade-packs/g06-auto-eng-17/film-04.part",
+        "bytes": 398857,
+        "sha256": "adb61051a1439121f221c5426d870e11d964facb77aab136d2e5476b47effc2a"
+      }
+    ]
+  },
+  "class6-English-Story and character analysis": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 598.8,
+    "bytes": 6821435,
+    "sha256": "1415416085cb8376ac1901bf3e04f603a771ba99404187f0f69770a63c0510f8",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e1ab6bccc2e1960635badacfaa386579cfe832e2/nova/public/cinema/grade-packs/g06-auto-eng-21/film-00.part",
+        "bytes": 1572864,
+        "sha256": "4d405c5a402faa649b5f0a6b67c3b0441800580a0eb523e4b40490853a0c938c"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e1ab6bccc2e1960635badacfaa386579cfe832e2/nova/public/cinema/grade-packs/g06-auto-eng-21/film-01.part",
+        "bytes": 1572864,
+        "sha256": "0a2f0b104d2e32295aa736b129d217061928de9b36e6bcb1a218d7861115c04e"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e1ab6bccc2e1960635badacfaa386579cfe832e2/nova/public/cinema/grade-packs/g06-auto-eng-21/film-02.part",
+        "bytes": 1572864,
+        "sha256": "86ba7ba5107f853ec802caf098e0775db5dffe56fb9a426dc6acf5ea25d0c853"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e1ab6bccc2e1960635badacfaa386579cfe832e2/nova/public/cinema/grade-packs/g06-auto-eng-21/film-03.part",
+        "bytes": 1572864,
+        "sha256": "590eacd2bcba50796f873d886b3c7e06d1ac235216f7db778471bf0b7af53d6d"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e1ab6bccc2e1960635badacfaa386579cfe832e2/nova/public/cinema/grade-packs/g06-auto-eng-21/film-04.part",
+        "bytes": 529979,
+        "sha256": "b5239b77ba1da94524abe47275a90e5d42a7160a398d5b086e8ca7caf3552cbc"
+      }
+    ]
+  },
+  "class6-English-Verbs and tenses": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 571.4,
+    "bytes": 6479557,
+    "sha256": "c2898a08aeb6277f4686781885f34499197abed18e0b3d7b623bb10cc2bb80b5",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f2ed155bc0e9c764a16ef7db19b9ee64e7f57d3b/nova/public/cinema/grade-packs/g06-auto-eng-14/film-00.part",
+        "bytes": 1572864,
+        "sha256": "2fbc0008afbc894031b91f5179dff5215bf28c90b2e33420b988182f6e940367"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f2ed155bc0e9c764a16ef7db19b9ee64e7f57d3b/nova/public/cinema/grade-packs/g06-auto-eng-14/film-01.part",
+        "bytes": 1572864,
+        "sha256": "f4ea1c717a812358f50d36362b3a365b611ea37c1a31ac13457090ff654f1e2c"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f2ed155bc0e9c764a16ef7db19b9ee64e7f57d3b/nova/public/cinema/grade-packs/g06-auto-eng-14/film-02.part",
+        "bytes": 1572864,
+        "sha256": "a1a44417dfffb0fff8c47a59869aaf14bcda08e60bd238a3bd0aca9f808db494"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f2ed155bc0e9c764a16ef7db19b9ee64e7f57d3b/nova/public/cinema/grade-packs/g06-auto-eng-14/film-03.part",
+        "bytes": 1572864,
+        "sha256": "fed38ec6b8e12badefd35813e8f72394813f344e57e0080324524144c039dc20"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f2ed155bc0e9c764a16ef7db19b9ee64e7f57d3b/nova/public/cinema/grade-packs/g06-auto-eng-14/film-04.part",
+        "bytes": 188101,
+        "sha256": "7a58e2bffbfa4af48ef46602aa155e7eb2cce669a82808ad8d20badc41fb712d"
+      }
+    ]
+  },
+  "nova-6-English-Language skills-Paragraph and letter writing": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 600.667,
+    "bytes": 7047359,
+    "sha256": "5e1fc0e17077e49319b68bad173743ca0416bc010d2df5e83080b1a8840e4a44",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f2ed155bc0e9c764a16ef7db19b9ee64e7f57d3b/nova/public/cinema/grade-packs/g06-auto-eng-18/film-00.part",
+        "bytes": 1572864,
+        "sha256": "91cb726196305a741b1e4f6d98384032df60463e335a1d3632b908eb12f5b873"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f2ed155bc0e9c764a16ef7db19b9ee64e7f57d3b/nova/public/cinema/grade-packs/g06-auto-eng-18/film-01.part",
+        "bytes": 1572864,
+        "sha256": "16873f60654347e3db63c33b7173414f80bf5d83dc698f2dc5686f21d89d9f90"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f2ed155bc0e9c764a16ef7db19b9ee64e7f57d3b/nova/public/cinema/grade-packs/g06-auto-eng-18/film-02.part",
+        "bytes": 1572864,
+        "sha256": "fd9b1db9bf1acfea3132a22cd3adba8cf9d69c132f0dad0c00fc4399956c5aca"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f2ed155bc0e9c764a16ef7db19b9ee64e7f57d3b/nova/public/cinema/grade-packs/g06-auto-eng-18/film-03.part",
+        "bytes": 1572864,
+        "sha256": "7543a73497b8f24ae3667cfb26edc9abcd2ae282b2078587eeae73c051f2f92d"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f2ed155bc0e9c764a16ef7db19b9ee64e7f57d3b/nova/public/cinema/grade-packs/g06-auto-eng-18/film-04.part",
+        "bytes": 755903,
+        "sha256": "a972e4470fa9abfff7b34d0b7b6ad816264e7169e9935b84e87078dae5d37df8"
+      }
+    ]
+  },
+  "class6-English-Paragraph writing": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 600.6,
+    "bytes": 6955426,
+    "sha256": "2a649f0b24c65db48a27d3549027cbdbd87040ad6bf6e0b5bb051543888867ea",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f2ed155bc0e9c764a16ef7db19b9ee64e7f57d3b/nova/public/cinema/grade-packs/g06-auto-eng-22/film-00.part",
+        "bytes": 1572864,
+        "sha256": "54252d6283cf1ac550419fba00e05667fad1a385b84998ab470ce6e7d4ad0d20"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f2ed155bc0e9c764a16ef7db19b9ee64e7f57d3b/nova/public/cinema/grade-packs/g06-auto-eng-22/film-01.part",
+        "bytes": 1572864,
+        "sha256": "64343635b4fea315cc3b8ed9bf2627f76d6914e8f519bad140cb0d17300ddcae"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f2ed155bc0e9c764a16ef7db19b9ee64e7f57d3b/nova/public/cinema/grade-packs/g06-auto-eng-22/film-02.part",
+        "bytes": 1572864,
+        "sha256": "d41615212e7bb27a70d537190e96e8a728aef20b1bfdf277338c50278fc7e39e"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f2ed155bc0e9c764a16ef7db19b9ee64e7f57d3b/nova/public/cinema/grade-packs/g06-auto-eng-22/film-03.part",
+        "bytes": 1572864,
+        "sha256": "f611fb5b2e277414ded449d9ccfe3a5770610392c381d1f3d7c86716e2dfca44"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f2ed155bc0e9c764a16ef7db19b9ee64e7f57d3b/nova/public/cinema/grade-packs/g06-auto-eng-22/film-04.part",
+        "bytes": 663970,
+        "sha256": "e591a65ff0ff48f10110758112118f152ed700aea87c8207040e617d21cbf093"
+      }
+    ]
+  },
+  "class6-English-Adjectives and adverbs": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 591.0,
+    "bytes": 6831827,
+    "sha256": "386444aa3cf830a68e35276edb7e6f8b9b4a48ad7994e51b53fbdf0a63ccc11a",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/24e7a321e7fb198beaa78c3138cab2b90413e0fc/nova/public/cinema/grade-packs/g06-auto-eng-15/film-00.part",
+        "bytes": 1572864,
+        "sha256": "2076caf18a847567084561a9d876e725782cf694acb2ad5fcb5edd0b0d0965c3"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/24e7a321e7fb198beaa78c3138cab2b90413e0fc/nova/public/cinema/grade-packs/g06-auto-eng-15/film-01.part",
+        "bytes": 1572864,
+        "sha256": "747386134d937e28491dafa4ffc3af4814449e06d7f8a2ed94254f292b709e63"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/24e7a321e7fb198beaa78c3138cab2b90413e0fc/nova/public/cinema/grade-packs/g06-auto-eng-15/film-02.part",
+        "bytes": 1572864,
+        "sha256": "3d4c514957d87d35afd76edf4e796fd298540f3bca8da89a3d25b8e9afb2c778"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/24e7a321e7fb198beaa78c3138cab2b90413e0fc/nova/public/cinema/grade-packs/g06-auto-eng-15/film-03.part",
+        "bytes": 1572864,
+        "sha256": "d33a70e47e2d71bddb88916e3198668b8f181b490f68543a166dcce2a4fd45cf"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/24e7a321e7fb198beaa78c3138cab2b90413e0fc/nova/public/cinema/grade-packs/g06-auto-eng-15/film-04.part",
+        "bytes": 540371,
+        "sha256": "3557dacdb123cbecec10868f6dd5f2420247b0e195c75d52da81708d18fbccd9"
+      }
+    ]
+  },
+  "class6-English-Vocabulary in context": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 594.8,
+    "bytes": 6898431,
+    "sha256": "496f4c8eccc1712448933cb938bd65ca86acfc25f9396bfa2ae7cae482c2b948",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/24e7a321e7fb198beaa78c3138cab2b90413e0fc/nova/public/cinema/grade-packs/g06-auto-eng-19/film-00.part",
+        "bytes": 1572864,
+        "sha256": "949c5285bc50b9e655e1c59f7931a3ddbc06911c72fbe05278c823a9f3f0564f"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/24e7a321e7fb198beaa78c3138cab2b90413e0fc/nova/public/cinema/grade-packs/g06-auto-eng-19/film-01.part",
+        "bytes": 1572864,
+        "sha256": "4ab6b2eadfaaac2f6068037deb98f77b097b3217045f2c66171a0be93cc6b95a"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/24e7a321e7fb198beaa78c3138cab2b90413e0fc/nova/public/cinema/grade-packs/g06-auto-eng-19/film-02.part",
+        "bytes": 1572864,
+        "sha256": "51af3ac2450f9dcc10606033325b96cf8b3a0db4e317fc937156826e24b29f45"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/24e7a321e7fb198beaa78c3138cab2b90413e0fc/nova/public/cinema/grade-packs/g06-auto-eng-19/film-03.part",
+        "bytes": 1572864,
+        "sha256": "b0a654b0c05623097fcaf8eeaeed453634b84006c967b84ed817265164fd88f2"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/24e7a321e7fb198beaa78c3138cab2b90413e0fc/nova/public/cinema/grade-packs/g06-auto-eng-19/film-04.part",
+        "bytes": 606975,
+        "sha256": "d4458361a0cf401d39beafd39a870b1627f24bae454b8cb700b0be38ed47101c"
+      }
+    ]
+  },
+  "class6-English-Letter writing": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 600.733333,
+    "bytes": 6895799,
+    "sha256": "686ba2218c8d0ed6cdb532eafd3eebe1b4ea5e4be4b13622bdde5c93aa8b625d",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/24e7a321e7fb198beaa78c3138cab2b90413e0fc/nova/public/cinema/grade-packs/g06-auto-eng-23/film-00.part",
+        "bytes": 1572864,
+        "sha256": "34ea4810be5a78f914009b29d556fcf0a4c986b89fe3177eedaebf56abf5dc83"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/24e7a321e7fb198beaa78c3138cab2b90413e0fc/nova/public/cinema/grade-packs/g06-auto-eng-23/film-01.part",
+        "bytes": 1572864,
+        "sha256": "f57b49686229db83272538588cb68250bca66c43ea2f5e4b6e1635f81ac07f87"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/24e7a321e7fb198beaa78c3138cab2b90413e0fc/nova/public/cinema/grade-packs/g06-auto-eng-23/film-02.part",
+        "bytes": 1572864,
+        "sha256": "698f0ad2b546594de968827792fcd3714707471b9b23bee2d4476a0a47e26621"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/24e7a321e7fb198beaa78c3138cab2b90413e0fc/nova/public/cinema/grade-packs/g06-auto-eng-23/film-03.part",
+        "bytes": 1572864,
+        "sha256": "3bb5f35b781a5739de64a73e69e769bc347641194e350ab70adc937446af892e"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/24e7a321e7fb198beaa78c3138cab2b90413e0fc/nova/public/cinema/grade-packs/g06-auto-eng-23/film-04.part",
+        "bytes": 604343,
+        "sha256": "e4a43e0db0fe700374f759a2cf4af81a64d7499755eb8436ee40142fbb6efe67"
+      }
+    ]
   }
 }
