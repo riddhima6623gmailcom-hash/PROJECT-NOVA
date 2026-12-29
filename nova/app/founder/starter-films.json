@@ -1658,5 +1658,347 @@
         "sha256": "5ffb5dd188af3834454f51f01d387f9f07476744df67802fc33098c8942d5606"
       }
     ]
+  },
+  "grammar-hi-06-02": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 279.0,
+    "bytes": 2418882,
+    "sha256": "5612f9c0dbb423e7bdbecd410a290229eda9b16f792f0f6d53fc17085f6730c9",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/61ff106ba4ff337f7c2318ccd28caa1e55307f0d/nova/public/cinema/grade-packs/g06-auto-lang-hi-02/film-00.part",
+        "bytes": 1572864,
+        "sha256": "e43c97884b0a0767e1e198f299607e5edbe85b886d2e827a3e6d94516e98f6d9"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/61ff106ba4ff337f7c2318ccd28caa1e55307f0d/nova/public/cinema/grade-packs/g06-auto-lang-hi-02/film-01.part",
+        "bytes": 846018,
+        "sha256": "a1e51dc0a09301aef8b8154cd18f39762a7fc2bacc2993ef06acdefb71ccf710"
+      }
+    ]
+  },
+  "grammar-hi-06-06": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 251.533333,
+    "bytes": 2131196,
+    "sha256": "7790685a6e5ec355749d1c5846cab1ff7e14777fb191d678f917b275f7a607b0",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/61ff106ba4ff337f7c2318ccd28caa1e55307f0d/nova/public/cinema/grade-packs/g06-auto-lang-hi-06/film-00.part",
+        "bytes": 1572864,
+        "sha256": "582108a952088f57a4b141c364e1b4d74082d35580f4a380e197080d00eaf5d1"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/61ff106ba4ff337f7c2318ccd28caa1e55307f0d/nova/public/cinema/grade-packs/g06-auto-lang-hi-06/film-01.part",
+        "bytes": 558332,
+        "sha256": "8f67821d197621c19d0d58052aad1febd8be22169e90d1c7eb03e2ad608646f6"
+      }
+    ]
+  },
+  "grammar-gu-06-05": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 253.0,
+    "bytes": 2169240,
+    "sha256": "97c3b3f829835f454a4796920b7f6fce955430977941437bf84068d9727f460b",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/61ff106ba4ff337f7c2318ccd28caa1e55307f0d/nova/public/cinema/grade-packs/g06-auto-lang-gu-05/film-00.part",
+        "bytes": 1572864,
+        "sha256": "7f34ee150388d6c40fe4a70f7495758d68c81e8318c7f5df7d5072b98f8101b6"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/61ff106ba4ff337f7c2318ccd28caa1e55307f0d/nova/public/cinema/grade-packs/g06-auto-lang-gu-05/film-01.part",
+        "bytes": 596376,
+        "sha256": "ac27d18c6d69ce732f5b9ccc15397422b2573d5a2d0a48868b4e0a9555ba93a0"
+      }
+    ]
+  },
+  "grammar-hi-06-09": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 241.733333,
+    "bytes": 1922003,
+    "sha256": "140d5c3a4f6623886dea692d4aeeca13d89e8b73ddaf1409e938c630de24aca8",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/61ff106ba4ff337f7c2318ccd28caa1e55307f0d/nova/public/cinema/grade-packs/g06-auto-lang-hi-09/film-00.part",
+        "bytes": 1572864,
+        "sha256": "b0ac29b45a4d67ab037aca9e96eb568abed81135bd79dcb0674264db3cbb55bf"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/61ff106ba4ff337f7c2318ccd28caa1e55307f0d/nova/public/cinema/grade-packs/g06-auto-lang-hi-09/film-01.part",
+        "bytes": 349139,
+        "sha256": "b46ba777aef66fa825215765683f59eb05c267933fd6f680bb8def65bc33f03c"
+      }
+    ]
+  },
+  "grammar-gu-06-07": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 241.067,
+    "bytes": 1964483,
+    "sha256": "a95d5cf51a1733f2b7622490dfbe1f4e626513d339cd463a154a292c861ac64d",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/61ff106ba4ff337f7c2318ccd28caa1e55307f0d/nova/public/cinema/grade-packs/g06-auto-lang-gu-07/film-00.part",
+        "bytes": 1572864,
+        "sha256": "328b681da64fd825462419bb81bb73600fde48eabd5313e22495937b94b9dfa1"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/61ff106ba4ff337f7c2318ccd28caa1e55307f0d/nova/public/cinema/grade-packs/g06-auto-lang-gu-07/film-01.part",
+        "bytes": 391619,
+        "sha256": "ed2deabb7e7ed27f705237aa7658b6282a551d920a3b3bf0b55fdc3c45d86547"
+      }
+    ]
+  },
+  "grammar-gu-06-11": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 244.267,
+    "bytes": 2039778,
+    "sha256": "3bb1c1465acc8d1326419f457f2be4ed33b4719a10237e11f0a0661f3ccd1bdf",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/61ff106ba4ff337f7c2318ccd28caa1e55307f0d/nova/public/cinema/grade-packs/g06-auto-lang-gu-11/film-00.part",
+        "bytes": 1572864,
+        "sha256": "9e5173380541494436f00e307199a91353fd680a90f042648417be2e23cc2dfd"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/61ff106ba4ff337f7c2318ccd28caa1e55307f0d/nova/public/cinema/grade-packs/g06-auto-lang-gu-11/film-01.part",
+        "bytes": 466914,
+        "sha256": "32e3d05478d73d886e2adcb11d4a9432f007c5de5301c5c4f0f9ce49b2f71754"
+      }
+    ]
+  },
+  "grammar-hi-06-03": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 263.6,
+    "bytes": 2237865,
+    "sha256": "0dbde55d0564ff90ee3ce594752fb89aa301c7ccba7aa0b585b4c316c4813071",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/996029543ce9a5cb2fd15f91f2da1cee325ee741/nova/public/cinema/grade-packs/g06-auto-lang-hi-03/film-00.part",
+        "bytes": 1572864,
+        "sha256": "65e4b68c1af4fd723eba4ce8f57fd67cabf6bdf211af4255b4101e9c3663000f"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/996029543ce9a5cb2fd15f91f2da1cee325ee741/nova/public/cinema/grade-packs/g06-auto-lang-hi-03/film-01.part",
+        "bytes": 665001,
+        "sha256": "220c4c929ff752ac363dd938798821579662cfa99d2b1da648378da3dc61a1e9"
+      }
+    ]
+  },
+  "grammar-gu-06-02": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 265.867,
+    "bytes": 2328335,
+    "sha256": "b51660d1780959ae5ecb5763d7cbd129577820b2dab58ab83782ec7280b8820d",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/996029543ce9a5cb2fd15f91f2da1cee325ee741/nova/public/cinema/grade-packs/g06-auto-lang-gu-02/film-00.part",
+        "bytes": 1572864,
+        "sha256": "f1d8e6bf237c59264327b2c0093a3c86a66d740c801eb2fa387522f68f0adfd1"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/996029543ce9a5cb2fd15f91f2da1cee325ee741/nova/public/cinema/grade-packs/g06-auto-lang-gu-02/film-01.part",
+        "bytes": 755471,
+        "sha256": "c50fbf6590a7fac841b764bc285553b05505db92fffa4a09ca4bba180439c786"
+      }
+    ]
+  },
+  "grammar-gu-06-06": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 256.6,
+    "bytes": 2197250,
+    "sha256": "15049bb6d927ded519df3cb87bf218daea005f4408fdd359277a6875f6816887",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/996029543ce9a5cb2fd15f91f2da1cee325ee741/nova/public/cinema/grade-packs/g06-auto-lang-gu-06/film-00.part",
+        "bytes": 1572864,
+        "sha256": "a59b3d941f2433c2c99e9f902d61552a579e9074a89ff2daa63bfda8bdb279f7"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/996029543ce9a5cb2fd15f91f2da1cee325ee741/nova/public/cinema/grade-packs/g06-auto-lang-gu-06/film-01.part",
+        "bytes": 624386,
+        "sha256": "53b5629c855fe748df7052ac9c91dfd089f63d0d9026f58493ed3512bd01f4f3"
+      }
+    ]
+  },
+  "grammar-gu-06-08": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 242.2,
+    "bytes": 1984195,
+    "sha256": "9277c72588cb5733fe924fb6ab8b07fede300ce993170d7c36d99c94e06d69ce",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/996029543ce9a5cb2fd15f91f2da1cee325ee741/nova/public/cinema/grade-packs/g06-auto-lang-gu-08/film-00.part",
+        "bytes": 1572864,
+        "sha256": "336689591a792f65363e0785359a01693346dc0989c971decadf15162ca7ed28"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/996029543ce9a5cb2fd15f91f2da1cee325ee741/nova/public/cinema/grade-packs/g06-auto-lang-gu-08/film-01.part",
+        "bytes": 411331,
+        "sha256": "8583796e6d8f2a24af04d0beb5ac574597f482015e5917b5a452de851993093f"
+      }
+    ]
+  },
+  "grammar-gu-06-12": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 241.667,
+    "bytes": 2026642,
+    "sha256": "ab389828a0c1f5d54aba1c33a4a1a572d5520bcf21fbd1160e0a86871e6219fa",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/996029543ce9a5cb2fd15f91f2da1cee325ee741/nova/public/cinema/grade-packs/g06-auto-lang-gu-12/film-00.part",
+        "bytes": 1572864,
+        "sha256": "df5dabdda7898f8bbe515539b128df0f3281ca3a1baabc7bb7de5351b662e2c4"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/996029543ce9a5cb2fd15f91f2da1cee325ee741/nova/public/cinema/grade-packs/g06-auto-lang-gu-12/film-01.part",
+        "bytes": 453778,
+        "sha256": "72ce7174d5ceec418d09a7651b1d0538586ad83b11b49956cbf3a3ad668dfa71"
+      }
+    ]
+  },
+  "grammar-hi-06-04": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 253.667,
+    "bytes": 2157191,
+    "sha256": "28d90da95abe624172c85d126a57672cf2a1ab1014f23ddd62fa99a7b45daf76",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7678964548f925c452256f54a05550f6c5038d7d/nova/public/cinema/grade-packs/g06-auto-lang-hi-04/film-00.part",
+        "bytes": 1572864,
+        "sha256": "131cae16abd6302a876568973c294e4248a4da574b4c98f0cd8d6c6fd7025617"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7678964548f925c452256f54a05550f6c5038d7d/nova/public/cinema/grade-packs/g06-auto-lang-hi-04/film-01.part",
+        "bytes": 584327,
+        "sha256": "06f03e7470ca8711ad8d14f3d1b2d5f5bfa2b10838a6ddf42141aff678955f60"
+      }
+    ]
+  },
+  "grammar-gu-06-03": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 254.0,
+    "bytes": 2189460,
+    "sha256": "d8b364bdc5c9348b9f88c329223ada25764bb53e564882bf5a6f53e89233418e",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7678964548f925c452256f54a05550f6c5038d7d/nova/public/cinema/grade-packs/g06-auto-lang-gu-03/film-00.part",
+        "bytes": 1572864,
+        "sha256": "05d062702dda301d5cd3d19978530d91d04665c4c56ec954cd39c497a830a442"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7678964548f925c452256f54a05550f6c5038d7d/nova/public/cinema/grade-packs/g06-auto-lang-gu-03/film-01.part",
+        "bytes": 616596,
+        "sha256": "5ce3b75ed81cc1315b8ef13dae1b1c6c2936b3bbf2af14d77b79ad0ce7236a51"
+      }
+    ]
+  },
+  "grammar-hi-06-07": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 250.867,
+    "bytes": 2061658,
+    "sha256": "03c5d7cf2206538ec1da6bd722653b7b08de608165f8ecc944ff02a2a5dc29eb",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7678964548f925c452256f54a05550f6c5038d7d/nova/public/cinema/grade-packs/g06-auto-lang-hi-07/film-00.part",
+        "bytes": 1572864,
+        "sha256": "0262aadd852846fc9c4f46525093bf3ce51a33410042b92396664b0ab006dd6c"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7678964548f925c452256f54a05550f6c5038d7d/nova/public/cinema/grade-packs/g06-auto-lang-hi-07/film-01.part",
+        "bytes": 488794,
+        "sha256": "e958047f291414e6b5f4bf09cc0a2c1bf29d2f3d2600bab6b57ccf1023ce7ee4"
+      }
+    ]
+  },
+  "grammar-hi-06-11": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 246.467,
+    "bytes": 1995466,
+    "sha256": "c4615246f7e71cf9fd9bd3f63dd18606915172661111b00189a2593daacf29c4",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7678964548f925c452256f54a05550f6c5038d7d/nova/public/cinema/grade-packs/g06-auto-lang-hi-11/film-00.part",
+        "bytes": 1572864,
+        "sha256": "91aa00cffed48be2d2b05512fbe54e89e669dfac96cd11e4d4ab07adc7445a9a"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/7678964548f925c452256f54a05550f6c5038d7d/nova/public/cinema/grade-packs/g06-auto-lang-hi-11/film-01.part",
+        "bytes": 422602,
+        "sha256": "f49d8b79147c30b47c2de15ce0d9158a225a35822dae1c824e11d3e3361bd71f"
+      }
+    ]
+  },
+  "grammar-hi-06-05": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 252.533333,
+    "bytes": 2119915,
+    "sha256": "9e794d8557bc1d15aac321b18463b994c604dff5e5ffffba35f0614cf45cc09d",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5cda1d77be5bdc16a7966e4def5c75cef5a703d6/nova/public/cinema/grade-packs/g06-auto-lang-hi-05/film-00.part",
+        "bytes": 1572864,
+        "sha256": "ed41e67d6512edf8ae230da13a3a319a6513d096767212515519810b73fa08bf"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5cda1d77be5bdc16a7966e4def5c75cef5a703d6/nova/public/cinema/grade-packs/g06-auto-lang-hi-05/film-01.part",
+        "bytes": 547051,
+        "sha256": "fbf7085fa64bfe7adbb634b82cf49599605b01635959febfbec1304d0a98909e"
+      }
+    ]
+  },
+  "grammar-gu-06-04": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 250.067,
+    "bytes": 2166069,
+    "sha256": "e0ec36a3d864b86ea1c67d927d69ad4fe27e374fc0a260fd7cb6f4328a21f605",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5cda1d77be5bdc16a7966e4def5c75cef5a703d6/nova/public/cinema/grade-packs/g06-auto-lang-gu-04/film-00.part",
+        "bytes": 1572864,
+        "sha256": "f36168f705c9dc4d8fb1c85d2a64e65721ad4d12ed83bb5776858b534e2b7568"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5cda1d77be5bdc16a7966e4def5c75cef5a703d6/nova/public/cinema/grade-packs/g06-auto-lang-gu-04/film-01.part",
+        "bytes": 593205,
+        "sha256": "48a67618dee3fff2f2a19b720bca4d23445b37ed2eed1097a9a4cc609c1ab308"
+      }
+    ]
+  },
+  "grammar-hi-06-08": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 246.0,
+    "bytes": 1991425,
+    "sha256": "5f74ac01c2aaed6792b0728a90e5cac7c6e28d5ca726d4264a3cfb2475fbc94c",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5cda1d77be5bdc16a7966e4def5c75cef5a703d6/nova/public/cinema/grade-packs/g06-auto-lang-hi-08/film-00.part",
+        "bytes": 1572864,
+        "sha256": "afd8486c470827287153d2a8a28a0a2ec8713cb9f7cb934b5f60cc74f8b31248"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5cda1d77be5bdc16a7966e4def5c75cef5a703d6/nova/public/cinema/grade-packs/g06-auto-lang-hi-08/film-01.part",
+        "bytes": 418561,
+        "sha256": "3b8288bc42a301bf97a012fd62bc6b87a226ce5ce39cd129bf095484a16ee2ba"
+      }
+    ]
+  },
+  "grammar-hi-06-12": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 243.067,
+    "bytes": 2000077,
+    "sha256": "5bd49d99f8c57025c4dd0770d83c6a5cf8ea7a1e0b85686bcae983c7827394a4",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5cda1d77be5bdc16a7966e4def5c75cef5a703d6/nova/public/cinema/grade-packs/g06-auto-lang-hi-12/film-00.part",
+        "bytes": 1572864,
+        "sha256": "bd62ec6822ff9157a11a1beffa655a14ae4874eb5af2f8c746df83408f161c86"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5cda1d77be5bdc16a7966e4def5c75cef5a703d6/nova/public/cinema/grade-packs/g06-auto-lang-hi-12/film-01.part",
+        "bytes": 427213,
+        "sha256": "80f97f0340f58ab506c396f51a5efb516c43bec0ae513ad5cff17f888e099a2d"
+      }
+    ]
   }
 }
