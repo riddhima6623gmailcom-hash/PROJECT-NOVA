@@ -150,7 +150,8 @@ export default function BulkFactory({token}:{token:string}){
   }
   async function startSubjectVideos(){
     if(busy||running.current||!ready||!librarySubject)return;
-    const work=pendingSubjectVideos(subjectVideoRows(rows,grade,librarySubject),drafts);
+    // Save existing complete films before initializing the device model for missing scripts.
+    const work=pendingSubjectVideos(subjectVideoRows(rows,grade,librarySubject),drafts).sort((a,b)=>Number(!!readyFilms[b.id])-Number(!!readyFilms[a.id]));
     if(!work.length){QueueSummary('All videos for this subject are already saved. Review and publish them below.');return;}
     const board=queueCanvas.current;
     if(!board){QueueSummary('Video renderer is not ready. Reload the page and try again.');return;}
@@ -191,12 +192,19 @@ export default function BulkFactory({token}:{token:string}){
             try{story=pronounceableStory(candidate);break;}catch{/* Try the next prepared story or local AI. */}
           }
           if(!story){
-            if(!session){
-              note('Preparing free local AI model. First download can be 1–2 GB.');
-              try{session=await openVideoDraftSession(note);}catch(e){throw new QueueBlocked('Local AI could not start. '+(e instanceof Error?e.message:String(e)));}
+            if(free){
+              // Opt-in only: the existing server provider may have usage charges if its quota is not free.
+              note('Writing chapter script with your confirmed free provider quota…');
+              try{story=pronounceableStory(await generateStory(row,token,'full',1320));}
+              catch(e){throw new QueueBlocked('Script provider could not finish. '+String(e)+' Check its free quota, or turn off the provider option to retry local AI.');}
+            }else{
+              if(!session){
+                note('Preparing free local AI model. First download can be 1–2 GB.');
+                try{session=await openVideoDraftSession(note);}catch(e){throw new QueueBlocked('Local AI could not start. '+(e instanceof Error?e.message:String(e))+' Prepared films remain saved. You can use the optional script provider only if its free quota is confirmed, or import a finished video.');}
+              }
+              if(stopped())throw Error('Queue paused.');
+              story=await generateVideoDraft(row,note,stopped,session);
             }
-            if(stopped())throw Error('Queue paused.');
-            story=await generateVideoDraft(row,note,stopped,session);
           }
           if(stopped())throw Error('Queue paused.');
           // Persist the script before rendering so a paused or failed export can resume.
@@ -279,7 +287,8 @@ export default function BulkFactory({token}:{token:string}){
       </div>
       {librarySubject&&<div className="grid grid-cols-3 gap-2 rounded-2xl bg-[#110e29]/60 p-3 text-center"><div><p className="text-2xl font-black">{subjectRows.length}</p><p className="text-xs text-violet-200">Topics</p></div><div><p className="text-2xl font-black text-emerald-200">{savedInSubject}</p><p className="text-xs text-violet-200">Saved</p></div><div><p className="text-2xl font-black text-amber-100">{subjectPending.length}</p><p className="text-xs text-violet-200">Pending</p></div></div>}
       <button type="button" className="w-full rounded-xl bg-violet-300 px-4 py-3 text-lg font-black text-[#21133f] hover:bg-violet-200 disabled:opacity-50" disabled={busy||!ready||!librarySubject||!subjectPending.length} onClick={()=>void startSubjectVideos()}>{subjectRunning?'Generating videos…':librarySubject&&subjectPending.length===0?'All subject videos saved':'✦ Generate '+(librarySubject?'subject videos':'videos')}</button>
-      <p className="text-xs text-violet-100">Hinglish voiceover · visual explanations · examples · notes &amp; practice. Aim: about 10 minutes per topic; actual duration is shown. Free local generation; initial model download can be 1–2 GB. Keep this tab open. Review before publishing.</p>
+      <p className="text-xs text-violet-100">Hinglish voiceover · visual explanations · examples · notes &amp; practice. Aim: about 10 minutes per topic; actual duration is shown. Free local generation; initial model download can be 1–2 GB. Keep this tab open. Prepared films are saved first. Review before publishing.</p>
+      <label className="flex items-start gap-2 text-xs text-violet-100"><input type="checkbox" checked={free} disabled={busy} onChange={e=>F(e.target.checked)}/> Use existing Gemini script provider instead of the browser model for missing scripts, only if its free quota is confirmed. Voice and video still render locally. No paid service is enabled by NOVA.</label>
       {subjectRunning&&<div className="space-y-2"><p className="text-sm text-emerald-100" role="status" aria-live="polite">{status}</p><progress className="w-full h-2 accent-violet-300" max={queueTotal||1} value={queueCompleted} aria-label="Subject video queue progress"/><p className="text-sm text-violet-200">{queueCompleted} of {queueTotal} queue items processed</p><button className="rounded-xl border border-violet-300/50 px-4 py-2 font-bold" onClick={()=>{stop.current=true;N('Pausing after current operation…');}}>Pause queue</button></div>}
       <canvas ref={queueCanvas} width={1280} height={720} className={subjectRunning?'block w-full rounded-xl bg-[#101827]':'hidden'} aria-label="Generating video overview preview"/>
       {queueSummary&&<p className="rounded-xl bg-[#110e29]/60 p-3 text-sm text-violet-100" role="status">{queueSummary}</p>}
