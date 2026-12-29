@@ -33,6 +33,20 @@ export function parseVideoPart(raw:string):Part{
  return {scenes};
 }
 export type VideoDraftSession={prompt:(text:string)=>Promise<string>;destroy:()=>void};
+export class ProviderConnectionError extends Error{}
+export async function providerRequest(token:string,body:Record<string,unknown>,request:typeof fetch=fetch){
+ let response:Response;
+ try{response=await request('/api/factory',{method:'POST',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify(body),signal:AbortSignal.timeout(55000)});}
+ catch(error){throw new ProviderConnectionError(error instanceof Error&&['AbortError','TimeoutError'].includes(error.name)?'NOVA API did not respond in time.':'Could not reach the NOVA generation API. Check the internet connection and Vercel function logs.');}
+ let data:unknown;
+ try{data=await response.json();}catch{throw new ProviderConnectionError('NOVA API returned HTTP '+response.status+' without a valid JSON response. Check Vercel function logs.');}
+ if(!response.ok){const err=(data as {error?:unknown})?.error;throw new ProviderConnectionError(typeof err==='string'?err:'NOVA API error HTTP '+response.status);}
+ return data;
+}
+export async function checkScriptProvider(token:string){await providerRequest(token,{checkOnly:true});}
+export function openProviderVideoSession(row:Row,token:string):VideoDraftSession{
+ return {prompt:async(text)=>JSON.stringify(await providerRequest(token,{grade:String(row.grade),subject:row.subject,topic:row.topic,source:row.source,overviewPrompt:text})),destroy:()=>{}};
+}
 export async function openVideoDraftSession(note:(s:string)=>void):Promise<VideoDraftSession>{const {createLocalTutor}=await import('../live-classroom/local-tutor');return createLocalTutor(note);}
 export async function generateVideoDraft(row:Row,note:(s:string)=>void,stopped:()=>boolean,sharedSession?:VideoDraftSession):Promise<Story>{
  const session=sharedSession||await openVideoDraftSession(note);
@@ -45,9 +59,9 @@ export async function generateVideoDraft(row:Row,note:(s:string)=>void,stopped:(
    let last:unknown;
    for(let attempt=0;attempt<2;attempt++){
     if(stopped())throw Error('Generation stopped.');
-    try{const result=await session.prompt(prompt+(attempt?'\nCorrect all formatting and pronunciation: '+String(last).slice(0,200):''));const parsed=parseVideoPart(result);if(stopped())throw Error('Generation stopped.');parts.push(parsed);last=undefined;break;}catch(e){last=e;}
+    try{const result=await session.prompt(prompt+(attempt?'\nCorrect all formatting and pronunciation: '+String(last).slice(0,200):''));const parsed=parseVideoPart(result);if(stopped())throw Error('Generation stopped.');parts.push(parsed);last=undefined;break;}catch(e){if(e instanceof ProviderConnectionError)throw e;last=e;}
    }
-   if(last)throw Error('Local model could not produce a complete pronounceable part. '+String(last));
+   if(last)throw Error('Script model could not produce a complete pronounceable part. '+String(last));
   }
   const scenes=parts.flatMap(p=>p.scenes);
   if(new Set(scenes.map(s=>s.title.toLowerCase().trim())).size!==scenes.length)throw Error('Script repeated scenes. Please retry or upload a reviewed video.');
