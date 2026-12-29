@@ -437,5 +437,38 @@
         "sha256": "26e8f6e678d10600f490cd2eb6116087745a169ac10dda096392beb4bc1a8ed2"
       }
     ]
+  },
+  "nova-6-English-Poorvi-The Chair": {
+    "revision": "hinglish-female-v3",
+    "durationSeconds": 589.0,
+    "bytes": 6971676,
+    "sha256": "8669909360b51f0ae1336d0877552033b2e53f18b5237857f7a491d0e44d2276",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-01/film-00.part",
+        "bytes": 1572864,
+        "sha256": "526bddb6afcaa9d30f43ba5669fa268e777a4245be3d15b3ba3ae97500f5a449"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-01/film-01.part",
+        "bytes": 1572864,
+        "sha256": "703a2a06aff125d2d2ef7bea99f9b078860278967834df9ed271376585b72d23"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-01/film-02.part",
+        "bytes": 1572864,
+        "sha256": "63b75f1ed948641394cd7cf4c594bfa78e8a4d0a71ecdc18d08e15913800fa7e"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-01/film-03.part",
+        "bytes": 1572864,
+        "sha256": "b2216402871dd0d32afdebfbbdd60c877ad6531244770e07c77f7fca075cc61c"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-01/film-04.part",
+        "bytes": 680220,
+        "sha256": "a3a38ddab7ff0dc9d33e5c4480114fe5f35f98b96a2476c4ef1a99ff6fb09296"
+      }
+    ]
   }
 }
