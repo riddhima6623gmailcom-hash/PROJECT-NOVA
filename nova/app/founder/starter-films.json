@@ -320,5 +320,38 @@
         "sha256": "82a02eb5facd34b187b4499761c8785f3c8bec3baab5b4c54990e0477dfe7c1d"
       }
     ]
+  },
+  "nova-6-English-Poorvi-A Bottle of Dew": {
+    "revision": "hinglish-female-v3",
+    "durationSeconds": 569.4,
+    "bytes": 6453372,
+    "sha256": "1676ce7d637e49206060918f59323ea2f95b09d3d4d11301d04a08b580098e40",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-english-dew/film-00.part",
+        "bytes": 1572864,
+        "sha256": "ea3942775e04290efd67016cc33ec09e5f3eb9f7a1cb9bf72c526597e92ead73"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-english-dew/film-01.part",
+        "bytes": 1572864,
+        "sha256": "fe362ff02ddfdb0e81e1c8dec50a73934e81b751db3c6cc450322aead058882f"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-english-dew/film-02.part",
+        "bytes": 1572864,
+        "sha256": "1e8753e0a53639a1963f7e0ab17cf3667d61a08676547000d63b38309e33516f"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-english-dew/film-03.part",
+        "bytes": 1572864,
+        "sha256": "ea2984906cdb2a68138dc2e95c36fe10f65a226dabd5563b036b0813edca6d44"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-english-dew/film-04.part",
+        "bytes": 161916,
+        "sha256": "32e07a809ad82e236c8d9a2d2da0cf60adc51ebd4edb3bb6d012a46d6b3215bb"
+      }
+    ]
   }
 }
