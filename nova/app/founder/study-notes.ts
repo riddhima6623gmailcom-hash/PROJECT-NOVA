@@ -16,3 +16,10 @@ export function subjectNotesHtml(grade:number,subject:string,entries:SubjectNote
   const coverage=publishedOnly?'Includes notes from currently published lessons only. This is not a full syllabus guarantee.':entries.length+' lessons with notes; '+missing.length+' topics still need notes. Drafts require founder review.';
   return '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>'+escape(subject)+' — NOVA Class '+grade+' Revision Notes</title><style>body{max-width:820px;margin:30px auto;padding:24px;font:16px/1.6 system-ui,sans-serif;color:#16223a}h1{color:#30225c}h2{border-bottom:2px solid #d4d9e8}article{break-before:auto;page-break-inside:auto;margin:30px 0}h2,h3{break-after:avoid}p{white-space:pre-wrap}small{color:#52627a}button{padding:10px 18px}@media print{body{margin:0;padding:0}button{display:none}}</style><small>NOVA VIDEO ACADEMY · CLASS '+grade+'</small><h1>'+escape(subject)+' — Revision Notes</h1><p>'+escape(coverage)+'</p><button onclick="window.print()">Print / Save as PDF</button>'+sections+(missing.length?'<h2>Topics without notes yet</h2><ul>'+missing.map(t=>'<li>'+escape(t)+'</li>').join('')+'</ul>':'')+'<footer>NOVA · Riddhima Joshi</footer></html>';
 }
+
+import englishNotes from './class6-english-notes.json';
+const class6EnglishNotes=englishNotes as Record<string,{title:string;notes:StudyNotes}>;
+export function englishRevisionNotes(row:Pick<Row,'id'|'grade'|'subject'>):StudyNotes|undefined {
+  return row.grade===6&&row.subject==='English'?class6EnglishNotes[row.id]?.notes:undefined;
+}
+export const class6EnglishEntries:SubjectNoteEntry[]=Object.entries(class6EnglishNotes).map(([id,entry])=>({id,...entry}));
