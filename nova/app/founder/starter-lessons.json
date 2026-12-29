@@ -9627,5 +9627,1106 @@
         ]
       }
     }
+  },
+  {
+    "id": "class6-English-Verbs and tenses",
+    "key": "g06-auto-eng-14",
+    "grade": 6,
+    "subject": "English",
+    "chapter": "Verbs and tenses",
+    "topic": "Verbs and tenses",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Verbs and tenses",
+      "scenes": [
+        {
+          "title": "Action and state verbs",
+          "points": [
+            "Verbs express actions or states."
+          ],
+          "narration": "रन, रीड और राइट एक्शन वर्ब हैं। नो, लाइक और बी अक्सर किसी स्थिति या भाव को बताते हैं। जैसे आई लाइक म्यूजिक में लाइक किसी पसंद को बताता है। वर्ब को केवल शारीरिक हरकत समझना गलत है। वाक्य का मुख्य काम या स्थिति पहचानो। अब स्क्रीन पर दिए छोटे उदाहरण को ध्यान से पढ़ो। पहले अपना अनुमान बनाओ कि उसमें कौन सी बात समझाई जा रही है। फिर अभी बताए हुए नियम से उसे मिलाओ। इस तुलना से परिभाषा का वास्तविक उपयोग समझ आता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "clock",
+            "main": "Action and state verbs",
+            "detail": "Verbs express actions or states."
+          },
+          "pictures": [
+            "timeline",
+            "clock",
+            "grammar-cards"
+          ],
+          "visualExample": "I know the answer. / I run."
+        },
+        {
+          "title": "Simple present",
+          "points": [
+            "Use simple present for regular habits and general facts."
+          ],
+          "narration": "आई रीड एवरी डे का मतलब मैं रोज पढ़ता हूं। शी रीड्स एवरी डे में रीड्स पर ध्यान दो। ही, शी और इट के साथ सामान्य प्रेजेंट में अक्सर वर्ब में एस या ई एस जुड़ता है। दे रीड में एस नहीं लगता। अपने नोटबुक में दो अलग उदाहरण लिखकर उनके बीच का फर्क बताओ। सिर्फ शब्द की पहचान नहीं, उसकी वजह भी लिखने की कोशिश करो। यदि उदाहरण बदल जाए तो जांचो कि वही नियम उस नए वाक्य में सही बैठता है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "clock",
+            "main": "Simple present",
+            "detail": "Use simple present for regular habits and general facts."
+          },
+          "pictures": [
+            "clock",
+            "grammar-cards",
+            "timeline"
+          ],
+          "visualExample": "She reads every day."
+        },
+        {
+          "title": "Simple past",
+          "points": [
+            "Use the simple past for completed past events."
+          ],
+          "narration": "वी प्लेड येस्टरडे में काम बीते समय में हुआ। प्ले से प्लेड बना। कई वर्ब में ई डी लगती है, लेकिन सभी में नहीं। गो का पास्ट वेंट और ईट का पास्ट एट है। ऐसे रूप अलग से सीखने पड़ते हैं। एक मिनट के लिए सोचो कि तुम्हें यह बात किसी छोटे विद्यार्थी को समझानी है। लंबी परिभाषा की जगह सरल उदाहरण चुनो और बताओ कि कौन सी बात उसे सही बनाती है। अपने उदाहरण को स्क्रीन के उदाहरण से मिलाकर देखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "clock",
+            "main": "Simple past",
+            "detail": "Use the simple past for completed past events."
+          },
+          "pictures": [
+            "grammar-cards",
+            "timeline",
+            "clock"
+          ],
+          "visualExample": "We played yesterday. / go → went"
+        },
+        {
+          "title": "Future",
+          "points": [
+            "Will + base verb can express a future action."
+          ],
+          "narration": "आई विल रीड टुमॉरो। विल के बाद वर्ब का बेस फॉर्म रीड है। शी विल रीड में भी रीड्स नहीं आएगा। भविष्य बताने के और तरीके भी हैं। इस लेसन में विल वाले आसान पैटर्न का अभ्यास कर रहे हैं। इस उदाहरण को पढ़ते हुए पहले पूरे वाक्य का अर्थ समझो। फिर जरूरी शब्दों या हिस्सों पर ध्यान दो। कोई छोटा बदलाव करने पर अर्थ या व्याकरण बदलता है या नहीं, यह जांचने से तुम्हारी समझ और मजबूत होगी।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "clock",
+            "main": "Future",
+            "detail": "Will + base verb can express a future action."
+          },
+          "pictures": [
+            "timeline",
+            "clock",
+            "grammar-cards"
+          ],
+          "visualExample": "I will read tomorrow."
+        },
+        {
+          "title": "Present continuous",
+          "points": [
+            "Am, is or are + -ing describes an action in progress."
+          ],
+          "narration": "आई ऐम रीडिंग, शी इज रीडिंग, दे आर रीडिंग। तीनों वाक्यों में काम अभी चल रहा है। सही हेल्पिंग वर्ब सब्जेक्ट से तय होती है। रीडिंग के साथ आई के लिए ऐम, शी के लिए इज और दे के लिए आर आएगा। अब अपने आसपास से मिलता हुआ एक नया वाक्य या स्थिति सोचो। उसे पहले बताए नियम से जांचो। किताब के उदाहरण को केवल याद कर लेने की बजाय अपने बनाए उदाहरण के साथ प्रयोग करना अधिक उपयोगी होता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "clock",
+            "main": "Present continuous",
+            "detail": "Am, is or are + -ing describes an action in progress."
+          },
+          "pictures": [
+            "clock",
+            "grammar-cards",
+            "timeline"
+          ],
+          "visualExample": "They are reading now."
+        },
+        {
+          "title": "Past continuous",
+          "points": [
+            "Was or were + -ing describes an action continuing in the past."
+          ],
+          "narration": "आई वॉज स्टडीइंग व्हेन द फोन रैंग। यहां पढ़ना कुछ समय से चल रहा था और फोन बजना एक घटना है। दे वर प्लेइंग में वर आया। एक ही वाक्य में अलग कामों का समय और रूप अलग हो सकता है। इस अवधारणा का उपयोग करते समय अक्सर दो विकल्प सही जैसे लग सकते हैं। पहले वाक्य का उद्देश्य और संदर्भ समझो। फिर सबसे उपयुक्त विकल्प चुनकर उसकी वजह बताओ। सही उत्तर के साथ स्पष्ट कारण रखना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "clock",
+            "main": "Past continuous",
+            "detail": "Was or were + -ing describes an action continuing in the past."
+          },
+          "pictures": [
+            "grammar-cards",
+            "timeline",
+            "clock"
+          ],
+          "visualExample": "I was studying when the phone rang."
+        },
+        {
+          "title": "Questions and negatives",
+          "points": [
+            "After do, does and did, use the base form."
+          ],
+          "narration": "डिड यू गो सही है। डिड यू वेंट गलत है क्योंकि डिड पहले ही पास्ट दिखाता है। डज शी रीड में रीड्स की जरूरत नहीं। ही डज नॉट प्ले भी इसी नियम का उदाहरण है। हेल्पिंग वर्ब और मुख्य वर्ब दोनों देखो। स्क्रीन के उदाहरण को नोटबुक में लिखने के बाद उसमें एक छोटा बदलाव करके नया उदाहरण बनाओ। ध्यान दो कि नया उदाहरण पहले जैसा नियम दिखाता है या अलग अवधारणा। यदि गलती आए तो मूल नियम दोबारा पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "clock",
+            "main": "Questions and negatives",
+            "detail": "After do, does and did, use the base form."
+          },
+          "pictures": [
+            "timeline",
+            "clock",
+            "grammar-cards"
+          ],
+          "visualExample": "Did she go? / She does not play."
+        },
+        {
+          "title": "Time clues and agreement",
+          "points": [
+            "Use time clues and check the subject–verb pair."
+          ],
+          "narration": "टुडे, एवरी डे, येस्टरडे और टुमॉरो समय के संकेत हैं। लेकिन केवल एक शब्द देखकर टेंस तय मत करो। पूरे अर्थ को देखो। शी प्लेज एवरी डे और शी इज प्लेइंग नाउ में समय और वर्ब का रूप अलग है। अब आज की इस स्किल का एक छोटा चेक करो। बिना स्क्रीन देखे अपने शब्दों में नियम समझाने की कोशिश करो। फिर स्क्रीन पर वापस देखकर जांचो कि कोई जरूरी बात छूट गई है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "clock",
+            "main": "Time clues and agreement",
+            "detail": "Use time clues and check the subject–verb pair."
+          },
+          "pictures": [
+            "clock",
+            "grammar-cards",
+            "timeline"
+          ],
+          "visualExample": "She plays daily. / She is playing now."
+        },
+        {
+          "title": "One day, four tenses",
+          "points": [
+            "Describe a habit, a completed action, a current action and a future plan."
+          ],
+          "narration": "अपना एक दिन चार वाक्यों में सोचो। आई रीड एवरी मॉर्निंग, यह आदत है। आई रीड अ स्टोरी येस्टरडे, यहां रीड की स्पेलिंग वही है लेकिन पास्ट में उच्चारण रेड है। आई ऐम रीडिंग नाउ, काम जारी है। आई विल रीड टुमॉरो, भविष्य है। चारों में एक ही काम है लेकिन उसका समय और स्थिति बदलती है। अब प्ले वर्ब के साथ अपने चार वाक्य बनाओ। हर वाक्य में सही हेल्पिंग वर्ब और वर्ब फॉर्म का उपयोग करो। इससे टेंस याद करने के बजाय उनका अर्थ समझ आएगा।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "clock",
+            "main": "One day, four tenses",
+            "detail": "Describe a habit, a completed action, a current action and a future plan."
+          },
+          "pictures": [
+            "timeline",
+            "clock",
+            "grammar-cards"
+          ],
+          "visualExample": "I know the answer. / I run."
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "They walked home."
+          ],
+          "narration": "वॉक एक रेगुलर वर्ब है। पास्ट में वॉक्ड बनेगा। दे वॉक्ड होम सही जवाब है। अगर येस्टरडे जोड़ो तो बीते समय का संकेत और साफ हो जाता है। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "clock",
+            "main": "Practice 1",
+            "detail": "They walked home."
+          },
+          "pictures": [
+            "timeline",
+            "clock",
+            "grammar-cards"
+          ],
+          "exercise": {
+            "questionHindi": "दे वॉक होम को सिंपल पास्ट में बदलो।",
+            "prompt": "Change to past: They walk home.",
+            "answer": "They walked home.",
+            "answerHindi": "वॉक एक रेगुलर वर्ब है। पास्ट में वॉक्ड बनेगा। दे वॉक्ड होम सही जवाब है। अगर येस्टरडे जोड़ो तो बीते समय का संकेत और साफ हो जाता है। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।"
+          },
+          "quiz": {
+            "question": "Change to past: They walk home.",
+            "answer": "They walked home."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "Did she go?"
+          ],
+          "narration": "डिड पहले से पास्ट टेंस दिखाता है। इसलिए वेंट का बेस फॉर्म गो इस्तेमाल करेंगे। डिड शी गो सही है। वेंट बिना डिड के स्टेटमेंट में आ सकता है, शी वेंट होम। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "clock",
+            "main": "Practice 2",
+            "detail": "Did she go?"
+          },
+          "pictures": [
+            "timeline",
+            "clock",
+            "grammar-cards"
+          ],
+          "exercise": {
+            "questionHindi": "डिड शी वेंट को सही करो।",
+            "prompt": "Correct: Did she went?",
+            "answer": "Did she go?",
+            "answerHindi": "डिड पहले से पास्ट टेंस दिखाता है। इसलिए वेंट का बेस फॉर्म गो इस्तेमाल करेंगे। डिड शी गो सही है। वेंट बिना डिड के स्टेटमेंट में आ सकता है, शी वेंट होम। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।"
+          },
+          "quiz": {
+            "question": "Correct: Did she went?",
+            "answer": "Did she go?"
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "He plays daily."
+          ],
+          "narration": "ही थर्ड पर्सन सिंगुलर है। सिंपल प्रेजेंट में प्लेज आता है। दे प्ले डेली में दे के साथ प्ले होगा। यह सब्जेक्ट वर्ब एग्रीमेंट है। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "clock",
+            "main": "Practice 3",
+            "detail": "He plays daily."
+          },
+          "pictures": [
+            "timeline",
+            "clock",
+            "grammar-cards"
+          ],
+          "exercise": {
+            "questionHindi": "ही प्ले या ही प्लेज डेली में क्या सही है?",
+            "prompt": "Choose: He play / plays daily.",
+            "answer": "He plays daily.",
+            "answerHindi": "ही थर्ड पर्सन सिंगुलर है। सिंपल प्रेजेंट में प्लेज आता है। दे प्ले डेली में दे के साथ प्ले होगा। यह सब्जेक्ट वर्ब एग्रीमेंट है। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।"
+          },
+          "quiz": {
+            "question": "Choose: He play / plays daily.",
+            "answer": "He plays daily."
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "Present continuous."
+          ],
+          "narration": "आर के साथ स्टडीइंग आया है और काम चल रहा है। इसलिए प्रेजेंट कंटीन्यूअस है। वी स्टडी एवरी डे सामान्य आदत बताता, इसलिए सिंपल प्रेजेंट होता। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "clock",
+            "main": "Practice 4",
+            "detail": "Present continuous."
+          },
+          "pictures": [
+            "timeline",
+            "clock",
+            "grammar-cards"
+          ],
+          "exercise": {
+            "questionHindi": "वी आर स्टडीइंग कौन सा टेंस है?",
+            "prompt": "Identify: We are studying.",
+            "answer": "Present continuous.",
+            "answerHindi": "आर के साथ स्टडीइंग आया है और काम चल रहा है। इसलिए प्रेजेंट कंटीन्यूअस है। वी स्टडी एवरी डे सामान्य आदत बताता, इसलिए सिंपल प्रेजेंट होता। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।"
+          },
+          "quiz": {
+            "question": "Identify: We are studying.",
+            "answer": "Present continuous."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Review the rules, apply them to new examples and check your work."
+          ],
+          "narration": "अब पूरे लेसन का छोटा रिवीजन करो। स्क्रीन पर दिख रहे मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के लिए एक अपना उदाहरण बनाओ और बताओ कि वह उस नियम से कैसे जुड़ा है। आज के नोट्स में मुश्किल शब्दों के अर्थ भी लिखो। प्रैक्टिस सवाल हल करके अपने मुकाबले में खुद की समझ बढ़ाओ। यदि कोई जवाब गलत हुआ है तो सिर्फ सही उत्तर मत रटो, उसका कारण समझो। फिर अपने स्कूल की निर्धारित किताब से संबंधित अभ्यास पढ़कर उन्हें हल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "clock",
+            "main": "Revision checklist",
+            "detail": "Recall • Apply • Check"
+          },
+          "pictures": [
+            "timeline",
+            "clock",
+            "grammar-cards"
+          ],
+          "visualExample": "Recall → Apply → Check"
+        }
+      ],
+      "study": {
+        "summary": "Verbs describe actions or states. Tenses show time, and verb forms may show whether an action is continuing.",
+        "sections": [
+          {
+            "title": "Simple present",
+            "body": "Habits and facts: I read every day. She reads every day."
+          },
+          {
+            "title": "Simple past",
+            "body": "Completed past action: We played yesterday. Irregular: go → went, eat → ate."
+          },
+          {
+            "title": "Future and continuous",
+            "body": "I will read tomorrow. I am reading now. They were reading when I arrived."
+          },
+          {
+            "title": "Agreement",
+            "body": "He plays; they play. I am, she is, they are. After did, use base verb: Did you go?"
+          }
+        ],
+        "practice": [
+          {
+            "question": "Change to past: She walks home.",
+            "answer": "She walked home."
+          },
+          {
+            "question": "Correct: He go to school.",
+            "answer": "He goes to school."
+          },
+          {
+            "question": "Which tense: They are playing?",
+            "answer": "Present continuous."
+          },
+          {
+            "question": "Change to past: They walk home.",
+            "answer": "They walked home."
+          },
+          {
+            "question": "Correct: Did she went?",
+            "answer": "Did she go?"
+          },
+          {
+            "question": "Choose: He play / plays daily.",
+            "answer": "He plays daily."
+          },
+          {
+            "question": "Identify: We are studying.",
+            "answer": "Present continuous."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-6-English-Language skills-Paragraph and letter writing",
+    "key": "g06-auto-eng-18",
+    "grade": 6,
+    "subject": "English",
+    "chapter": "Paragraph and letter writing",
+    "topic": "Paragraph and letter writing",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Paragraph and letter writing",
+      "scenes": [
+        {
+          "title": "Purpose and audience",
+          "points": [
+            "Choose a form that matches your purpose and reader."
+          ],
+          "narration": "लिखने से पहले पूछो कि तुम्हें क्या कहना है और किसे कहना है। स्कूल गार्डन पर विचार बताने के लिए पैराग्राफ अच्छा हो सकता है। लाइब्रेरियन से नई किताबों की रिक्वेस्ट करने के लिए फॉर्मल लेटर बेहतर होगा। दोस्त को खबर बतानी हो तो इन्फॉर्मल लेटर चुन सकते हो। अब स्क्रीन पर दिए छोटे उदाहरण को ध्यान से पढ़ो। पहले अपना अनुमान बनाओ कि उसमें कौन सी बात समझाई जा रही है। फिर अभी बताए हुए नियम से उसे मिलाओ। इस तुलना से परिभाषा का वास्तविक उपयोग समझ आता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Purpose and audience",
+            "detail": "Choose a form that matches your purpose and reader."
+          },
+          "pictures": [
+            "paragraph",
+            "letter",
+            "pencil"
+          ],
+          "visualExample": "Paragraph: school garden / letter: library request"
+        },
+        {
+          "title": "Paragraph unity",
+          "points": [
+            "A paragraph develops one main idea."
+          ],
+          "narration": "पैराग्राफ एक ऐसा हिस्सा है जिसमें एक मुख्य विचार समझाया जाता है। अगर विषय स्कूल गार्डन है तो उसके पौधों, देखभाल और सीखने के फायदे के बारे में लिख सकते हो। अगर अचानक बीच में क्रिकेट मैच की बात जोड़ दो तो मुख्य विचार से संबंध टूट सकता है। अपने नोटबुक में दो अलग उदाहरण लिखकर उनके बीच का फर्क बताओ। सिर्फ शब्द की पहचान नहीं, उसकी वजह भी लिखने की कोशिश करो। यदि उदाहरण बदल जाए तो जांचो कि वही नियम उस नए वाक्य में सही बैठता है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Paragraph unity",
+            "detail": "A paragraph develops one main idea."
+          },
+          "pictures": [
+            "letter",
+            "pencil",
+            "paragraph"
+          ],
+          "visualExample": "Stay focused on one main idea."
+        },
+        {
+          "title": "Topic sentence and details",
+          "points": [
+            "Introduce the main idea and support it with relevant details."
+          ],
+          "narration": "आवर स्कूल गार्डन इज अ गुड प्लेस टू लर्न। यह टॉपिक सेंटेंस है। अब स्टूडेंट्स ऑब्जर्व प्लांट्स। दे शेयर वॉटरिंग टास्क्स। ये दो उदाहरण मुख्य विचार का समर्थन करते हैं। आखिर में गार्डन मेक्स लर्निंग प्रैक्टिकल जैसा निष्कर्ष सुंदर समापन बनाता है। एक मिनट के लिए सोचो कि तुम्हें यह बात किसी छोटे विद्यार्थी को समझानी है। लंबी परिभाषा की जगह सरल उदाहरण चुनो और बताओ कि कौन सी बात उसे सही बनाती है। अपने उदाहरण को स्क्रीन के उदाहरण से मिलाकर देखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Topic sentence and details",
+            "detail": "Introduce the main idea and support it with relevant details."
+          },
+          "pictures": [
+            "pencil",
+            "paragraph",
+            "letter"
+          ],
+          "visualExample": "Our garden helps us learn about nature."
+        },
+        {
+          "title": "Formal letter format",
+          "points": [
+            "Follow the school format for addresses, date, subject, salutation, body and closing."
+          ],
+          "narration": "फॉर्मल लेटर में सेंडर का एड्रेस, डेट, रिसीवर की जानकारी, सब्जेक्ट, सैल्यूटेशन और बॉडी हो सकती है। फिर उपयुक्त क्लोजिंग और नाम। अपने स्कूल में सिखाया गया फॉर्मेट फॉलो करो। सब्जेक्ट में उद्देश्य छोटा और स्पष्ट लिखना उपयोगी होता है। इस उदाहरण को पढ़ते हुए पहले पूरे वाक्य का अर्थ समझो। फिर जरूरी शब्दों या हिस्सों पर ध्यान दो। कोई छोटा बदलाव करने पर अर्थ या व्याकरण बदलता है या नहीं, यह जांचने से तुम्हारी समझ और मजबूत होगी।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Formal letter format",
+            "detail": "Follow the school format for addresses, date, subject, salutation, body and closing."
+          },
+          "pictures": [
+            "paragraph",
+            "letter",
+            "pencil"
+          ],
+          "visualExample": "Address → date → subject → greeting → body → closing"
+        },
+        {
+          "title": "Formal body",
+          "points": [
+            "State the reason, relevant details and polite request."
+          ],
+          "narration": "अगर स्कूल लाइब्रेरी से अधिक किताबों की रिक्वेस्ट है तो पहले कारण बताओ। फिर बताओ कि किताबें विद्यार्थियों को पढ़ने में मदद करेंगी। आखिर में विनम्र निवेदन करो। फॉर्मल भाषा में स्पष्टता जरूरी है, बहुत भारी और कठिन शब्दों की जरूरत नहीं होती। अब अपने आसपास से मिलता हुआ एक नया वाक्य या स्थिति सोचो। उसे पहले बताए नियम से जांचो। किताब के उदाहरण को केवल याद कर लेने की बजाय अपने बनाए उदाहरण के साथ प्रयोग करना अधिक उपयोगी होता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Formal body",
+            "detail": "State the reason, relevant details and polite request."
+          },
+          "pictures": [
+            "letter",
+            "pencil",
+            "paragraph"
+          ],
+          "visualExample": "I request more storybooks for our library."
+        },
+        {
+          "title": "Informal letter",
+          "points": [
+            "Use a friendly greeting, relevant news and a warm closing."
+          ],
+          "narration": "दोस्त को लेटर लिखते समय डियर फ्रेंड से शुरू कर सकते हो। फिर कोई खबर या अनुभव साझा करो। आखिर में उससे जवाब देने के लिए पूछ सकते हो। क्लोजिंग में बेस्ट विशेज जैसा दोस्ताना अंदाज ठीक है। स्कूल के नियम के अनुसार एड्रेस और डेट लिखो। इस अवधारणा का उपयोग करते समय अक्सर दो विकल्प सही जैसे लग सकते हैं। पहले वाक्य का उद्देश्य और संदर्भ समझो। फिर सबसे उपयुक्त विकल्प चुनकर उसकी वजह बताओ। सही उत्तर के साथ स्पष्ट कारण रखना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Informal letter",
+            "detail": "Use a friendly greeting, relevant news and a warm closing."
+          },
+          "pictures": [
+            "pencil",
+            "paragraph",
+            "letter"
+          ],
+          "visualExample": "Dear friend, how are you?"
+        },
+        {
+          "title": "Compare writing forms",
+          "points": [
+            "A paragraph develops an idea; a letter communicates with a specific reader."
+          ],
+          "narration": "पैराग्राफ और लेटर दोनों में पूरे वाक्य और सही क्रम चाहिए। लेकिन लेटर का एक खास पाठक होता है। उसमें ग्रीटिंग और क्लोजिंग जरूरी हो सकते हैं। पैराग्राफ में आम तौर पर सीधे विचार से शुरुआत होती है। काम के उद्देश्य के अनुसार सही फॉर्म चुनो। स्क्रीन के उदाहरण को नोटबुक में लिखने के बाद उसमें एक छोटा बदलाव करके नया उदाहरण बनाओ। ध्यान दो कि नया उदाहरण पहले जैसा नियम दिखाता है या अलग अवधारणा। यदि गलती आए तो मूल नियम दोबारा पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Compare writing forms",
+            "detail": "A paragraph develops an idea; a letter communicates with a specific reader."
+          },
+          "pictures": [
+            "paragraph",
+            "letter",
+            "pencil"
+          ],
+          "visualExample": "Paragraph: main idea / letter: specific reader"
+        },
+        {
+          "title": "Editing checklist",
+          "points": [
+            "Check organisation, relevance, tone, grammar and punctuation."
+          ],
+          "narration": "ड्राफ्ट के बाद दो बार पढ़ो। पहली बार देखो कि मुख्य विचार स्पष्ट है और सही उदाहरण हैं। दूसरी बार कैपिटल, स्पेलिंग, टेंस और विराम चिन्ह जांचो। लेटर में नाम, संबोधन और रिक्वेस्ट का टोन भी जांचो। बिना मतलब लंबा लिखना अच्छा लेखन नहीं है। अब आज की इस स्किल का एक छोटा चेक करो। बिना स्क्रीन देखे अपने शब्दों में नियम समझाने की कोशिश करो। फिर स्क्रीन पर वापस देखकर जांचो कि कोई जरूरी बात छूट गई है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Editing checklist",
+            "detail": "Check organisation, relevance, tone, grammar and punctuation."
+          },
+          "pictures": [
+            "letter",
+            "pencil",
+            "paragraph"
+          ],
+          "visualExample": "Read → revise → proofread"
+        },
+        {
+          "title": "Two versions of one idea",
+          "points": [
+            "Turn a school library idea into a paragraph and a formal request."
+          ],
+          "narration": "एक ही विषय को दो फॉर्म में सोचते हैं। पैराग्राफ में लिखो द स्कूल लाइब्रेरी हेल्प्स स्टूडेंट्स लर्न। इट हैज बुक्स ऑन डिफरेंट टॉपिक्स। स्टूडेंट्स कैन रीड इन अ क्वाइट स्पेस। अब लेटर में उद्देश्य बदलता है। तुम लाइब्रेरियन से और स्टोरी बुक्स मांगना चाहते हो। बॉडी में अपनी रिक्वेस्ट, एक कारण और विनम्र समापन लिखो। दोनों में स्कूल लाइब्रेरी का विषय है, लेकिन पहला विचार समझाता है और दूसरा किसी व्यक्ति से कार्रवाई का निवेदन करता है। अब अपने शब्दों में दोनों के लिए पहला वाक्य बनाओ।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Two versions of one idea",
+            "detail": "Turn a school library idea into a paragraph and a formal request."
+          },
+          "pictures": [
+            "paragraph",
+            "letter",
+            "pencil"
+          ],
+          "visualExample": "Paragraph: school garden / letter: library request"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "Formal letter."
+          ],
+          "narration": "फॉर्मल लेटर। इसमें सम्मानजनक ग्रीटिंग, स्पष्ट सब्जेक्ट और विनम्र रिक्वेस्ट लिखेंगे। पैराग्राफ में किसी विशेष रिसीवर को संबोधित करना जरूरी नहीं होता। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Practice 1",
+            "detail": "Formal letter."
+          },
+          "pictures": [
+            "paragraph",
+            "letter",
+            "pencil"
+          ],
+          "exercise": {
+            "questionHindi": "प्रिंसिपल से किताबों की रिक्वेस्ट के लिए कौन सा फॉर्म चुनोगे?",
+            "prompt": "Choose the form: request books from the principal.",
+            "answer": "Formal letter.",
+            "answerHindi": "फॉर्मल लेटर। इसमें सम्मानजनक ग्रीटिंग, स्पष्ट सब्जेक्ट और विनम्र रिक्वेस्ट लिखेंगे। पैराग्राफ में किसी विशेष रिसीवर को संबोधित करना जरूरी नहीं होता। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।"
+          },
+          "quiz": {
+            "question": "Choose the form: request books from the principal.",
+            "answer": "Formal letter."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "It introduces the paragraph's main idea."
+          ],
+          "narration": "पैराग्राफ की मुख्य बात बताता है। बाकी वाक्य उसी मुख्य बात के उदाहरण या विवरण देते हैं। इससे पढ़ने वाले को दिशा समझ आती है। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Practice 2",
+            "detail": "It introduces the paragraph's main idea."
+          },
+          "pictures": [
+            "paragraph",
+            "letter",
+            "pencil"
+          ],
+          "exercise": {
+            "questionHindi": "टॉपिक सेंटेंस क्या करता है?",
+            "prompt": "What is a topic sentence?",
+            "answer": "It introduces the paragraph's main idea.",
+            "answerHindi": "पैराग्राफ की मुख्य बात बताता है। बाकी वाक्य उसी मुख्य बात के उदाहरण या विवरण देते हैं। इससे पढ़ने वाले को दिशा समझ आती है। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।"
+          },
+          "quiz": {
+            "question": "What is a topic sentence?",
+            "answer": "It introduces the paragraph's main idea."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "Warm and informal."
+          ],
+          "narration": "दोस्ताना और इन्फॉर्मल। फिर भी वाक्य स्पष्ट और सम्मानजनक होना चाहिए। फॉर्मल लेटर की तरह हर लाइन बहुत आधिकारिक भाषा में लिखना जरूरी नहीं है। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Practice 3",
+            "detail": "Warm and informal."
+          },
+          "pictures": [
+            "paragraph",
+            "letter",
+            "pencil"
+          ],
+          "exercise": {
+            "questionHindi": "दोस्त को लेटर लिखने का टोन कैसा होगा?",
+            "prompt": "Which tone suits a friend?",
+            "answer": "Warm and informal.",
+            "answerHindi": "दोस्ताना और इन्फॉर्मल। फिर भी वाक्य स्पष्ट और सम्मानजनक होना चाहिए। फॉर्मल लेटर की तरह हर लाइन बहुत आधिकारिक भाषा में लिखना जरूरी नहीं है। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।"
+          },
+          "quiz": {
+            "question": "Which tone suits a friend?",
+            "answer": "Warm and informal."
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "Plants; the detail supports the main idea."
+          ],
+          "narration": "प्लांट्स। वह स्कूल गार्डन से सीधे संबंधित है। बस की समय सारणी किसी और विषय के लिए उपयोगी हो सकती है लेकिन यहां मुख्य विचार बदल देगी। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Practice 4",
+            "detail": "Plants; the detail supports the main idea."
+          },
+          "pictures": [
+            "paragraph",
+            "letter",
+            "pencil"
+          ],
+          "exercise": {
+            "questionHindi": "गार्डन पर पैराग्राफ में प्लांट्स या बस टाइमटेबल में से कौन सी बात सही बैठेगी?",
+            "prompt": "Which detail fits a garden paragraph? Plants or a bus timetable?",
+            "answer": "Plants; the detail supports the main idea.",
+            "answerHindi": "प्लांट्स। वह स्कूल गार्डन से सीधे संबंधित है। बस की समय सारणी किसी और विषय के लिए उपयोगी हो सकती है लेकिन यहां मुख्य विचार बदल देगी। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।"
+          },
+          "quiz": {
+            "question": "Which detail fits a garden paragraph? Plants or a bus timetable?",
+            "answer": "Plants; the detail supports the main idea."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Review the rules, apply them to new examples and check your work."
+          ],
+          "narration": "अब पूरे लेसन का छोटा रिवीजन करो। स्क्रीन पर दिख रहे मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के लिए एक अपना उदाहरण बनाओ और बताओ कि वह उस नियम से कैसे जुड़ा है। आज के नोट्स में मुश्किल शब्दों के अर्थ भी लिखो। प्रैक्टिस सवाल हल करके अपने मुकाबले में खुद की समझ बढ़ाओ। यदि कोई जवाब गलत हुआ है तो सिर्फ सही उत्तर मत रटो, उसका कारण समझो। फिर अपने स्कूल की निर्धारित किताब से संबंधित अभ्यास पढ़कर उन्हें हल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Revision checklist",
+            "detail": "Recall • Apply • Check"
+          },
+          "pictures": [
+            "paragraph",
+            "letter",
+            "pencil"
+          ],
+          "visualExample": "Recall → Apply → Check"
+        }
+      ],
+      "study": {
+        "summary": "Organise writing for a clear purpose, audience and main idea.",
+        "sections": [
+          {
+            "title": "Paragraph",
+            "body": "Start with a topic sentence, follow with relevant details and examples, and conclude with a sentence that reinforces the main idea."
+          },
+          {
+            "title": "Formal letter",
+            "body": "Include sender address, date, receiver, subject, greeting, clear purpose, polite request and closing. Use the format prescribed by your school."
+          },
+          {
+            "title": "Informal letter",
+            "body": "Use a friendly greeting, an opening, personal news or details, and a closing. Follow the school's format."
+          },
+          {
+            "title": "Example and edit",
+            "body": "Our school garden is useful. Students grow plants and learn teamwork. We also observe insects. The garden makes learning practical. Revise for unity and punctuation."
+          }
+        ],
+        "practice": [
+          {
+            "question": "What is a topic sentence?",
+            "answer": "A sentence that introduces the main idea."
+          },
+          {
+            "question": "Tone for a request to the principal?",
+            "answer": "Polite and formal."
+          },
+          {
+            "question": "What should a concluding sentence do?",
+            "answer": "Reinforce or finish the main idea."
+          },
+          {
+            "question": "Choose the form: request books from the principal.",
+            "answer": "Formal letter."
+          },
+          {
+            "question": "What is a topic sentence?",
+            "answer": "It introduces the paragraph's main idea."
+          },
+          {
+            "question": "Which tone suits a friend?",
+            "answer": "Warm and informal."
+          },
+          {
+            "question": "Which detail fits a garden paragraph? Plants or a bus timetable?",
+            "answer": "Plants; the detail supports the main idea."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "class6-English-Paragraph writing",
+    "key": "g06-auto-eng-22",
+    "grade": 6,
+    "subject": "English",
+    "chapter": "Paragraph writing",
+    "topic": "Paragraph writing",
+    "targetSeconds": 600,
+    "story": {
+      "title": "Paragraph writing",
+      "scenes": [
+        {
+          "title": "Choose one idea",
+          "points": [
+            "One paragraph should develop one central thought."
+          ],
+          "narration": "पैराग्राफ लिखने से पहले एक मुख्य विचार चुनो। हमारा स्कूल गार्डन सुंदर है और सीखने में मदद करता है। इसे लेकर कुछ विवरण सोच सकते हैं। अगर अगला वाक्य अचानक घर के पालतू कुत्ते पर हो, तो शायद विषय बदल गया है। हर वाक्य का मुख्य विचार से संबंध होना चाहिए। अब स्क्रीन पर दिए छोटे उदाहरण को ध्यान से पढ़ो। पहले अपना अनुमान बनाओ कि उसमें कौन सी बात समझाई जा रही है। फिर अभी बताए हुए नियम से उसे मिलाओ। इस तुलना से परिभाषा का वास्तविक उपयोग समझ आता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Choose one idea",
+            "detail": "One paragraph should develop one central thought."
+          },
+          "pictures": [
+            "paragraph",
+            "pencil",
+            "proofread"
+          ],
+          "visualExample": "Main idea: a school garden helps us learn."
+        },
+        {
+          "title": "Brainstorm",
+          "points": [
+            "Plan two or three useful supporting details."
+          ],
+          "narration": "ड्राफ्ट से पहले जल्दी से तीन बातें नोट करो। गार्डन में प्लांट्स, बच्चों का सहयोग और पौधों की ग्रोथ देखना। इनसे सीखने का मुख्य विचार मजबूत हो सकता है। सभी विवरण लिखने की जरूरत नहीं है। सबसे उपयोगी और स्पष्ट उदाहरण चुनो। अपने नोटबुक में दो अलग उदाहरण लिखकर उनके बीच का फर्क बताओ। सिर्फ शब्द की पहचान नहीं, उसकी वजह भी लिखने की कोशिश करो। यदि उदाहरण बदल जाए तो जांचो कि वही नियम उस नए वाक्य में सही बैठता है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Brainstorm",
+            "detail": "Plan two or three useful supporting details."
+          },
+          "pictures": [
+            "pencil",
+            "proofread",
+            "paragraph"
+          ],
+          "visualExample": "Plants / teamwork / observation"
+        },
+        {
+          "title": "Topic sentence",
+          "points": [
+            "A topic sentence introduces the main idea clearly."
+          ],
+          "narration": "आवर स्कूल गार्डन हेल्प्स अस लर्न अबाउट नेचर। यह शुरुआत पाठक को बताती है कि आगे किस बात का वर्णन होगा। टॉपिक सेंटेंस इतना व्यापक हो कि अगले विवरण फिट बैठें। लेकिन बहुत खाली या सामान्य न हो, जैसे समथिंग इज गुड। एक मिनट के लिए सोचो कि तुम्हें यह बात किसी छोटे विद्यार्थी को समझानी है। लंबी परिभाषा की जगह सरल उदाहरण चुनो और बताओ कि कौन सी बात उसे सही बनाती है। अपने उदाहरण को स्क्रीन के उदाहरण से मिलाकर देखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Topic sentence",
+            "detail": "A topic sentence introduces the main idea clearly."
+          },
+          "pictures": [
+            "proofread",
+            "paragraph",
+            "pencil"
+          ],
+          "visualExample": "Our school garden helps us learn."
+        },
+        {
+          "title": "Supporting details",
+          "points": [
+            "Add relevant examples, reasons and descriptions."
+          ],
+          "narration": "वी ऑब्जर्व प्लांट ग्रोथ। वी शेयर वॉटरिंग टास्क्स। ये दो बात गार्डन से सीखने के बारे में जानकारी देती हैं। हर सपोर्टिंग सेंटेंस में एक उपयोगी विवरण जोड़ो। टॉपिक सेंटेंस का वही विचार अलग शब्दों में बार बार लिखना पर्याप्त नहीं है। इस उदाहरण को पढ़ते हुए पहले पूरे वाक्य का अर्थ समझो। फिर जरूरी शब्दों या हिस्सों पर ध्यान दो। कोई छोटा बदलाव करने पर अर्थ या व्याकरण बदलता है या नहीं, यह जांचने से तुम्हारी समझ और मजबूत होगी।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Supporting details",
+            "detail": "Add relevant examples, reasons and descriptions."
+          },
+          "pictures": [
+            "paragraph",
+            "pencil",
+            "proofread"
+          ],
+          "visualExample": "We observe plant growth."
+        },
+        {
+          "title": "Transitions",
+          "points": [
+            "Connect ideas with suitable words and logical order."
+          ],
+          "narration": "ऑल्सो नया जुड़ा विवरण बताता है। फॉर एग्जांपल उदाहरण शुरू कर सकता है। देरफोर निष्कर्ष या परिणाम की ओर इशारा कर सकता है। हर वाक्य में कनेक्टर लगाना जरूरी नहीं। जहां विचारों का रिश्ता साफ करना हो वहां उपयुक्त शब्द इस्तेमाल करो। अब अपने आसपास से मिलता हुआ एक नया वाक्य या स्थिति सोचो। उसे पहले बताए नियम से जांचो। किताब के उदाहरण को केवल याद कर लेने की बजाय अपने बनाए उदाहरण के साथ प्रयोग करना अधिक उपयोगी होता है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Transitions",
+            "detail": "Connect ideas with suitable words and logical order."
+          },
+          "pictures": [
+            "pencil",
+            "proofread",
+            "paragraph"
+          ],
+          "visualExample": "also / for example / therefore"
+        },
+        {
+          "title": "Concluding sentence",
+          "points": [
+            "Finish the main idea without adding a new unrelated topic."
+          ],
+          "narration": "द गार्डन मेक्स आवर लर्निंग मोर प्रैक्टिकल एक अच्छा समापन हो सकता है। यह पहले की बातों का अर्थ जोड़ता है। आखिर में अचानक किसी नए विषय की शुरुआत मत करो। निष्कर्ष में मुख्य बात का छोटा, स्पष्ट रूप रखो। इस अवधारणा का उपयोग करते समय अक्सर दो विकल्प सही जैसे लग सकते हैं। पहले वाक्य का उद्देश्य और संदर्भ समझो। फिर सबसे उपयुक्त विकल्प चुनकर उसकी वजह बताओ। सही उत्तर के साथ स्पष्ट कारण रखना जरूरी है।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Concluding sentence",
+            "detail": "Finish the main idea without adding a new unrelated topic."
+          },
+          "pictures": [
+            "proofread",
+            "paragraph",
+            "pencil"
+          ],
+          "visualExample": "The garden makes learning practical."
+        },
+        {
+          "title": "Coherence and unity",
+          "points": [
+            "Arrange ideas so the reader can follow them."
+          ],
+          "narration": "पहले टॉपिक सेंटेंस, फिर उदाहरण और आखिर में समापन रखना शुरुआती अभ्यास में उपयोगी है। अगर विवरण समय के क्रम में है तो उसी क्रम में लिखो। अगर कारण और परिणाम है तो उनके बीच संबंध दिखाओ। वाक्यों को पढ़कर देखो कि उनका क्रम समझ में आता है। स्क्रीन के उदाहरण को नोटबुक में लिखने के बाद उसमें एक छोटा बदलाव करके नया उदाहरण बनाओ। ध्यान दो कि नया उदाहरण पहले जैसा नियम दिखाता है या अलग अवधारणा। यदि गलती आए तो मूल नियम दोबारा पढ़ो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Coherence and unity",
+            "detail": "Arrange ideas so the reader can follow them."
+          },
+          "pictures": [
+            "paragraph",
+            "pencil",
+            "proofread"
+          ],
+          "visualExample": "Topic → details → conclusion"
+        },
+        {
+          "title": "Revise and edit",
+          "points": [
+            "Check relevance, grammar, capitals, spelling and punctuation."
+          ],
+          "narration": "पहले ड्राफ्ट में गलतियां आ सकती हैं। एडिट करते समय विषय से बाहर का वाक्य हटाओ। फिर टेंस और सब्जेक्ट वर्ब एग्रीमेंट जांचो। एक वाक्य बहुत लंबा है तो दो छोटे वाक्य बना सकते हो। अच्छे लेखन का हिस्सा सुधार करना है। अब आज की इस स्किल का एक छोटा चेक करो। बिना स्क्रीन देखे अपने शब्दों में नियम समझाने की कोशिश करो। फिर स्क्रीन पर वापस देखकर जांचो कि कोई जरूरी बात छूट गई है या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Revise and edit",
+            "detail": "Check relevance, grammar, capitals, spelling and punctuation."
+          },
+          "pictures": [
+            "pencil",
+            "proofread",
+            "paragraph"
+          ],
+          "visualExample": "Remove the unrelated movie sentence."
+        },
+        {
+          "title": "Revise a draft",
+          "points": [
+            "Transform a weak paragraph into a focused one."
+          ],
+          "narration": "एक कमजोर ड्राफ्ट सुनो। आवर गार्डन इज नाइस। वी हैव प्लांट्स। आई लाइक मूवीज। द गार्डन इज नाइस। यहां पहला और आखिरी वाक्य एक ही बात दोहराते हैं। मूवीज वाला वाक्य विषय से बाहर है। अब नया ड्राफ्ट सुनो। आवर स्कूल गार्डन हेल्प्स अस लर्न। वी ऑब्जर्व प्लांट ग्रोथ एंड शेयर स्मॉल टास्क्स। वी ऑल्सो नोटिस इन्सेक्ट्स। द गार्डन मेक्स लर्निंग प्रैक्टिकल। अब मुख्य विचार, उपयोगी विवरण, एक कनेक्टर और निष्कर्ष है। अपने नोटबुक में किसी दूसरे आसान विषय पर इसी तरह चार वाक्य लिखो और फिर एडिट करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Revise a draft",
+            "detail": "Transform a weak paragraph into a focused one."
+          },
+          "pictures": [
+            "paragraph",
+            "pencil",
+            "proofread"
+          ],
+          "visualExample": "Main idea: a school garden helps us learn."
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "The garden helps students learn about nature."
+          ],
+          "narration": "गार्डन बच्चों को नेचर के बारे में सीखने में मदद करता है। पौधों को देखना और पानी देने के काम में सहयोग करना उसके समर्थन में विवरण हैं। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Practice 1",
+            "detail": "The garden helps students learn about nature."
+          },
+          "pictures": [
+            "paragraph",
+            "pencil",
+            "proofread"
+          ],
+          "exercise": {
+            "questionHindi": "स्कूल गार्डन और सीखने वाले पैराग्राफ का मुख्य विचार क्या है?",
+            "prompt": "Main idea of a school garden paragraph?",
+            "answer": "The garden helps students learn about nature.",
+            "answerHindi": "गार्डन बच्चों को नेचर के बारे में सीखने में मदद करता है। पौधों को देखना और पानी देने के काम में सहयोग करना उसके समर्थन में विवरण हैं। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।"
+          },
+          "quiz": {
+            "question": "Main idea of a school garden paragraph?",
+            "answer": "The garden helps students learn about nature."
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "A film ticket."
+          ],
+          "narration": "फिल्म टिकट। वह स्कूल गार्डन और पौधों से सीखने की मुख्य बात का समर्थन नहीं करता। यदि कोई विशेष संबंध नहीं है तो उसे निकाल दो। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Practice 2",
+            "detail": "A film ticket."
+          },
+          "pictures": [
+            "paragraph",
+            "pencil",
+            "proofread"
+          ],
+          "exercise": {
+            "questionHindi": "प्लांट ग्रोथ या फिल्म टिकट में कौन सा गार्डन के सीखने वाले पैराग्राफ से संबंधित नहीं है?",
+            "prompt": "Which detail is unrelated: plant growth or a film ticket?",
+            "answer": "A film ticket.",
+            "answerHindi": "फिल्म टिकट। वह स्कूल गार्डन और पौधों से सीखने की मुख्य बात का समर्थन नहीं करता। यदि कोई विशेष संबंध नहीं है तो उसे निकाल दो। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।"
+          },
+          "quiz": {
+            "question": "Which detail is unrelated: plant growth or a film ticket?",
+            "answer": "A film ticket."
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "For example."
+          ],
+          "narration": "फॉर एग्जांपल। इससे पढ़ने वाले को पता चलता है कि अगला हिस्सा पहले की बात का उदाहरण है। सही जगह पर इसका उपयोग करो। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Practice 3",
+            "detail": "For example."
+          },
+          "pictures": [
+            "paragraph",
+            "pencil",
+            "proofread"
+          ],
+          "exercise": {
+            "questionHindi": "उदाहरण देने के लिए कौन सा कनेक्टर इस्तेमाल कर सकते हैं?",
+            "prompt": "Which connector introduces an example?",
+            "answer": "For example.",
+            "answerHindi": "फॉर एग्जांपल। इससे पढ़ने वाले को पता चलता है कि अगला हिस्सा पहले की बात का उदाहरण है। सही जगह पर इसका उपयोग करो। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।"
+          },
+          "quiz": {
+            "question": "Which connector introduces an example?",
+            "answer": "For example."
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "It brings the main idea to a clear close."
+          ],
+          "narration": "मुख्य विचार का अच्छा समापन करना। नया असंबंधित विषय नहीं जोड़ना। पहले के विवरणों को एक सार्थक निष्कर्ष से जोड़ सकता है। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Practice 4",
+            "detail": "It brings the main idea to a clear close."
+          },
+          "pictures": [
+            "paragraph",
+            "pencil",
+            "proofread"
+          ],
+          "exercise": {
+            "questionHindi": "कन्क्लूडिंग सेंटेंस का काम क्या है?",
+            "prompt": "What does a concluding sentence do?",
+            "answer": "It brings the main idea to a clear close.",
+            "answerHindi": "मुख्य विचार का अच्छा समापन करना। नया असंबंधित विषय नहीं जोड़ना। पहले के विवरणों को एक सार्थक निष्कर्ष से जोड़ सकता है। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।"
+          },
+          "quiz": {
+            "question": "What does a concluding sentence do?",
+            "answer": "It brings the main idea to a clear close."
+          }
+        },
+        {
+          "title": "Recap and revision",
+          "points": [
+            "Review the rules, apply them to new examples and check your work."
+          ],
+          "narration": "अब पूरे लेसन का छोटा रिवीजन करो। स्क्रीन पर दिख रहे मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के लिए एक अपना उदाहरण बनाओ और बताओ कि वह उस नियम से कैसे जुड़ा है। आज के नोट्स में मुश्किल शब्दों के अर्थ भी लिखो। प्रैक्टिस सवाल हल करके अपने मुकाबले में खुद की समझ बढ़ाओ। यदि कोई जवाब गलत हुआ है तो सिर्फ सही उत्तर मत रटो, उसका कारण समझो। फिर अपने स्कूल की निर्धारित किताब से संबंधित अभ्यास पढ़कर उन्हें हल करो।",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "Revision checklist",
+            "detail": "Recall • Apply • Check"
+          },
+          "pictures": [
+            "paragraph",
+            "pencil",
+            "proofread"
+          ],
+          "visualExample": "Recall → Apply → Check"
+        }
+      ],
+      "study": {
+        "summary": "A strong paragraph develops one clear idea using organised supporting details.",
+        "sections": [
+          {
+            "title": "Plan",
+            "body": "Choose an idea and brainstorm two or three details connected to it."
+          },
+          {
+            "title": "Structure",
+            "body": "Topic sentence → supporting details → conclusion. Use connectors such as also, for example and therefore where appropriate."
+          },
+          {
+            "title": "Original example",
+            "body": "Our school garden helps us learn. We observe plant growth and share the watering tasks. We also notice insects. The garden makes lessons practical."
+          },
+          {
+            "title": "Edit",
+            "body": "Remove unrelated sentences, check tense and agreement, punctuation and spelling. Read aloud for flow."
+          }
+        ],
+        "practice": [
+          {
+            "question": "Choose the main idea of the garden example.",
+            "answer": "The school garden helps students learn."
+          },
+          {
+            "question": "Where does the main idea usually appear?",
+            "answer": "In the topic sentence."
+          },
+          {
+            "question": "What should you remove during editing?",
+            "answer": "Unrelated or repetitive details."
+          },
+          {
+            "question": "Main idea of a school garden paragraph?",
+            "answer": "The garden helps students learn about nature."
+          },
+          {
+            "question": "Which detail is unrelated: plant growth or a film ticket?",
+            "answer": "A film ticket."
+          },
+          {
+            "question": "Which connector introduces an example?",
+            "answer": "For example."
+          },
+          {
+            "question": "What does a concluding sentence do?",
+            "answer": "It brings the main idea to a clear close."
+          }
+        ]
+      }
+    }
   }
 ]

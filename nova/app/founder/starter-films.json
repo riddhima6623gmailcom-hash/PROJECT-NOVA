@@ -866,5 +866,104 @@
         "sha256": "b779087f2a79c4afa68c766a1c6f24e78cc296154ffc8a80f9f0b48117083f70"
       }
     ]
+  },
+  "class6-English-Verbs and tenses": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 571.4,
+    "bytes": 6479557,
+    "sha256": "c2898a08aeb6277f4686781885f34499197abed18e0b3d7b623bb10cc2bb80b5",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-14/film-00.part",
+        "bytes": 1572864,
+        "sha256": "2fbc0008afbc894031b91f5179dff5215bf28c90b2e33420b988182f6e940367"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-14/film-01.part",
+        "bytes": 1572864,
+        "sha256": "f4ea1c717a812358f50d36362b3a365b611ea37c1a31ac13457090ff654f1e2c"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-14/film-02.part",
+        "bytes": 1572864,
+        "sha256": "a1a44417dfffb0fff8c47a59869aaf14bcda08e60bd238a3bd0aca9f808db494"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-14/film-03.part",
+        "bytes": 1572864,
+        "sha256": "fed38ec6b8e12badefd35813e8f72394813f344e57e0080324524144c039dc20"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-14/film-04.part",
+        "bytes": 188101,
+        "sha256": "7a58e2bffbfa4af48ef46602aa155e7eb2cce669a82808ad8d20badc41fb712d"
+      }
+    ]
+  },
+  "nova-6-English-Language skills-Paragraph and letter writing": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 600.667,
+    "bytes": 7047359,
+    "sha256": "5e1fc0e17077e49319b68bad173743ca0416bc010d2df5e83080b1a8840e4a44",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-18/film-00.part",
+        "bytes": 1572864,
+        "sha256": "91cb726196305a741b1e4f6d98384032df60463e335a1d3632b908eb12f5b873"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-18/film-01.part",
+        "bytes": 1572864,
+        "sha256": "16873f60654347e3db63c33b7173414f80bf5d83dc698f2dc5686f21d89d9f90"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-18/film-02.part",
+        "bytes": 1572864,
+        "sha256": "fd9b1db9bf1acfea3132a22cd3adba8cf9d69c132f0dad0c00fc4399956c5aca"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-18/film-03.part",
+        "bytes": 1572864,
+        "sha256": "7543a73497b8f24ae3667cfb26edc9abcd2ae282b2078587eeae73c051f2f92d"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-18/film-04.part",
+        "bytes": 755903,
+        "sha256": "a972e4470fa9abfff7b34d0b7b6ad816264e7169e9935b84e87078dae5d37df8"
+      }
+    ]
+  },
+  "class6-English-Paragraph writing": {
+    "revision": "hinglish-female-v4-natural",
+    "durationSeconds": 600.6,
+    "bytes": 6955426,
+    "sha256": "2a649f0b24c65db48a27d3549027cbdbd87040ad6bf6e0b5bb051543888867ea",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-22/film-00.part",
+        "bytes": 1572864,
+        "sha256": "54252d6283cf1ac550419fba00e05667fad1a385b84998ab470ce6e7d4ad0d20"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-22/film-01.part",
+        "bytes": 1572864,
+        "sha256": "64343635b4fea315cc3b8ed9bf2627f76d6914e8f519bad140cb0d17300ddcae"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-22/film-02.part",
+        "bytes": 1572864,
+        "sha256": "d41615212e7bb27a70d537190e96e8a728aef20b1bfdf277338c50278fc7e39e"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-22/film-03.part",
+        "bytes": 1572864,
+        "sha256": "f611fb5b2e277414ded449d9ccfe3a5770610392c381d1f3d7c86716e2dfca44"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-eng-22/film-04.part",
+        "bytes": 663970,
+        "sha256": "e591a65ff0ff48f10110758112118f152ed700aea87c8207040e617d21cbf093"
+      }
+    ]
   }
 }
