@@ -1658,5 +1658,113 @@
         "sha256": "5ffb5dd188af3834454f51f01d387f9f07476744df67802fc33098c8942d5606"
       }
     ]
+  },
+  "grammar-hi-06-02": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 279.0,
+    "bytes": 2418882,
+    "sha256": "5612f9c0dbb423e7bdbecd410a290229eda9b16f792f0f6d53fc17085f6730c9",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-hi-02/film-00.part",
+        "bytes": 1572864,
+        "sha256": "e43c97884b0a0767e1e198f299607e5edbe85b886d2e827a3e6d94516e98f6d9"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-hi-02/film-01.part",
+        "bytes": 846018,
+        "sha256": "a1e51dc0a09301aef8b8154cd18f39762a7fc2bacc2993ef06acdefb71ccf710"
+      }
+    ]
+  },
+  "grammar-hi-06-06": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 251.533333,
+    "bytes": 2131196,
+    "sha256": "7790685a6e5ec355749d1c5846cab1ff7e14777fb191d678f917b275f7a607b0",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-hi-06/film-00.part",
+        "bytes": 1572864,
+        "sha256": "582108a952088f57a4b141c364e1b4d74082d35580f4a380e197080d00eaf5d1"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-hi-06/film-01.part",
+        "bytes": 558332,
+        "sha256": "8f67821d197621c19d0d58052aad1febd8be22169e90d1c7eb03e2ad608646f6"
+      }
+    ]
+  },
+  "grammar-gu-06-05": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 253.0,
+    "bytes": 2169240,
+    "sha256": "97c3b3f829835f454a4796920b7f6fce955430977941437bf84068d9727f460b",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-gu-05/film-00.part",
+        "bytes": 1572864,
+        "sha256": "7f34ee150388d6c40fe4a70f7495758d68c81e8318c7f5df7d5072b98f8101b6"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-gu-05/film-01.part",
+        "bytes": 596376,
+        "sha256": "ac27d18c6d69ce732f5b9ccc15397422b2573d5a2d0a48868b4e0a9555ba93a0"
+      }
+    ]
+  },
+  "grammar-hi-06-09": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 241.733333,
+    "bytes": 1922003,
+    "sha256": "140d5c3a4f6623886dea692d4aeeca13d89e8b73ddaf1409e938c630de24aca8",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-hi-09/film-00.part",
+        "bytes": 1572864,
+        "sha256": "b0ac29b45a4d67ab037aca9e96eb568abed81135bd79dcb0674264db3cbb55bf"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-hi-09/film-01.part",
+        "bytes": 349139,
+        "sha256": "b46ba777aef66fa825215765683f59eb05c267933fd6f680bb8def65bc33f03c"
+      }
+    ]
+  },
+  "grammar-gu-06-07": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 241.067,
+    "bytes": 1964483,
+    "sha256": "a95d5cf51a1733f2b7622490dfbe1f4e626513d339cd463a154a292c861ac64d",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-gu-07/film-00.part",
+        "bytes": 1572864,
+        "sha256": "328b681da64fd825462419bb81bb73600fde48eabd5313e22495937b94b9dfa1"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-gu-07/film-01.part",
+        "bytes": 391619,
+        "sha256": "ed2deabb7e7ed27f705237aa7658b6282a551d920a3b3bf0b55fdc3c45d86547"
+      }
+    ]
+  },
+  "grammar-gu-06-11": {
+    "revision": "mithi-v2-native-hi-vaidehi-gu-vasant-v1",
+    "durationSeconds": 244.267,
+    "bytes": 2039778,
+    "sha256": "3bb1c1465acc8d1326419f457f2be4ed33b4719a10237e11f0a0661f3ccd1bdf",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-gu-11/film-00.part",
+        "bytes": 1572864,
+        "sha256": "9e5173380541494436f00e307199a91353fd680a90f042648417be2e23cc2dfd"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-lang-gu-11/film-01.part",
+        "bytes": 466914,
+        "sha256": "32e3d05478d73d886e2adcb11d4a9432f007c5de5301c5c4f0f9ce49b2f71754"
+      }
+    ]
   }
 }
