@@ -2,7 +2,7 @@
 import {useEffect,useState} from 'react';
 import type {Row,StudyNotes} from '../founder/bulk-engine';
 import {classroomPath} from '../live-classroom/classroom-route';
-import {safeGrade} from '../quiz/quiz-route';
+import {safeGrade,learningPath} from '../quiz/quiz-route';
 import {builtInRows} from '../founder/syllabus';
 import SyllabusBrowser from '../components/syllabus-browser';
 import SubjectNotes from '../founder/subject-notes';
@@ -27,7 +27,7 @@ export default function VideoAcademy(){
  const rows=[...builtInRows,...additional];
  const lessons=videos.filter(v=>v.grade===grade&&v.subject===subject);
  return <main className="min-h-screen bg-[#130e24] text-white p-5"><div className="max-w-5xl mx-auto space-y-5">
- <a href="/" className="text-violet-300">← NOVA</a><h1 className="text-3xl font-black text-violet-200">NOVA Video Academy</h1>
+ <a href={learningPath(grade,"premium")} className="text-violet-300">← NOVA Premium</a><h1 className="text-3xl font-black text-violet-200">NOVA Premium · Video Academy</h1>
  <label className="block font-bold">Class<select className="block w-full max-w-sm rounded-xl border border-violet-400/40 bg-[#211638] p-3 mt-1" value={grade} onChange={e=>{G(Number(e.target.value));S('');Play('');}}>{Array.from({length:12},(_,i)=><option key={i+1} value={i+1}>Class {i+1}</option>)}</select></label>
  <p className="text-slate-300 text-sm">Choose a subject to browse its chapters, grammar and founder-published lessons. The configured catalog includes NOVA enrichment; prescribed books may vary by school.</p>
  {loading?<p className="text-sm text-slate-300" role="status">Checking published videos…</p>:error?<div className="rounded-xl border border-amber-400/30 bg-[#392b32] p-3 flex flex-wrap gap-2 items-center" role="alert"><span className="flex-1 text-sm">{error}</span><button className="rounded-lg bg-violet-700 px-3 py-2 font-bold" onClick={()=>Retry(x=>x+1)}>Retry</button></div>:null}

@@ -4,7 +4,6 @@
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import {classroomPath} from "./live-classroom/classroom-route";
 import {learningPath,quizPath} from "./quiz/quiz-route";
 import {Brain} from "./studio";
 import Lab from "./lab";
@@ -103,7 +102,7 @@ export default function Home() {
           <div className="flex flex-wrap items-center gap-2">
           <button type="button" onClick={toggleTheme} aria-pressed={light} className="nova-theme rounded-xl border border-white/20 px-4 py-2">{light ? "☾ Dark" : "☀ Light"}</button>
           <Link href={learningPath(standard)} prefetch={false} className="rounded-xl bg-violet-300 px-4 py-2 font-semibold text-[#231648]">Study Space</Link>
-          {started && <Link href={classroomPath(standard)} prefetch={false} className="rounded-xl bg-violet-600 px-4 py-2 font-semibold text-white">Video Classroom</Link>}
+          {started && <button type="button" onClick={()=>{setActive("NOVA Premium");window.scrollTo(0,0);}} className="rounded-xl border border-violet-400/40 px-4 py-2 font-semibold text-violet-200">NOVA Premium</button>}
           {started && <a href="#nova-feedback" className="rounded-xl border border-violet-400/40 px-4 py-2">★ Feedback</a>}
           {started && (
             <button
@@ -126,7 +125,7 @@ export default function Home() {
               <h2>Welcome to <span>NOVA.</span></h2>
               <p>Learn at your own pace, understand every chapter and build confidence.</p>
               <div className="nova-intro-features">
-                <div><span aria-hidden="true">▶</span><div><strong>Chapter videos</strong><small>Watch, ask doubts and revise.</small></div></div>
+                <div><span aria-hidden="true">▶</span><div><strong>Chapter revision</strong><small>Find notes and understand key concepts.</small></div></div>
                 <div><span aria-hidden="true">✦</span><div><strong>Ask NOVA</strong><small>Get help with tricky concepts.</small></div></div>
                 <div><span aria-hidden="true">✓</span><div><strong>Practice & focus</strong><small>Quizzes and distraction-free study.</small></div></div>
               </div>
@@ -264,7 +263,6 @@ export default function Home() {
               </p>
             </section>
 
-            <Link href={classroomPath(standard)} prefetch={false} className="nova-classroom-card group flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between mb-6 rounded-3xl border border-violet-400/50 bg-gradient-to-br from-[#322c62] to-[#182b3e] p-5 sm:p-7 shadow-xl"><div><h3 className="text-2xl sm:text-3xl font-bold text-white">Video Classroom</h3><p className="mt-2 text-slate-200">Watch published chapter videos, ask doubts and revise with notes.</p><p className="mt-3 text-emerald-200 text-sm font-semibold">Class 1–12 · Video lessons</p></div><span className="shrink-0 rounded-xl bg-violet-400 px-5 py-3 text-center font-bold text-[#171026] group-hover:bg-violet-300">Enter classroom →</span></Link>
             <div className="nova-quick-links grid sm:grid-cols-3 gap-3 mb-6"><Link href={learningPath(standard)} prefetch={false} className="rounded-2xl border border-violet-400/40 p-4 font-bold text-violet-200">Study Space →</Link><Link href={quizPath(standard)} prefetch={false} className="rounded-2xl border border-emerald-400/40 p-4 font-bold text-emerald-200">Quiz Lab →</Link><Link href="/focus" prefetch={false} className="rounded-2xl border border-amber-400/40 p-4 font-bold text-amber-200">Focus Studio →</Link></div><div className="mb-5"><p className="nova-eyebrow">YOUR SPACE TO GROW</p><h2 className="text-2xl font-semibold">Explore NOVA</h2><p className="text-slate-400 mt-1">Choose a world to explore today.</p></div>
 
             {[{title:"Study & practice",hi:"पढ़ाई और अभ्यास",gu:"અભ્યાસ અને પ્રેક્ટિસ",names:["NOVA Academy","NOVA Brain","Exam Center"]},{title:"Explore & grow",hi:"खोजें और सीखें",gu:"શોધો અને શીખો",names:["Experiment Book","NOVA Skills","NOVA Career","NOVA Wellbeing"]}].map(group=><section key={group.title} className="mb-7"><h3 className="nova-group-heading text-xl font-bold mb-3">{language==="Hindi"?group.hi:language==="Gujarati"?group.gu:group.title}</h3><div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
@@ -302,7 +300,7 @@ export default function Home() {
                 <button onClick={() => setActive("")} className="mb-6 text-violet-300 underline">← Back to Dashboard</button>
                 <div className="nova-module-heading"><span aria-hidden="true">{modules.find(m => m.name === active)?.icon}</span><div><h2 className="text-2xl sm:text-3xl font-bold">{active}</h2><p className="text-slate-400">{modules.find(m => m.name === active)?.desc}</p></div></div>
 
-                {active === "NOVA Premium" ? <PremiumPanel language={language} onProjects={()=>setActive("NOVA Projects")}/> : active === "NOVA Brain" ? <Brain standard={standard} board={board} language={language}/> : active === "NOVA Academy" ? <Link href={learningPath(standard || "6")} className="inline-block mt-3 rounded-xl bg-violet-600 px-4 py-3 text-white">Open Study Space →</Link> : active === "Experiment Book" ? <Lab standard={standard} board={board} language={language}/> : active === "NOVA Skills" ? <Skills standard={standard} language={language}/> : active === "NOVA Career" ? <Career standard={standard} board={board} language={language}/> : active === "Exam Center" ? <Exam standard={standard} board={board} language={language}/> : active === "NOVA Projects" ? <Projects standard={standard} board={board} language={language}/> : active === "NOVA Wellbeing" ? <Wellbeing standard={standard} board={board} language={language}/> : <p className="mt-4 text-slate-300">This learning module is under development.</p>}
+                {active === "NOVA Premium" ? <PremiumPanel language={language} grade={standard} onProjects={()=>setActive("NOVA Projects")}/> : active === "NOVA Brain" ? <Brain standard={standard} board={board} language={language}/> : active === "NOVA Academy" ? <Link href={learningPath(standard || "6")} className="inline-block mt-3 rounded-xl bg-violet-600 px-4 py-3 text-white">Open Study Space →</Link> : active === "Experiment Book" ? <Lab standard={standard} board={board} language={language}/> : active === "NOVA Skills" ? <Skills standard={standard} language={language}/> : active === "NOVA Career" ? <Career standard={standard} board={board} language={language}/> : active === "Exam Center" ? <Exam standard={standard} board={board} language={language}/> : active === "NOVA Projects" ? <Projects standard={standard} board={board} language={language}/> : active === "NOVA Wellbeing" ? <Wellbeing standard={standard} board={board} language={language}/> : <p className="mt-4 text-slate-300">This learning module is under development.</p>}
 
                 <button
                   onClick={() => setActive("")}
