@@ -3950,5 +3950,28 @@
         "sha256": "0391c39f64e2ad33de2f056f83d19f1b4d0e3e961667cc9ab16883af73aa9e87"
       }
     ]
+  },
+  "class6-Hindi-संज्ञा और सर्वनाम": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 382.733333,
+    "bytes": 3553696,
+    "sha256": "11e1fc3d013d7111a781cb5856f399e9e7054acdedef34483394e666bb160d96",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-071/film-00.part",
+        "bytes": 1572864,
+        "sha256": "a62e4738e804ca0038d556f3ef2085df8099992c591ee0cd859cea71835dcef5"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-071/film-01.part",
+        "bytes": 1572864,
+        "sha256": "90fc83a0aa3094a5a64a0b109b9b2fbc69b8780d7513048255d833e740df81eb"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-071/film-02.part",
+        "bytes": 407968,
+        "sha256": "b4a8501e08f9c4773320f21cf4293c54e22a0fbf3388e92db96f562b9c940cec"
+      }
+    ]
   }
 }
