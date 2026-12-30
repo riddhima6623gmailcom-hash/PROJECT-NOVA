@@ -4564,7 +4564,7 @@
   },
   {
     "id": "nova-6-English-Poorvi-The Raven and the Fox",
-    "key": "g06-english-raven",
+    "key": "g06-ah-v2-eng-02",
     "grade": 6,
     "subject": "English",
     "chapter": "Fables and Folk Tales",
@@ -4582,8 +4582,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Praise or persuasion?",
-            "detail": "Look for motives, not just words."
-          }
+            "detail": "Look for motives, not just words.",
+            "picture": "bird"
+          },
+          "pictures": [
+            "bird",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "A compliment can hide an intention"
         },
         {
           "title": "A fable in verse",
@@ -4594,8 +4601,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Fable + verse",
-            "detail": "A story with rhythm and meaning."
-          }
+            "detail": "A story with rhythm and meaning.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Animal characters teach a human lesson"
         },
         {
           "title": "Two different motives",
@@ -4606,8 +4620,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Raven: pride | Fox: gain",
-            "detail": "Compare what each character wants."
-          }
+            "detail": "Compare what each character wants.",
+            "picture": "bird"
+          },
+          "pictures": [
+            "bird",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "The raven likes praise; the fox wants food"
         },
         {
           "title": "Cause and effect",
@@ -4618,8 +4639,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Praise → reaction → loss",
-            "detail": "Choices have consequences."
-          }
+            "detail": "Choices have consequences.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "A careless decision leads to loss"
         },
         {
           "title": "Flattery and sincerity",
@@ -4630,8 +4658,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Sincere vs. flattering",
-            "detail": "Check purpose and truthfulness."
-          }
+            "detail": "Check purpose and truthfulness.",
+            "picture": "bird"
+          },
+          "pictures": [
+            "bird",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Flattery is exaggerated praise for advantage"
         },
         {
           "title": "Poetic devices",
@@ -4642,8 +4677,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Personification",
-            "detail": "Animals speak and reason in the poem."
-          }
+            "detail": "Animals speak and reason in the poem.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Personification gives human traits to nonhuman things"
         },
         {
           "title": "Vocabulary laboratory",
@@ -4654,8 +4696,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Four reading words",
-            "detail": "Use each word in a new sentence."
-          }
+            "detail": "Use each word in a new sentence.",
+            "picture": "bird"
+          },
+          "pictures": [
+            "bird",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Beak • morsel • pride • cunning"
         },
         {
           "title": "Moral without oversimplifying",
@@ -4666,8 +4715,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Confidence ≠ vanity",
-            "detail": "Accept praise and stay aware."
-          }
+            "detail": "Accept praise and stay aware.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Be confident without becoming careless"
         },
         {
           "title": "Answer with evidence",
@@ -4678,8 +4734,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Point → evidence → explanation",
-            "detail": "A short, complete response."
-          }
+            "detail": "A short, complete response.",
+            "picture": "bird"
+          },
+          "pictures": [
+            "bird",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Give a point plus a reason from the text"
         },
         {
           "title": "Recap and personal application",
@@ -4690,8 +4753,15 @@
           "visual": "concept",
           "graphic": {
             "main": "What • Why • Lesson",
-            "detail": "Recall before moving to the quiz."
-          }
+            "detail": "Recall before moving to the quiz.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Connect reading and everyday decisions"
         },
         {
           "title": "Check the motive",
@@ -4703,14 +4773,21 @@
           "visual": "concept",
           "graphic": {
             "main": "The food held by the raven.",
-            "detail": "Explain in your own words"
+            "detail": "Explain in your own words",
+            "picture": "bird"
           },
           "exercise": {
             "prompt": "What does the fox want?",
             "answer": "The food held by the raven.",
             "questionHindi": "फॉक्स किस चीज को पाना चाहता था?",
             "answerHindi": "वह रेवन के पास का खाना चाहता था। इसलिए उसकी तारीफ को सिर्फ दोस्ताना बात की तरह नहीं देखना चाहिए। उसके शब्द उसके गोल से जुड़े थे।"
-          }
+          },
+          "pictures": [
+            "bird",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "The food held by the raven."
         },
         {
           "title": "Reading inference",
@@ -4722,14 +4799,21 @@
           "visual": "concept",
           "graphic": {
             "main": "It reacts to praise and becomes careless.",
-            "detail": "Explain in your own words"
+            "detail": "Explain in your own words",
+            "picture": "tree"
           },
           "exercise": {
             "prompt": "Why does the raven lose the food?",
             "answer": "It reacts to praise and becomes careless.",
             "questionHindi": "रेवन खाना क्यों खो देता है? कारण अपने शब्दों में सोचो।",
             "answerHindi": "वह तारीफ सुनकर अपनी आवाज दिखाने की कोशिश करता है और खाना नहीं संभाल पाता। यह कारण और परिणाम का उदाहरण है।"
-          }
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "It reacts to praise and becomes careless."
         },
         {
           "title": "Word meaning",
@@ -4741,14 +4825,21 @@
           "visual": "concept",
           "graphic": {
             "main": "Praise intended to win favour.",
-            "detail": "Explain in your own words"
+            "detail": "Explain in your own words",
+            "picture": "bird"
           },
           "exercise": {
             "prompt": "What does flattery mean?",
             "answer": "Praise intended to win favour.",
             "questionHindi": "फ्लैटरी का मीनिंग क्या है?",
             "answerHindi": "ऐसी बढ़ा चढ़ाकर की गई तारीफ जिससे कोई अपना फायदा लेना चाहता है। हर सच्ची तारीफ को फ्लैटरी नहीं कहना चाहिए।"
-          }
+          },
+          "pictures": [
+            "bird",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Praise intended to win favour."
         },
         {
           "title": "Apply the lesson",
@@ -4760,14 +4851,21 @@
           "visual": "concept",
           "graphic": {
             "main": "Thank the person, then think independently.",
-            "detail": "Explain in your own words"
+            "detail": "Explain in your own words",
+            "picture": "tree"
           },
           "exercise": {
             "prompt": "How can you respond to exaggerated praise?",
             "answer": "Thank the person, then think independently.",
             "questionHindi": "अगर कोई बहुत ज्यादा तारीफ करके तुम्हें कोई फैसला लेने को कहे तो तुम क्या करोगे?",
             "answerHindi": "तारीफ के लिए धन्यवाद बोल सकते हो। फिर आराम से सोचना कि बात सही है या नहीं। अपना फैसला सिर्फ तारीफ के आधार पर मत लेना।"
-          }
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Thank the person, then think independently."
         }
       ],
       "study": {
@@ -8256,7 +8354,7 @@
   },
   {
     "id": "nova-6-English-Poorvi-Ila Sachani: Embroidering Dreams with her Feet",
-    "key": "g06-auto-eng-10",
+    "key": "g06-ah-v2-eng-14",
     "grade": 6,
     "subject": "English",
     "chapter": "Culture and Tradition",
@@ -8273,15 +8371,16 @@
           "narration": "इला सचानी की कहानी एक कुशल कलाकार के बारे में है। उन्होंने अपने पैरों की मदद से कढ़ाई का कौशल सीखा। इस पाठ को पढ़ते समय हमारा ध्यान उनकी कला, अभ्यास और परिवार के सहयोग पर है। किसी व्यक्ति को केवल उसकी शारीरिक स्थिति से पहचानना ठीक नहीं। किसी कलाकार से परिचय देते समय उसका काम बताना जरूरी है। इला को एक कुशल कलाकार के रूप में पहचानना पाठ की समझ का पहला कदम है। उनकी अपनी पसंद और अनुभव भी मायने रखते हैं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "craft",
             "main": "Meet the artist",
-            "detail": "Ila Sachani is a skilled embroidery artist who learned to use her feet."
+            "detail": "Ila Sachani is a skilled embroidery artist who learned to use her feet.",
+            "picture": "craft"
           },
           "pictures": [
             "craft",
             "culture",
             "book"
-          ]
+          ],
+          "visualExample": "Ila Sachani is a skilled embroidery artist who learned to use her feet."
         },
         {
           "title": "What is embroidery?",
@@ -8291,15 +8390,16 @@
           "narration": "एम्ब्रॉयडरी यानी कढ़ाई। इसमें कपड़े पर धागे और टांकों से डिजाइन बनाए जाते हैं। गुजरात की कला की अलग परंपराएं हैं। किसी कलाकार के काम में रंग और पैटर्न के अलावा धैर्य और नियंत्रण भी होता है। यह कौशल सीखने में समय और अभ्यास लगता है। कढ़ाई में एक छोटा पैटर्न बार बार अलग रंगों में बनाया जा सकता है। पैटर्न पहचानना और सही क्रम रखना कला की स्किल है। अपने आसपास किसी कपड़े पर बने डिजाइन को ध्यान से देख सकते हो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "craft",
             "main": "What is embroidery?",
-            "detail": "Embroidery decorates fabric using stitches and thread."
+            "detail": "Embroidery decorates fabric using stitches and thread.",
+            "picture": "craft"
           },
           "pictures": [
             "culture",
             "book",
             "craft"
-          ]
+          ],
+          "visualExample": "Embroidery decorates fabric using stitches and thread."
         },
         {
           "title": "Family and support",
@@ -8309,15 +8409,16 @@
           "narration": "जब कोई नया कौशल सीखता है तो सही साधन और सहयोग बहुत महत्वपूर्ण होते हैं। परिवार प्रोत्साहन दे सकता है और तरीका सीखने में मदद कर सकता है। इला की कहानी पढ़ते समय परिवार के सहयोग के उदाहरण खोजो। सफलता को केवल अकेले संघर्ष की कहानी मत बनाओ। सहयोग का अर्थ किसी के सारे काम अपने आप करना नहीं है। सही साधन और अवसर देकर व्यक्ति को अपनी तरह काम करने देना भी सहयोग है। पाठ में इस तरह के संकेत खोजो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "craft",
             "main": "Family and support",
-            "detail": "Encouragement and access help skills develop."
+            "detail": "Encouragement and access help skills develop.",
+            "picture": "craft"
           },
           "pictures": [
             "book",
             "craft",
             "culture"
-          ]
+          ],
+          "visualExample": "Encouragement and access help skills develop."
         },
         {
           "title": "Accessibility",
@@ -8327,15 +8428,16 @@
           "narration": "एक ही काम करने के कई तरीके हो सकते हैं। कोई छात्र पेंसिल पकड़ने के लिए सहायक साधन इस्तेमाल कर सकता है। कोई अपने काम को किसी अलग ढंग से व्यवस्थित कर सकता है। एक्सेसिबिलिटी का मतलब अवसर और सही साधन उपलब्ध होना है, दया दिखाना नहीं। मान लो स्कूल का कोई सामान ऐसी जगह रखा है जहां हर छात्र पहुंच नहीं सकता। व्यवस्था बदलने से अधिक छात्र उसे इस्तेमाल कर सकते हैं। यह एक्सेसिबिलिटी का एक साधारण उदाहरण है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "craft",
             "main": "Accessibility",
-            "detail": "Different methods can make activities accessible."
+            "detail": "Different methods can make activities accessible.",
+            "picture": "craft"
           },
           "pictures": [
             "craft",
             "culture",
             "book"
-          ]
+          ],
+          "visualExample": "Different methods can make activities accessible."
         },
         {
           "title": "Perseverance",
@@ -8345,15 +8447,16 @@
           "narration": "पर्सिवियरेंस का अर्थ मुश्किल के बावजूद सीखते रहने की कोशिश है। कोई डिजाइन पहली बार में सही न बने तो उसे सुधारना अभ्यास का हिस्सा होता है। इसका मतलब यह नहीं कि हर मुश्किल सिर्फ मेहनत से हल हो जाती है। सहायता, अवसर और अच्छे संसाधन भी जरूरी होते हैं। किसी नई स्किल में सुधार हमेशा सीधी रेखा की तरह नहीं होता। कभी मुश्किल आ सकती है और कभी मदद चाहिए होती है। कोशिश जारी रखने और सही सहयोग पाने में कोई शर्म नहीं है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "craft",
             "main": "Perseverance",
-            "detail": "Persistence means continuing to learn through difficulty."
+            "detail": "Persistence means continuing to learn through difficulty.",
+            "picture": "craft"
           },
           "pictures": [
             "culture",
             "book",
             "craft"
-          ]
+          ],
+          "visualExample": "Persistence means continuing to learn through difficulty."
         },
         {
           "title": "Biography",
@@ -8363,15 +8466,16 @@
           "narration": "बायोग्राफी किसी वास्तविक व्यक्ति के जीवन के बारे में लिखी जाती है। लेखक उसके अनुभव, कौशल और घटनाओं को समझाता है। कहानी की तरह इसमें क्रम हो सकता है, लेकिन तथ्य सही होना जरूरी है। ऐसे नाम, तारीख या पुरस्कार अपने आप मत जोड़ो जो पाठ में दिए नहीं हैं। बायोग्राफी में लेखक किसी व्यक्ति के जीवन की महत्वपूर्ण बात चुनता है। पाठक को यह पहचानना चाहिए कि कौन सी घटना का संबंध व्यक्ति के काम या बदलाव से है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "craft",
             "main": "Biography",
-            "detail": "A biography describes a real person's life and achievements."
+            "detail": "A biography describes a real person's life and achievements.",
+            "picture": "craft"
           },
           "pictures": [
             "book",
             "craft",
             "culture"
-          ]
+          ],
+          "visualExample": "A biography describes a real person's life and achievements."
         },
         {
           "title": "Respectful words",
@@ -8381,15 +8485,16 @@
           "narration": "किसी व्यक्ति के बारे में लिखते समय उसका नाम और कौशल बताओ। कलाकार को केवल प्रेरणा का साधन समझने की बजाय उसकी अपनी पसंद और मेहनत का सम्मान करो। जैसे इला एक कुशल कढ़ाई कलाकार हैं। यह वाक्य उनके काम को साफ तरीके से बताता है। सम्मानजनक भाषा में किसी की क्षमता को कम करके नहीं दिखाया जाता। हम सही तथ्य बताते हैं और व्यक्ति के अपने काम पर ध्यान देते हैं। अच्छे उत्तर में यही स्पष्ट होना चाहिए।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "craft",
             "main": "Respectful words",
-            "detail": "Focus on skills, agency and choices."
+            "detail": "Focus on skills, agency and choices.",
+            "picture": "craft"
           },
           "pictures": [
             "craft",
             "culture",
             "book"
-          ]
+          ],
+          "visualExample": "Focus on skills, agency and choices."
         },
         {
           "title": "The title and central idea",
@@ -8399,15 +8504,16 @@
           "narration": "एम्ब्रॉयडरिंग ड्रीम्स में ड्रीम्स शब्द आशाओं और लक्ष्य से जुड़ता है। यह टाइटल कला और जीवन की यात्रा को एक साथ सोचने का मौका देता है। अपने जवाब में बताओ कि कलाकार का कौशल क्या है और सहयोग तथा अभ्यास का उसके काम से क्या संबंध है। ड्रीम्स का मतलब यहां नींद में देखे जाने वाले सपने नहीं बल्कि आकांक्षाएं हो सकता है। संदर्भ की मदद से दोनों अर्थों में सही अर्थ चुनो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "craft",
             "main": "The title and central idea",
-            "detail": "The title connects art, dreams and an individual way of working."
+            "detail": "The title connects art, dreams and an individual way of working.",
+            "picture": "craft"
           },
           "pictures": [
             "culture",
             "book",
             "craft"
-          ]
+          ],
+          "visualExample": "The title connects art, dreams and an individual way of working."
         },
         {
           "title": "An accessible art table",
@@ -8417,15 +8523,16 @@
           "narration": "एक नया उदाहरण सोचो। स्कूल के कला कार्यक्रम में धागे, कागज और रंग ऊंची मेज पर रखे हैं। कुछ बच्चों के लिए वहां तक पहुंचना आसान नहीं है। शिक्षक सामान अलग ऊंचाई पर व्यवस्थित करते हैं और बच्चों को अपनी पसंद से काम करने देते हैं। यहां शिक्षक ने बच्चों की जगह पूरी कला नहीं बनाई। उन्होंने जगह को अधिक उपयोगी बनाया। अब हर बच्चे को अपनी स्किल दिखाने का मौका है। इस उदाहरण में सहयोग और एक्सेसिबिलिटी दोनों समझ आते हैं। इला की कहानी का जवाब लिखते समय भी कौशल, परिवार का समर्थन और व्यक्ति की अपनी मेहनत को सम्मान के साथ जोड़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "craft",
             "main": "An accessible art table",
-            "detail": "Support can help people participate without taking over their work."
+            "detail": "Support can help people participate without taking over their work.",
+            "picture": "craft"
           },
           "pictures": [
             "craft",
             "culture",
             "book"
-          ]
+          ],
+          "visualExample": "Support can help people participate without taking over their work."
         },
         {
           "title": "Practice 1",
@@ -8435,9 +8542,9 @@
           "narration": "कपड़े पर धागे और टांकों से सुंदर डिजाइन बनाना। यह एक कलात्मक कौशल है। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "craft",
             "main": "Practice 1",
-            "detail": "Decoration of fabric with stitches and thread."
+            "detail": "Decoration of fabric with stitches and thread.",
+            "picture": "craft"
           },
           "pictures": [
             "craft",
@@ -8453,7 +8560,8 @@
           "quiz": {
             "question": "What is embroidery?",
             "answer": "Decoration of fabric with stitches and thread."
-          }
+          },
+          "visualExample": "Decoration of fabric with stitches and thread."
         },
         {
           "title": "Practice 2",
@@ -8463,9 +8571,9 @@
           "narration": "ऐसे साधन और अवसर उपलब्ध करना जिनसे अलग जरूरतों वाले लोग भाग ले सकें। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "craft",
             "main": "Practice 2",
-            "detail": "Making activities and opportunities usable for people with different needs."
+            "detail": "Making activities and opportunities usable for people with different needs.",
+            "picture": "craft"
           },
           "pictures": [
             "culture",
@@ -8481,7 +8589,8 @@
           "quiz": {
             "question": "What does accessibility mean?",
             "answer": "Making activities and opportunities usable for people with different needs."
-          }
+          },
+          "visualExample": "Making activities and opportunities usable for people with different needs."
         },
         {
           "title": "Practice 3",
@@ -8491,9 +8600,9 @@
           "narration": "इसमें वास्तविक कलाकार इला सचानी के जीवन, कला और सीखने के अनुभवों का वर्णन है। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "craft",
             "main": "Practice 3",
-            "detail": "It describes the life and work of a real person."
+            "detail": "It describes the life and work of a real person.",
+            "picture": "craft"
           },
           "pictures": [
             "book",
@@ -8509,7 +8618,8 @@
           "quiz": {
             "question": "Why is this text a biography?",
             "answer": "It describes the life and work of a real person."
-          }
+          },
+          "visualExample": "It describes the life and work of a real person."
         },
         {
           "title": "Recap and revision",
@@ -8519,15 +8629,16 @@
           "narration": "आज हमने इला सचानी की कला, परिवार का समर्थन, एक्सेसिबिलिटी और अभ्यास की अहमियत समझी। बायोग्राफी वास्तविक व्यक्ति के जीवन और काम का वर्णन है। व्यक्ति की अपनी पहचान और कौशल का आदर करना जरूरी है। टाइटल कला और आकांक्षाओं को जोड़ता है। अब स्क्रीन के मुख्य बिंदुओं को देखकर अपनी नोटबुक में तीन जरूरी शब्द और उनके अर्थ लिखो। फिर आज के पाठ से एक ऐसा विचार चुनो जिसे तुम किसी दोस्त को समझा सकते हो। बिना वीडियो देखे दो वाक्य बोलकर अपनी समझ जांचो। अगर किसी शब्द का अर्थ साफ नहीं है तो नोट्स खोलकर उसे फिर पढ़ो। पाठ के अभ्यास सवाल अपने शब्दों में हल करो। मूल पाठ को साथ में पढ़ना मत भूलना।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "craft",
             "main": "Recap and revision",
-            "detail": "Recall the key ideas and complete the practice."
+            "detail": "Recall the key ideas and complete the practice.",
+            "picture": "craft"
           },
           "pictures": [
             "craft",
             "culture",
             "book"
-          ]
+          ],
+          "visualExample": "Recall the key ideas and complete the practice."
         }
       ],
       "study": {
@@ -12566,7 +12677,7 @@
   },
   {
     "id": "class6-English-Adjectives and adverbs",
-    "key": "g06-auto-eng-15",
+    "key": "g06-ah-v2-eng-26",
     "grade": 6,
     "subject": "English",
     "chapter": "Adjectives and adverbs",
@@ -12583,9 +12694,9 @@
           "narration": "अ रेड काइट में रेड पतंग का रंग बताता है। अ टॉल ट्री में टॉल पेड़ की ऊंचाई बताता है। द बुक इज यूजफुल में यूजफुल बुक के बारे में जानकारी देता है। एडजेक्टिव हमेशा नाउन के ठीक पहले ही नहीं आता, बाद में भी आ सकता है। अब स्क्रीन पर दिए छोटे उदाहरण को ध्यान से पढ़ो। पहले अपना अनुमान बनाओ कि उसमें कौन सी बात समझाई जा रही है। फिर अभी बताए हुए नियम से उसे मिलाओ। इस तुलना से परिभाषा का वास्तविक उपयोग समझ आता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Describing nouns",
-            "detail": "Adjectives describe nouns or pronouns."
+            "detail": "Adjectives describe nouns or pronouns.",
+            "picture": "cards"
           },
           "pictures": [
             "compare",
@@ -12602,9 +12713,9 @@
           "narration": "स्मॉल बॉक्स आकार बताता है। थ्री बॉक्सेज संख्या बताता है। सम वॉटर मात्रा बताता है। अलग स्कूल बुक इन शब्दों को अलग प्रकार के डिटरमिनर के रूप में भी समझा सकती है। यहां ध्यान है कि कौन सा शब्द चीज या समूह के बारे में अतिरिक्त जानकारी देता है। अपने नोटबुक में दो अलग उदाहरण लिखकर उनके बीच का फर्क बताओ। सिर्फ शब्द की पहचान नहीं, उसकी वजह भी लिखने की कोशिश करो। यदि उदाहरण बदल जाए तो जांचो कि वही नियम उस नए वाक्य में सही बैठता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Kinds of description",
-            "detail": "Adjectives may describe quality, quantity or number."
+            "detail": "Adjectives may describe quality, quantity or number.",
+            "picture": "cards"
           },
           "pictures": [
             "grammar-cards",
@@ -12621,9 +12732,9 @@
           "narration": "शी स्पीक्स क्लियरली में क्लियरली बताता है कि वह कैसे बोलती है। ही वॉक्स स्लोली में स्लोली चलने का तरीका बताता है। ऐसे शब्द कई बार एडजेक्टिव में एल वाई जोड़कर बनते हैं। लेकिन हर शब्द पर यह नियम लागू नहीं होता। एक मिनट के लिए सोचो कि तुम्हें यह बात किसी छोटे विद्यार्थी को समझानी है। लंबी परिभाषा की जगह सरल उदाहरण चुनो और बताओ कि कौन सी बात उसे सही बनाती है। अपने उदाहरण को स्क्रीन के उदाहरण से मिलाकर देखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Adverbs of manner",
-            "detail": "Adverbs can describe how an action happens."
+            "detail": "Adverbs can describe how an action happens.",
+            "picture": "cards"
           },
           "pictures": [
             "word-web",
@@ -12640,9 +12751,9 @@
           "narration": "वी अराइव्ड येस्टरडे में येस्टरडे समय बताता है। शी ऑफन रीड्स में ऑफन आवृत्ति बताता है। वेरी टॉल में वेरी टॉल एडजेक्टिव की डिग्री बताता है। क्वाइट स्लोली में क्वाइट दूसरे एडवर्ब को बदल रहा है। एडवर्ब सिर्फ कैसे का उत्तर नहीं होता। इस उदाहरण को पढ़ते हुए पहले पूरे वाक्य का अर्थ समझो। फिर जरूरी शब्दों या हिस्सों पर ध्यान दो। कोई छोटा बदलाव करने पर अर्थ या व्याकरण बदलता है या नहीं, यह जांचने से तुम्हारी समझ और मजबूत होगी।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Other adverb roles",
-            "detail": "Adverbs can show time, frequency, degree or modify another adverb."
+            "detail": "Adverbs can show time, frequency, degree or modify another adverb.",
+            "picture": "cards"
           },
           "pictures": [
             "compare",
@@ -12659,9 +12770,9 @@
           "narration": "स्मॉल, स्मॉलर, स्मॉलेस्ट तीन रूप हैं। दो चीजों की तुलना में स्मॉलर आता है। ब्यूटिफुल के साथ मोर ब्यूटिफुल सामान्य रूप है। हर लंबे या छोटे शब्द के लिए एक बिल्कुल कठोर नियम नहीं होता। शब्द का सही प्रचलित रूप सीखना जरूरी है। अब अपने आसपास से मिलता हुआ एक नया वाक्य या स्थिति सोचो। उसे पहले बताए नियम से जांचो। किताब के उदाहरण को केवल याद कर लेने की बजाय अपने बनाए उदाहरण के साथ प्रयोग करना अधिक उपयोगी होता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Comparative forms",
-            "detail": "Compare two: smaller, taller, more beautiful."
+            "detail": "Compare two: smaller, taller, more beautiful.",
+            "picture": "cards"
           },
           "pictures": [
             "grammar-cards",
@@ -12678,9 +12789,9 @@
           "narration": "दिस इज द स्मॉलेस्ट बॉक्स इन द ग्रुप में सबसे छोटा बताया गया है। गुड का बेटर और बेस्ट होता है। गुडर या गुडेस्ट मानक रूप नहीं हैं। बैड, वर्स और वर्स्ट भी अलग रूप हैं। तुलना में किससे या किस समूह में तुलना है, स्पष्ट रखो। इस अवधारणा का उपयोग करते समय अक्सर दो विकल्प सही जैसे लग सकते हैं। पहले वाक्य का उद्देश्य और संदर्भ समझो। फिर सबसे उपयुक्त विकल्प चुनकर उसकी वजह बताओ। सही उत्तर के साथ स्पष्ट कारण रखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Superlative and irregular",
-            "detail": "Compare within a group: smallest, most useful; good, better, best."
+            "detail": "Compare within a group: smallest, most useful; good, better, best.",
+            "picture": "cards"
           },
           "pictures": [
             "word-web",
@@ -12697,9 +12808,9 @@
           "narration": "अ फास्ट रनर में फास्ट एडजेक्टिव है। शी रनज फास्ट में फास्ट एडवर्ब है। गुड सिंगर और सिंग्स वेल की तुलना करो। कुछ शब्द एल वाई पर खत्म होते हुए भी एडजेक्टिव हो सकते हैं, जैसे फ्रेंडली। इसलिए वाक्य में काम देखो। स्क्रीन के उदाहरण को नोटबुक में लिखने के बाद उसमें एक छोटा बदलाव करके नया उदाहरण बनाओ। ध्यान दो कि नया उदाहरण पहले जैसा नियम दिखाता है या अलग अवधारणा। यदि गलती आए तो मूल नियम दोबारा पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Not every adverb ends in ly",
-            "detail": "Fast and well can function as adverbs."
+            "detail": "Fast and well can function as adverbs.",
+            "picture": "cards"
           },
           "pictures": [
             "compare",
@@ -12716,9 +12827,9 @@
           "narration": "शी इज अ केयरफुल ड्राइवर में केयरफुल ड्राइवर का वर्णन है। शी ड्राइव्स केयरफुली में केयरफुली ड्राइव करने का तरीका है। सुंदर गायकी के लिए शी सिंग्स ब्यूटिफुली कहेंगे, शी सिंग्स ब्यूटिफुल नहीं। यह फर्क उपयोग से याद रखो। अब आज की इस स्किल का एक छोटा चेक करो। बिना स्क्रीन देखे अपने शब्दों में नियम समझाने की कोशिश करो। फिर स्क्रीन पर वापस देखकर जांचो कि कोई जरूरी बात छूट गई है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Choose the right word",
-            "detail": "Careful driver; drives carefully."
+            "detail": "Careful driver; drives carefully.",
+            "picture": "cards"
           },
           "pictures": [
             "grammar-cards",
@@ -12735,9 +12846,9 @@
           "narration": "मान लो एक वाक्य है द बर्ड फ्लू। हम इसमें बेहतर जानकारी जोड़ते हैं। द स्मॉल बर्ड फ्लू क्विकली। स्मॉल बर्ड का वर्णन करता है। क्विकली फ्लू का तरीका बताता है। अब द लिटिल ब्राइट बर्ड फ्लू क्विकली अक्रॉस द गार्डन जैसा वाक्य सोचो। ज्यादा जानकारी तभी जोड़ो जब वह दृश्य समझाने में मदद करे। हर नाउन के साथ बहुत सारे एडजेक्टिव और हर वर्ब के साथ कई एडवर्ब जोड़ना जरूरी नहीं है। अच्छे लेखन में सटीक शब्द ज्यादा महत्वपूर्ण होते हैं। अपने आसपास की एक चीज का वर्णन करके एक छोटा वाक्य बनाओ।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Make a vivid description",
-            "detail": "Use precise adjectives and adverbs without overloading a sentence."
+            "detail": "Use precise adjectives and adverbs without overloading a sentence.",
+            "picture": "cards"
           },
           "pictures": [
             "compare",
@@ -12754,9 +12865,9 @@
           "narration": "स्मॉल आकार और रेड रंग बताता है। दोनों बैग नाउन का वर्णन करते हैं। बैग खुद नाउन है। इसलिए स्मॉल और रेड उत्तर हैं। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Practice 1",
-            "detail": "Small and red."
+            "detail": "Small and red.",
+            "picture": "cards"
           },
           "pictures": [
             "compare",
@@ -12772,7 +12883,8 @@
           "quiz": {
             "question": "Find adjectives: A small red bag.",
             "answer": "Small and red."
-          }
+          },
+          "visualExample": "Small and red."
         },
         {
           "title": "Practice 2",
@@ -12782,9 +12894,9 @@
           "narration": "हम बोलने का तरीका बता रहे हैं, इसलिए क्वाइटली एडवर्ब चाहिए। अ क्वाइट रूम में क्वाइट एडजेक्टिव होगा क्योंकि वह रूम का वर्णन करता है। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Practice 2",
-            "detail": "Speaks quietly."
+            "detail": "Speaks quietly.",
+            "picture": "cards"
           },
           "pictures": [
             "compare",
@@ -12800,7 +12912,8 @@
           "quiz": {
             "question": "Choose: speaks quiet / quietly.",
             "answer": "Speaks quietly."
-          }
+          },
+          "visualExample": "Speaks quietly."
         },
         {
           "title": "Practice 3",
@@ -12810,9 +12923,9 @@
           "narration": "बेटर। यह इरेगुलर रूप है। सबसे अच्छा बताने के लिए बेस्ट होता है। गुडर और गुडेस्ट का इस्तेमाल मानक इंग्लिश में नहीं करते। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Practice 3",
-            "detail": "Better."
+            "detail": "Better.",
+            "picture": "cards"
           },
           "pictures": [
             "compare",
@@ -12828,7 +12941,8 @@
           "quiz": {
             "question": "Comparative of good?",
             "answer": "Better."
-          }
+          },
+          "visualExample": "Better."
         },
         {
           "title": "Practice 4",
@@ -12838,9 +12952,9 @@
           "narration": "फास्ट बताता है कि वह कैसे दौड़ती है। इसलिए यहां एडवर्ब है। अ फास्ट रनर में वही शब्द एडजेक्टिव बनता है। वाक्य में शब्द का काम देखना जरूरी है। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Practice 4",
-            "detail": "Fast."
+            "detail": "Fast.",
+            "picture": "cards"
           },
           "pictures": [
             "compare",
@@ -12856,7 +12970,8 @@
           "quiz": {
             "question": "Find the adverb: She runs fast.",
             "answer": "Fast."
-          }
+          },
+          "visualExample": "Fast."
         },
         {
           "title": "Recap and revision",
@@ -12866,9 +12981,9 @@
           "narration": "अब पूरे लेसन का छोटा रिवीजन करो। स्क्रीन पर दिख रहे मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के लिए एक अपना उदाहरण बनाओ और बताओ कि वह उस नियम से कैसे जुड़ा है। आज के नोट्स में मुश्किल शब्दों के अर्थ भी लिखो। प्रैक्टिस सवाल हल करके अपने मुकाबले में खुद की समझ बढ़ाओ। यदि कोई जवाब गलत हुआ है तो सिर्फ सही उत्तर मत रटो, उसका कारण समझो। फिर अपने स्कूल की निर्धारित किताब से संबंधित अभ्यास पढ़कर उन्हें हल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Revision checklist",
-            "detail": "Recall • Apply • Check"
+            "detail": "Recall • Apply • Check",
+            "picture": "cards"
           },
           "pictures": [
             "compare",
@@ -17042,7 +17157,7 @@
   },
   {
     "id": "class6-Science-Nature's Treasures",
-    "key": "g06-auto-sci-10",
+    "key": "g06-ah-v2-sci-10",
     "grade": 6,
     "subject": "Science",
     "chapter": "Nature’s Treasures",
@@ -17059,9 +17174,9 @@
           "narration": "प्रकृति से हवा, पानी, मिट्टी, पौधे, मेटल के स्रोत और सूर्य की ऊर्जा जैसी चीजें मिलती हैं। इन्हें नैचरल रिसोर्सेज कह सकते हैं। कुछ जीवों की जरूरत हैं और कुछ हमारे दैनिक काम में उपयोग होती हैं। इन संसाधनों का सही समझदारी से उपयोग करना महत्वपूर्ण है। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "nature",
             "main": "Natural resources",
-            "detail": "Natural resources come from the environment and support life and human activities."
+            "detail": "Natural resources come from the environment and support life and human activities.",
+            "picture": "nature"
           },
           "pictures": [
             "nature",
@@ -17078,9 +17193,9 @@
           "narration": "हवा में अलग तरह की गैसें होती हैं। ऑक्सीजन कई जीवों के रेस्पिरेशन में भूमिका निभाती है। कार्बन डाइऑक्साइड हरे पौधों की फोटोसिंथेसिस में एक जरूरी पदार्थ है। हवा केवल एक गैस नहीं है। धुआं और प्रदूषण हवा की गुणवत्ता खराब कर सकते हैं। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "nature",
             "main": "Air",
-            "detail": "Air is a mixture of gases and supports many life processes."
+            "detail": "Air is a mixture of gases and supports many life processes.",
+            "picture": "nature"
           },
           "pictures": [
             "resources",
@@ -17097,9 +17212,9 @@
           "narration": "पानी जीवों के शरीर और पर्यावरण में अनेक भूमिकाएं निभाता है। धरती पर बहुत पानी होने के बावजूद इस्तेमाल करने योग्य साफ पानी सभी जगह समान मात्रा में नहीं मिलता। साफ पानी के स्रोतों की रक्षा करना, रिसाव की सूचना देना और पानी का जिम्मेदार उपयोग करना उपयोगी है। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "nature",
             "main": "Water",
-            "detail": "Water is essential for life; usable clean water is not equally available everywhere."
+            "detail": "Water is essential for life; usable clean water is not equally available everywhere.",
+            "picture": "nature"
           },
           "pictures": [
             "soil",
@@ -17116,9 +17231,9 @@
           "narration": "मिट्टी में खनिज कण, जैविक सामग्री, हवा और पानी जैसे घटक हो सकते हैं। अलग मिट्टियां अलग गुण दिखाती हैं। पौधों की जड़ें मिट्टी से जुड़ी रहती हैं और कई जीव मिट्टी में रहते हैं। मिट्टी की ऊपरी परत कटाव से प्रभावित हो सकती है। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "nature",
             "main": "Soil",
-            "detail": "Soil supports plant growth and contains interacting components."
+            "detail": "Soil supports plant growth and contains interacting components.",
+            "picture": "nature"
           },
           "pictures": [
             "nature",
@@ -17135,9 +17250,9 @@
           "narration": "जंगल अनेक जीवों के रहने की जगह हो सकते हैं। पौधे हवा, पानी के चक्र और मिट्टी से जुड़े कई प्राकृतिक कामों में भूमिका निभाते हैं। जंगल को केवल लकड़ी का स्रोत समझना अधूरा है। अलग वन और स्थानीय पर्यावरण की जरूरतें अलग हो सकती हैं। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "nature",
             "main": "Forests and biodiversity",
-            "detail": "Forests support habitats and ecological processes."
+            "detail": "Forests support habitats and ecological processes.",
+            "picture": "nature"
           },
           "pictures": [
             "resources",
@@ -17154,9 +17269,9 @@
           "narration": "सूरज की ऊर्जा और हवा से मिलने वाली ऊर्जा के स्रोत ऐसे उदाहरण हैं जिन्हें मानव समय के पैमाने पर फिर उपलब्ध माना जाता है। लेकिन नवीकरणीय संसाधन का उपयोग भी जिम्मेदारी से करना चाहिए। जंगल और पानी का दोबारा उपलब्ध होना उनकी स्थानीय स्थितियों पर निर्भर कर सकता है। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "nature",
             "main": "Renewable resources",
-            "detail": "Renewable resources can replenish on relevant time scales."
+            "detail": "Renewable resources can replenish on relevant time scales.",
+            "picture": "nature"
           },
           "pictures": [
             "soil",
@@ -17173,9 +17288,9 @@
           "narration": "कोयला और पेट्रोलियम जैसे फॉसिल फ्यूल बनने में बहुत लंबा समय लग सकता है। तेजी से उपयोग करने पर वे मानव समय के पैमाने पर दोबारा नहीं बनते। इसलिए नॉन रिन्यूएबल संसाधन कहलाते हैं। इनके उपयोग से पर्यावरण पर प्रभाव भी हो सकता है। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "nature",
             "main": "Nonrenewable resources",
-            "detail": "Fossil fuels and many mineral resources replenish extremely slowly."
+            "detail": "Fossil fuels and many mineral resources replenish extremely slowly.",
+            "picture": "nature"
           },
           "pictures": [
             "nature",
@@ -17192,9 +17307,9 @@
           "narration": "किसी वस्तु को सही तरीके से इस्तेमाल करना, मरम्मत करना और जरूरत के अनुसार दोबारा उपयोग करना कचरा घटाने में मदद कर सकता है। रिसायकलिंग की स्थानीय व्यवस्था अलग हो सकती है। प्राकृतिक स्रोत साफ रखना और जिम्मेदार उपयोग करना कंजर्वेशन के उदाहरण हैं। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "nature",
             "main": "Conservation",
-            "detail": "Reduce waste, repair and reuse when safe, and protect ecosystems."
+            "detail": "Reduce waste, repair and reuse when safe, and protect ecosystems.",
+            "picture": "nature"
           },
           "pictures": [
             "resources",
@@ -17211,9 +17326,9 @@
           "narration": "एक स्कूल में बच्चे रिसोर्सेज का छोटा चार्ट बनाते हैं। पानी पीने और साफ सफाई के काम आता है। वे लीक होता नल देखकर जिम्मेदार व्यक्ति को बताते हैं। कागज पौधों से जुड़े संसाधन और उत्पादन प्रक्रिया से बनता है। उपयोग किए जा चुके साफ कागज की खाली तरफ ड्राफ्ट लिख सकते हैं। स्कूल के आसपास पौधों को सुरक्षित रखना बायो डाइवर्सिटी के लिए मददगार हो सकता है। इन कामों में किसी व्यक्ति को दोष देने की बजाय जिम्मेदार व्यवस्था पर ध्यान देते हैं। छोटे उदाहरण हमें संसाधनों की जरूरत और उनके संरक्षण का संबंध समझाते हैं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "nature",
             "main": "A responsible school",
-            "detail": "Identify a resource, its use and a conservation action."
+            "detail": "Identify a resource, its use and a conservation action.",
+            "picture": "nature"
           },
           "pictures": [
             "nature",
@@ -17230,9 +17345,9 @@
           "narration": "नहीं। हवा कई गैसों का मिश्रण है। अलग गैसों की भूमिका अलग हो सकती है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "nature",
             "main": "Practice 1",
-            "detail": "No, it is a mixture of gases."
+            "detail": "No, it is a mixture of gases.",
+            "picture": "nature"
           },
           "pictures": [
             "nature",
@@ -17248,7 +17363,8 @@
           "quiz": {
             "question": "Is air a single gas?",
             "answer": "No, it is a mixture of gases."
-          }
+          },
+          "visualExample": "No, it is a mixture of gases."
         },
         {
           "title": "Practice 2",
@@ -17258,9 +17374,9 @@
           "narration": "सूर्य की ऊर्जा या हवा ऊर्जा के नवीकरणीय स्रोत के उदाहरण हैं। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "nature",
             "main": "Practice 2",
-            "detail": "Sunlight or wind."
+            "detail": "Sunlight or wind.",
+            "picture": "nature"
           },
           "pictures": [
             "nature",
@@ -17276,7 +17392,8 @@
           "quiz": {
             "question": "Give one renewable energy source.",
             "answer": "Sunlight or wind."
-          }
+          },
+          "visualExample": "Sunlight or wind."
         },
         {
           "title": "Practice 3",
@@ -17286,9 +17403,9 @@
           "narration": "इनके बनने में बहुत लंबा समय लगता है, इसलिए मानव उपयोग की गति पर जल्दी दोबारा उपलब्ध नहीं होते। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "nature",
             "main": "Practice 3",
-            "detail": "They form far more slowly than human use."
+            "detail": "They form far more slowly than human use.",
+            "picture": "nature"
           },
           "pictures": [
             "nature",
@@ -17304,7 +17421,8 @@
           "quiz": {
             "question": "Why are coal and petroleum nonrenewable?",
             "answer": "They form far more slowly than human use."
-          }
+          },
+          "visualExample": "They form far more slowly than human use."
         },
         {
           "title": "Practice 4",
@@ -17314,9 +17432,9 @@
           "narration": "मिट्टी पौधों की वृद्धि और कई जीवों की रहने की जगह को समर्थन देती है। मिट्टी की ऊपरी परत का कटाव नुकसान पहुंचा सकता है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "nature",
             "main": "Practice 4",
-            "detail": "It supports plant growth and habitats and can be lost through erosion."
+            "detail": "It supports plant growth and habitats and can be lost through erosion.",
+            "picture": "nature"
           },
           "pictures": [
             "nature",
@@ -17332,7 +17450,8 @@
           "quiz": {
             "question": "Why protect soil?",
             "answer": "It supports plant growth and habitats and can be lost through erosion."
-          }
+          },
+          "visualExample": "It supports plant growth and habitats and can be lost through erosion."
         },
         {
           "title": "Recap and revision",
@@ -17342,9 +17461,9 @@
           "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "nature",
             "main": "Revision checklist",
-            "detail": "Recall • Explain • Check"
+            "detail": "Recall • Explain • Check",
+            "picture": "nature"
           },
           "pictures": [
             "nature",
@@ -34193,12 +34312,12 @@
   },
   {
     "id": "class6-Mathematics-Perimeter and Area",
-    "key": "g06-auto-math-06",
+    "key": "g06-ah-v2-math-06",
     "grade": 6,
     "subject": "Mathematics",
     "chapter": "Perimeter and Area",
     "topic": "Perimeter and Area",
-    "targetSeconds": 420,
+    "targetSeconds": 660,
     "story": {
       "title": "Perimeter and Area",
       "scenes": [
@@ -34222,6 +34341,46 @@
           "visualExample": "Perimeter = total boundary length"
         },
         {
+          "title": "Worked example 1A",
+          "points": [
+            "Fence 7 × 3 cm",
+            "20 cm"
+          ],
+          "narration": "पेरीमीटर के लिए बाउंड्री की लंबाई जोड़ते हैं। रेक्टैंगल की दो लंबी भुजाएँ और दो छोटी भुजाएँ हैं। सात और तीन का योग दस है। इसका दुगुना बीस सेंटीमीटर है। यहाँ स्क्वेयर यूनिट नहीं लिखेंगे क्योंकि बाउंड्री की लंबाई मांगी गई है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Fence 7 × 3 cm",
+            "detail": "20 cm"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Fence 7 × 3 cm → 20 cm"
+        },
+        {
+          "title": "Worked example 1B",
+          "points": [
+            "Fence 8 × 4 cm",
+            "24 cm"
+          ],
+          "narration": "पेरीमीटर के लिए बाउंड्री की लंबाई जोड़ते हैं। रेक्टैंगल की दो लंबी भुजाएँ और दो छोटी भुजाएँ हैं। आठ और चार का योग बारह है। इसका दुगुना चौबीस सेंटीमीटर है। यहाँ स्क्वेयर यूनिट नहीं लिखेंगे क्योंकि बाउंड्री की लंबाई मांगी गई है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Fence 8 × 4 cm",
+            "detail": "24 cm"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Fence 8 × 4 cm → 24 cm"
+        },
+        {
           "title": "Rectangle perimeter",
           "points": [
             "2 × (6 + 4) = 20 cm"
@@ -34239,6 +34398,46 @@
             "pencil"
           ],
           "visualExample": "2 × (6 + 4) = 20 cm"
+        },
+        {
+          "title": "Worked example 2A",
+          "points": [
+            "Fence 8 × 3 cm",
+            "22 cm"
+          ],
+          "narration": "पेरीमीटर के लिए बाउंड्री की लंबाई जोड़ते हैं। रेक्टैंगल की दो लंबी भुजाएँ और दो छोटी भुजाएँ हैं। आठ और तीन का योग ग्यारह है। इसका दुगुना बाईस सेंटीमीटर है। यहाँ स्क्वेयर यूनिट नहीं लिखेंगे क्योंकि बाउंड्री की लंबाई मांगी गई है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Fence 8 × 3 cm",
+            "detail": "22 cm"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Fence 8 × 3 cm → 22 cm"
+        },
+        {
+          "title": "Worked example 2B",
+          "points": [
+            "Fence 9 × 4 cm",
+            "26 cm"
+          ],
+          "narration": "पेरीमीटर के लिए बाउंड्री की लंबाई जोड़ते हैं। रेक्टैंगल की दो लंबी भुजाएँ और दो छोटी भुजाएँ हैं। नौ और चार का योग तेरह है। इसका दुगुना छब्बीस सेंटीमीटर है। यहाँ स्क्वेयर यूनिट नहीं लिखेंगे क्योंकि बाउंड्री की लंबाई मांगी गई है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Fence 9 × 4 cm",
+            "detail": "26 cm"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Fence 9 × 4 cm → 26 cm"
         },
         {
           "title": "Area",
@@ -34260,6 +34459,46 @@
           "visualExample": "Area = amount of surface covered"
         },
         {
+          "title": "Worked example 3A",
+          "points": [
+            "Tiles 9 × 3 cm",
+            "27 cm²"
+          ],
+          "narration": "एरिया में पूरे अंदर की सतह कवर होनी चाहिए। नौ कॉलम और तीन पंक्तियाँ मानो। दोनों की संख्या गुणा करो। सत्ताईस स्क्वेयर सेंटीमीटर मिलते हैं। यदि लंबाई सेंटीमीटर में है तो एरिया स्क्वेयर सेंटीमीटर में होगा। पेरीमीटर और एरिया का यूनिट अलग है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Tiles 9 × 3 cm",
+            "detail": "27 cm²"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Tiles 9 × 3 cm → 27 cm²"
+        },
+        {
+          "title": "Worked example 3B",
+          "points": [
+            "Tiles 10 × 4 cm",
+            "40 cm²"
+          ],
+          "narration": "एरिया में पूरे अंदर की सतह कवर होनी चाहिए। दस कॉलम और चार पंक्तियाँ मानो। दोनों की संख्या गुणा करो। चालीस स्क्वेयर सेंटीमीटर मिलते हैं। यदि लंबाई सेंटीमीटर में है तो एरिया स्क्वेयर सेंटीमीटर में होगा। पेरीमीटर और एरिया का यूनिट अलग है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Tiles 10 × 4 cm",
+            "detail": "40 cm²"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Tiles 10 × 4 cm → 40 cm²"
+        },
+        {
           "title": "Rectangle and square",
           "points": [
             "6 × 4 = 24 cm²; 5 × 5 = 25 cm²"
@@ -34277,6 +34516,46 @@
             "pencil"
           ],
           "visualExample": "6 × 4 = 24 cm²; 5 × 5 = 25 cm²"
+        },
+        {
+          "title": "Worked example 4A",
+          "points": [
+            "Tiles 10 × 3 cm",
+            "30 cm²"
+          ],
+          "narration": "एरिया में पूरे अंदर की सतह कवर होनी चाहिए। दस कॉलम और तीन पंक्तियाँ मानो। दोनों की संख्या गुणा करो। तीस स्क्वेयर सेंटीमीटर मिलते हैं। यदि लंबाई सेंटीमीटर में है तो एरिया स्क्वेयर सेंटीमीटर में होगा। पेरीमीटर और एरिया का यूनिट अलग है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Tiles 10 × 3 cm",
+            "detail": "30 cm²"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Tiles 10 × 3 cm → 30 cm²"
+        },
+        {
+          "title": "Worked example 4B",
+          "points": [
+            "Tiles 11 × 4 cm",
+            "44 cm²"
+          ],
+          "narration": "एरिया में पूरे अंदर की सतह कवर होनी चाहिए। ग्यारह कॉलम और चार पंक्तियाँ मानो। दोनों की संख्या गुणा करो। चवालीस स्क्वेयर सेंटीमीटर मिलते हैं। यदि लंबाई सेंटीमीटर में है तो एरिया स्क्वेयर सेंटीमीटर में होगा। पेरीमीटर और एरिया का यूनिट अलग है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Tiles 11 × 4 cm",
+            "detail": "44 cm²"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Tiles 11 × 4 cm → 44 cm²"
         },
         {
           "title": "Composite shapes",
@@ -34298,6 +34577,46 @@
           "visualExample": "Split into two rectangles"
         },
         {
+          "title": "Worked example 5A",
+          "points": [
+            "Join areas 33 + 9",
+            "42 cm²"
+          ],
+          "narration": "कॉम्पोजिट आकृति को दो अलग रेक्टैंगल में बाँटो जिनकी सतह ओवरलैप न करे। पहला क्षेत्र तैंतीस और दूसरा नौ स्क्वेयर सेंटीमीटर है। जोड़कर बयालीस आता है। यदि आकृतियाँ एक दूसरे पर चढ़ी हों तो साझा हिस्से को दो बार नहीं गिनना चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Join areas 33 + 9",
+            "detail": "42 cm²"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Join areas 33 + 9 → 42 cm²"
+        },
+        {
+          "title": "Worked example 5B",
+          "points": [
+            "Join areas 48 + 16",
+            "64 cm²"
+          ],
+          "narration": "कॉम्पोजिट आकृति को दो अलग रेक्टैंगल में बाँटो जिनकी सतह ओवरलैप न करे। पहला क्षेत्र अड़तालीस और दूसरा सोलह स्क्वेयर सेंटीमीटर है। जोड़कर चौंसठ आता है। यदि आकृतियाँ एक दूसरे पर चढ़ी हों तो साझा हिस्से को दो बार नहीं गिनना चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Join areas 48 + 16",
+            "detail": "64 cm²"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Join areas 48 + 16 → 64 cm²"
+        },
+        {
           "title": "Same area, different perimeter",
           "points": [
             "2 × 6 and 3 × 4 both area 12"
@@ -34315,6 +34634,46 @@
             "pencil"
           ],
           "visualExample": "2 × 6 and 3 × 4 both area 12"
+        },
+        {
+          "title": "Worked example 6A",
+          "points": [
+            "2 × 6 vs 4 × 3",
+            "Same area · different perimeter"
+          ],
+          "narration": "दोनों रेक्टैंगल के गुणनफल बराबर हैं। पहले में दो पंक्तियाँ और दूसरे में चार हैं। दोनों का एरिया बारह है। लेकिन पहला लंबा और पतला है। चारों साइड जोड़कर दोनों के पेरीमीटर की तुलना करो। समान एरिया का मतलब समान पेरीमीटर नहीं होता।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "2 × 6 vs 4 × 3",
+            "detail": "Same area · different perimeter"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2 × 6 vs 4 × 3 → Same area · different perimeter"
+        },
+        {
+          "title": "Worked example 6B",
+          "points": [
+            "2 × 8 vs 4 × 4",
+            "Same area · different perimeter"
+          ],
+          "narration": "दोनों रेक्टैंगल के गुणनफल बराबर हैं। पहले में दो पंक्तियाँ और दूसरे में चार हैं। दोनों का एरिया सोलह है। लेकिन पहला लंबा और पतला है। चारों साइड जोड़कर दोनों के पेरीमीटर की तुलना करो। समान एरिया का मतलब समान पेरीमीटर नहीं होता।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "2 × 8 vs 4 × 4",
+            "detail": "Same area · different perimeter"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2 × 8 vs 4 × 4 → Same area · different perimeter"
         },
         {
           "title": "Practice 1",
@@ -34465,6 +34824,162 @@
             "answer": "Fence",
             "answerHindi": "फेंस सीमा के लिए, टाइल्स सतह के एरिया के लिए चाहिए।"
           }
+        },
+        {
+          "title": "Challenge 1",
+          "points": [
+            "Fence 9 × 5 cm",
+            "28 cm"
+          ],
+          "narration": "पेरीमीटर के लिए बाउंड्री की लंबाई जोड़ते हैं। रेक्टैंगल की दो लंबी भुजाएँ और दो छोटी भुजाएँ हैं। नौ और पाँच का योग चौदह है। इसका दुगुना अट्ठाईस सेंटीमीटर है। यहाँ स्क्वेयर यूनिट नहीं लिखेंगे क्योंकि बाउंड्री की लंबाई मांगी गई है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Fence 9 × 5 cm",
+            "detail": "28 cm"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Fence 9 × 5 cm → 28 cm",
+          "exercise": {
+            "prompt": "Fence 9 × 5 cm",
+            "answer": "28 cm",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "पेरीमीटर के लिए बाउंड्री की लंबाई जोड़ते हैं। रेक्टैंगल की दो लंबी भुजाएँ और दो छोटी भुजाएँ हैं। नौ और पाँच का योग चौदह है। इसका दुगुना अट्ठाईस सेंटीमीटर है। यहाँ स्क्वेयर यूनिट नहीं लिखेंगे क्योंकि बाउंड्री की लंबाई मांगी गई है।"
+          }
+        },
+        {
+          "title": "Challenge 2",
+          "points": [
+            "Fence 10 × 5 cm",
+            "30 cm"
+          ],
+          "narration": "पेरीमीटर के लिए बाउंड्री की लंबाई जोड़ते हैं। रेक्टैंगल की दो लंबी भुजाएँ और दो छोटी भुजाएँ हैं। दस और पाँच का योग पंद्रह है। इसका दुगुना तीस सेंटीमीटर है। यहाँ स्क्वेयर यूनिट नहीं लिखेंगे क्योंकि बाउंड्री की लंबाई मांगी गई है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Fence 10 × 5 cm",
+            "detail": "30 cm"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Fence 10 × 5 cm → 30 cm",
+          "exercise": {
+            "prompt": "Fence 10 × 5 cm",
+            "answer": "30 cm",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "पेरीमीटर के लिए बाउंड्री की लंबाई जोड़ते हैं। रेक्टैंगल की दो लंबी भुजाएँ और दो छोटी भुजाएँ हैं। दस और पाँच का योग पंद्रह है। इसका दुगुना तीस सेंटीमीटर है। यहाँ स्क्वेयर यूनिट नहीं लिखेंगे क्योंकि बाउंड्री की लंबाई मांगी गई है।"
+          }
+        },
+        {
+          "title": "Challenge 3",
+          "points": [
+            "Tiles 11 × 5 cm",
+            "55 cm²"
+          ],
+          "narration": "एरिया में पूरे अंदर की सतह कवर होनी चाहिए। ग्यारह कॉलम और पाँच पंक्तियाँ मानो। दोनों की संख्या गुणा करो। पचपन स्क्वेयर सेंटीमीटर मिलते हैं। यदि लंबाई सेंटीमीटर में है तो एरिया स्क्वेयर सेंटीमीटर में होगा। पेरीमीटर और एरिया का यूनिट अलग है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Tiles 11 × 5 cm",
+            "detail": "55 cm²"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Tiles 11 × 5 cm → 55 cm²",
+          "exercise": {
+            "prompt": "Tiles 11 × 5 cm",
+            "answer": "55 cm²",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "एरिया में पूरे अंदर की सतह कवर होनी चाहिए। ग्यारह कॉलम और पाँच पंक्तियाँ मानो। दोनों की संख्या गुणा करो। पचपन स्क्वेयर सेंटीमीटर मिलते हैं। यदि लंबाई सेंटीमीटर में है तो एरिया स्क्वेयर सेंटीमीटर में होगा। पेरीमीटर और एरिया का यूनिट अलग है।"
+          }
+        },
+        {
+          "title": "Challenge 4",
+          "points": [
+            "Tiles 12 × 5 cm",
+            "60 cm²"
+          ],
+          "narration": "एरिया में पूरे अंदर की सतह कवर होनी चाहिए। बारह कॉलम और पाँच पंक्तियाँ मानो। दोनों की संख्या गुणा करो। साठ स्क्वेयर सेंटीमीटर मिलते हैं। यदि लंबाई सेंटीमीटर में है तो एरिया स्क्वेयर सेंटीमीटर में होगा। पेरीमीटर और एरिया का यूनिट अलग है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Tiles 12 × 5 cm",
+            "detail": "60 cm²"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Tiles 12 × 5 cm → 60 cm²",
+          "exercise": {
+            "prompt": "Tiles 12 × 5 cm",
+            "answer": "60 cm²",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "एरिया में पूरे अंदर की सतह कवर होनी चाहिए। बारह कॉलम और पाँच पंक्तियाँ मानो। दोनों की संख्या गुणा करो। साठ स्क्वेयर सेंटीमीटर मिलते हैं। यदि लंबाई सेंटीमीटर में है तो एरिया स्क्वेयर सेंटीमीटर में होगा। पेरीमीटर और एरिया का यूनिट अलग है।"
+          }
+        },
+        {
+          "title": "Challenge 5",
+          "points": [
+            "Join areas 65 + 25",
+            "90 cm²"
+          ],
+          "narration": "कॉम्पोजिट आकृति को दो अलग रेक्टैंगल में बाँटो जिनकी सतह ओवरलैप न करे। पहला क्षेत्र पैंसठ और दूसरा पच्चीस स्क्वेयर सेंटीमीटर है। जोड़कर नब्बे आता है। यदि आकृतियाँ एक दूसरे पर चढ़ी हों तो साझा हिस्से को दो बार नहीं गिनना चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Join areas 65 + 25",
+            "detail": "90 cm²"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Join areas 65 + 25 → 90 cm²",
+          "exercise": {
+            "prompt": "Join areas 65 + 25",
+            "answer": "90 cm²",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "कॉम्पोजिट आकृति को दो अलग रेक्टैंगल में बाँटो जिनकी सतह ओवरलैप न करे। पहला क्षेत्र पैंसठ और दूसरा पच्चीस स्क्वेयर सेंटीमीटर है। जोड़कर नब्बे आता है। यदि आकृतियाँ एक दूसरे पर चढ़ी हों तो साझा हिस्से को दो बार नहीं गिनना चाहिए।"
+          }
+        },
+        {
+          "title": "Challenge 6",
+          "points": [
+            "2 × 10 vs 4 × 5",
+            "Same area · different perimeter"
+          ],
+          "narration": "दोनों रेक्टैंगल के गुणनफल बराबर हैं। पहले में दो पंक्तियाँ और दूसरे में चार हैं। दोनों का एरिया बीस है। लेकिन पहला लंबा और पतला है। चारों साइड जोड़कर दोनों के पेरीमीटर की तुलना करो। समान एरिया का मतलब समान पेरीमीटर नहीं होता।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "2 × 10 vs 4 × 5",
+            "detail": "Same area · different perimeter"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2 × 10 vs 4 × 5 → Same area · different perimeter",
+          "exercise": {
+            "prompt": "2 × 10 vs 4 × 5",
+            "answer": "Same area · different perimeter",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "दोनों रेक्टैंगल के गुणनफल बराबर हैं। पहले में दो पंक्तियाँ और दूसरे में चार हैं। दोनों का एरिया बीस है। लेकिन पहला लंबा और पतला है। चारों साइड जोड़कर दोनों के पेरीमीटर की तुलना करो। समान एरिया का मतलब समान पेरीमीटर नहीं होता।"
+          }
         }
       ],
       "study": {
@@ -34493,6 +35008,30 @@
           {
             "title": "Same area, different perimeter",
             "body": "2 × 6 and 3 × 4 both area 12\nदो गुणा छह और तीन गुणा चार दोनों का एरिया बारह है। पहले का पेरिमीटर सोलह और दूसरे का चौदह। इसलिए समान एरिया होने से पेरिमीटर समान होना जरूरी नहीं। स्क्वेयर पेपर पर दोनों आकृतियाँ बनाकर देखो।"
+          },
+          {
+            "title": "Worked example 1A",
+            "body": "Fence 7 × 3 cm → 20 cm का तरीका: पेरीमीटर के लिए बाउंड्री की लंबाई जोड़ते हैं। रेक्टैंगल की दो लंबी भुजाएँ और दो छोटी भुजाएँ हैं। सात और तीन का योग दस है। इसका दुगुना बीस सेंटीमीटर है। यहाँ स्क्वेयर यूनिट नहीं लिखेंगे क्योंकि बाउंड्री की लंबाई मांगी गई है।"
+          },
+          {
+            "title": "Worked example 2A",
+            "body": "Fence 8 × 3 cm → 22 cm का तरीका: पेरीमीटर के लिए बाउंड्री की लंबाई जोड़ते हैं। रेक्टैंगल की दो लंबी भुजाएँ और दो छोटी भुजाएँ हैं। आठ और तीन का योग ग्यारह है। इसका दुगुना बाईस सेंटीमीटर है। यहाँ स्क्वेयर यूनिट नहीं लिखेंगे क्योंकि बाउंड्री की लंबाई मांगी गई है।"
+          },
+          {
+            "title": "Worked example 3A",
+            "body": "Tiles 9 × 3 cm → 27 cm² का तरीका: एरिया में पूरे अंदर की सतह कवर होनी चाहिए। नौ कॉलम और तीन पंक्तियाँ मानो। दोनों की संख्या गुणा करो। सत्ताईस स्क्वेयर सेंटीमीटर मिलते हैं। यदि लंबाई सेंटीमीटर में है तो एरिया स्क्वेयर सेंटीमीटर में होगा। पेरीमीटर और एरिया का यूनिट अलग है।"
+          },
+          {
+            "title": "Worked example 4A",
+            "body": "Tiles 10 × 3 cm → 30 cm² का तरीका: एरिया में पूरे अंदर की सतह कवर होनी चाहिए। दस कॉलम और तीन पंक्तियाँ मानो। दोनों की संख्या गुणा करो। तीस स्क्वेयर सेंटीमीटर मिलते हैं। यदि लंबाई सेंटीमीटर में है तो एरिया स्क्वेयर सेंटीमीटर में होगा। पेरीमीटर और एरिया का यूनिट अलग है।"
+          },
+          {
+            "title": "Worked example 5A",
+            "body": "Join areas 33 + 9 → 42 cm² का तरीका: कॉम्पोजिट आकृति को दो अलग रेक्टैंगल में बाँटो जिनकी सतह ओवरलैप न करे। पहला क्षेत्र तैंतीस और दूसरा नौ स्क्वेयर सेंटीमीटर है। जोड़कर बयालीस आता है। यदि आकृतियाँ एक दूसरे पर चढ़ी हों तो साझा हिस्से को दो बार नहीं गिनना चाहिए।"
+          },
+          {
+            "title": "Worked example 6A",
+            "body": "2 × 6 vs 4 × 3 → Same area · different perimeter का तरीका: दोनों रेक्टैंगल के गुणनफल बराबर हैं। पहले में दो पंक्तियाँ और दूसरे में चार हैं। दोनों का एरिया बारह है। लेकिन पहला लंबा और पतला है। चारों साइड जोड़कर दोनों के पेरीमीटर की तुलना करो। समान एरिया का मतलब समान पेरीमीटर नहीं होता।"
           }
         ],
         "practice": [
@@ -34519,6 +35058,30 @@
           {
             "question": "Fence or floor tiles: perimeter for which?",
             "answer": "Fence — फेंस सीमा के लिए, टाइल्स सतह के एरिया के लिए चाहिए।"
+          },
+          {
+            "question": "Fence 9 × 5 cm",
+            "answer": "28 cm"
+          },
+          {
+            "question": "Fence 10 × 5 cm",
+            "answer": "30 cm"
+          },
+          {
+            "question": "Tiles 11 × 5 cm",
+            "answer": "55 cm²"
+          },
+          {
+            "question": "Tiles 12 × 5 cm",
+            "answer": "60 cm²"
+          },
+          {
+            "question": "Join areas 65 + 25",
+            "answer": "90 cm²"
+          },
+          {
+            "question": "2 × 10 vs 4 × 5",
+            "answer": "Same area · different perimeter"
           }
         ]
       }
