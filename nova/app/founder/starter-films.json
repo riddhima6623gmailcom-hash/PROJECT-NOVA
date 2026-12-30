@@ -2594,5 +2594,142 @@
         "sha256": "38799133d4e80c9b317809d7a81479bd2eb76baa062ab2abfd9808072ccf6d49"
       }
     ]
+  },
+  "nova-6-Hindi-Malhar-मेरी माँ (आत्मकथा)": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 224.6,
+    "bytes": 1638983,
+    "sha256": "2eb274bcb4c38d45a87d20ea2ed99ac27485d509ffeea82774de07dcbdcc8f6c",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-006/film-00.part",
+        "bytes": 1572864,
+        "sha256": "b9ba5adfea24f2da31e980fbe83fcbcae5e6f5b1bdccffae6f052b293e6e66fb"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-006/film-01.part",
+        "bytes": 66119,
+        "sha256": "f1f53c4941b85ee74ba6f5e27d8b51379dd99da2b68f7763e2e9122cc3967c9f"
+      }
+    ]
+  },
+  "nova-6-Sanskrit-Deepakam-एषः कः? एषा का? एतत् किम्?": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 218.667,
+    "bytes": 1518240,
+    "sha256": "532c7e8b0092dd8354f2259fcb0d6b68956fec3804cc135fea608eb5a13d90af",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-016/film-00.part",
+        "bytes": 1518240,
+        "sha256": "532c7e8b0092dd8354f2259fcb0d6b68956fec3804cc135fea608eb5a13d90af"
+      }
+    ]
+  },
+  "nova-6-Sanskrit-Deepakam-पृथिव्यां त्रीणि रत्नानि": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 215.533333,
+    "bytes": 1495445,
+    "sha256": "6b1868f03156e3f03f9a3cf618e192b0cb91b0973501dd9b3195e6c9959c1104",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-026/film-00.part",
+        "bytes": 1495445,
+        "sha256": "6b1868f03156e3f03f9a3cf618e192b0cb91b0973501dd9b3195e6c9959c1104"
+      }
+    ]
+  },
+  "class6-Science-Beyond Earth": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 300.067,
+    "bytes": 2718641,
+    "sha256": "4c9731aa83eab9753f4f3f4cf0abce595b962d83c80bff67a1a0e4939369ae67",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-036/film-00.part",
+        "bytes": 1572864,
+        "sha256": "2897b0e18fcfff95a1124a51062367a0bad79d49ff0fdd84043da7c86debdda4"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-036/film-01.part",
+        "bytes": 1145777,
+        "sha256": "81f3d3a651ff6982f822d0e484f2c1a01eddf2ae0f4fe0971f0d668e1e0123c9"
+      }
+    ]
+  },
+  "grammar-sa-06-03": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 204.667,
+    "bytes": 1371364,
+    "sha256": "9a6f93b51c7aabdf442906acaa962d4755ae1218cd9c60376732dd523cfac16d",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-046/film-00.part",
+        "bytes": 1371364,
+        "sha256": "9a6f93b51c7aabdf442906acaa962d4755ae1218cd9c60376732dd523cfac16d"
+      }
+    ]
+  },
+  "nova-6-Art Education-NOVA enrichment-Drawing and colour": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 268.867,
+    "bytes": 2196656,
+    "sha256": "ab4c69331481658c303e5c007bec08b652a6f390aeae56ebe1d4a7665ba7fc37",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-056/film-00.part",
+        "bytes": 1572864,
+        "sha256": "a6544f841d6f36c964353cd1d6d783cd26326c9f0ea4f9c2db6563b1c5dddd83"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-056/film-01.part",
+        "bytes": 623792,
+        "sha256": "14a41e379a69fd5f03b38d4f4fcd910b57f9cd58306f8608ff7c5798862da4d4"
+      }
+    ]
+  },
+  "class6-Hindi-पठन और बोध": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 213.667,
+    "bytes": 1474813,
+    "sha256": "50aebc78e6dcc0139ec390f2dd25894896b9c7ae7807ca3c1732a747ae47b277",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-066/film-00.part",
+        "bytes": 1474813,
+        "sha256": "50aebc78e6dcc0139ec390f2dd25894896b9c7ae7807ca3c1732a747ae47b277"
+      }
+    ]
+  },
+  "class6-Sanskrit-वर्णमाला": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 211.8,
+    "bytes": 1441105,
+    "sha256": "6cbd7667341d5384b0888bcedd36d2d032c22c1acda82be219e304feb4bf553f",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-076/film-00.part",
+        "bytes": 1441105,
+        "sha256": "6cbd7667341d5384b0888bcedd36d2d032c22c1acda82be219e304feb4bf553f"
+      }
+    ]
+  },
+  "class6-Social Science-Cultural Roots and Unity in Diversity": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 263.8,
+    "bytes": 2379405,
+    "sha256": "3ff256ab168a7d77d8eec4c432b601a758a70af78a6e5320fcbb1378bdc793e6",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-086/film-00.part",
+        "bytes": 1572864,
+        "sha256": "5e2afae7e185227c054b1be4701484c4ab39cf96bf55a364b49b38e3247609de"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-086/film-01.part",
+        "bytes": 806541,
+        "sha256": "937ca4720c9e72020d57f5443ea6f6a3c428d31a144582421e19632fde283d78"
+      }
+    ]
   }
 }
