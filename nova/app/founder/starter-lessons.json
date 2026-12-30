@@ -6860,7 +6860,7 @@
   },
   {
     "id": "class6-English-Reading comprehension",
-    "key": "g06-auto-eng-12",
+    "key": "g06-ah-v2-eng-10",
     "grade": 6,
     "subject": "English",
     "chapter": "Reading comprehension",
@@ -6877,15 +6877,16 @@
           "narration": "रीडिंग कॉम्प्रिहेंशन का मतलब केवल शब्द पढ़ लेना नहीं है। हमें समझना है कि लेखक क्या बता रहा है। पहले शीर्षक देखो और अनुमान बनाओ। फिर पूरा हिस्सा पढ़ो। आखिर में सवाल देखकर जरूरी जानकारी खोजो। हर सवाल का जवाब उसी पैराग्राफ की एक लाइन में नहीं मिलता। पूरे पाठ को पढ़ने के बाद हर शब्द का अर्थ पूछने की जरूरत नहीं होती। पहले सामान्य अर्थ समझो। फिर उन शब्दों पर ध्यान दो जिनके बिना सवाल का जवाब नहीं मिल सकता।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Read with a purpose",
-            "detail": "Preview a passage, then read for meaning."
+            "detail": "Preview a passage, then read for meaning.",
+            "picture": "book"
           },
           "pictures": [
             "book",
             "cards",
             "letter"
-          ]
+          ],
+          "visualExample": "Preview a passage, then read for meaning."
         },
         {
           "title": "An original passage",
@@ -6895,15 +6896,16 @@
           "narration": "एक नया उदाहरण सुनो। स्कूल की लाइब्रेरी में खाली कोना था। बच्चों ने वहां किताबें रखने की योजना बनाई। उन्होंने अलग विषयों की किताबों के लिए छोटे लेबल बनाए। सप्ताह के अंत में अधिक बच्चे वहां पढ़ने आए। शिक्षक ने बच्चों की योजना और सहयोग की तारीफ की। अब इसी उदाहरण को दो भागों में बांटो। शुरुआत में समस्या है खाली कोना। आगे उसका समाधान है बच्चों की योजना। इस क्रम को पहचानने से घटनाएं और मुख्य विचार याद रहते हैं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "An original passage",
-            "detail": "A school library opens a reading corner."
+            "detail": "A school library opens a reading corner.",
+            "picture": "book"
           },
           "pictures": [
             "cards",
             "letter",
             "book"
-          ]
+          ],
+          "visualExample": "A school library opens a reading corner."
         },
         {
           "title": "Literal questions",
@@ -6913,15 +6915,16 @@
           "narration": "अगर पूछा जाए कि बच्चों ने लेबल किसके लिए बनाए, जवाब सीधे अनुच्छेद में है। उन्होंने अलग विषयों की किताबों के लिए लेबल बनाए। लिटरल सवाल में जानकारी ढूंढकर अपने शब्दों में छोटा जवाब लिख सकते हो। नया तथ्य जोड़ने की जरूरत नहीं होती। अगर सवाल पूछा जाए शिक्षक ने किसकी तारीफ की, तो उत्तर में बच्चों के सहयोग और योजना का उल्लेख होगा। सीधे सवाल में सही जानकारी छोटी और स्पष्ट रखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Literal questions",
-            "detail": "Literal answers are directly stated."
+            "detail": "Literal answers are directly stated.",
+            "picture": "book"
           },
           "pictures": [
             "letter",
             "book",
             "cards"
-          ]
+          ],
+          "visualExample": "Literal answers are directly stated."
         },
         {
           "title": "Inference questions",
@@ -6931,15 +6934,16 @@
           "narration": "अगर पूछा जाए कि अधिक बच्चे कोने में क्यों आए, तो हमें संकेतों से समझना होगा। शायद किताबें ढूंढना आसान हो गया और जगह पढ़ने के लिए आकर्षक बनी। यह इन्फरेंस है। इसे पक्का तथ्य मत कहो, क्योंकि अनुच्छेद में कारण सीधे नहीं लिखा हुआ है। अगर दो अनुमान संभव हों तो वह अनुमान चुनो जिसके पीछे ज्यादा संकेत हैं। हो सकता है कि केवल नई जगह होने से बच्चे आए हों, लेकिन लेबल और योजना का संकेत भी महत्वपूर्ण है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Inference questions",
-            "detail": "Infer by combining clues and reasoning."
+            "detail": "Infer by combining clues and reasoning.",
+            "picture": "book"
           },
           "pictures": [
             "book",
             "cards",
             "letter"
-          ]
+          ],
+          "visualExample": "Infer by combining clues and reasoning."
         },
         {
           "title": "Main idea",
@@ -6949,15 +6953,16 @@
           "narration": "इस छोटे पैराग्राफ की मुख्य बात सिर्फ लेबल बनाना नहीं है। बच्चों ने मिलकर लाइब्रेरी का एक कोना पढ़ने के लिए उपयोगी बनाया। लेबल और शिक्षक की तारीफ इस मुख्य विचार के समर्थन में जानकारी हैं। मुख्य विचार ऐसा वाक्य है जो पूरे हिस्से को समेटता है। मुख्य विचार को बहुत छोटा करके लाइब्रेरी लिखना सही नहीं क्योंकि वह केवल विषय है। मुख्य विचार एक पूरा कथन होना चाहिए जो बताता है कि लाइब्रेरी में क्या बदला।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Main idea",
-            "detail": "The main idea unifies supporting details."
+            "detail": "The main idea unifies supporting details.",
+            "picture": "book"
           },
           "pictures": [
             "cards",
             "letter",
             "book"
-          ]
+          ],
+          "visualExample": "The main idea unifies supporting details."
         },
         {
           "title": "Context clues",
@@ -6967,15 +6972,16 @@
           "narration": "मान लो कॉर्नर शब्द नहीं समझ आया। आसपास खाली जगह और लाइब्रेरी की बात पढ़ो। इससे पता चलता है कि यहां किसी जगह का एक हिस्सा बताया गया है। कॉन्टेक्स्ट क्लू अर्थ का अनुमान लगाने में मदद करता है। जरूरत पड़े तो बाद में डिक्शनरी से जांचो। कॉन्टेक्स्ट का अनुमान हमेशा सही नहीं होता। किसी शब्द का कई अर्थ हो सकता है। आसपास के वाक्य और शब्द की भूमिका देखकर जांचो कि चुना गया अर्थ सही बैठता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Context clues",
-            "detail": "Use nearby words to infer unfamiliar meanings."
+            "detail": "Use nearby words to infer unfamiliar meanings.",
+            "picture": "book"
           },
           "pictures": [
             "letter",
             "book",
             "cards"
-          ]
+          ],
+          "visualExample": "Use nearby words to infer unfamiliar meanings."
         },
         {
           "title": "Evidence",
@@ -6985,15 +6991,16 @@
           "narration": "जवाब में कारण या उदाहरण देना हो तो वही जानकारी चुनो जो सवाल से जुड़ी हो। जैसे सहयोग का प्रमाण है कि बच्चों ने मिलकर योजना बनाई और लेबल तैयार किए। पूरे पैराग्राफ को कॉपी करने की जरूरत नहीं है। सही संकेत का छोटा उल्लेख काफी है। एविडेंस चुनने के बाद एक कारण जोड़ो कि वह तुम्हारे जवाब का समर्थन कैसे करता है। इससे उत्तर केवल शब्दों की नकल नहीं रह जाता बल्कि समझ की बात दिखाता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Evidence",
-            "detail": "Support an answer with relevant textual information."
+            "detail": "Support an answer with relevant textual information.",
+            "picture": "book"
           },
           "pictures": [
             "book",
             "cards",
             "letter"
-          ]
+          ],
+          "visualExample": "Support an answer with relevant textual information."
         },
         {
           "title": "Check your answer",
@@ -7003,15 +7010,16 @@
           "narration": "सवाल के पहले शब्द पर ध्यान दो। हू व्यक्ति पूछता है, व्हेन समय पूछता है और व्हाई कारण पूछता है। जवाब लिखने के बाद पढ़ो कि क्या वह सच में वही जानकारी देता है। अगर जवाब बहुत लंबा है तो गैर जरूरी बात हटाकर सही वाक्य रहने दो। आखिरी बार जवाब पढ़कर देखो कि कोई जरूरी जानकारी छूट तो नहीं गई। स्पेलिंग और वाक्य के अंत में विराम चिन्ह भी जांचो। इससे उत्तर पढ़ने वाले के लिए साफ हो जाता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Check your answer",
-            "detail": "Respond to the question rather than copying the whole passage."
+            "detail": "Respond to the question rather than copying the whole passage.",
+            "picture": "book"
           },
           "pictures": [
             "cards",
             "letter",
             "book"
-          ]
+          ],
+          "visualExample": "Respond to the question rather than copying the whole passage."
         },
         {
           "title": "Try a second passage",
@@ -7021,15 +7029,16 @@
           "narration": "एक और छोटा मौलिक पैराग्राफ सुनो। सुबह मीरा ने स्कूल के पौधों के पास सूखी मिट्टी देखी। उसने शिक्षक को बताया। शिक्षक की मदद से कक्षा ने पानी देने का समय तय किया। कुछ दिन बाद बच्चों ने पौधों में नए पत्ते देखे। अब सवाल है कि मीरा ने सुबह क्या देखा? इसका सीधा उत्तर सूखी मिट्टी है। अगला सवाल है कि कक्षा ने साथ मिलकर काम किया इसका प्रमाण क्या है? बच्चों ने शिक्षक की मदद से पानी देने का समय तय किया। अगर पूछा जाए कि मीरा किस तरह की छात्रा लगती है, तो ध्यान देने वाली कह सकते हैं क्योंकि उसने समस्या पहचानी और शिक्षक को बताया। यह एक इन्फरेंस है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Try a second passage",
-            "detail": "Find explicit details and make a supported inference."
+            "detail": "Find explicit details and make a supported inference.",
+            "picture": "book"
           },
           "pictures": [
             "book",
             "cards",
             "letter"
-          ]
+          ],
+          "visualExample": "Find explicit details and make a supported inference."
         },
         {
           "title": "Practice 1",
@@ -7039,9 +7048,9 @@
           "narration": "अलग विषयों की किताबों के लिए। यह सीधा उत्तर अनुच्छेद में बताया गया है। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Practice 1",
-            "detail": "Books grouped by subject."
+            "detail": "Books grouped by subject.",
+            "picture": "book"
           },
           "pictures": [
             "book",
@@ -7057,7 +7066,8 @@
           "quiz": {
             "question": "What did students label?",
             "answer": "Books grouped by subject."
-          }
+          },
+          "visualExample": "Books grouped by subject."
         },
         {
           "title": "Practice 2",
@@ -7067,9 +7077,9 @@
           "narration": "बच्चों ने मिलकर पढ़ने का उपयोगी कोना बनाया। बाकी विवरण इसी विचार का समर्थन करते हैं। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Practice 2",
-            "detail": "Students worked together to make a useful reading corner."
+            "detail": "Students worked together to make a useful reading corner.",
+            "picture": "book"
           },
           "pictures": [
             "cards",
@@ -7085,7 +7095,8 @@
           "quiz": {
             "question": "What is the passage's main idea?",
             "answer": "Students worked together to make a useful reading corner."
-          }
+          },
+          "visualExample": "Students worked together to make a useful reading corner."
         },
         {
           "title": "Practice 3",
@@ -7095,9 +7106,9 @@
           "narration": "संभव है किताबें ढूंढना आसान हो गया हो और जगह पढ़ने के लिए अच्छी लगी हो। यह अनुमान है। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Practice 3",
-            "detail": "The corner may have made books easier to find and reading more inviting."
+            "detail": "The corner may have made books easier to find and reading more inviting.",
+            "picture": "book"
           },
           "pictures": [
             "letter",
@@ -7113,7 +7124,8 @@
           "quiz": {
             "question": "Why might more students visit?",
             "answer": "The corner may have made books easier to find and reading more inviting."
-          }
+          },
+          "visualExample": "The corner may have made books easier to find and reading more inviting."
         },
         {
           "title": "Recap and revision",
@@ -7123,15 +7135,16 @@
           "narration": "आज हमने अनुच्छेद को उद्देश्य से पढ़ा। लिटरल सवाल और इन्फरेंस में फर्क जाना। मुख्य विचार, सपोर्टिंग डिटेल, कॉन्टेक्स्ट क्लू और एविडेंस का अभ्यास किया। उत्तर को सवाल के प्रकार से मिलाकर जांचना भी सीख लिया। अब स्क्रीन के मुख्य बिंदुओं को देखकर अपनी नोटबुक में तीन जरूरी शब्द और उनके अर्थ लिखो। फिर आज के पाठ से एक ऐसा विचार चुनो जिसे तुम किसी दोस्त को समझा सकते हो। बिना वीडियो देखे दो वाक्य बोलकर अपनी समझ जांचो। अगर किसी शब्द का अर्थ साफ नहीं है तो नोट्स खोलकर उसे फिर पढ़ो। पाठ के अभ्यास सवाल अपने शब्दों में हल करो। मूल पाठ को साथ में पढ़ना मत भूलना।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Recap and revision",
-            "detail": "Recall the key ideas and complete the practice."
+            "detail": "Recall the key ideas and complete the practice.",
+            "picture": "book"
           },
           "pictures": [
             "book",
             "cards",
             "letter"
-          ]
+          ],
+          "visualExample": "Recall the key ideas and complete the practice."
         }
       ],
       "study": {
@@ -11098,7 +11111,7 @@
   },
   {
     "id": "class6-English-Story and character analysis",
-    "key": "g06-auto-eng-21",
+    "key": "g06-ah-v2-eng-22",
     "grade": 6,
     "subject": "English",
     "chapter": "Story and character analysis",
@@ -11115,9 +11128,9 @@
           "narration": "कहानी की सेटिंग वह जगह और समय है जहां घटनाएं होती हैं। स्कूल, घर या बगीचा जगह हो सकती है। सुबह, छुट्टी या बरसात का दिन समय या परिस्थिति हो सकती है। सेटिंग कहानी के किरदारों के फैसलों को प्रभावित कर सकती है। अब स्क्रीन पर दिए छोटे उदाहरण को ध्यान से पढ़ो। पहले अपना अनुमान बनाओ कि उसमें कौन सी बात समझाई जा रही है। फिर अभी बताए हुए नियम से उसे मिलाओ। इस तुलना से परिभाषा का वास्तविक उपयोग समझ आता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Setting",
-            "detail": "Setting tells when and where a story happens."
+            "detail": "Setting tells when and where a story happens.",
+            "picture": "book"
           },
           "pictures": [
             "story-path",
@@ -11134,9 +11147,9 @@
           "narration": "प्लॉट केवल घटनाओं की सूची नहीं है। घटनाएं कैसे जुड़ती हैं यह समझना है। शुरुआत में परिस्थिति, बीच में समस्या और आगे उसके समाधान की दिशा दिख सकती है। कहानी पढ़ते समय फर्स्ट, नेक्स्ट और फाइनली के रूप में घटनाओं का क्रम नोट कर सकते हो। अपने नोटबुक में दो अलग उदाहरण लिखकर उनके बीच का फर्क बताओ। सिर्फ शब्द की पहचान नहीं, उसकी वजह भी लिखने की कोशिश करो। यदि उदाहरण बदल जाए तो जांचो कि वही नियम उस नए वाक्य में सही बैठता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Plot and sequence",
-            "detail": "Plot is the meaningful sequence of story events."
+            "detail": "Plot is the meaningful sequence of story events.",
+            "picture": "book"
           },
           "pictures": [
             "dialogue",
@@ -11153,9 +11166,9 @@
           "narration": "कहानी में किसी छात्र की नोटबुक खो जाना एक समस्या हो सकती है। कभी दो किरदारों का मतभेद होता है, कभी कोई किरदार अपने डर या चुनाव से जूझता है। कॉन्फ्लिक्ट कहानी की दिशा तय करने में मदद करता है। उसे केवल झगड़ा समझना जरूरी नहीं है। एक मिनट के लिए सोचो कि तुम्हें यह बात किसी छोटे विद्यार्थी को समझानी है। लंबी परिभाषा की जगह सरल उदाहरण चुनो और बताओ कि कौन सी बात उसे सही बनाती है। अपने उदाहरण को स्क्रीन के उदाहरण से मिलाकर देखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Conflict",
-            "detail": "Conflict is a problem or struggle."
+            "detail": "Conflict is a problem or struggle.",
+            "picture": "book"
           },
           "pictures": [
             "book",
@@ -11172,9 +11185,9 @@
           "narration": "अगर मीरा अपने दोस्त की मदद करती है तो कारण उसके दोस्त की चिंता हो सकती है। लेकिन बिना संकेत के तय मत करो कि हर किरदार क्या सोच रहा है। कहानी में उसके काम, बातचीत और विचार पढ़ो। मोटिवेशन को टेक्स्ट के उचित संकेत से जोड़ो। इस उदाहरण को पढ़ते हुए पहले पूरे वाक्य का अर्थ समझो। फिर जरूरी शब्दों या हिस्सों पर ध्यान दो। कोई छोटा बदलाव करने पर अर्थ या व्याकरण बदलता है या नहीं, यह जांचने से तुम्हारी समझ और मजबूत होगी।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Motivation",
-            "detail": "Motivation explains why a character acts."
+            "detail": "Motivation explains why a character acts.",
+            "picture": "book"
           },
           "pictures": [
             "story-path",
@@ -11191,9 +11204,9 @@
           "narration": "किसी को हेल्पफुल कहना एक ट्रेट है। अगर उसने किसी सहपाठी को नोट्स समझाए, वह एविडेंस बन सकता है। केवल हेल्पफुल लिखने के बजाय बताओ कि किस काम से यह गुण दिखाई देता है। एक किरदार में कई गुण और अलग परिस्थितियों में अलग व्यवहार हो सकते हैं। अब अपने आसपास से मिलता हुआ एक नया वाक्य या स्थिति सोचो। उसे पहले बताए नियम से जांचो। किताब के उदाहरण को केवल याद कर लेने की बजाय अपने बनाए उदाहरण के साथ प्रयोग करना अधिक उपयोगी होता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Character traits",
-            "detail": "Describe a trait using evidence from actions or dialogue."
+            "detail": "Describe a trait using evidence from actions or dialogue.",
+            "picture": "book"
           },
           "pictures": [
             "dialogue",
@@ -11210,9 +11223,9 @@
           "narration": "आई वॉक्ड टू स्कूल में कहानी बोलने वाला खुद के अनुभव से बताता है। मीरा वॉक्ड टू स्कूल में तीसरे व्यक्ति का वर्णन है। पॉइंट ऑफ व्यू तय कर सकता है कि पाठक को कौन सी जानकारी और किस किरदार की सोच पता चलती है। इस अवधारणा का उपयोग करते समय अक्सर दो विकल्प सही जैसे लग सकते हैं। पहले वाक्य का उद्देश्य और संदर्भ समझो। फिर सबसे उपयुक्त विकल्प चुनकर उसकी वजह बताओ। सही उत्तर के साथ स्पष्ट कारण रखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Point of view",
-            "detail": "First person uses I; third person can use names, he, she or they."
+            "detail": "First person uses I; third person can use names, he, she or they.",
+            "picture": "book"
           },
           "pictures": [
             "book",
@@ -11229,9 +11242,9 @@
           "narration": "अगर खोई नोटबुक मिल जाती है तो समस्या हल हो सकती है। कुछ कहानियों में पूरी समस्या हल नहीं होती लेकिन किरदार नया दृष्टिकोण सीखता है। अंत पढ़कर सोचो कि शुरुआत की समस्या में क्या बदलाव आया। रिजॉल्यूशन के बारे में अनुमान और घटना अलग रखो। स्क्रीन के उदाहरण को नोटबुक में लिखने के बाद उसमें एक छोटा बदलाव करके नया उदाहरण बनाओ। ध्यान दो कि नया उदाहरण पहले जैसा नियम दिखाता है या अलग अवधारणा। यदि गलती आए तो मूल नियम दोबारा पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Resolution",
-            "detail": "A resolution shows how the central conflict develops or ends."
+            "detail": "A resolution shows how the central conflict develops or ends.",
+            "picture": "book"
           },
           "pictures": [
             "story-path",
@@ -11248,9 +11261,9 @@
           "narration": "फ्रेंडशिप टॉपिक हो सकता है। सच्चे दोस्त जरूरत पर सहयोग करते हैं एक थीम हो सकती है। थीम को किरदार की हरकत और कहानी की घटना से जोड़ो। ऐसा न हो कि कहानी किसी और मुद्दे पर है और हम हर बार दोस्ती की थीम लिख दें। अब आज की इस स्किल का एक छोटा चेक करो। बिना स्क्रीन देखे अपने शब्दों में नियम समझाने की कोशिश करो। फिर स्क्रीन पर वापस देखकर जांचो कि कोई जरूरी बात छूट गई है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Theme and evidence",
-            "detail": "A theme is a larger idea developed through a story."
+            "detail": "A theme is a larger idea developed through a story.",
+            "picture": "book"
           },
           "pictures": [
             "dialogue",
@@ -11267,9 +11280,9 @@
           "narration": "एक नई छोटी कहानी सुनो। सुबह स्कूल में आरव अपनी नोटबुक घर भूल गया। वह क्लास में परेशान था। मीरा ने उसे अपने नोट्स दिखाए और बाद में छूटा हुआ काम समझाने का प्रस्ताव दिया। आरव ने धन्यवाद कहा और अगले दिन अपना काम पूरा किया। अब सेटिंग स्कूल है। समस्या नोटबुक भूलना है। मीरा का काम उसे सहयोग देना है। इससे हेल्पफुल ट्रेट का संकेत मिलता है। समस्या का समाधान आरव के अपना काम पूरा करने में दिखाई देता है। एक संभावित थीम है कि सहयोग विद्यार्थियों को मुश्किल से आगे बढ़ने में मदद करता है। इस थीम का प्रमाण कहानी की घटना है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "An original story",
-            "detail": "Analyse a student helping a classmate."
+            "detail": "Analyse a student helping a classmate.",
+            "picture": "book"
           },
           "pictures": [
             "story-path",
@@ -11286,9 +11299,9 @@
           "narration": "कहानी कब और कहां होती है। जैसे स्कूल में सुबह का दृश्य। सेटिंग केवल लोकेशन नहीं, समय और परिस्थिति भी हो सकती है। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Practice 1",
-            "detail": "The time and place of a story."
+            "detail": "The time and place of a story.",
+            "picture": "book"
           },
           "pictures": [
             "story-path",
@@ -11304,7 +11317,8 @@
           "quiz": {
             "question": "What is setting?",
             "answer": "The time and place of a story."
-          }
+          },
+          "visualExample": "The time and place of a story."
         },
         {
           "title": "Practice 2",
@@ -11314,9 +11328,9 @@
           "narration": "हेल्पफुल। उसने दूसरे विद्यार्थी को सहायता दी, यह व्यवहार एक सबूत है। सिर्फ एक ट्रेट लिखने के बजाय उसके काम का उदाहरण देना बेहतर है। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Practice 2",
-            "detail": "Helpful, supported by the action."
+            "detail": "Helpful, supported by the action.",
+            "picture": "book"
           },
           "pictures": [
             "story-path",
@@ -11332,7 +11346,8 @@
           "quiz": {
             "question": "Which trait fits a student sharing notes?",
             "answer": "Helpful, supported by the action."
-          }
+          },
+          "visualExample": "Helpful, supported by the action."
         },
         {
           "title": "Practice 3",
@@ -11342,9 +11357,9 @@
           "narration": "किरदार कोई काम क्यों करता है, उसका कारण या लक्ष्य। कहानी के संकेतों से इसे समझो। बिना आधार के कोई कारण मत बनाओ। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Practice 3",
-            "detail": "The reason behind a character's action."
+            "detail": "The reason behind a character's action.",
+            "picture": "book"
           },
           "pictures": [
             "story-path",
@@ -11360,7 +11375,8 @@
           "quiz": {
             "question": "What is motivation?",
             "answer": "The reason behind a character's action."
-          }
+          },
+          "visualExample": "The reason behind a character's action."
         },
         {
           "title": "Practice 4",
@@ -11370,9 +11386,9 @@
           "narration": "नहीं। लेखक एक काल्पनिक किरदार को अपनी आवाज देकर कहानी सुना सकता है। नैरेटर और लेखक में फर्क रखना जरूरी है। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Practice 4",
-            "detail": "No. The narrator can be a fictional character."
+            "detail": "No. The narrator can be a fictional character.",
+            "picture": "book"
           },
           "pictures": [
             "story-path",
@@ -11388,7 +11404,8 @@
           "quiz": {
             "question": "Does an I-narrator always mean the author?",
             "answer": "No. The narrator can be a fictional character."
-          }
+          },
+          "visualExample": "No. The narrator can be a fictional character."
         },
         {
           "title": "Recap and revision",
@@ -11398,9 +11415,9 @@
           "narration": "अब पूरे लेसन का छोटा रिवीजन करो। स्क्रीन पर दिख रहे मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के लिए एक अपना उदाहरण बनाओ और बताओ कि वह उस नियम से कैसे जुड़ा है। आज के नोट्स में मुश्किल शब्दों के अर्थ भी लिखो। प्रैक्टिस सवाल हल करके अपने मुकाबले में खुद की समझ बढ़ाओ। यदि कोई जवाब गलत हुआ है तो सिर्फ सही उत्तर मत रटो, उसका कारण समझो। फिर अपने स्कूल की निर्धारित किताब से संबंधित अभ्यास पढ़कर उन्हें हल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Revision checklist",
-            "detail": "Recall • Apply • Check"
+            "detail": "Recall • Apply • Check",
+            "picture": "book"
           },
           "pictures": [
             "story-path",
@@ -15542,7 +15559,7 @@
   },
   {
     "id": "class6-Science-Materials Around Us",
-    "key": "g06-auto-sci-05",
+    "key": "g06-ah-v2-sci-06",
     "grade": 6,
     "subject": "Science",
     "chapter": "Materials Around Us",
@@ -15559,9 +15576,9 @@
           "narration": "टेबल एक ऑब्जेक्ट है और वह लकड़ी, मेटल या प्लास्टिक जैसे मटेरियल से बन सकती है। एक ही मटेरियल से कई वस्तुएं बन सकती हैं। वस्तु का नाम और मटेरियल का नाम अलग रखना सीखो। इससे हम समझ पाते हैं कि कोई वस्तु कैसे बनाई गई है। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "materials",
             "main": "Objects and materials",
-            "detail": "Objects are made from materials with different properties."
+            "detail": "Objects are made from materials with different properties.",
+            "picture": "materials"
           },
           "pictures": [
             "materials",
@@ -15578,9 +15595,9 @@
           "narration": "कुछ मेटल की सतह चमकदार हो सकती है। लकड़ी और कागज की सतह सामान्य तौर पर अलग दिखती है। चमक का मतलब हमेशा मेटल ही नहीं होता। सतह की हालत, पॉलिश या रोशनी भी असर कर सकती है। केवल देखकर अंतिम पहचान तय नहीं करो। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "materials",
             "main": "Appearance and lustre",
-            "detail": "Some materials have shiny surfaces; others are dull."
+            "detail": "Some materials have shiny surfaces; others are dull.",
+            "picture": "materials"
           },
           "pictures": [
             "transparency",
@@ -15597,9 +15614,9 @@
           "narration": "पत्थर और स्पंज को सोचो। स्पंज आसानी से दब सकता है, पत्थर सामान्य दबाव से नहीं। हार्डनेस की जांच अलग तरीकों से हो सकती है। कांच जैसी भंगुर वस्तु को तोड़कर टेस्ट मत करो। स्कूल में सुरक्षित उदाहरण और शिक्षक का मार्गदर्शन उपयोग करो। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "materials",
             "main": "Hardness and softness",
-            "detail": "Hardness describes resistance to scratching or deformation in context."
+            "detail": "Hardness describes resistance to scratching or deformation in context.",
+            "picture": "materials"
           },
           "pictures": [
             "mixture",
@@ -15616,9 +15633,9 @@
           "narration": "चीनी पानी में घुल सकती है जबकि साफ रेत सामान्य तौर पर नीचे रह जाती है। घुलना और गायब हो जाना एक ही बात नहीं है। घुले पदार्थ का मिश्रण में होना जारी रहता है। अनजान पदार्थ को चखकर या मिलाकर जांच करना सुरक्षित नहीं है। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "materials",
             "main": "Solubility in water",
-            "detail": "Some substances dissolve in water; others do not visibly dissolve."
+            "detail": "Some substances dissolve in water; others do not visibly dissolve.",
+            "picture": "materials"
           },
           "pictures": [
             "materials",
@@ -15635,9 +15652,9 @@
           "narration": "साफ कांच से सामान्य तौर पर स्पष्ट देख सकते हैं। कुछ फ्रॉस्टेड शीट से रोशनी आती है लेकिन तस्वीर साफ नहीं दिखती। लकड़ी की ठोस शीट से सामान्य रोशनी नहीं गुजरती। इन्हें ट्रांसपेरेंट, ट्रांसलूसेंट और ओपेक के उदाहरण से समझ सकते हैं। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "materials",
             "main": "Transparency",
-            "detail": "Transparent, translucent and opaque describe light transmission."
+            "detail": "Transparent, translucent and opaque describe light transmission.",
+            "picture": "materials"
           },
           "pictures": [
             "transparency",
@@ -15654,9 +15671,9 @@
           "narration": "लकड़ी का टुकड़ा कई बार पानी पर तैर सकता है और लोहे का ठोस टुकड़ा डूब सकता है। लेकिन मेटल की नाव अपने आकार से पानी में तैर सकती है। इसलिए केवल मटेरियल का नाम देखकर हर वस्तु की स्थिति तय नहीं की जा सकती। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "materials",
             "main": "Float and sink",
-            "detail": "Floating depends on material, shape and overall density."
+            "detail": "Floating depends on material, shape and overall density.",
+            "picture": "materials"
           },
           "pictures": [
             "mixture",
@@ -15673,9 +15690,9 @@
           "narration": "खिड़की में ऐसा मटेरियल उपयोग होता है जो रोशनी गुजरने दे सकता है। छाते के लिए ऐसा मटेरियल काम आता है जो पानी से बचाने में मदद करे। बर्तन के मटेरियल में गर्मी और सुरक्षा के गुण देखे जाते हैं। आवश्यकता जानकर सही प्रॉपर्टी चुनना जरूरी है। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "materials",
             "main": "Choose by property",
-            "detail": "Material selection depends on function and safety."
+            "detail": "Material selection depends on function and safety.",
+            "picture": "materials"
           },
           "pictures": [
             "materials",
@@ -15692,9 +15709,9 @@
           "narration": "किसी ग्रुप में वस्तुओं को उनके पदार्थ या गुण के आधार पर रख सकते हैं। एक वस्तु एक से ज्यादा ग्रुप में आ सकती है। जैसे कोई शीट चमकदार भी हो और ओपेक भी। पहले तय करो कि किस प्रॉपर्टी के आधार पर तुलना कर रहे हो। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "materials",
             "main": "Classifying responsibly",
-            "detail": "Group materials by an observed, relevant property."
+            "detail": "Group materials by an observed, relevant property.",
+            "picture": "materials"
           },
           "pictures": [
             "transparency",
@@ -15711,9 +15728,9 @@
           "narration": "कल्पना करो स्कूल को ऐसी खिड़की चाहिए जिससे अंदर रोशनी आए और बाहर का दृश्य दिखे। हम ट्रांसपेरेंसी को जरूरी गुण मानते हैं। फिर सुरक्षा और मजबूती भी देखनी होगी। दूसरी जरूरत है एक ऐसी फाइल जिसमें कागज सुरक्षित रहें। वहां फ्लेक्सिबिलिटी और पानी से कुछ सुरक्षा उपयोगी हो सकती है। दोनों वस्तुओं के लिए एक ही मटेरियल जरूरी नहीं है। इस उदाहरण में हमने पहले जरूरत पहचानी, फिर गुणों से उसका संबंध बनाया। अपने नोटबुक में ऑब्जेक्ट, जरूरी गुण और संभावित मटेरियल लिखकर तीन उदाहरण बना सकते हो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "materials",
             "main": "Choose material for a task",
-            "detail": "Explain which properties suit a particular object."
+            "detail": "Explain which properties suit a particular object.",
+            "picture": "materials"
           },
           "pictures": [
             "materials",
@@ -15730,9 +15747,9 @@
           "narration": "ट्रांसपेरेंसी। इससे सामान्य रोशनी अच्छी तरह गुजर सकती है और वस्तु स्पष्ट दिखती है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "materials",
             "main": "Practice 1",
-            "detail": "Transparency."
+            "detail": "Transparency.",
+            "picture": "materials"
           },
           "pictures": [
             "materials",
@@ -15748,7 +15765,8 @@
           "quiz": {
             "question": "What material property lets you see clearly through glass?",
             "answer": "Transparency."
-          }
+          },
+          "visualExample": "Transparency."
         },
         {
           "title": "Practice 2",
@@ -15758,9 +15776,9 @@
           "narration": "नहीं। उदाहरण में चीनी घुलकर सॉल्यूशन का हिस्सा बनती है। वह केवल अलग दानों के रूप में दिखाई नहीं देती। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "materials",
             "main": "Practice 2",
-            "detail": "No; it is present in the solution."
+            "detail": "No; it is present in the solution.",
+            "picture": "materials"
           },
           "pictures": [
             "materials",
@@ -15776,7 +15794,8 @@
           "quiz": {
             "question": "Does dissolving mean the substance stops existing?",
             "answer": "No; it is present in the solution."
-          }
+          },
+          "visualExample": "No; it is present in the solution."
         },
         {
           "title": "Practice 3",
@@ -15786,9 +15805,9 @@
           "narration": "उसकी बनावट और कुल डेंसिटी के कारण वह पानी को हटाकर तैर सकती है। केवल मेटल का नाम देखकर फैसला करना ठीक नहीं है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "materials",
             "main": "Practice 3",
-            "detail": "Its shape and overall density help it displace water."
+            "detail": "Its shape and overall density help it displace water.",
+            "picture": "materials"
           },
           "pictures": [
             "materials",
@@ -15804,7 +15823,8 @@
           "quiz": {
             "question": "Why might a metal boat float?",
             "answer": "Its shape and overall density help it displace water."
-          }
+          },
+          "visualExample": "Its shape and overall density help it displace water."
         },
         {
           "title": "Practice 4",
@@ -15814,9 +15834,9 @@
           "narration": "कप एक ऑब्जेक्ट है। ग्लास या स्टील उसका मटेरियल हो सकता है। एक मटेरियल से कई ऑब्जेक्ट बन सकते हैं। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "materials",
             "main": "Practice 4",
-            "detail": "An object is a thing; a material is what it is made from."
+            "detail": "An object is a thing; a material is what it is made from.",
+            "picture": "materials"
           },
           "pictures": [
             "materials",
@@ -15832,7 +15852,8 @@
           "quiz": {
             "question": "What is the difference between an object and a material?",
             "answer": "An object is a thing; a material is what it is made from."
-          }
+          },
+          "visualExample": "An object is a thing; a material is what it is made from."
         },
         {
           "title": "Recap and revision",
@@ -15842,9 +15863,9 @@
           "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "materials",
             "main": "Revision checklist",
-            "detail": "Recall • Explain • Check"
+            "detail": "Recall • Explain • Check",
+            "picture": "materials"
           },
           "pictures": [
             "materials",
@@ -27533,12 +27554,12 @@
   },
   {
     "id": "class6-Mathematics-Lines and Angles",
-    "key": "g06-auto-math-02",
+    "key": "g06-ah-v2-math-02",
     "grade": 6,
     "subject": "Mathematics",
     "chapter": "Lines and Angles",
     "topic": "Lines and Angles",
-    "targetSeconds": 420,
+    "targetSeconds": 660,
     "story": {
       "title": "Lines and Angles",
       "scenes": [
@@ -27562,6 +27583,46 @@
           "visualExample": "Line ↔  |  Ray →  |  Segment AB"
         },
         {
+          "title": "Worked example 1A",
+          "points": [
+            "AB with two endpoints",
+            "Line segment"
+          ],
+          "narration": "दो निश्चित एंड पॉइंट सोचो। ए और बी के बीच सीधी रेखा खींचो और दोनों सिरों पर बिंदु बनाओ। यह लाइन सेगमेंट है। यदि एक सिरा आगे बिना अंत चलता है तो रे होती है। दोनों तरफ बढ़े तो लाइन है। लंबाई केवल सेगमेंट की सीमित होती है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "angle",
+            "main": "AB with two endpoints",
+            "detail": "Line segment"
+          },
+          "pictures": [
+            "angle",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "AB with two endpoints → Line segment"
+        },
+        {
+          "title": "Worked example 1B",
+          "points": [
+            "AB with two endpoints",
+            "Line segment"
+          ],
+          "narration": "दो निश्चित एंड पॉइंट सोचो। ए और बी के बीच सीधी रेखा खींचो और दोनों सिरों पर बिंदु बनाओ। यह लाइन सेगमेंट है। यदि एक सिरा आगे बिना अंत चलता है तो रे होती है। दोनों तरफ बढ़े तो लाइन है। लंबाई केवल सेगमेंट की सीमित होती है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "angle",
+            "main": "AB with two endpoints",
+            "detail": "Line segment"
+          },
+          "pictures": [
+            "angle",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "AB with two endpoints → Line segment"
+        },
+        {
           "title": "Angle and vertex",
           "points": [
             "Two rays meet at a vertex"
@@ -27579,6 +27640,46 @@
             "pencil"
           ],
           "visualExample": "Two rays meet at a vertex"
+        },
+        {
+          "title": "Worked example 2A",
+          "points": [
+            "65° angle: type?",
+            "Acute"
+          ],
+          "narration": "दोनों रेज के बीच खुलाव को डिग्री में मापते हैं। पैंसठ डिग्री को नब्बे डिग्री से तुलना करो। यहाँ यह एक्यूट आंगल है। रेज कितनी लंबी बनाई गई हैं उससे माप नहीं बदलता। कागज पर राइट आंगल बनाकर उसके साथ इस आंगल की तुलना करो। सीधे आंगल में एक सौ अस्सी डिग्री होते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "angle",
+            "main": "65° angle: type?",
+            "detail": "Acute"
+          },
+          "pictures": [
+            "angle",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "65° angle: type? → Acute"
+        },
+        {
+          "title": "Worked example 2B",
+          "points": [
+            "90° angle: type?",
+            "Right"
+          ],
+          "narration": "दोनों रेज के बीच खुलाव को डिग्री में मापते हैं। नब्बे डिग्री को नब्बे डिग्री से तुलना करो। यहाँ यह राइट आंगल है। रेज कितनी लंबी बनाई गई हैं उससे माप नहीं बदलता। कागज पर राइट आंगल बनाकर उसके साथ इस आंगल की तुलना करो। सीधे आंगल में एक सौ अस्सी डिग्री होते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "angle",
+            "main": "90° angle: type?",
+            "detail": "Right"
+          },
+          "pictures": [
+            "angle",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "90° angle: type? → Right"
         },
         {
           "title": "Types of angles",
@@ -27600,6 +27701,46 @@
           "visualExample": "45° acute | 90° right | 120° obtuse"
         },
         {
+          "title": "Worked example 3A",
+          "points": [
+            "90° angle: type?",
+            "Right"
+          ],
+          "narration": "दोनों रेज के बीच खुलाव को डिग्री में मापते हैं। नब्बे डिग्री को नब्बे डिग्री से तुलना करो। यहाँ यह राइट आंगल है। रेज कितनी लंबी बनाई गई हैं उससे माप नहीं बदलता। कागज पर राइट आंगल बनाकर उसके साथ इस आंगल की तुलना करो। सीधे आंगल में एक सौ अस्सी डिग्री होते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "angle",
+            "main": "90° angle: type?",
+            "detail": "Right"
+          },
+          "pictures": [
+            "angle",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "90° angle: type? → Right"
+        },
+        {
+          "title": "Worked example 3B",
+          "points": [
+            "110° angle: type?",
+            "Obtuse"
+          ],
+          "narration": "दोनों रेज के बीच खुलाव को डिग्री में मापते हैं। एक सौ दस डिग्री को नब्बे डिग्री से तुलना करो। यहाँ यह ऑब्ट्यूज आंगल है। रेज कितनी लंबी बनाई गई हैं उससे माप नहीं बदलता। कागज पर राइट आंगल बनाकर उसके साथ इस आंगल की तुलना करो। सीधे आंगल में एक सौ अस्सी डिग्री होते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "angle",
+            "main": "110° angle: type?",
+            "detail": "Obtuse"
+          },
+          "pictures": [
+            "angle",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "110° angle: type? → Obtuse"
+        },
+        {
           "title": "Using a protractor",
           "points": [
             "Align centre and baseline"
@@ -27617,6 +27758,46 @@
             "pencil"
           ],
           "visualExample": "Align centre and baseline"
+        },
+        {
+          "title": "Worked example 4A",
+          "points": [
+            "Construct 110°",
+            "Centre → baseline → mark 110°"
+          ],
+          "narration": "पहले एक रे बनाओ। प्रोट्रैक्टर का सेंटर उसके शुरुआती बिंदु पर रखो और शून्य वाली लाइन रे के साथ मिलाओ। सही स्केल पर एक सौ दस डिग्री का निशान लगाओ। शुरुआती बिंदु से निशान तक दूसरी रे बनाओ। प्रोट्रैक्टर हटाकर आंगल की दिशा और माप दोबारा जांचो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "angle",
+            "main": "Construct 110°",
+            "detail": "Centre → baseline → mark 110°"
+          },
+          "pictures": [
+            "angle",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Construct 110° → Centre → baseline → mark 110°"
+        },
+        {
+          "title": "Worked example 4B",
+          "points": [
+            "Construct 145°",
+            "Centre → baseline → mark 145°"
+          ],
+          "narration": "पहले एक रे बनाओ। प्रोट्रैक्टर का सेंटर उसके शुरुआती बिंदु पर रखो और शून्य वाली लाइन रे के साथ मिलाओ। सही स्केल पर एक सौ पैंतालीस डिग्री का निशान लगाओ। शुरुआती बिंदु से निशान तक दूसरी रे बनाओ। प्रोट्रैक्टर हटाकर आंगल की दिशा और माप दोबारा जांचो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "angle",
+            "main": "Construct 145°",
+            "detail": "Centre → baseline → mark 145°"
+          },
+          "pictures": [
+            "angle",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Construct 145° → Centre → baseline → mark 145°"
         },
         {
           "title": "Compare angles",
@@ -27638,6 +27819,46 @@
           "visualExample": "30° < 60° < 90°"
         },
         {
+          "title": "Worked example 5A",
+          "points": [
+            "145° angle: type?",
+            "Obtuse"
+          ],
+          "narration": "दोनों रेज के बीच खुलाव को डिग्री में मापते हैं। एक सौ पैंतालीस डिग्री को नब्बे डिग्री से तुलना करो। यहाँ यह ऑब्ट्यूज आंगल है। रेज कितनी लंबी बनाई गई हैं उससे माप नहीं बदलता। कागज पर राइट आंगल बनाकर उसके साथ इस आंगल की तुलना करो। सीधे आंगल में एक सौ अस्सी डिग्री होते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "angle",
+            "main": "145° angle: type?",
+            "detail": "Obtuse"
+          },
+          "pictures": [
+            "angle",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "145° angle: type? → Obtuse"
+        },
+        {
+          "title": "Worked example 5B",
+          "points": [
+            "180° angle: type?",
+            "Straight"
+          ],
+          "narration": "दोनों रेज के बीच खुलाव को डिग्री में मापते हैं। एक सौ अस्सी डिग्री को नब्बे डिग्री से तुलना करो। यहाँ यह स्ट्रेट आंगल है। रेज कितनी लंबी बनाई गई हैं उससे माप नहीं बदलता। कागज पर राइट आंगल बनाकर उसके साथ इस आंगल की तुलना करो। सीधे आंगल में एक सौ अस्सी डिग्री होते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "angle",
+            "main": "180° angle: type?",
+            "detail": "Straight"
+          },
+          "pictures": [
+            "angle",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "180° angle: type? → Straight"
+        },
+        {
           "title": "Draw an angle",
           "points": [
             "Draw a ray, mark 60°, join"
@@ -27655,6 +27876,46 @@
             "pencil"
           ],
           "visualExample": "Draw a ray, mark 60°, join"
+        },
+        {
+          "title": "Worked example 6A",
+          "points": [
+            "Construct 180°",
+            "Centre → baseline → mark 180°"
+          ],
+          "narration": "पहले एक रे बनाओ। प्रोट्रैक्टर का सेंटर उसके शुरुआती बिंदु पर रखो और शून्य वाली लाइन रे के साथ मिलाओ। सही स्केल पर एक सौ अस्सी डिग्री का निशान लगाओ। शुरुआती बिंदु से निशान तक दूसरी रे बनाओ। प्रोट्रैक्टर हटाकर आंगल की दिशा और माप दोबारा जांचो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "angle",
+            "main": "Construct 180°",
+            "detail": "Centre → baseline → mark 180°"
+          },
+          "pictures": [
+            "angle",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Construct 180° → Centre → baseline → mark 180°"
+        },
+        {
+          "title": "Worked example 6B",
+          "points": [
+            "Construct 25°",
+            "Centre → baseline → mark 25°"
+          ],
+          "narration": "पहले एक रे बनाओ। प्रोट्रैक्टर का सेंटर उसके शुरुआती बिंदु पर रखो और शून्य वाली लाइन रे के साथ मिलाओ। सही स्केल पर पच्चीस डिग्री का निशान लगाओ। शुरुआती बिंदु से निशान तक दूसरी रे बनाओ। प्रोट्रैक्टर हटाकर आंगल की दिशा और माप दोबारा जांचो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "angle",
+            "main": "Construct 25°",
+            "detail": "Centre → baseline → mark 25°"
+          },
+          "pictures": [
+            "angle",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Construct 25° → Centre → baseline → mark 25°"
         },
         {
           "title": "Practice 1",
@@ -27805,6 +28066,162 @@
             "answer": "No",
             "answerHindi": "घुमाव बदलने से कोण बदलता है, रे की लंबाई से नहीं।"
           }
+        },
+        {
+          "title": "Challenge 1",
+          "points": [
+            "AB with two endpoints",
+            "Line segment"
+          ],
+          "narration": "दो निश्चित एंड पॉइंट सोचो। ए और बी के बीच सीधी रेखा खींचो और दोनों सिरों पर बिंदु बनाओ। यह लाइन सेगमेंट है। यदि एक सिरा आगे बिना अंत चलता है तो रे होती है। दोनों तरफ बढ़े तो लाइन है। लंबाई केवल सेगमेंट की सीमित होती है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "angle",
+            "main": "AB with two endpoints",
+            "detail": "Line segment"
+          },
+          "pictures": [
+            "angle",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "AB with two endpoints → Line segment",
+          "exercise": {
+            "prompt": "AB with two endpoints",
+            "answer": "Line segment",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "दो निश्चित एंड पॉइंट सोचो। ए और बी के बीच सीधी रेखा खींचो और दोनों सिरों पर बिंदु बनाओ। यह लाइन सेगमेंट है। यदि एक सिरा आगे बिना अंत चलता है तो रे होती है। दोनों तरफ बढ़े तो लाइन है। लंबाई केवल सेगमेंट की सीमित होती है।"
+          }
+        },
+        {
+          "title": "Challenge 2",
+          "points": [
+            "110° angle: type?",
+            "Obtuse"
+          ],
+          "narration": "दोनों रेज के बीच खुलाव को डिग्री में मापते हैं। एक सौ दस डिग्री को नब्बे डिग्री से तुलना करो। यहाँ यह ऑब्ट्यूज आंगल है। रेज कितनी लंबी बनाई गई हैं उससे माप नहीं बदलता। कागज पर राइट आंगल बनाकर उसके साथ इस आंगल की तुलना करो। सीधे आंगल में एक सौ अस्सी डिग्री होते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "angle",
+            "main": "110° angle: type?",
+            "detail": "Obtuse"
+          },
+          "pictures": [
+            "angle",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "110° angle: type? → Obtuse",
+          "exercise": {
+            "prompt": "110° angle: type?",
+            "answer": "Obtuse",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "दोनों रेज के बीच खुलाव को डिग्री में मापते हैं। एक सौ दस डिग्री को नब्बे डिग्री से तुलना करो। यहाँ यह ऑब्ट्यूज आंगल है। रेज कितनी लंबी बनाई गई हैं उससे माप नहीं बदलता। कागज पर राइट आंगल बनाकर उसके साथ इस आंगल की तुलना करो। सीधे आंगल में एक सौ अस्सी डिग्री होते हैं।"
+          }
+        },
+        {
+          "title": "Challenge 3",
+          "points": [
+            "145° angle: type?",
+            "Obtuse"
+          ],
+          "narration": "दोनों रेज के बीच खुलाव को डिग्री में मापते हैं। एक सौ पैंतालीस डिग्री को नब्बे डिग्री से तुलना करो। यहाँ यह ऑब्ट्यूज आंगल है। रेज कितनी लंबी बनाई गई हैं उससे माप नहीं बदलता। कागज पर राइट आंगल बनाकर उसके साथ इस आंगल की तुलना करो। सीधे आंगल में एक सौ अस्सी डिग्री होते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "angle",
+            "main": "145° angle: type?",
+            "detail": "Obtuse"
+          },
+          "pictures": [
+            "angle",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "145° angle: type? → Obtuse",
+          "exercise": {
+            "prompt": "145° angle: type?",
+            "answer": "Obtuse",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "दोनों रेज के बीच खुलाव को डिग्री में मापते हैं। एक सौ पैंतालीस डिग्री को नब्बे डिग्री से तुलना करो। यहाँ यह ऑब्ट्यूज आंगल है। रेज कितनी लंबी बनाई गई हैं उससे माप नहीं बदलता। कागज पर राइट आंगल बनाकर उसके साथ इस आंगल की तुलना करो। सीधे आंगल में एक सौ अस्सी डिग्री होते हैं।"
+          }
+        },
+        {
+          "title": "Challenge 4",
+          "points": [
+            "Construct 180°",
+            "Centre → baseline → mark 180°"
+          ],
+          "narration": "पहले एक रे बनाओ। प्रोट्रैक्टर का सेंटर उसके शुरुआती बिंदु पर रखो और शून्य वाली लाइन रे के साथ मिलाओ। सही स्केल पर एक सौ अस्सी डिग्री का निशान लगाओ। शुरुआती बिंदु से निशान तक दूसरी रे बनाओ। प्रोट्रैक्टर हटाकर आंगल की दिशा और माप दोबारा जांचो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "angle",
+            "main": "Construct 180°",
+            "detail": "Centre → baseline → mark 180°"
+          },
+          "pictures": [
+            "angle",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Construct 180° → Centre → baseline → mark 180°",
+          "exercise": {
+            "prompt": "Construct 180°",
+            "answer": "Centre → baseline → mark 180°",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "पहले एक रे बनाओ। प्रोट्रैक्टर का सेंटर उसके शुरुआती बिंदु पर रखो और शून्य वाली लाइन रे के साथ मिलाओ। सही स्केल पर एक सौ अस्सी डिग्री का निशान लगाओ। शुरुआती बिंदु से निशान तक दूसरी रे बनाओ। प्रोट्रैक्टर हटाकर आंगल की दिशा और माप दोबारा जांचो।"
+          }
+        },
+        {
+          "title": "Challenge 5",
+          "points": [
+            "25° angle: type?",
+            "Acute"
+          ],
+          "narration": "दोनों रेज के बीच खुलाव को डिग्री में मापते हैं। पच्चीस डिग्री को नब्बे डिग्री से तुलना करो। यहाँ यह एक्यूट आंगल है। रेज कितनी लंबी बनाई गई हैं उससे माप नहीं बदलता। कागज पर राइट आंगल बनाकर उसके साथ इस आंगल की तुलना करो। सीधे आंगल में एक सौ अस्सी डिग्री होते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "angle",
+            "main": "25° angle: type?",
+            "detail": "Acute"
+          },
+          "pictures": [
+            "angle",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "25° angle: type? → Acute",
+          "exercise": {
+            "prompt": "25° angle: type?",
+            "answer": "Acute",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "दोनों रेज के बीच खुलाव को डिग्री में मापते हैं। पच्चीस डिग्री को नब्बे डिग्री से तुलना करो। यहाँ यह एक्यूट आंगल है। रेज कितनी लंबी बनाई गई हैं उससे माप नहीं बदलता। कागज पर राइट आंगल बनाकर उसके साथ इस आंगल की तुलना करो। सीधे आंगल में एक सौ अस्सी डिग्री होते हैं।"
+          }
+        },
+        {
+          "title": "Challenge 6",
+          "points": [
+            "Construct 65°",
+            "Centre → baseline → mark 65°"
+          ],
+          "narration": "पहले एक रे बनाओ। प्रोट्रैक्टर का सेंटर उसके शुरुआती बिंदु पर रखो और शून्य वाली लाइन रे के साथ मिलाओ। सही स्केल पर पैंसठ डिग्री का निशान लगाओ। शुरुआती बिंदु से निशान तक दूसरी रे बनाओ। प्रोट्रैक्टर हटाकर आंगल की दिशा और माप दोबारा जांचो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "angle",
+            "main": "Construct 65°",
+            "detail": "Centre → baseline → mark 65°"
+          },
+          "pictures": [
+            "angle",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Construct 65° → Centre → baseline → mark 65°",
+          "exercise": {
+            "prompt": "Construct 65°",
+            "answer": "Centre → baseline → mark 65°",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "पहले एक रे बनाओ। प्रोट्रैक्टर का सेंटर उसके शुरुआती बिंदु पर रखो और शून्य वाली लाइन रे के साथ मिलाओ। सही स्केल पर पैंसठ डिग्री का निशान लगाओ। शुरुआती बिंदु से निशान तक दूसरी रे बनाओ। प्रोट्रैक्टर हटाकर आंगल की दिशा और माप दोबारा जांचो।"
+          }
         }
       ],
       "study": {
@@ -27833,6 +28250,30 @@
           {
             "title": "Draw an angle",
             "body": "Draw a ray, mark 60°, join\nएक रे बनाओ, प्रोट्रैक्टर का सेंटर शुरुआती पॉइंट पर रखो और जीरो मिलाओ। साठ डिग्री पर छोटा निशान लगाओ। वर्टेक्स से उस निशान की ओर दूसरी रे बनाओ। अब एंगल को दोबारा मापकर अपनी कंस्ट्रक्शन चेक करो।"
+          },
+          {
+            "title": "Worked example 1A",
+            "body": "AB with two endpoints → Line segment का तरीका: दो निश्चित एंड पॉइंट सोचो। ए और बी के बीच सीधी रेखा खींचो और दोनों सिरों पर बिंदु बनाओ। यह लाइन सेगमेंट है। यदि एक सिरा आगे बिना अंत चलता है तो रे होती है। दोनों तरफ बढ़े तो लाइन है। लंबाई केवल सेगमेंट की सीमित होती है।"
+          },
+          {
+            "title": "Worked example 2A",
+            "body": "65° angle: type? → Acute का तरीका: दोनों रेज के बीच खुलाव को डिग्री में मापते हैं। पैंसठ डिग्री को नब्बे डिग्री से तुलना करो। यहाँ यह एक्यूट आंगल है। रेज कितनी लंबी बनाई गई हैं उससे माप नहीं बदलता। कागज पर राइट आंगल बनाकर उसके साथ इस आंगल की तुलना करो। सीधे आंगल में एक सौ अस्सी डिग्री होते हैं।"
+          },
+          {
+            "title": "Worked example 3A",
+            "body": "90° angle: type? → Right का तरीका: दोनों रेज के बीच खुलाव को डिग्री में मापते हैं। नब्बे डिग्री को नब्बे डिग्री से तुलना करो। यहाँ यह राइट आंगल है। रेज कितनी लंबी बनाई गई हैं उससे माप नहीं बदलता। कागज पर राइट आंगल बनाकर उसके साथ इस आंगल की तुलना करो। सीधे आंगल में एक सौ अस्सी डिग्री होते हैं।"
+          },
+          {
+            "title": "Worked example 4A",
+            "body": "Construct 110° → Centre → baseline → mark 110° का तरीका: पहले एक रे बनाओ। प्रोट्रैक्टर का सेंटर उसके शुरुआती बिंदु पर रखो और शून्य वाली लाइन रे के साथ मिलाओ। सही स्केल पर एक सौ दस डिग्री का निशान लगाओ। शुरुआती बिंदु से निशान तक दूसरी रे बनाओ। प्रोट्रैक्टर हटाकर आंगल की दिशा और माप दोबारा जांचो।"
+          },
+          {
+            "title": "Worked example 5A",
+            "body": "145° angle: type? → Obtuse का तरीका: दोनों रेज के बीच खुलाव को डिग्री में मापते हैं। एक सौ पैंतालीस डिग्री को नब्बे डिग्री से तुलना करो। यहाँ यह ऑब्ट्यूज आंगल है। रेज कितनी लंबी बनाई गई हैं उससे माप नहीं बदलता। कागज पर राइट आंगल बनाकर उसके साथ इस आंगल की तुलना करो। सीधे आंगल में एक सौ अस्सी डिग्री होते हैं।"
+          },
+          {
+            "title": "Worked example 6A",
+            "body": "Construct 180° → Centre → baseline → mark 180° का तरीका: पहले एक रे बनाओ। प्रोट्रैक्टर का सेंटर उसके शुरुआती बिंदु पर रखो और शून्य वाली लाइन रे के साथ मिलाओ। सही स्केल पर एक सौ अस्सी डिग्री का निशान लगाओ। शुरुआती बिंदु से निशान तक दूसरी रे बनाओ। प्रोट्रैक्टर हटाकर आंगल की दिशा और माप दोबारा जांचो।"
           }
         ],
         "practice": [
@@ -27859,6 +28300,30 @@
           {
             "question": "Longer rays mean bigger angle?",
             "answer": "No — घुमाव बदलने से कोण बदलता है, रे की लंबाई से नहीं।"
+          },
+          {
+            "question": "AB with two endpoints",
+            "answer": "Line segment"
+          },
+          {
+            "question": "110° angle: type?",
+            "answer": "Obtuse"
+          },
+          {
+            "question": "145° angle: type?",
+            "answer": "Obtuse"
+          },
+          {
+            "question": "Construct 180°",
+            "answer": "Centre → baseline → mark 180°"
+          },
+          {
+            "question": "25° angle: type?",
+            "answer": "Acute"
+          },
+          {
+            "question": "Construct 65°",
+            "answer": "Centre → baseline → mark 65°"
           }
         ]
       }
@@ -28199,12 +28664,12 @@
   },
   {
     "id": "class6-Mathematics-Playing with Constructions",
-    "key": "g06-auto-math-14",
+    "key": "g06-ah-v2-math-14",
     "grade": 6,
     "subject": "Mathematics",
     "chapter": "Playing with Constructions",
     "topic": "Playing with Constructions",
-    "targetSeconds": 420,
+    "targetSeconds": 660,
     "story": {
       "title": "Playing with Constructions",
       "scenes": [
@@ -28228,6 +28693,46 @@
           "visualExample": "Ruler, compass, set square"
         },
         {
+          "title": "Worked example 1A",
+          "points": [
+            "Copy 3 cm segment",
+            "Compass + ruler"
+          ],
+          "narration": "रूलर से तीन सेंटीमीटर लंबा सेगमेंट बनाओ। कंपास की दोनों नोकें उसके एंड पॉइंट पर रखकर दूरी सेट करो। कंपास की चौड़ाई बदले बिना दूसरी जगह केंद्र रखो और नया निशान बनाओ। निशानों को रूलर से जोड़कर माप जांचो। इस तरह लंबाई सही कॉपी होती है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "construction",
+            "main": "Copy 3 cm segment",
+            "detail": "Compass + ruler"
+          },
+          "pictures": [
+            "construction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Copy 3 cm segment → Compass + ruler"
+        },
+        {
+          "title": "Worked example 1B",
+          "points": [
+            "Copy 4 cm segment",
+            "Compass + ruler"
+          ],
+          "narration": "रूलर से चार सेंटीमीटर लंबा सेगमेंट बनाओ। कंपास की दोनों नोकें उसके एंड पॉइंट पर रखकर दूरी सेट करो। कंपास की चौड़ाई बदले बिना दूसरी जगह केंद्र रखो और नया निशान बनाओ। निशानों को रूलर से जोड़कर माप जांचो। इस तरह लंबाई सही कॉपी होती है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "construction",
+            "main": "Copy 4 cm segment",
+            "detail": "Compass + ruler"
+          },
+          "pictures": [
+            "construction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Copy 4 cm segment → Compass + ruler"
+        },
+        {
           "title": "Circle from a centre",
           "points": [
             "Centre O; radius 3 cm"
@@ -28245,6 +28750,46 @@
             "pencil"
           ],
           "visualExample": "Centre O; radius 3 cm"
+        },
+        {
+          "title": "Worked example 2A",
+          "points": [
+            "Circle radius 4 cm",
+            "Diameter 8 cm"
+          ],
+          "narration": "कागज पर केंद्र ओ बनाओ। रूलर से कंपास की चौड़ाई चार सेंटीमीटर सेट करो। एक नोक केंद्र पर स्थिर रखकर दूसरी से पूरा सर्कल बनाओ। सारे बिंदु केंद्र से बराबर दूरी पर हैं। डायमीटर केंद्र से होकर दो रेडियस की लंबाई है, यानी आठ सेंटीमीटर।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "construction",
+            "main": "Circle radius 4 cm",
+            "detail": "Diameter 8 cm"
+          },
+          "pictures": [
+            "construction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Circle radius 4 cm → Diameter 8 cm"
+        },
+        {
+          "title": "Worked example 2B",
+          "points": [
+            "Circle radius 5 cm",
+            "Diameter 10 cm"
+          ],
+          "narration": "कागज पर केंद्र ओ बनाओ। रूलर से कंपास की चौड़ाई पाँच सेंटीमीटर सेट करो। एक नोक केंद्र पर स्थिर रखकर दूसरी से पूरा सर्कल बनाओ। सारे बिंदु केंद्र से बराबर दूरी पर हैं। डायमीटर केंद्र से होकर दो रेडियस की लंबाई है, यानी दस सेंटीमीटर।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "construction",
+            "main": "Circle radius 5 cm",
+            "detail": "Diameter 10 cm"
+          },
+          "pictures": [
+            "construction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Circle radius 5 cm → Diameter 10 cm"
         },
         {
           "title": "Construct a rectangle",
@@ -28266,6 +28811,46 @@
           "visualExample": "AB = 6 cm; AD = 4 cm"
         },
         {
+          "title": "Worked example 3A",
+          "points": [
+            "Rectangle 3 × 4 cm",
+            "Four right angles"
+          ],
+          "narration": "पहली लंबाई तीन सेंटीमीटर खींचो। दोनों सिरों पर नब्बे डिग्री की पर्पेंडिकुलर लाइन बनाओ। उन पर चार सेंटीमीटर मार्क करो और ऊपर वाले निशान जोड़ो। दो विपरीत साइड बराबर होंगी। सेट स्क्वेयर से सभी कोने जांचो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "construction",
+            "main": "Rectangle 3 × 4 cm",
+            "detail": "Four right angles"
+          },
+          "pictures": [
+            "construction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Rectangle 3 × 4 cm → Four right angles"
+        },
+        {
+          "title": "Worked example 3B",
+          "points": [
+            "Rectangle 4 × 5 cm",
+            "Four right angles"
+          ],
+          "narration": "पहली लंबाई चार सेंटीमीटर खींचो। दोनों सिरों पर नब्बे डिग्री की पर्पेंडिकुलर लाइन बनाओ। उन पर पाँच सेंटीमीटर मार्क करो और ऊपर वाले निशान जोड़ो। दो विपरीत साइड बराबर होंगी। सेट स्क्वेयर से सभी कोने जांचो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "construction",
+            "main": "Rectangle 4 × 5 cm",
+            "detail": "Four right angles"
+          },
+          "pictures": [
+            "construction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Rectangle 4 × 5 cm → Four right angles"
+        },
+        {
           "title": "Construct a square",
           "points": [
             "Four sides 4 cm, all right angles"
@@ -28283,6 +28868,46 @@
             "pencil"
           ],
           "visualExample": "Four sides 4 cm, all right angles"
+        },
+        {
+          "title": "Worked example 4A",
+          "points": [
+            "Square side 4 cm",
+            "4 equal sides, 4 right angles"
+          ],
+          "narration": "पहली साइड चार सेंटीमीटर बनाओ। दोनों सिरों से नब्बे डिग्री की रेज खींचो। दोनों पर वही दूरी लगाओ और आखिरी साइड जोड़ो। चारों साइड बराबर और चारों आंगल राइट होने चाहिए। हल्की कंस्ट्रक्शन लाइनें पहले बनाओ ताकि गलती को आसानी से सुधार सको।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "construction",
+            "main": "Square side 4 cm",
+            "detail": "4 equal sides, 4 right angles"
+          },
+          "pictures": [
+            "construction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Square side 4 cm → 4 equal sides, 4 right angles"
+        },
+        {
+          "title": "Worked example 4B",
+          "points": [
+            "Square side 5 cm",
+            "4 equal sides, 4 right angles"
+          ],
+          "narration": "पहली साइड पाँच सेंटीमीटर बनाओ। दोनों सिरों से नब्बे डिग्री की रेज खींचो। दोनों पर वही दूरी लगाओ और आखिरी साइड जोड़ो। चारों साइड बराबर और चारों आंगल राइट होने चाहिए। हल्की कंस्ट्रक्शन लाइनें पहले बनाओ ताकि गलती को आसानी से सुधार सको।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "construction",
+            "main": "Square side 5 cm",
+            "detail": "4 equal sides, 4 right angles"
+          },
+          "pictures": [
+            "construction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Square side 5 cm → 4 equal sides, 4 right angles"
         },
         {
           "title": "Distance with compass",
@@ -28304,6 +28929,46 @@
           "visualExample": "Copy a line segment"
         },
         {
+          "title": "Worked example 5A",
+          "points": [
+            "Copy 3 cm segment",
+            "Compass + ruler"
+          ],
+          "narration": "रूलर से तीन सेंटीमीटर लंबा सेगमेंट बनाओ। कंपास की दोनों नोकें उसके एंड पॉइंट पर रखकर दूरी सेट करो। कंपास की चौड़ाई बदले बिना दूसरी जगह केंद्र रखो और नया निशान बनाओ। निशानों को रूलर से जोड़कर माप जांचो। इस तरह लंबाई सही कॉपी होती है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "construction",
+            "main": "Copy 3 cm segment",
+            "detail": "Compass + ruler"
+          },
+          "pictures": [
+            "construction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Copy 3 cm segment → Compass + ruler"
+        },
+        {
+          "title": "Worked example 5B",
+          "points": [
+            "Copy 4 cm segment",
+            "Compass + ruler"
+          ],
+          "narration": "रूलर से चार सेंटीमीटर लंबा सेगमेंट बनाओ। कंपास की दोनों नोकें उसके एंड पॉइंट पर रखकर दूरी सेट करो। कंपास की चौड़ाई बदले बिना दूसरी जगह केंद्र रखो और नया निशान बनाओ। निशानों को रूलर से जोड़कर माप जांचो। इस तरह लंबाई सही कॉपी होती है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "construction",
+            "main": "Copy 4 cm segment",
+            "detail": "Compass + ruler"
+          },
+          "pictures": [
+            "construction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Copy 4 cm segment → Compass + ruler"
+        },
+        {
           "title": "Design and check",
           "points": [
             "Use arcs and equal distances"
@@ -28321,6 +28986,46 @@
             "pencil"
           ],
           "visualExample": "Use arcs and equal distances"
+        },
+        {
+          "title": "Worked example 6A",
+          "points": [
+            "Circle radius 4 cm",
+            "Diameter 8 cm"
+          ],
+          "narration": "कागज पर केंद्र ओ बनाओ। रूलर से कंपास की चौड़ाई चार सेंटीमीटर सेट करो। एक नोक केंद्र पर स्थिर रखकर दूसरी से पूरा सर्कल बनाओ। सारे बिंदु केंद्र से बराबर दूरी पर हैं। डायमीटर केंद्र से होकर दो रेडियस की लंबाई है, यानी आठ सेंटीमीटर।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "construction",
+            "main": "Circle radius 4 cm",
+            "detail": "Diameter 8 cm"
+          },
+          "pictures": [
+            "construction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Circle radius 4 cm → Diameter 8 cm"
+        },
+        {
+          "title": "Worked example 6B",
+          "points": [
+            "Circle radius 5 cm",
+            "Diameter 10 cm"
+          ],
+          "narration": "कागज पर केंद्र ओ बनाओ। रूलर से कंपास की चौड़ाई पाँच सेंटीमीटर सेट करो। एक नोक केंद्र पर स्थिर रखकर दूसरी से पूरा सर्कल बनाओ। सारे बिंदु केंद्र से बराबर दूरी पर हैं। डायमीटर केंद्र से होकर दो रेडियस की लंबाई है, यानी दस सेंटीमीटर।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "construction",
+            "main": "Circle radius 5 cm",
+            "detail": "Diameter 10 cm"
+          },
+          "pictures": [
+            "construction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Circle radius 5 cm → Diameter 10 cm"
         },
         {
           "title": "Practice 1",
@@ -28471,6 +29176,162 @@
             "answer": "Centre",
             "answerHindi": "हर पॉइंट रेडियस दूरी पर होता है।"
           }
+        },
+        {
+          "title": "Challenge 1",
+          "points": [
+            "Copy 5 cm segment",
+            "Compass + ruler"
+          ],
+          "narration": "रूलर से पाँच सेंटीमीटर लंबा सेगमेंट बनाओ। कंपास की दोनों नोकें उसके एंड पॉइंट पर रखकर दूरी सेट करो। कंपास की चौड़ाई बदले बिना दूसरी जगह केंद्र रखो और नया निशान बनाओ। निशानों को रूलर से जोड़कर माप जांचो। इस तरह लंबाई सही कॉपी होती है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "construction",
+            "main": "Copy 5 cm segment",
+            "detail": "Compass + ruler"
+          },
+          "pictures": [
+            "construction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Copy 5 cm segment → Compass + ruler",
+          "exercise": {
+            "prompt": "Copy 5 cm segment",
+            "answer": "Compass + ruler",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "रूलर से पाँच सेंटीमीटर लंबा सेगमेंट बनाओ। कंपास की दोनों नोकें उसके एंड पॉइंट पर रखकर दूरी सेट करो। कंपास की चौड़ाई बदले बिना दूसरी जगह केंद्र रखो और नया निशान बनाओ। निशानों को रूलर से जोड़कर माप जांचो। इस तरह लंबाई सही कॉपी होती है।"
+          }
+        },
+        {
+          "title": "Challenge 2",
+          "points": [
+            "Circle radius 6 cm",
+            "Diameter 12 cm"
+          ],
+          "narration": "कागज पर केंद्र ओ बनाओ। रूलर से कंपास की चौड़ाई छह सेंटीमीटर सेट करो। एक नोक केंद्र पर स्थिर रखकर दूसरी से पूरा सर्कल बनाओ। सारे बिंदु केंद्र से बराबर दूरी पर हैं। डायमीटर केंद्र से होकर दो रेडियस की लंबाई है, यानी बारह सेंटीमीटर।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "construction",
+            "main": "Circle radius 6 cm",
+            "detail": "Diameter 12 cm"
+          },
+          "pictures": [
+            "construction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Circle radius 6 cm → Diameter 12 cm",
+          "exercise": {
+            "prompt": "Circle radius 6 cm",
+            "answer": "Diameter 12 cm",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "कागज पर केंद्र ओ बनाओ। रूलर से कंपास की चौड़ाई छह सेंटीमीटर सेट करो। एक नोक केंद्र पर स्थिर रखकर दूसरी से पूरा सर्कल बनाओ। सारे बिंदु केंद्र से बराबर दूरी पर हैं। डायमीटर केंद्र से होकर दो रेडियस की लंबाई है, यानी बारह सेंटीमीटर।"
+          }
+        },
+        {
+          "title": "Challenge 3",
+          "points": [
+            "Rectangle 5 × 6 cm",
+            "Four right angles"
+          ],
+          "narration": "पहली लंबाई पाँच सेंटीमीटर खींचो। दोनों सिरों पर नब्बे डिग्री की पर्पेंडिकुलर लाइन बनाओ। उन पर छह सेंटीमीटर मार्क करो और ऊपर वाले निशान जोड़ो। दो विपरीत साइड बराबर होंगी। सेट स्क्वेयर से सभी कोने जांचो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "construction",
+            "main": "Rectangle 5 × 6 cm",
+            "detail": "Four right angles"
+          },
+          "pictures": [
+            "construction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Rectangle 5 × 6 cm → Four right angles",
+          "exercise": {
+            "prompt": "Rectangle 5 × 6 cm",
+            "answer": "Four right angles",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "पहली लंबाई पाँच सेंटीमीटर खींचो। दोनों सिरों पर नब्बे डिग्री की पर्पेंडिकुलर लाइन बनाओ। उन पर छह सेंटीमीटर मार्क करो और ऊपर वाले निशान जोड़ो। दो विपरीत साइड बराबर होंगी। सेट स्क्वेयर से सभी कोने जांचो।"
+          }
+        },
+        {
+          "title": "Challenge 4",
+          "points": [
+            "Square side 6 cm",
+            "4 equal sides, 4 right angles"
+          ],
+          "narration": "पहली साइड छह सेंटीमीटर बनाओ। दोनों सिरों से नब्बे डिग्री की रेज खींचो। दोनों पर वही दूरी लगाओ और आखिरी साइड जोड़ो। चारों साइड बराबर और चारों आंगल राइट होने चाहिए। हल्की कंस्ट्रक्शन लाइनें पहले बनाओ ताकि गलती को आसानी से सुधार सको।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "construction",
+            "main": "Square side 6 cm",
+            "detail": "4 equal sides, 4 right angles"
+          },
+          "pictures": [
+            "construction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Square side 6 cm → 4 equal sides, 4 right angles",
+          "exercise": {
+            "prompt": "Square side 6 cm",
+            "answer": "4 equal sides, 4 right angles",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "पहली साइड छह सेंटीमीटर बनाओ। दोनों सिरों से नब्बे डिग्री की रेज खींचो। दोनों पर वही दूरी लगाओ और आखिरी साइड जोड़ो। चारों साइड बराबर और चारों आंगल राइट होने चाहिए। हल्की कंस्ट्रक्शन लाइनें पहले बनाओ ताकि गलती को आसानी से सुधार सको।"
+          }
+        },
+        {
+          "title": "Challenge 5",
+          "points": [
+            "Copy 5 cm segment",
+            "Compass + ruler"
+          ],
+          "narration": "रूलर से पाँच सेंटीमीटर लंबा सेगमेंट बनाओ। कंपास की दोनों नोकें उसके एंड पॉइंट पर रखकर दूरी सेट करो। कंपास की चौड़ाई बदले बिना दूसरी जगह केंद्र रखो और नया निशान बनाओ। निशानों को रूलर से जोड़कर माप जांचो। इस तरह लंबाई सही कॉपी होती है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "construction",
+            "main": "Copy 5 cm segment",
+            "detail": "Compass + ruler"
+          },
+          "pictures": [
+            "construction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Copy 5 cm segment → Compass + ruler",
+          "exercise": {
+            "prompt": "Copy 5 cm segment",
+            "answer": "Compass + ruler",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "रूलर से पाँच सेंटीमीटर लंबा सेगमेंट बनाओ। कंपास की दोनों नोकें उसके एंड पॉइंट पर रखकर दूरी सेट करो। कंपास की चौड़ाई बदले बिना दूसरी जगह केंद्र रखो और नया निशान बनाओ। निशानों को रूलर से जोड़कर माप जांचो। इस तरह लंबाई सही कॉपी होती है।"
+          }
+        },
+        {
+          "title": "Challenge 6",
+          "points": [
+            "Circle radius 6 cm",
+            "Diameter 12 cm"
+          ],
+          "narration": "कागज पर केंद्र ओ बनाओ। रूलर से कंपास की चौड़ाई छह सेंटीमीटर सेट करो। एक नोक केंद्र पर स्थिर रखकर दूसरी से पूरा सर्कल बनाओ। सारे बिंदु केंद्र से बराबर दूरी पर हैं। डायमीटर केंद्र से होकर दो रेडियस की लंबाई है, यानी बारह सेंटीमीटर।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "construction",
+            "main": "Circle radius 6 cm",
+            "detail": "Diameter 12 cm"
+          },
+          "pictures": [
+            "construction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Circle radius 6 cm → Diameter 12 cm",
+          "exercise": {
+            "prompt": "Circle radius 6 cm",
+            "answer": "Diameter 12 cm",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "कागज पर केंद्र ओ बनाओ। रूलर से कंपास की चौड़ाई छह सेंटीमीटर सेट करो। एक नोक केंद्र पर स्थिर रखकर दूसरी से पूरा सर्कल बनाओ। सारे बिंदु केंद्र से बराबर दूरी पर हैं। डायमीटर केंद्र से होकर दो रेडियस की लंबाई है, यानी बारह सेंटीमीटर।"
+          }
         }
       ],
       "study": {
@@ -28499,6 +29360,30 @@
           {
             "title": "Design and check",
             "body": "Use arcs and equal distances\nदो समान रेडियस वाले सर्कल बनाकर उनके मिलने वाले पॉइंट देखो। इससे बराबर दूरी के संबंध बनते हैं। आकृति बनाकर सिर्फ सुंदरता नहीं, माप भी जाँचो। सर्कल का रेडियस, सेगमेंट की लंबाई और राइट एंगल नोट करो।"
+          },
+          {
+            "title": "Worked example 1A",
+            "body": "Copy 3 cm segment → Compass + ruler का तरीका: रूलर से तीन सेंटीमीटर लंबा सेगमेंट बनाओ। कंपास की दोनों नोकें उसके एंड पॉइंट पर रखकर दूरी सेट करो। कंपास की चौड़ाई बदले बिना दूसरी जगह केंद्र रखो और नया निशान बनाओ। निशानों को रूलर से जोड़कर माप जांचो। इस तरह लंबाई सही कॉपी होती है।"
+          },
+          {
+            "title": "Worked example 2A",
+            "body": "Circle radius 4 cm → Diameter 8 cm का तरीका: कागज पर केंद्र ओ बनाओ। रूलर से कंपास की चौड़ाई चार सेंटीमीटर सेट करो। एक नोक केंद्र पर स्थिर रखकर दूसरी से पूरा सर्कल बनाओ। सारे बिंदु केंद्र से बराबर दूरी पर हैं। डायमीटर केंद्र से होकर दो रेडियस की लंबाई है, यानी आठ सेंटीमीटर।"
+          },
+          {
+            "title": "Worked example 3A",
+            "body": "Rectangle 3 × 4 cm → Four right angles का तरीका: पहली लंबाई तीन सेंटीमीटर खींचो। दोनों सिरों पर नब्बे डिग्री की पर्पेंडिकुलर लाइन बनाओ। उन पर चार सेंटीमीटर मार्क करो और ऊपर वाले निशान जोड़ो। दो विपरीत साइड बराबर होंगी। सेट स्क्वेयर से सभी कोने जांचो।"
+          },
+          {
+            "title": "Worked example 4A",
+            "body": "Square side 4 cm → 4 equal sides, 4 right angles का तरीका: पहली साइड चार सेंटीमीटर बनाओ। दोनों सिरों से नब्बे डिग्री की रेज खींचो। दोनों पर वही दूरी लगाओ और आखिरी साइड जोड़ो। चारों साइड बराबर और चारों आंगल राइट होने चाहिए। हल्की कंस्ट्रक्शन लाइनें पहले बनाओ ताकि गलती को आसानी से सुधार सको।"
+          },
+          {
+            "title": "Worked example 5A",
+            "body": "Copy 3 cm segment → Compass + ruler का तरीका: रूलर से तीन सेंटीमीटर लंबा सेगमेंट बनाओ। कंपास की दोनों नोकें उसके एंड पॉइंट पर रखकर दूरी सेट करो। कंपास की चौड़ाई बदले बिना दूसरी जगह केंद्र रखो और नया निशान बनाओ। निशानों को रूलर से जोड़कर माप जांचो। इस तरह लंबाई सही कॉपी होती है।"
+          },
+          {
+            "title": "Worked example 6A",
+            "body": "Circle radius 4 cm → Diameter 8 cm का तरीका: कागज पर केंद्र ओ बनाओ। रूलर से कंपास की चौड़ाई चार सेंटीमीटर सेट करो। एक नोक केंद्र पर स्थिर रखकर दूसरी से पूरा सर्कल बनाओ। सारे बिंदु केंद्र से बराबर दूरी पर हैं। डायमीटर केंद्र से होकर दो रेडियस की लंबाई है, यानी आठ सेंटीमीटर।"
           }
         ],
         "practice": [
@@ -28525,6 +29410,30 @@
           {
             "question": "Circle points have equal distance from?",
             "answer": "Centre — हर पॉइंट रेडियस दूरी पर होता है।"
+          },
+          {
+            "question": "Copy 5 cm segment",
+            "answer": "Compass + ruler"
+          },
+          {
+            "question": "Circle radius 6 cm",
+            "answer": "Diameter 12 cm"
+          },
+          {
+            "question": "Rectangle 5 × 6 cm",
+            "answer": "Four right angles"
+          },
+          {
+            "question": "Square side 6 cm",
+            "answer": "4 equal sides, 4 right angles"
+          },
+          {
+            "question": "Copy 5 cm segment",
+            "answer": "Compass + ruler"
+          },
+          {
+            "question": "Circle radius 6 cm",
+            "answer": "Diameter 12 cm"
           }
         ]
       }
