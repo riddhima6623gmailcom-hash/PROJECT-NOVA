@@ -2594,5 +2594,142 @@
         "sha256": "38799133d4e80c9b317809d7a81479bd2eb76baa062ab2abfd9808072ccf6d49"
       }
     ]
+  },
+  "nova-6-Hindi-Malhar-मैया मैं नहिं माखन खायो (पद)": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 221.533333,
+    "bytes": 1638005,
+    "sha256": "85cfd1f517134ae21afa1fe87701cdaea2e057dd5f4f4161e0660e955f8afad1",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-009/film-00.part",
+        "bytes": 1572864,
+        "sha256": "4a42398b606de162184bac09a659d77cf00f1207ce47a6a32409654d1db3d7ed"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-009/film-01.part",
+        "bytes": 65141,
+        "sha256": "0a0f6404d799011d1bdbcb95f721b466542e7ebff6a40d82bb4ab5a5c69e12a3"
+      }
+    ]
+  },
+  "nova-6-Sanskrit-Deepakam-अहं प्रातः उत्तिष्ठामि": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 212.933333,
+    "bytes": 1500098,
+    "sha256": "cc2b0bfa3729296175a3fa1a424e3cd6029c3558867536c3808a5c99e7dd0421",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-019/film-00.part",
+        "bytes": 1500098,
+        "sha256": "cc2b0bfa3729296175a3fa1a424e3cd6029c3558867536c3808a5c99e7dd0421"
+      }
+    ]
+  },
+  "nova-6-Sanskrit-Deepakam-वृक्षाः सत्पुरुषाः इव": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 219.667,
+    "bytes": 1547544,
+    "sha256": "7bb38d1a0bbcc45aff018555da0fb5abd047fd5c6a14547c1723f09ed10d1af8",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-029/film-00.part",
+        "bytes": 1547544,
+        "sha256": "7bb38d1a0bbcc45aff018555da0fb5abd047fd5c6a14547c1723f09ed10d1af8"
+      }
+    ]
+  },
+  "class6-Gujarati-ક્રિયાપદ અને વિશેષણ": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 198.733333,
+    "bytes": 1299127,
+    "sha256": "92b898e4b6c3b3931a2a090ee3370c0c795696336542992bcc03c4534196971a",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-039/film-00.part",
+        "bytes": 1299127,
+        "sha256": "92b898e4b6c3b3931a2a090ee3370c0c795696336542992bcc03c4534196971a"
+      }
+    ]
+  },
+  "grammar-sa-06-06": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 222.867,
+    "bytes": 1642281,
+    "sha256": "92e2d5efbd9622e4ada72cff32511e2181bd31beb5b0edccd54e5fd3a454cda3",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-049/film-00.part",
+        "bytes": 1572864,
+        "sha256": "85f40de0eb98772c19cc31728690a4d58387787e6d14e4f9d3d2b2425f8b68ed"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-049/film-01.part",
+        "bytes": 69417,
+        "sha256": "fafea7331ab4fc3d84df4b9b2a130cb8baf5469dce0fb607f1efe05bffa161d5"
+      }
+    ]
+  },
+  "nova-6-Physical Education-NOVA enrichment-Movement and balance": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 270.267,
+    "bytes": 2261135,
+    "sha256": "3c884de8052be6ec6bedad684e4439b8af530048ddc2b0ed7781e46a56539c9f",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-059/film-00.part",
+        "bytes": 1572864,
+        "sha256": "cd4ce162387e8556317973b5561ac1460294b6580dc3a3f438ca9935a463d0ea"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-059/film-01.part",
+        "bytes": 688271,
+        "sha256": "6b013eeb4c124bc2c85af4d01489389f0c6472045e8074a73f61d6addf2a43c7"
+      }
+    ]
+  },
+  "class6-Hindi-कविता की समझ": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 214.4,
+    "bytes": 1483623,
+    "sha256": "3d0a835541bee3929655d63a2c8cc5621391f1e4070b204395d8a35d4f7d70eb",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-069/film-00.part",
+        "bytes": 1483623,
+        "sha256": "3d0a835541bee3929655d63a2c8cc5621391f1e4070b204395d8a35d4f7d70eb"
+      }
+    ]
+  },
+  "class6-Sanskrit-लट् लकार": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 211.667,
+    "bytes": 1445258,
+    "sha256": "f3782763ae44065e7fabee69007026da862b3dfe47bc6d52157b568aa99c0cbf",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-079/film-00.part",
+        "bytes": 1445258,
+        "sha256": "f3782763ae44065e7fabee69007026da862b3dfe47bc6d52157b568aa99c0cbf"
+      }
+    ]
+  },
+  "class6-Social Science-Economic Activities": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 261.733333,
+    "bytes": 2291401,
+    "sha256": "dc639f238587d8dfac407c46d0fe9c4aebab105705a8432521104056e33651d5",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-089/film-00.part",
+        "bytes": 1572864,
+        "sha256": "543e2c59a23d7a1c5bbeba9bcf051c2d62baa604572e2e69a8c8301510f9c308"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-089/film-01.part",
+        "bytes": 718537,
+        "sha256": "79575fb9f290374127b2e7e24c4ab4c3d0448993b211d4543e83cbffa6611380"
+      }
+    ]
   }
 }
