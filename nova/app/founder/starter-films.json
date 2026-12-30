@@ -46,25 +46,40 @@
     ]
   },
   "nova-3-Mathematics-Maths Mela-House of Hundreds – I": {
-    "revision": "hinglish-female-v3",
-    "durationSeconds": 445.8,
-    "bytes": 3999922,
-    "sha256": "a4ccfabbbded6a9d250b1386395eaf20d957ade47238eac80c35c4132663cda8",
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 746.0,
+    "bytes": 8518284,
+    "sha256": "cded4fa2d47d165bdb523e6217acbcbd6e3365f13cd49662b83bd7cc30d42367",
     "parts": [
       {
-        "path": "/cinema/grade-packs/g03/film-00.part",
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ce138f4836a7f0617594d1cddd6f860621a31f6e/nova/public/cinema/grade-packs/g03-class3-036/film-00.part",
         "bytes": 1572864,
-        "sha256": "d07a536c1e3ba714d3ae794a595660cba73a2aa74184062ce88f535b7075cb07"
+        "sha256": "bb7e09a280c72d4cfefed77fae9fa1ec900dd20efb24839ebe5121d603fa8fb8"
       },
       {
-        "path": "/cinema/grade-packs/g03/film-01.part",
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ce138f4836a7f0617594d1cddd6f860621a31f6e/nova/public/cinema/grade-packs/g03-class3-036/film-01.part",
         "bytes": 1572864,
-        "sha256": "8fbf30cdb700dd587c24e34695302fff2ecd0aef133e9578dc2636b9526bcf66"
+        "sha256": "577ba03193d50eb239ab91c9665f199cf0a7a4c017a063b6e746c53b28eb2b0c"
       },
       {
-        "path": "/cinema/grade-packs/g03/film-02.part",
-        "bytes": 854194,
-        "sha256": "d906ca0920e1030f2eef7d3f2290295936747474187b6ce81770c367136c18e2"
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ce138f4836a7f0617594d1cddd6f860621a31f6e/nova/public/cinema/grade-packs/g03-class3-036/film-02.part",
+        "bytes": 1572864,
+        "sha256": "a452368a060be77384b94c31e678122a6b83cd70a747baaa93aba0d19979f7a8"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ce138f4836a7f0617594d1cddd6f860621a31f6e/nova/public/cinema/grade-packs/g03-class3-036/film-03.part",
+        "bytes": 1572864,
+        "sha256": "bfbdeb060921ac8e4ec3218b7c4ea4e6c38ca6af73bd938cdd0779c27a0bd50b"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ce138f4836a7f0617594d1cddd6f860621a31f6e/nova/public/cinema/grade-packs/g03-class3-036/film-04.part",
+        "bytes": 1572864,
+        "sha256": "9a036d09670d8aab326b13d240af281699fb5a5abc501ce4b30a3cb9eab14a12"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ce138f4836a7f0617594d1cddd6f860621a31f6e/nova/public/cinema/grade-packs/g03-class3-036/film-05.part",
+        "bytes": 653964,
+        "sha256": "b917b31d5ff92e1317ba6f76b3fa79a2fe1a5a91713877a58126e81eefb11857"
       }
     ]
   },
@@ -4109,6 +4124,2117 @@
         "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/b23907d2919a32436dc1c97d7ef2e6d1c1f76ab5/nova/public/cinema/grade-packs/g06-auto-rem-077/film-02.part",
         "bytes": 327632,
         "sha256": "de784688fb5866ca7daf487a42d037c489df98541b7febc25e1a11e70126a30f"
+      }
+    ]
+  },
+  "nova-3-Mathematics-Maths Mela-What’s in a Name?": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 661.933333,
+    "bytes": 7702901,
+    "sha256": "f704b7000923d3c073f0fe2dd06cd5a5eff051e0ac6f81d2946785945fd3f01e",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/d74cb9cfe26f14e4040144a65cfca5a9ce87b00e/nova/public/cinema/grade-packs/g03-class3-031/film-00.part",
+        "bytes": 1572864,
+        "sha256": "526bf0b52806e0fcf1d08382eea55ab0c37cadf62ee41562340f5865f4cf38d1"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/d74cb9cfe26f14e4040144a65cfca5a9ce87b00e/nova/public/cinema/grade-packs/g03-class3-031/film-01.part",
+        "bytes": 1572864,
+        "sha256": "8ede871f9129c208f24f6fc1818ab54270e4a8801f01c94ab40a08fc04691c88"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/d74cb9cfe26f14e4040144a65cfca5a9ce87b00e/nova/public/cinema/grade-packs/g03-class3-031/film-02.part",
+        "bytes": 1572864,
+        "sha256": "a19090152469b42a03e838dc311bb2654ed93318985b9c723b7ec7fb88b78451"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/d74cb9cfe26f14e4040144a65cfca5a9ce87b00e/nova/public/cinema/grade-packs/g03-class3-031/film-03.part",
+        "bytes": 1572864,
+        "sha256": "996c60ef97e1699c286e0d8f59d49d6cf9687a91ad37bf62d4ff026240b75403"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/d74cb9cfe26f14e4040144a65cfca5a9ce87b00e/nova/public/cinema/grade-packs/g03-class3-031/film-04.part",
+        "bytes": 1411445,
+        "sha256": "19ecaf4c9fab5b2db12b83b7d2eba1630acae20e80b89e4b43b76621c8477ea5"
+      }
+    ]
+  },
+  "nova-3-English-Santoor-Colours": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 318.933333,
+    "bytes": 2554095,
+    "sha256": "b9db46871677524f01048363acded89b9e31c122fa0775d847bb1b2518a89910",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/d74cb9cfe26f14e4040144a65cfca5a9ce87b00e/nova/public/cinema/grade-packs/g03-class3-001/film-00.part",
+        "bytes": 1572864,
+        "sha256": "1c5fdff85d873863b9bf3c19cc1cc8020e40d708c96c88c744bc52ef8677461e"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/d74cb9cfe26f14e4040144a65cfca5a9ce87b00e/nova/public/cinema/grade-packs/g03-class3-001/film-01.part",
+        "bytes": 981231,
+        "sha256": "70aa832d303ec93ba4b813fd62636abb615c30d550c579d96c6723790b83f460"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-कितने पैर?": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 307.6,
+    "bytes": 2372059,
+    "sha256": "52f0854f630599189730f136b3d3a6978655f5836cbb198ad32c901aec90d97f",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/d74cb9cfe26f14e4040144a65cfca5a9ce87b00e/nova/public/cinema/grade-packs/g03-class3-015/film-00.part",
+        "bytes": 1572864,
+        "sha256": "7b5232e6fcedbd633edd69a1167b34c4c931a808b06f354d85c8f5215e5ce8f7"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/d74cb9cfe26f14e4040144a65cfca5a9ce87b00e/nova/public/cinema/grade-packs/g03-class3-015/film-01.part",
+        "bytes": 799195,
+        "sha256": "8633738035e4b45bb74e52189162b71503d3902454d8420ad9948bf8847d1238"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-बोलने वाली माँद": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 315.133333,
+    "bytes": 2531144,
+    "sha256": "9c750849c2b57f2c453f02f953bbaafdb544f4bb56db4211c439adc16344848a",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/d74cb9cfe26f14e4040144a65cfca5a9ce87b00e/nova/public/cinema/grade-packs/g03-class3-029/film-00.part",
+        "bytes": 1572864,
+        "sha256": "f7af744a1abaa8642d96b359409f3620f67f1a74635e9a6c0ca59d6df7686e44"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/d74cb9cfe26f14e4040144a65cfca5a9ce87b00e/nova/public/cinema/grade-packs/g03-class3-029/film-01.part",
+        "bytes": 958280,
+        "sha256": "786747d0abdd57f32343f46e7b62480db0854a2f41122a0179f18af63d063fce"
+      }
+    ]
+  },
+  "nova-3-English-Language skills-Reading comprehension": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 321.6,
+    "bytes": 2616223,
+    "sha256": "523f3238eccf3fbcd640c7bee3fe64a98c7751e28bba23a2f4251114fbb7c0ea",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/d74cb9cfe26f14e4040144a65cfca5a9ce87b00e/nova/public/cinema/grade-packs/g03-class3-057/film-00.part",
+        "bytes": 1572864,
+        "sha256": "56259d3597a73a2b447724f933f3f0b6c65c1328dd3231166c155cddb10bab56"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/d74cb9cfe26f14e4040144a65cfca5a9ce87b00e/nova/public/cinema/grade-packs/g03-class3-057/film-01.part",
+        "bytes": 1043359,
+        "sha256": "06b902e5c28b6a7bb8bc5faa5b3d41b3a5e9e24535cefc8e7d46172aef974a2c"
+      }
+    ]
+  },
+  "nova-3-Computer Science-NOVA enrichment-Computer basics": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 314.333333,
+    "bytes": 2693673,
+    "sha256": "8b80f320a7c3f954b247fd97a0f98bf34fe605ebf676292c7e57995b2e99a0d7",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/d74cb9cfe26f14e4040144a65cfca5a9ce87b00e/nova/public/cinema/grade-packs/g03-class3-071/film-00.part",
+        "bytes": 1572864,
+        "sha256": "3e11e3e9b2a911fb737b6e2397f3ff0799267d3961cd52bce9a2b82d33781019"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/d74cb9cfe26f14e4040144a65cfca5a9ce87b00e/nova/public/cinema/grade-packs/g03-class3-071/film-01.part",
+        "bytes": 1120809,
+        "sha256": "502efdabf8b4892dada5adb94cd2491d7b1ef142b47707a7cff50d4936a96a55"
+      }
+    ]
+  },
+  "grammar-hi-03-02": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 303.933333,
+    "bytes": 2291617,
+    "sha256": "7cd3a31016ecea7507646c38ffbfee35ffe8b47fe70bb2b26689729982f17e8c",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/d74cb9cfe26f14e4040144a65cfca5a9ce87b00e/nova/public/cinema/grade-packs/g03-class3-085/film-00.part",
+        "bytes": 1572864,
+        "sha256": "237e7cfc8ebef8890d2f8253ed7d87d94b0832039ba57e5366afa59808525f8a"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/d74cb9cfe26f14e4040144a65cfca5a9ce87b00e/nova/public/cinema/grade-packs/g03-class3-085/film-01.part",
+        "bytes": 718753,
+        "sha256": "453df8056364c21a9f216a591314c478c7ba915d1f478a731631dc191becf6ce"
+      }
+    ]
+  },
+  "grammar-sa-03-02": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 307.0,
+    "bytes": 2378269,
+    "sha256": "5b9266f7196c43d10e406fd08a3133f445d2d0d363212ae394db735d6e2c292b",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/d74cb9cfe26f14e4040144a65cfca5a9ce87b00e/nova/public/cinema/grade-packs/g03-class3-099/film-00.part",
+        "bytes": 1572864,
+        "sha256": "7968bfd0059cfcbf809552efcc0325e129b2e72d388b73ae726b4e760988d7bc"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/d74cb9cfe26f14e4040144a65cfca5a9ce87b00e/nova/public/cinema/grade-packs/g03-class3-099/film-01.part",
+        "bytes": 805405,
+        "sha256": "4f7dca33ccd3f3a28db756f6036b30ea65863b8cb133dac24490da1456d02d49"
+      }
+    ]
+  },
+  "nova-3-Mathematics-Maths Mela-Toy Joy": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 698.067,
+    "bytes": 8001201,
+    "sha256": "6863bd9bd4d940b4a379bd7c7de909b874bffa3b7479432f4ea150fabc564fac",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/dc44c02730458caa2adbdef8dbb253492e0d3a6a/nova/public/cinema/grade-packs/g03-class3-032/film-00.part",
+        "bytes": 1572864,
+        "sha256": "10cfaa245857560ad2ec76a9fbb2482a2e6fe59d959f9070cec0a0df83bbf55c"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/dc44c02730458caa2adbdef8dbb253492e0d3a6a/nova/public/cinema/grade-packs/g03-class3-032/film-01.part",
+        "bytes": 1572864,
+        "sha256": "c0b3d13e1ce0d46d1c559030831bffeb55b7f106b7a1bb8ff64d1744ca89ffa0"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/dc44c02730458caa2adbdef8dbb253492e0d3a6a/nova/public/cinema/grade-packs/g03-class3-032/film-02.part",
+        "bytes": 1572864,
+        "sha256": "2112d0914df1e65435ff85e115e28469759ac62bab67d3158b6626aef03a30ed"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/dc44c02730458caa2adbdef8dbb253492e0d3a6a/nova/public/cinema/grade-packs/g03-class3-032/film-03.part",
+        "bytes": 1572864,
+        "sha256": "11bd8ec98d115efe88733349350df0e69af106fc2a64632b11c1f6a01e3546a0"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/dc44c02730458caa2adbdef8dbb253492e0d3a6a/nova/public/cinema/grade-packs/g03-class3-032/film-04.part",
+        "bytes": 1572864,
+        "sha256": "8801bdaad7a7492244c6862a6d2104fd5e67122e1a6ed475ff49f233ffe5e6cf"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/dc44c02730458caa2adbdef8dbb253492e0d3a6a/nova/public/cinema/grade-packs/g03-class3-032/film-05.part",
+        "bytes": 136881,
+        "sha256": "3fec41418ac4ae0ec653fbe79d697de6623d709cbe098b58738a2a1a7a213b73"
+      }
+    ]
+  },
+  "nova-3-English-Santoor-Badal and Moti": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 322.4,
+    "bytes": 2643492,
+    "sha256": "336e42cbb160deba864be7919cf477003e52bffc60be320dc5e260c461848479",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/dc44c02730458caa2adbdef8dbb253492e0d3a6a/nova/public/cinema/grade-packs/g03-class3-002/film-00.part",
+        "bytes": 1572864,
+        "sha256": "904e8352096f15a898d54d9540ce030f67afccc2e9370f17e6d0e0f5fc60cfe5"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/dc44c02730458caa2adbdef8dbb253492e0d3a6a/nova/public/cinema/grade-packs/g03-class3-002/film-01.part",
+        "bytes": 1070628,
+        "sha256": "4da4d98123cdcbfad02cb4e9910375dd5c8e0d490dd282cc3c276b65a6cc0987"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-बया हमारी चिड़िया रानी!": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 308.6,
+    "bytes": 2426902,
+    "sha256": "a40cff0d6862a353999f8902c2053936ba9601aeb8b19580c9f7d21c6319fcd6",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/dc44c02730458caa2adbdef8dbb253492e0d3a6a/nova/public/cinema/grade-packs/g03-class3-016/film-00.part",
+        "bytes": 1572864,
+        "sha256": "7ec59448a50dade74d5f0d738a0f557168d4cac010b177ac1e67e166d6589605"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/dc44c02730458caa2adbdef8dbb253492e0d3a6a/nova/public/cinema/grade-packs/g03-class3-016/film-01.part",
+        "bytes": 854038,
+        "sha256": "a4cc6df42ebd2995f601698aa13ef8f22844997e28817f374dd6b10934d8719c"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-हम अनेक किंतु एक": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 310.133333,
+    "bytes": 2401454,
+    "sha256": "848a1bce61dc6f811202d8227bc2ad9b8c95761b7690a478141b11dff40c1e47",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/dc44c02730458caa2adbdef8dbb253492e0d3a6a/nova/public/cinema/grade-packs/g03-class3-030/film-00.part",
+        "bytes": 1572864,
+        "sha256": "95c146b097a4216369cbc0aee9ec8da3e075fbe49e6ae0c1f0064103fd45fd8e"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/dc44c02730458caa2adbdef8dbb253492e0d3a6a/nova/public/cinema/grade-packs/g03-class3-030/film-01.part",
+        "bytes": 828590,
+        "sha256": "64e06d7da6c909a1f419507ceadae89154509322d8c87c12ec86cc5515df1454"
+      }
+    ]
+  },
+  "nova-3-English-Language skills-Nouns and pronouns": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 325.267,
+    "bytes": 2685258,
+    "sha256": "dffe3dc83b6349606ef10c54a9e91df63df69e9f2394da6d000e7cecc942a878",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/dc44c02730458caa2adbdef8dbb253492e0d3a6a/nova/public/cinema/grade-packs/g03-class3-058/film-00.part",
+        "bytes": 1572864,
+        "sha256": "8e81344915e56d460ec17f136fccb093cb72157974ea325576d5b6f7ef87d8eb"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/dc44c02730458caa2adbdef8dbb253492e0d3a6a/nova/public/cinema/grade-packs/g03-class3-058/film-01.part",
+        "bytes": 1112394,
+        "sha256": "ff5d1216154dea2a3a8f759602f0664bab563ab85a578d480569108cc0ad56d3"
+      }
+    ]
+  },
+  "nova-3-Computer Science-NOVA enrichment-Keyboard and mouse": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 321.2,
+    "bytes": 2821086,
+    "sha256": "f2c0405e3f7cb837ef649918858537efff507133d6a0d40fa77edf5e39d57a96",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/dc44c02730458caa2adbdef8dbb253492e0d3a6a/nova/public/cinema/grade-packs/g03-class3-072/film-00.part",
+        "bytes": 1572864,
+        "sha256": "36f4fe3e90df85917b67ae981b35e316d4e02d7f8fdb52a7b44762178559316b"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/dc44c02730458caa2adbdef8dbb253492e0d3a6a/nova/public/cinema/grade-packs/g03-class3-072/film-01.part",
+        "bytes": 1248222,
+        "sha256": "2424c0111f9958eb4aa700e431ba7f740b4ba42d83bc3c5dd6a146e4cc2552b6"
+      }
+    ]
+  },
+  "grammar-hi-03-03": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 307.267,
+    "bytes": 2318602,
+    "sha256": "6e017756174fe2e45bffe6d7fae54ad8d84dbe6f3f06e2e47c37451d87aaf5a8",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/dc44c02730458caa2adbdef8dbb253492e0d3a6a/nova/public/cinema/grade-packs/g03-class3-086/film-00.part",
+        "bytes": 1572864,
+        "sha256": "3ff99fb0ad832c6e116de1072d4b6d0438c00b3cd43e2e5ccf900c2de141fe11"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/dc44c02730458caa2adbdef8dbb253492e0d3a6a/nova/public/cinema/grade-packs/g03-class3-086/film-01.part",
+        "bytes": 745738,
+        "sha256": "d21b76f8425d97baa5edd50029a1d73c62f126b996f91c74202411031c06888b"
+      }
+    ]
+  },
+  "grammar-sa-03-03": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 305.133333,
+    "bytes": 2357716,
+    "sha256": "38be8c28ba9c96b27bd49d9bb94c99a7031b700f1df3e8bd311e29f35841cf7d",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/dc44c02730458caa2adbdef8dbb253492e0d3a6a/nova/public/cinema/grade-packs/g03-class3-100/film-00.part",
+        "bytes": 1572864,
+        "sha256": "e772308a06a6e6d5ef7e8c328b12361d2c79d1020a3547037a7bdc1d8ce568ff"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/dc44c02730458caa2adbdef8dbb253492e0d3a6a/nova/public/cinema/grade-packs/g03-class3-100/film-01.part",
+        "bytes": 784852,
+        "sha256": "956be85e88cc534d89b3670f4330047d03344e3d50e508f438677882aabeb334"
+      }
+    ]
+  },
+  "nova-3-Mathematics-Maths Mela-Double Century": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 750.867,
+    "bytes": 8584913,
+    "sha256": "a4d737510e967e69f2dda9862067bf1e87c99bf7b5a47fecc639312ae3be64d7",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/296bcd7ffab46d962fde90a34e37846c977ad12e/nova/public/cinema/grade-packs/g03-class3-033/film-00.part",
+        "bytes": 1572864,
+        "sha256": "df3953e48bc066fab07c5b9d9e1fb7af994347e4da2e1dfc74a9269589b038b6"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/296bcd7ffab46d962fde90a34e37846c977ad12e/nova/public/cinema/grade-packs/g03-class3-033/film-01.part",
+        "bytes": 1572864,
+        "sha256": "1788c46243dfad752b13072953cf342c41e5732786e4b1662b3e66134578e2e0"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/296bcd7ffab46d962fde90a34e37846c977ad12e/nova/public/cinema/grade-packs/g03-class3-033/film-02.part",
+        "bytes": 1572864,
+        "sha256": "43e6bebeb2395751f6be82a031e0f959f07c65c012df45b3213240926b49b2f2"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/296bcd7ffab46d962fde90a34e37846c977ad12e/nova/public/cinema/grade-packs/g03-class3-033/film-03.part",
+        "bytes": 1572864,
+        "sha256": "80555e85f689db6c2d5fcad695330f5d211f28e86ee9123c38eb9430317cad36"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/296bcd7ffab46d962fde90a34e37846c977ad12e/nova/public/cinema/grade-packs/g03-class3-033/film-04.part",
+        "bytes": 1572864,
+        "sha256": "4f8065b75a050d60ce6263f15c9ee1660e75ca38f4dc7995b2ab0c9fff6f0293"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/296bcd7ffab46d962fde90a34e37846c977ad12e/nova/public/cinema/grade-packs/g03-class3-033/film-05.part",
+        "bytes": 720593,
+        "sha256": "f1d3f1aa5845ef0bd5b7fa12a32b2d0e20033528b325f7523e8c17f10143bcd4"
+      }
+    ]
+  },
+  "nova-3-English-Santoor-Best Friends": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 323.067,
+    "bytes": 2684756,
+    "sha256": "a62aa2352c6e0a717117e5a190b84e85eef778640a96ae53a9e4cdf311048eef",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/296bcd7ffab46d962fde90a34e37846c977ad12e/nova/public/cinema/grade-packs/g03-class3-003/film-00.part",
+        "bytes": 1572864,
+        "sha256": "d60e10f19f42545e5b02075a6a51418fdb6dfbd772aa5d5c7b47a25bf36bce09"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/296bcd7ffab46d962fde90a34e37846c977ad12e/nova/public/cinema/grade-packs/g03-class3-003/film-01.part",
+        "bytes": 1111892,
+        "sha256": "32b4ac03dd0ac6bd2b1ea8cd47e0edf7ef85bbfa82f62e597677d0595d18e75b"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-आम का पेड़": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 310.2,
+    "bytes": 2414374,
+    "sha256": "a3b43e7cfa5a8c167f411d9d4ffe37c08e79ec39ba0cabe4d70adee99ffa7769",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/296bcd7ffab46d962fde90a34e37846c977ad12e/nova/public/cinema/grade-packs/g03-class3-017/film-00.part",
+        "bytes": 1572864,
+        "sha256": "c68250566b033daded4b92a8e0030f731b7b968aea2bf61d07c7d7371cd73915"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/296bcd7ffab46d962fde90a34e37846c977ad12e/nova/public/cinema/grade-packs/g03-class3-017/film-01.part",
+        "bytes": 841510,
+        "sha256": "eda5e85fbf6e683b6398c68f2ae9b9b1150ebca24a01fcc7923b22db9cc5e14e"
+      }
+    ]
+  },
+  "nova-3-EVS-Our Wondrous World-Family and Friends": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 321.0,
+    "bytes": 2740539,
+    "sha256": "b4e7a7fe89c6b8c94982282d49706eca41b2eeedb3415148549d9d78c3bbaec8",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/296bcd7ffab46d962fde90a34e37846c977ad12e/nova/public/cinema/grade-packs/g03-class3-045/film-00.part",
+        "bytes": 1572864,
+        "sha256": "41ee2fa7972c4428b9c3381e1c8eb0b92d8b4489bb9d0f2e4ea77a39e50387ce"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/296bcd7ffab46d962fde90a34e37846c977ad12e/nova/public/cinema/grade-packs/g03-class3-045/film-01.part",
+        "bytes": 1167675,
+        "sha256": "b960c92bfa6bffbc879f15eeb7ff4c8ef8334a5370fe26ec81b8297bd8c3dc81"
+      }
+    ]
+  },
+  "nova-3-English-Language skills-Verbs and tenses": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 309.733333,
+    "bytes": 2490165,
+    "sha256": "ad18586a40489a477fe90cab0baa39fc4755752458bb59c7091055c3f536e0d0",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/296bcd7ffab46d962fde90a34e37846c977ad12e/nova/public/cinema/grade-packs/g03-class3-059/film-00.part",
+        "bytes": 1572864,
+        "sha256": "e1043df6f9d72d4cd3e37670df0f92a61f3c73579caa774c0aa82d21eae42689"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/296bcd7ffab46d962fde90a34e37846c977ad12e/nova/public/cinema/grade-packs/g03-class3-059/film-01.part",
+        "bytes": 917301,
+        "sha256": "89c87750069a9af2fc1dd724a32ea193694aa4a5a7239668c16c9d1be3fd84d8"
+      }
+    ]
+  },
+  "nova-3-Computer Science-NOVA enrichment-Digital safety": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 319.467,
+    "bytes": 2779071,
+    "sha256": "a38b764625367e3b4c45c14dd363359277870c55b89601a961b15b8f47f584ab",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/296bcd7ffab46d962fde90a34e37846c977ad12e/nova/public/cinema/grade-packs/g03-class3-073/film-00.part",
+        "bytes": 1572864,
+        "sha256": "bba68865162af15d3db2301287bc1ffd3b512005a3b537fdd3b0df653ef38786"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/296bcd7ffab46d962fde90a34e37846c977ad12e/nova/public/cinema/grade-packs/g03-class3-073/film-01.part",
+        "bytes": 1206207,
+        "sha256": "7dbe22041e506107b56f05409d90b301fc80eb1f2a0d59c127a26873d4e2e0da"
+      }
+    ]
+  },
+  "grammar-hi-03-04": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 297.067,
+    "bytes": 2234892,
+    "sha256": "f47bcd8155d01910a991006f0810a057f9f93d5ac367aed5eb8a8c0e577429cf",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/296bcd7ffab46d962fde90a34e37846c977ad12e/nova/public/cinema/grade-packs/g03-class3-087/film-00.part",
+        "bytes": 1572864,
+        "sha256": "b4f92306cff33c00c1523213224b6b33e2335f80f79dcb5c61df53b89c5522d9"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/296bcd7ffab46d962fde90a34e37846c977ad12e/nova/public/cinema/grade-packs/g03-class3-087/film-01.part",
+        "bytes": 662028,
+        "sha256": "ee6c3b30dbec57584ececf562cb69ee023e62917cc5e301052d71271e6b0e00d"
+      }
+    ]
+  },
+  "grammar-sa-03-04": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 311.533333,
+    "bytes": 2426929,
+    "sha256": "dd5d28cfd62ec2ad4fcd174521b17d5ca005f62e50a8af2ee3c290ecbfab25e7",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/296bcd7ffab46d962fde90a34e37846c977ad12e/nova/public/cinema/grade-packs/g03-class3-101/film-00.part",
+        "bytes": 1572864,
+        "sha256": "82140a92216a83406624763c0cf49a8211064da84a156ab5e3a1e7faf578cb83"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/296bcd7ffab46d962fde90a34e37846c977ad12e/nova/public/cinema/grade-packs/g03-class3-101/film-01.part",
+        "bytes": 854065,
+        "sha256": "8377f88b077199013b3e9b5e4312fa479e30e2876db5951954fb31193d1849a0"
+      }
+    ]
+  },
+  "nova-3-Mathematics-Maths Mela-Vacation with My Nani Maa": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 794.867,
+    "bytes": 8839442,
+    "sha256": "d52c8585c26e6d4e54481cb67a4b1e3866a3bfdd19b5b88401266d1108118e57",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f3f92a67e58aa70df870221ad25df059ac78cf70/nova/public/cinema/grade-packs/g03-class3-034/film-00.part",
+        "bytes": 1572864,
+        "sha256": "b308df63db4f07fbd6725e6e6c5a10dfd92f6e2fa5cb60c850353540776c9701"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f3f92a67e58aa70df870221ad25df059ac78cf70/nova/public/cinema/grade-packs/g03-class3-034/film-01.part",
+        "bytes": 1572864,
+        "sha256": "9025bec5caa4051fbbdca22315efaca65072a653feeb094e7d3bd64ef4ba7837"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f3f92a67e58aa70df870221ad25df059ac78cf70/nova/public/cinema/grade-packs/g03-class3-034/film-02.part",
+        "bytes": 1572864,
+        "sha256": "27528b031d1a28a1e22062d760481a2beb2de334da0a971ffb9e1af2ec42adf6"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f3f92a67e58aa70df870221ad25df059ac78cf70/nova/public/cinema/grade-packs/g03-class3-034/film-03.part",
+        "bytes": 1572864,
+        "sha256": "a0ada787f5774015e769d944e61c8e75fb39158837b48604da4d805241d7977e"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f3f92a67e58aa70df870221ad25df059ac78cf70/nova/public/cinema/grade-packs/g03-class3-034/film-04.part",
+        "bytes": 1572864,
+        "sha256": "1fb0e042b366fda96a4edaf41d408394bd90de0d4f08561a196ea88bd7490e3e"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f3f92a67e58aa70df870221ad25df059ac78cf70/nova/public/cinema/grade-packs/g03-class3-034/film-05.part",
+        "bytes": 975122,
+        "sha256": "3be49b029ff90a5b8d69ddc758930a8eca555d6707cdfcbd4a47bc9f95fcdd43"
+      }
+    ]
+  },
+  "nova-3-English-Santoor-Out in the Garden": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 323.267,
+    "bytes": 2700338,
+    "sha256": "c08ede1d8ae985b2cb6725c100d22e97c2e4646ee812192ba1350709d046b873",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f3f92a67e58aa70df870221ad25df059ac78cf70/nova/public/cinema/grade-packs/g03-class3-004/film-00.part",
+        "bytes": 1572864,
+        "sha256": "3c9c25b875f9eac6785224a99fd8671299cfa04b010b10fcdb7159adad91d96b"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f3f92a67e58aa70df870221ad25df059ac78cf70/nova/public/cinema/grade-packs/g03-class3-004/film-01.part",
+        "bytes": 1127474,
+        "sha256": "0356d56eb30e45a70aad509a8d423518e4e5341964aa5d995ebb5e7ba5682d95"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-बीरबल की खिचड़ी": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 316.267,
+    "bytes": 2558959,
+    "sha256": "6d080cfec78e01ad9219379f44c14018c332b18cc63782dd60749f9f844bdf5e",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f3f92a67e58aa70df870221ad25df059ac78cf70/nova/public/cinema/grade-packs/g03-class3-018/film-00.part",
+        "bytes": 1572864,
+        "sha256": "3bc59e600832fbb0c9964982beea5038069de24b982e9a4586537dc3756767c6"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f3f92a67e58aa70df870221ad25df059ac78cf70/nova/public/cinema/grade-packs/g03-class3-018/film-01.part",
+        "bytes": 986095,
+        "sha256": "dc9fd7eb2ad972d1cdee7f2e6ba1f81462216119f34f4d6d0bd313e711b449c9"
+      }
+    ]
+  },
+  "nova-3-EVS-Our Wondrous World-Going to the Mela": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 309.2,
+    "bytes": 2518404,
+    "sha256": "9dcbbc5e16b3d3bdc85a87f189bb3c645d075fd41d929f13959ed248400628c2",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f3f92a67e58aa70df870221ad25df059ac78cf70/nova/public/cinema/grade-packs/g03-class3-046/film-00.part",
+        "bytes": 1572864,
+        "sha256": "9b599fc7978f2f18782c81ff7dfc5e47dec91b97f7fd2c97a998d030f64f7292"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f3f92a67e58aa70df870221ad25df059ac78cf70/nova/public/cinema/grade-packs/g03-class3-046/film-01.part",
+        "bytes": 945540,
+        "sha256": "be2132e37aad452cb0d0dd4e608ee784eeb20775ce95bb1442ddc6ef3eb0d281"
+      }
+    ]
+  },
+  "nova-3-English-Language skills-Adjectives and adverbs": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 313.733333,
+    "bytes": 2565293,
+    "sha256": "820681ca2be8d5c1e56b0d1590a5b1a04f3c78e3ec8d71a5a372ee1135c849bb",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f3f92a67e58aa70df870221ad25df059ac78cf70/nova/public/cinema/grade-packs/g03-class3-060/film-00.part",
+        "bytes": 1572864,
+        "sha256": "d7ff4770fef5621ad951b3d947100cfc10b89a60f437580152314c21bdebe22c"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f3f92a67e58aa70df870221ad25df059ac78cf70/nova/public/cinema/grade-packs/g03-class3-060/film-01.part",
+        "bytes": 992429,
+        "sha256": "e9ca136146ba36ecce33405d437c8ff1f94f1075fa8f7ef8688293ab2c7ddef2"
+      }
+    ]
+  },
+  "nova-3-Computer Science-NOVA enrichment-Drawing with a computer": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 317.0,
+    "bytes": 2679980,
+    "sha256": "0d430d060006bf84234d767805d0ea978764ff61ef4d7563fb4457387b86ac2e",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f3f92a67e58aa70df870221ad25df059ac78cf70/nova/public/cinema/grade-packs/g03-class3-074/film-00.part",
+        "bytes": 1572864,
+        "sha256": "bfbc3cd2331d9449ce2af4c542160a210c8b7cbbb3cf9cddcfcf182e5dc804c2"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f3f92a67e58aa70df870221ad25df059ac78cf70/nova/public/cinema/grade-packs/g03-class3-074/film-01.part",
+        "bytes": 1107116,
+        "sha256": "a47fc11fadb3aaf57eb3d4d6b17e88cf53b8a24abddbe4b8e444ee48fc38f234"
+      }
+    ]
+  },
+  "grammar-hi-03-05": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 307.8,
+    "bytes": 2334405,
+    "sha256": "64810965363198d58bd9848da356e43dd2f85b21fd82c80f97c78b774f39c308",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f3f92a67e58aa70df870221ad25df059ac78cf70/nova/public/cinema/grade-packs/g03-class3-088/film-00.part",
+        "bytes": 1572864,
+        "sha256": "b1758ffde2b4a72cfc67fc713c62262cac9ccbc5da4e1915002870d91f889c56"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f3f92a67e58aa70df870221ad25df059ac78cf70/nova/public/cinema/grade-packs/g03-class3-088/film-01.part",
+        "bytes": 761541,
+        "sha256": "5009ba9aeee9aa6914b63a0b19706f90654361378e3a51922e9be31209bc356b"
+      }
+    ]
+  },
+  "grammar-sa-03-05": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 301.4,
+    "bytes": 2385836,
+    "sha256": "5662594cc8256c53592ec4036b1b62d88d5600bcd7cc2cffe9cebd738e22c0d9",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f3f92a67e58aa70df870221ad25df059ac78cf70/nova/public/cinema/grade-packs/g03-class3-102/film-00.part",
+        "bytes": 1572864,
+        "sha256": "9fbf986f3e611c691b6f2d04dd8c39ab51324d6d75fbc53a99f296f9a249880d"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f3f92a67e58aa70df870221ad25df059ac78cf70/nova/public/cinema/grade-packs/g03-class3-102/film-01.part",
+        "bytes": 812972,
+        "sha256": "b215100a7ada3d4db9849d999100850525504131df5feb2adc98431590be8ca7"
+      }
+    ]
+  },
+  "nova-3-Mathematics-Maths Mela-Fun with Shapes": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 733.6,
+    "bytes": 8331358,
+    "sha256": "11a00c78552dacfd28dfd8206f70dc65bd6ccc76c96fdf83eb186417f45c9cfa",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/91c7f00761a8124ca6ea70974c9173f373e15738/nova/public/cinema/grade-packs/g03-class3-035/film-00.part",
+        "bytes": 1572864,
+        "sha256": "90d86c5cd290871cb8500806ceee505b5310f1c9916867b657e9f798f9d9fd6b"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/91c7f00761a8124ca6ea70974c9173f373e15738/nova/public/cinema/grade-packs/g03-class3-035/film-01.part",
+        "bytes": 1572864,
+        "sha256": "d7fedbd0313e9f4ed2f6528021d4b1ea0de911e009f6857171d306c4f7a09cc6"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/91c7f00761a8124ca6ea70974c9173f373e15738/nova/public/cinema/grade-packs/g03-class3-035/film-02.part",
+        "bytes": 1572864,
+        "sha256": "a4d43658066c975c029113403846a669fd85172daf31b19c4994d5c037cee714"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/91c7f00761a8124ca6ea70974c9173f373e15738/nova/public/cinema/grade-packs/g03-class3-035/film-03.part",
+        "bytes": 1572864,
+        "sha256": "367894d5b753e7420bf6f8ab2f4b2d99b45208c0654837e256596f7334efc807"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/91c7f00761a8124ca6ea70974c9173f373e15738/nova/public/cinema/grade-packs/g03-class3-035/film-04.part",
+        "bytes": 1572864,
+        "sha256": "4326065fe3508ec6c619790262e2c3ff75e094d00060fbd404931609bd89828b"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/91c7f00761a8124ca6ea70974c9173f373e15738/nova/public/cinema/grade-packs/g03-class3-035/film-05.part",
+        "bytes": 467038,
+        "sha256": "3cf41e1e421967f4a473c004a26670206ed951c9049e7f8b4f0208f51057e2e4"
+      }
+    ]
+  },
+  "nova-3-English-Santoor-Talking Toys": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 319.533333,
+    "bytes": 2639380,
+    "sha256": "1bcdc88c4f5501153741c4b68b186a1201f07425e3959dbfe3193092397df938",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/91c7f00761a8124ca6ea70974c9173f373e15738/nova/public/cinema/grade-packs/g03-class3-005/film-00.part",
+        "bytes": 1572864,
+        "sha256": "392a1b63c02ad43a48661b2c9c1d6d77f2656184e0810b8aad22f1a018225897"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/91c7f00761a8124ca6ea70974c9173f373e15738/nova/public/cinema/grade-packs/g03-class3-005/film-01.part",
+        "bytes": 1066516,
+        "sha256": "2bd2e30de3fce2052e566753fba6ebdb5ba1acfcadb8a0ae6dcb0b5de9752d86"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-मित्र को पत्र": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 308.2,
+    "bytes": 2435545,
+    "sha256": "358b920dcaac525b5e577ea994657ce794f55aef59a323b9fda85b3c6a2b0f6a",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/91c7f00761a8124ca6ea70974c9173f373e15738/nova/public/cinema/grade-packs/g03-class3-019/film-00.part",
+        "bytes": 1572864,
+        "sha256": "bd05889ad924a615087db3fdd428fdae0f050fb890b17b8f39233c4e7dd71264"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/91c7f00761a8124ca6ea70974c9173f373e15738/nova/public/cinema/grade-packs/g03-class3-019/film-01.part",
+        "bytes": 862681,
+        "sha256": "c91064961deb470e16d8bba68bbe94cb5fd9609d424af88a4af4c552d2039d75"
+      }
+    ]
+  },
+  "nova-3-EVS-Our Wondrous World-Celebrating Festivals": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 325.8,
+    "bytes": 2794072,
+    "sha256": "7862aa2f3b975a19e43e2fe08b959cdf0289088d45644179f42e78ee0d02a6cb",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/91c7f00761a8124ca6ea70974c9173f373e15738/nova/public/cinema/grade-packs/g03-class3-047/film-00.part",
+        "bytes": 1572864,
+        "sha256": "d89490bfe4ecad50aa8e7d76efcb7c8967c2e68581a598f9a710e0dc1327d559"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/91c7f00761a8124ca6ea70974c9173f373e15738/nova/public/cinema/grade-packs/g03-class3-047/film-01.part",
+        "bytes": 1221208,
+        "sha256": "1df084003d2a0f72e6b17de1660a14d32610dd80eef5b2eebc9ff43810123295"
+      }
+    ]
+  },
+  "nova-3-English-Language skills-Vocabulary": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 306.667,
+    "bytes": 2438951,
+    "sha256": "424bfddb674073c5e7af0be6871ba719956dc439120c9c58a6224e4f566fd656",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/91c7f00761a8124ca6ea70974c9173f373e15738/nova/public/cinema/grade-packs/g03-class3-061/film-00.part",
+        "bytes": 1572864,
+        "sha256": "43540a869429a18feb00293b73da8c7b055ef05ce9c1d77a74ec17f104a57836"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/91c7f00761a8124ca6ea70974c9173f373e15738/nova/public/cinema/grade-packs/g03-class3-061/film-01.part",
+        "bytes": 866087,
+        "sha256": "182c2fed7598363f6fff2de82da3c072835907359a0350d94bb47ae843335b74"
+      }
+    ]
+  },
+  "nova-3-Gujarati-NOVA language enrichment-ગુજરાતી મૂળાક્ષર": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 323.133333,
+    "bytes": 2554458,
+    "sha256": "7cb64ef14405043a7ab8e27e9e3c40980676d514888585ae0d840fa742d2b7f8",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/91c7f00761a8124ca6ea70974c9173f373e15738/nova/public/cinema/grade-packs/g03-class3-075/film-00.part",
+        "bytes": 1572864,
+        "sha256": "2fbe3123c50919b251b9cb17aaf0d4118fc4d3f6255ed2c88c3ce142bf1c562a"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/91c7f00761a8124ca6ea70974c9173f373e15738/nova/public/cinema/grade-packs/g03-class3-075/film-01.part",
+        "bytes": 981594,
+        "sha256": "1c4e9b00cc0335d8699732f1a881bcd2745804e644d0ede5517f77a91dbabb96"
+      }
+    ]
+  },
+  "grammar-hi-03-06": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 302.533333,
+    "bytes": 2297394,
+    "sha256": "892f7b8fd4dbed04d073a45f0aaaae2067fcc03531841d555ddaf7565040721c",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/91c7f00761a8124ca6ea70974c9173f373e15738/nova/public/cinema/grade-packs/g03-class3-089/film-00.part",
+        "bytes": 1572864,
+        "sha256": "4e81c5b2c24aca3e3027d08b01046599fa0259bc8b178ea06a5be9aa15a85fba"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/91c7f00761a8124ca6ea70974c9173f373e15738/nova/public/cinema/grade-packs/g03-class3-089/film-01.part",
+        "bytes": 724530,
+        "sha256": "74230f2526a5e2e3804dc5c00b552caf991d1c28070421f88a3a29941eabcd98"
+      }
+    ]
+  },
+  "grammar-sa-03-06": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 322.2,
+    "bytes": 2536730,
+    "sha256": "c18ca4da2c9c0da5fa69df435bb9a2653a5ceb839195e548c95d72f4d95a3a05",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/91c7f00761a8124ca6ea70974c9173f373e15738/nova/public/cinema/grade-packs/g03-class3-103/film-00.part",
+        "bytes": 1572864,
+        "sha256": "57331c146c457226da6d72470634b0880e6a71cb95ed317828c2fc8f3a94c1e4"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/91c7f00761a8124ca6ea70974c9173f373e15738/nova/public/cinema/grade-packs/g03-class3-103/film-01.part",
+        "bytes": 963866,
+        "sha256": "31328f1b7a527cfda1b9c4089bf8e7c2d96de08693af3c26d89edc5f33bb90d4"
+      }
+    ]
+  },
+  "nova-3-English-Santoor-Paper Boats": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 327.0,
+    "bytes": 2746107,
+    "sha256": "0e6df7dcedee17e0e0e74fdef31fa41d41161475e18ebaef890241f2149b1c97",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ce138f4836a7f0617594d1cddd6f860621a31f6e/nova/public/cinema/grade-packs/g03-class3-006/film-00.part",
+        "bytes": 1572864,
+        "sha256": "ac8a34b7d637560b4e7e5c4483e97739baeafb0ef02bd8ac2bf5885709dc33b0"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ce138f4836a7f0617594d1cddd6f860621a31f6e/nova/public/cinema/grade-packs/g03-class3-006/film-01.part",
+        "bytes": 1173243,
+        "sha256": "b443ffd57f31183953b3607943b5423e1f3fa8f32311b9566bcc841b96157368"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-चतुर गीदड़": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 313.333333,
+    "bytes": 2483247,
+    "sha256": "916e3e6f49169292a3f89a2a42283dd76264b39efd8e3714948f03efe9deff5a",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ce138f4836a7f0617594d1cddd6f860621a31f6e/nova/public/cinema/grade-packs/g03-class3-020/film-00.part",
+        "bytes": 1572864,
+        "sha256": "512aa4d227ee4f1a70da411397fae5d6ede3f5d008746c09ed2853ddbc427bd8"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ce138f4836a7f0617594d1cddd6f860621a31f6e/nova/public/cinema/grade-packs/g03-class3-020/film-01.part",
+        "bytes": 910383,
+        "sha256": "fc2e36b594e1de33e08af6ad2b579a850e308d7c10a7bb8288b293f1ac30c30b"
+      }
+    ]
+  },
+  "nova-3-EVS-Our Wondrous World-Getting to Know Plants": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 321.533333,
+    "bytes": 2657957,
+    "sha256": "5dc4cdc5e88207cbcf4cb46aeab46f7aae8760640574ef69619866fe0c621d0e",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ce138f4836a7f0617594d1cddd6f860621a31f6e/nova/public/cinema/grade-packs/g03-class3-048/film-00.part",
+        "bytes": 1572864,
+        "sha256": "8ecbdca3347b948508a808e69a75c8e18df3d495cdce833f6d128be97f80d79b"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ce138f4836a7f0617594d1cddd6f860621a31f6e/nova/public/cinema/grade-packs/g03-class3-048/film-01.part",
+        "bytes": 1085093,
+        "sha256": "365e68aa1b6b2ef63172fabe3906aa9490125280bce2a25290d3f2a8f2f90c3c"
+      }
+    ]
+  },
+  "nova-3-English-Language skills-Sentence structure": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 317.933333,
+    "bytes": 2629086,
+    "sha256": "93e02f56c830738132d3df7013c06005a347e587ed4937421bc582edf1e34bcd",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ce138f4836a7f0617594d1cddd6f860621a31f6e/nova/public/cinema/grade-packs/g03-class3-062/film-00.part",
+        "bytes": 1572864,
+        "sha256": "4b10769e99d7a91d47b9970bd855e5f6bcae660f40b776377702dce87b7ea0de"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ce138f4836a7f0617594d1cddd6f860621a31f6e/nova/public/cinema/grade-packs/g03-class3-062/film-01.part",
+        "bytes": 1056222,
+        "sha256": "3e168f706d0a6608aa2bd49fe960f2b123ef2d59fbc2f04edda9e45b806d28f2"
+      }
+    ]
+  },
+  "nova-3-Gujarati-NOVA language enrichment-સરળ શબ્દો": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 304.333333,
+    "bytes": 2354966,
+    "sha256": "6f6e176d2c63380ee751f79fe1dba7cbac5e80c7b7785222d50c1032d413bf91",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ce138f4836a7f0617594d1cddd6f860621a31f6e/nova/public/cinema/grade-packs/g03-class3-076/film-00.part",
+        "bytes": 1572864,
+        "sha256": "481ed8bfbe7119f692734d6c0cf9ef9a83be811faa217fc811d3ca85a825c2df"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ce138f4836a7f0617594d1cddd6f860621a31f6e/nova/public/cinema/grade-packs/g03-class3-076/film-01.part",
+        "bytes": 782102,
+        "sha256": "9bec35241db33f63a3ccb8eb576ddf9cb52dc9e5c4cb6d9aad35eb2c8649808f"
+      }
+    ]
+  },
+  "grammar-hi-03-07": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 301.6,
+    "bytes": 2297491,
+    "sha256": "733d370061c4e50f35e0eec796ae8a608066aeb009047296f58caaa8bbbad469",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ce138f4836a7f0617594d1cddd6f860621a31f6e/nova/public/cinema/grade-packs/g03-class3-090/film-00.part",
+        "bytes": 1572864,
+        "sha256": "897fc2c6934a301b98063fa1b5c3a5d588286efd34fa1bcb55cfb8e7b4e516e7"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ce138f4836a7f0617594d1cddd6f860621a31f6e/nova/public/cinema/grade-packs/g03-class3-090/film-01.part",
+        "bytes": 724627,
+        "sha256": "3eb22aed7113b1195ad89586df63246ba0e9efc6349c891339fbfeb38e156a74"
+      }
+    ]
+  },
+  "nova-3-Mathematics-Maths Mela-Raksha Bandhan": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 803.533333,
+    "bytes": 9531175,
+    "sha256": "0fd563aefcf518f9f345f6490f31dde230fc3994f2a625fb575832aaf6b67f38",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/307491e0750e2e551f3d4bd15ae5a99bc41a6b80/nova/public/cinema/grade-packs/g03-class3-037/film-00.part",
+        "bytes": 1572864,
+        "sha256": "ec941c69d3911884a23269c17703719034da5ccc7b87360b7b3a418d51f03d32"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/307491e0750e2e551f3d4bd15ae5a99bc41a6b80/nova/public/cinema/grade-packs/g03-class3-037/film-01.part",
+        "bytes": 1572864,
+        "sha256": "db778efcd352227ccb4424d1da0c9765c8afbe7ec41bfdecbe0165f144bcae83"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/307491e0750e2e551f3d4bd15ae5a99bc41a6b80/nova/public/cinema/grade-packs/g03-class3-037/film-02.part",
+        "bytes": 1572864,
+        "sha256": "4e7d1749b682c03656204354926246142ed5c750b2804a4d1c46a25c089950c1"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/307491e0750e2e551f3d4bd15ae5a99bc41a6b80/nova/public/cinema/grade-packs/g03-class3-037/film-03.part",
+        "bytes": 1572864,
+        "sha256": "317679add9cc635645c5be88029b5905b4455e48ba73afd994c652e3116fc2ec"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/307491e0750e2e551f3d4bd15ae5a99bc41a6b80/nova/public/cinema/grade-packs/g03-class3-037/film-04.part",
+        "bytes": 1572864,
+        "sha256": "7938075b6a514e68f64002e11e2e658db925dc32a858aad03cc948713bf57ce2"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/307491e0750e2e551f3d4bd15ae5a99bc41a6b80/nova/public/cinema/grade-packs/g03-class3-037/film-05.part",
+        "bytes": 1572864,
+        "sha256": "677b21f581b86c60e6026c518ddeedcb848b3df52ff4cec2766d680520088d8f"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/307491e0750e2e551f3d4bd15ae5a99bc41a6b80/nova/public/cinema/grade-packs/g03-class3-037/film-06.part",
+        "bytes": 93991,
+        "sha256": "3bf492f7b83093298fd16c80af00cd2dc62c5c6988c73d72361748ddc8a63c44"
+      }
+    ]
+  },
+  "nova-3-English-Santoor-The Big Laddoo": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 328.733333,
+    "bytes": 2789624,
+    "sha256": "8c727fb0024427ab61f9e7dfb0ce70991bbef3bfcb5f86fe7487c90380272871",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/307491e0750e2e551f3d4bd15ae5a99bc41a6b80/nova/public/cinema/grade-packs/g03-class3-007/film-00.part",
+        "bytes": 1572864,
+        "sha256": "55dcb208a940dfc58316cdadcdc5f093fe80545aaa540d5ed873b81dc4e51d0c"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/307491e0750e2e551f3d4bd15ae5a99bc41a6b80/nova/public/cinema/grade-packs/g03-class3-007/film-01.part",
+        "bytes": 1216760,
+        "sha256": "41b9e73d27a6e0d005d747002064c502094477901caf766a0e7edfb4f9aac9a6"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-प्रकृति पर्व — फूलदेई": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 316.733333,
+    "bytes": 2526886,
+    "sha256": "07af8cf810e46ed02503b0b9de625c7e0e5fabc403f40704fce8508354905261",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/307491e0750e2e551f3d4bd15ae5a99bc41a6b80/nova/public/cinema/grade-packs/g03-class3-021/film-00.part",
+        "bytes": 1572864,
+        "sha256": "78da3e5c7c9451c25f44f2333c24e1eec1719e51c050a27316b1d30c196f0156"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/307491e0750e2e551f3d4bd15ae5a99bc41a6b80/nova/public/cinema/grade-packs/g03-class3-021/film-01.part",
+        "bytes": 954022,
+        "sha256": "cc89f1ef2ed3a1395a7c646d4516e6968b3cb467e6c58235b735b01aa401350f"
+      }
+    ]
+  },
+  "nova-3-EVS-Our Wondrous World-Plants and Animals Live Together": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 308.933333,
+    "bytes": 2548527,
+    "sha256": "a184ca59d2beb86885579d2943f6ec8137c404c221363f3d07c0ef718003b7f7",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/307491e0750e2e551f3d4bd15ae5a99bc41a6b80/nova/public/cinema/grade-packs/g03-class3-049/film-00.part",
+        "bytes": 1572864,
+        "sha256": "cf75b2c4bc7ff90f479ffc3dfc70902b0a510ae01b9dd63f767df284d2f27643"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/307491e0750e2e551f3d4bd15ae5a99bc41a6b80/nova/public/cinema/grade-packs/g03-class3-049/film-01.part",
+        "bytes": 975663,
+        "sha256": "9696dd8bbe339e5acfeb89e8d7f92066c6f33ab4968d048e9493444f2fb3d361"
+      }
+    ]
+  },
+  "nova-3-English-Language skills-Paragraph and letter writing": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 313.4,
+    "bytes": 2653201,
+    "sha256": "7647ce8b1b8c714fd2cbafc94f225568a9b170a76bc918913cdfda3e63dae097",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/307491e0750e2e551f3d4bd15ae5a99bc41a6b80/nova/public/cinema/grade-packs/g03-class3-063/film-00.part",
+        "bytes": 1572864,
+        "sha256": "2ba4fb54948851b3bb6c372ba15af6375a68f9d8623c648fb985ead8e6452d33"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/307491e0750e2e551f3d4bd15ae5a99bc41a6b80/nova/public/cinema/grade-packs/g03-class3-063/film-01.part",
+        "bytes": 1080337,
+        "sha256": "89884a0b1d078fb69cc3d241ab19eec54744ce3905561cbcbbc60fbed2ae06d4"
+      }
+    ]
+  },
+  "nova-3-Gujarati-NOVA language enrichment-વાર્તા સમજ": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 309.933333,
+    "bytes": 2480112,
+    "sha256": "35089ccb8b3a0c26da4872aa9152559561544acd6cbe71e1e678df493f8b99b9",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/307491e0750e2e551f3d4bd15ae5a99bc41a6b80/nova/public/cinema/grade-packs/g03-class3-077/film-00.part",
+        "bytes": 1572864,
+        "sha256": "71ec29a20b86339fc9fa5b48b5e24ac1e47603a8528ea15129f7f551eba4322e"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/307491e0750e2e551f3d4bd15ae5a99bc41a6b80/nova/public/cinema/grade-packs/g03-class3-077/film-01.part",
+        "bytes": 907248,
+        "sha256": "d8d50be4c055731ca4177ad2d35a485b5999afd701d7086dcd70d1a9a9aabb7c"
+      }
+    ]
+  },
+  "grammar-gu-03-01": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 309.2,
+    "bytes": 2373936,
+    "sha256": "c9e5595e420373cbc04bef16d1a1b891661d2f4f2e119185eaefc20d08c62f95",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/307491e0750e2e551f3d4bd15ae5a99bc41a6b80/nova/public/cinema/grade-packs/g03-class3-091/film-00.part",
+        "bytes": 1572864,
+        "sha256": "de143ac94444b9da9350095b47657fc109e22144fd88596af2017b4ef9011a49"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/307491e0750e2e551f3d4bd15ae5a99bc41a6b80/nova/public/cinema/grade-packs/g03-class3-091/film-01.part",
+        "bytes": 801072,
+        "sha256": "7b86e40aa46616ecf8f8cbd3f2e6047d118c7148dcfb0fccbb26696762f90d5c"
+      }
+    ]
+  },
+  "nova-3-Mathematics-Maths Mela-Fair Share": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 816.067,
+    "bytes": 9913988,
+    "sha256": "53756db70bdf14db427c5f658ed63c7d21107b4875c1f8d862a186fad7e26d49",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5818562b1b40d550f6e005bdfeaba582be009177/nova/public/cinema/grade-packs/g03-class3-038/film-00.part",
+        "bytes": 1572864,
+        "sha256": "2e3c68978632cbeb39e1422bec778305392e6c2c2316a5236eb7f0e5c2ab1ffc"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5818562b1b40d550f6e005bdfeaba582be009177/nova/public/cinema/grade-packs/g03-class3-038/film-01.part",
+        "bytes": 1572864,
+        "sha256": "a6abb4172f177121e1d9599a0fb65330688f401b62a958a3089590d254832aff"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5818562b1b40d550f6e005bdfeaba582be009177/nova/public/cinema/grade-packs/g03-class3-038/film-02.part",
+        "bytes": 1572864,
+        "sha256": "298fd16712bb283d2d3e8fd69bccf5e4c2075ab6e70fd8febd148e6e6b88b337"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5818562b1b40d550f6e005bdfeaba582be009177/nova/public/cinema/grade-packs/g03-class3-038/film-03.part",
+        "bytes": 1572864,
+        "sha256": "8a0e7643ae72f3dc2aab60de8aed5f403535e9779e5d729816d87918f00132be"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5818562b1b40d550f6e005bdfeaba582be009177/nova/public/cinema/grade-packs/g03-class3-038/film-04.part",
+        "bytes": 1572864,
+        "sha256": "83f9cd34d527174484a673a650231037b9110588349d4891dddc7e773421d013"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5818562b1b40d550f6e005bdfeaba582be009177/nova/public/cinema/grade-packs/g03-class3-038/film-05.part",
+        "bytes": 1572864,
+        "sha256": "a0eda7bfeebe10d469dccca1ba551ba9d812e8cb80919e0ee057a5ce96bd8ee4"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5818562b1b40d550f6e005bdfeaba582be009177/nova/public/cinema/grade-packs/g03-class3-038/film-06.part",
+        "bytes": 476804,
+        "sha256": "918d1bf88a803340b6aa3d21cd4d611353c2149f2c184af24b70b58010e2c838"
+      }
+    ]
+  },
+  "nova-3-English-Santoor-Thank God": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 317.467,
+    "bytes": 2662595,
+    "sha256": "9a2d9bc39952eed8163fda71992e60a0aee5534200cd9957296842c52afe4729",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5818562b1b40d550f6e005bdfeaba582be009177/nova/public/cinema/grade-packs/g03-class3-008/film-00.part",
+        "bytes": 1572864,
+        "sha256": "7285e56916b941ea7d690d905a93743fa636d4fe2cbdf581a0b66330085defef"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5818562b1b40d550f6e005bdfeaba582be009177/nova/public/cinema/grade-packs/g03-class3-008/film-01.part",
+        "bytes": 1089731,
+        "sha256": "7e78bcdbc7ab6fc10ce12cb1e881134e044c646ea03f8cdd8ee7e15a49300cc6"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-रस्साकशी": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 311.2,
+    "bytes": 2459079,
+    "sha256": "b6851bad813215ae8177d0f1254c02e4744514a145e6925bfff04c1b7efa8102",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5818562b1b40d550f6e005bdfeaba582be009177/nova/public/cinema/grade-packs/g03-class3-022/film-00.part",
+        "bytes": 1572864,
+        "sha256": "c41253530a05c76b5a0a7a8fcd01affd29091f847f682305052e5901ebc93860"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5818562b1b40d550f6e005bdfeaba582be009177/nova/public/cinema/grade-packs/g03-class3-022/film-01.part",
+        "bytes": 886215,
+        "sha256": "ca3465f9482d0c3db5d7a78738c34eb3fd2f1537ebefbd67a9d7aa16ef796b3d"
+      }
+    ]
+  },
+  "nova-3-EVS-Our Wondrous World-Living in Harmony": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 318.2,
+    "bytes": 2632127,
+    "sha256": "6c055c37392fd62c52eeec5817659e1b1ac4854479996fb90b75f4c0d582468b",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5818562b1b40d550f6e005bdfeaba582be009177/nova/public/cinema/grade-packs/g03-class3-050/film-00.part",
+        "bytes": 1572864,
+        "sha256": "189492cbe8b36c905efca428a35d5737fbbf6b8fa7b7af76797ccd6d2c3086f9"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5818562b1b40d550f6e005bdfeaba582be009177/nova/public/cinema/grade-packs/g03-class3-050/film-01.part",
+        "bytes": 1059263,
+        "sha256": "760653b311d51ceb9d9a90af80e09b4c654f402aec80e0d66198bda0e5926e57"
+      }
+    ]
+  },
+  "nova-3-Hindi-भाषा कौशल-पठन और बोध": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 316.0,
+    "bytes": 2428734,
+    "sha256": "e9e1632b85ed1c2918045228a23163aa5f76c312bce360e88671de9ff15b99db",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5818562b1b40d550f6e005bdfeaba582be009177/nova/public/cinema/grade-packs/g03-class3-064/film-00.part",
+        "bytes": 1572864,
+        "sha256": "18cc0b6acc3fcc03d0a7c1758db7bfc4846459efaa7d73743b50e17e456cecd5"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5818562b1b40d550f6e005bdfeaba582be009177/nova/public/cinema/grade-packs/g03-class3-064/film-01.part",
+        "bytes": 855870,
+        "sha256": "4eb929fc01eccf324d1b99fbe8a060f03d17564c44fc92485f10d532e7ffa6e8"
+      }
+    ]
+  },
+  "nova-3-Art Education-NOVA enrichment-Drawing and colour": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 322.067,
+    "bytes": 2769502,
+    "sha256": "e63929f15dc83fc99b7faf51556fa4a8073684b2752d55166a6473ee680520dd",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5818562b1b40d550f6e005bdfeaba582be009177/nova/public/cinema/grade-packs/g03-class3-078/film-00.part",
+        "bytes": 1572864,
+        "sha256": "0ff865ea888a5402abadd0fb97a7f7326e7cb73bbacf335e4489e1aa6b844408"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5818562b1b40d550f6e005bdfeaba582be009177/nova/public/cinema/grade-packs/g03-class3-078/film-01.part",
+        "bytes": 1196638,
+        "sha256": "f97610d484b6e149134081a3526c789a8c07dda8caad8b60c22ec00be22a880b"
+      }
+    ]
+  },
+  "grammar-gu-03-02": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 300.467,
+    "bytes": 2320240,
+    "sha256": "56d598558bedf0fb23a6f9f205891482205c76ee57c9d035174d904b3397e2b1",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5818562b1b40d550f6e005bdfeaba582be009177/nova/public/cinema/grade-packs/g03-class3-092/film-00.part",
+        "bytes": 1572864,
+        "sha256": "dcd09d0995d93eeb0f1e529b9124ae58dbab05d745cc0088ef93f7f1addece1e"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/5818562b1b40d550f6e005bdfeaba582be009177/nova/public/cinema/grade-packs/g03-class3-092/film-01.part",
+        "bytes": 747376,
+        "sha256": "f90acc968102a70ee3306bac71719562f22d741f985eb4c25ccf6348430306bd"
+      }
+    ]
+  },
+  "nova-3-Mathematics-Maths Mela-House of Hundreds – II": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 750.0,
+    "bytes": 8593365,
+    "sha256": "6558be0ad3257a772887edf6fdd8d454f0780f675b592dd0668e4d5b367935b4",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/68dce2bad1e64e88613f20011a3d2a8764c8e9e7/nova/public/cinema/grade-packs/g03-class3-039/film-00.part",
+        "bytes": 1572864,
+        "sha256": "1f1f7bc486ccdb2f499ff7b7f011076bf1a2b220cf61eaffef91f3a8b3cc9b94"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/68dce2bad1e64e88613f20011a3d2a8764c8e9e7/nova/public/cinema/grade-packs/g03-class3-039/film-01.part",
+        "bytes": 1572864,
+        "sha256": "ff302d4b3d877daeddf7f0fc46fd235d4dd721607ccf5d1f22734d0975502b68"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/68dce2bad1e64e88613f20011a3d2a8764c8e9e7/nova/public/cinema/grade-packs/g03-class3-039/film-02.part",
+        "bytes": 1572864,
+        "sha256": "c371e305a5681b26b968d5a278d72af6cded83568118495109ec08b0c61f05a3"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/68dce2bad1e64e88613f20011a3d2a8764c8e9e7/nova/public/cinema/grade-packs/g03-class3-039/film-03.part",
+        "bytes": 1572864,
+        "sha256": "8590e390232af24aad6406fa906255266870644188eefa7bc3691626d9e3cca5"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/68dce2bad1e64e88613f20011a3d2a8764c8e9e7/nova/public/cinema/grade-packs/g03-class3-039/film-04.part",
+        "bytes": 1572864,
+        "sha256": "1876f86600681ebc14bee19271c025926d543dad0047f0d4174bdde75f6b012d"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/68dce2bad1e64e88613f20011a3d2a8764c8e9e7/nova/public/cinema/grade-packs/g03-class3-039/film-05.part",
+        "bytes": 729045,
+        "sha256": "c933c50498f447ab8ab83116ca4c45e2299a28884e4acf74ad550de2001ab075"
+      }
+    ]
+  },
+  "nova-3-English-Santoor-Madhu’s Wish": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 315.933333,
+    "bytes": 2607848,
+    "sha256": "6bcfbe7fc64637320c600f9aad4694085476d6317bce6d4b1a990319af4fb920",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/68dce2bad1e64e88613f20011a3d2a8764c8e9e7/nova/public/cinema/grade-packs/g03-class3-009/film-00.part",
+        "bytes": 1572864,
+        "sha256": "d92668bc0e92b10b22ff46593c8c9df4654874f28141c5d21f01055e27a76a6d"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/68dce2bad1e64e88613f20011a3d2a8764c8e9e7/nova/public/cinema/grade-packs/g03-class3-009/film-01.part",
+        "bytes": 1034984,
+        "sha256": "6403ca16ecb73173d0ea6599a16ac9c3b5baaa506ae5d5d905636e7fb042fa21"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-एक जादुई पिटारा": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 330.6,
+    "bytes": 2679208,
+    "sha256": "3109590ec7e56557e91505fa1a4e3e0288a6cabe6ecfb5f3857c7b3952ff8435",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/68dce2bad1e64e88613f20011a3d2a8764c8e9e7/nova/public/cinema/grade-packs/g03-class3-023/film-00.part",
+        "bytes": 1572864,
+        "sha256": "da96064843c548a0bd3cf6d539d79a41818c411a0b2682a52b3ef3f7f6b03f1f"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/68dce2bad1e64e88613f20011a3d2a8764c8e9e7/nova/public/cinema/grade-packs/g03-class3-023/film-01.part",
+        "bytes": 1106344,
+        "sha256": "01e2d1976bcd3c548365ad11b9857a35179da0ef8b21a38bb60ddc41a4d66d70"
+      }
+    ]
+  },
+  "nova-3-EVS-Our Wondrous World-Water — A Precious Gift": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 307.733333,
+    "bytes": 2503291,
+    "sha256": "49a9518757c9d95697fd605754d4604ff07dc339ee8a8c21db0c5b34d6332e78",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/68dce2bad1e64e88613f20011a3d2a8764c8e9e7/nova/public/cinema/grade-packs/g03-class3-051/film-00.part",
+        "bytes": 1572864,
+        "sha256": "7f4b94f63f98dbb81b766a20575b6ef86d6d92eb4f07e604e02573083ffc08d0"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/68dce2bad1e64e88613f20011a3d2a8764c8e9e7/nova/public/cinema/grade-packs/g03-class3-051/film-01.part",
+        "bytes": 930427,
+        "sha256": "cf50d74a1295ed74f49f8e9f9ab549489e9129c1c5ce2aac5e7d6ab943f23dcf"
+      }
+    ]
+  },
+  "nova-3-Hindi-भाषा कौशल-संज्ञा और सर्वनाम": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 310.0,
+    "bytes": 2405370,
+    "sha256": "75b481459bb3f2264f27274df74ea2c77391c3502d8160080fbc1782530d3320",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/68dce2bad1e64e88613f20011a3d2a8764c8e9e7/nova/public/cinema/grade-packs/g03-class3-065/film-00.part",
+        "bytes": 1572864,
+        "sha256": "96f498eafa247b316a24bbb611d2a423a49b5300958520b19611ff9ea2835d25"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/68dce2bad1e64e88613f20011a3d2a8764c8e9e7/nova/public/cinema/grade-packs/g03-class3-065/film-01.part",
+        "bytes": 832506,
+        "sha256": "2fee894454e6a6c4edb147930602ab83c3aaa84687cabd5be7b8a14acf5e1160"
+      }
+    ]
+  },
+  "nova-3-Art Education-NOVA enrichment-Patterns and design": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 311.8,
+    "bytes": 2677861,
+    "sha256": "1725b1a97ee95152618e34187eaf93468ef633baae4fa1973d37cbd452167385",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/68dce2bad1e64e88613f20011a3d2a8764c8e9e7/nova/public/cinema/grade-packs/g03-class3-079/film-00.part",
+        "bytes": 1572864,
+        "sha256": "2ef83b5d27c5df72ad4233e391b889b72c283621fbb0a201c6a3836dc37eb012"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/68dce2bad1e64e88613f20011a3d2a8764c8e9e7/nova/public/cinema/grade-packs/g03-class3-079/film-01.part",
+        "bytes": 1104997,
+        "sha256": "2164378c6a0bf9ecca7f8e9be28c0c91b355b9c5db7735bc0458b41d38e69c6b"
+      }
+    ]
+  },
+  "grammar-gu-03-03": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 293.267,
+    "bytes": 2230063,
+    "sha256": "ac9b47af5398a9405937301329036fb7e6279e74105decb9eaf6efcb2f16159c",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/68dce2bad1e64e88613f20011a3d2a8764c8e9e7/nova/public/cinema/grade-packs/g03-class3-093/film-00.part",
+        "bytes": 1572864,
+        "sha256": "d5cfd68edf27eb3c123864c5abd008d6535b47008badd1fa50c03902e59f153c"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/68dce2bad1e64e88613f20011a3d2a8764c8e9e7/nova/public/cinema/grade-packs/g03-class3-093/film-01.part",
+        "bytes": 657199,
+        "sha256": "bd554349bbd1132e4edd7ae68ba8ded520b5488d4ef3d47f41d6aaf0fd109f54"
+      }
+    ]
+  },
+  "nova-3-Mathematics-Maths Mela-Fun at Class Party!": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 803.533333,
+    "bytes": 9520446,
+    "sha256": "70e546b05f8bf4c780e70c52f8813ef5a9ac35e84641e075fe38bc9c9a11d69e",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e47d394b55a6c366645f76cd35310f277f73a6fb/nova/public/cinema/grade-packs/g03-class3-040/film-00.part",
+        "bytes": 1572864,
+        "sha256": "dc8b4483665475055a402bb20110f4ed5dc3d02fda9bcc3df25623b067cb8385"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e47d394b55a6c366645f76cd35310f277f73a6fb/nova/public/cinema/grade-packs/g03-class3-040/film-01.part",
+        "bytes": 1572864,
+        "sha256": "6e21cbd2fd3beaf7c413acb44ab7eb99acf7825e2a77634d169a300a56d63e41"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e47d394b55a6c366645f76cd35310f277f73a6fb/nova/public/cinema/grade-packs/g03-class3-040/film-02.part",
+        "bytes": 1572864,
+        "sha256": "f936ab878f30443f2425efb0f72b971a0262d1756c2f755d3e5bcada82832d7f"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e47d394b55a6c366645f76cd35310f277f73a6fb/nova/public/cinema/grade-packs/g03-class3-040/film-03.part",
+        "bytes": 1572864,
+        "sha256": "d465e8aa9e963a028f66c872cbee62b3aff891c222b77b9be048540a230a6415"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e47d394b55a6c366645f76cd35310f277f73a6fb/nova/public/cinema/grade-packs/g03-class3-040/film-04.part",
+        "bytes": 1572864,
+        "sha256": "bcf52a4508190b6684cbce06df227d71001b4248ca1e0e38fa72c54e2520d7a3"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e47d394b55a6c366645f76cd35310f277f73a6fb/nova/public/cinema/grade-packs/g03-class3-040/film-05.part",
+        "bytes": 1572864,
+        "sha256": "c1eeef33e1fe26fea299d258f309663a2e1ba077c0e838a991c8bbd4a779f8f3"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e47d394b55a6c366645f76cd35310f277f73a6fb/nova/public/cinema/grade-packs/g03-class3-040/film-06.part",
+        "bytes": 83262,
+        "sha256": "a2ea1c356717b7046bee3d6e9f920d6cb80640a51cb078e34808f6bd7e371c6f"
+      }
+    ]
+  },
+  "nova-3-English-Santoor-Night": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 330.6,
+    "bytes": 2752525,
+    "sha256": "80b98f71e4b361163535a4fedd42f0dab053cdb8842e339c9290ebf6f151c108",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e47d394b55a6c366645f76cd35310f277f73a6fb/nova/public/cinema/grade-packs/g03-class3-010/film-00.part",
+        "bytes": 1572864,
+        "sha256": "2b788a338953253d5ef0ce73161d3a9258a36c3a1d5b11e2c2a1be1e85ddf0e0"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e47d394b55a6c366645f76cd35310f277f73a6fb/nova/public/cinema/grade-packs/g03-class3-010/film-01.part",
+        "bytes": 1179661,
+        "sha256": "7c4d9e0c597cb3094029a151049f54eb7118da4785c50b4d501f0fd91e3014ac"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-अपना-अपना काम": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 313.733333,
+    "bytes": 2451171,
+    "sha256": "137ed31d4c37533e99c37e4f1b981131e57a9280d1d7c8285e4b9649465abd56",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e47d394b55a6c366645f76cd35310f277f73a6fb/nova/public/cinema/grade-packs/g03-class3-024/film-00.part",
+        "bytes": 1572864,
+        "sha256": "2e9e81b75b8617d86888e6dfa7a10606bbb81a33fc59839298d9b6ebddd39163"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e47d394b55a6c366645f76cd35310f277f73a6fb/nova/public/cinema/grade-packs/g03-class3-024/film-01.part",
+        "bytes": 878307,
+        "sha256": "054c26a7a38391ffdbf2cf6428fe7fb737d6497bdb1f50451d6774939b1b073e"
+      }
+    ]
+  },
+  "nova-3-EVS-Our Wondrous World-Food We Eat": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 330.133333,
+    "bytes": 2885849,
+    "sha256": "9dc46909ea5af590c4eed02f7a661a2d543545f379fc408173c3209f45fafe9a",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e47d394b55a6c366645f76cd35310f277f73a6fb/nova/public/cinema/grade-packs/g03-class3-052/film-00.part",
+        "bytes": 1572864,
+        "sha256": "dde37ddd8f45b6dbf81c7b4995c920e6c167edf1e193b9500d6f4178f90ec065"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e47d394b55a6c366645f76cd35310f277f73a6fb/nova/public/cinema/grade-packs/g03-class3-052/film-01.part",
+        "bytes": 1312985,
+        "sha256": "eddc15a06bcafd6f44511b4342cea8f459bdbb0b77e462fa6a12233352b98299"
+      }
+    ]
+  },
+  "nova-3-Hindi-भाषा कौशल-विशेषण और क्रिया": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 306.133333,
+    "bytes": 2334067,
+    "sha256": "109b458d46a3ea3bdf950899a869749934faa836e26f403e1279a77a576597d6",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e47d394b55a6c366645f76cd35310f277f73a6fb/nova/public/cinema/grade-packs/g03-class3-066/film-00.part",
+        "bytes": 1572864,
+        "sha256": "5d79f274fcf591de8caeefc03470763fb0e3b2f9487182820163d35e1ec92059"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e47d394b55a6c366645f76cd35310f277f73a6fb/nova/public/cinema/grade-packs/g03-class3-066/film-01.part",
+        "bytes": 761203,
+        "sha256": "c5c12bdbb268af2b1f599f148439f14cb40d5b1b72b72a7e1ee990b2541edac7"
+      }
+    ]
+  },
+  "nova-3-Art Education-NOVA enrichment-Craft and creative expression": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 320.333333,
+    "bytes": 2726062,
+    "sha256": "4f78af5b7cb7547661105b5d69af118d2e6008dd8583b34d94d1d8ac9cce8396",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e47d394b55a6c366645f76cd35310f277f73a6fb/nova/public/cinema/grade-packs/g03-class3-080/film-00.part",
+        "bytes": 1572864,
+        "sha256": "f489d22f264cc856a14c658da1c457a7058a0392013f42320bdae01c94e57cec"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e47d394b55a6c366645f76cd35310f277f73a6fb/nova/public/cinema/grade-packs/g03-class3-080/film-01.part",
+        "bytes": 1153198,
+        "sha256": "24aa4faacd3151b163d6a46f3b69ce1773b8f8a5bb1ff134f2998c4e2bab4f60"
+      }
+    ]
+  },
+  "grammar-gu-03-04": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 301.933333,
+    "bytes": 2375051,
+    "sha256": "414f8657d717e6d7dba7a1eee8af5c91a5effba53c48fc7513540da6ae3ba418",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e47d394b55a6c366645f76cd35310f277f73a6fb/nova/public/cinema/grade-packs/g03-class3-094/film-00.part",
+        "bytes": 1572864,
+        "sha256": "5d5665c8a895d41f8a361b55eeae8547b2aa0ecb6673dd7d4959dc7a46f9464e"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/e47d394b55a6c366645f76cd35310f277f73a6fb/nova/public/cinema/grade-packs/g03-class3-094/film-01.part",
+        "bytes": 802187,
+        "sha256": "0138f9a54dc4ba2bda082b54c244bbdc0a84f807e4e28c38fb9e5f6553c5f744"
+      }
+    ]
+  },
+  "nova-3-Mathematics-Maths Mela-Filling and Lifting": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 927.933333,
+    "bytes": 11106898,
+    "sha256": "65e787fe2b94cb4fb7698c18359e6fd56114ebc7b99c20780096e5a9120fb31a",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/fd082abcf90a05b9241725f6f84d44af72e2ae0b/nova/public/cinema/grade-packs/g03-class3-041/film-00.part",
+        "bytes": 1572864,
+        "sha256": "256decb7a3f6cccac5af0f327130ad36ee84577884786a8acd348ca1935a2e85"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/fd082abcf90a05b9241725f6f84d44af72e2ae0b/nova/public/cinema/grade-packs/g03-class3-041/film-01.part",
+        "bytes": 1572864,
+        "sha256": "0bc62ab43144c9f499b53a7b9226a560357c0582c6891564130d84df6e5e3f20"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/fd082abcf90a05b9241725f6f84d44af72e2ae0b/nova/public/cinema/grade-packs/g03-class3-041/film-02.part",
+        "bytes": 1572864,
+        "sha256": "ec1b30887dd3cc8e445a6755af632103fffd1f353d535379f107b3d063474060"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/fd082abcf90a05b9241725f6f84d44af72e2ae0b/nova/public/cinema/grade-packs/g03-class3-041/film-03.part",
+        "bytes": 1572864,
+        "sha256": "8a0fb546e3b88e05dce01c87c7371727ed093b4ec1bc98b323617e05f85b1139"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/fd082abcf90a05b9241725f6f84d44af72e2ae0b/nova/public/cinema/grade-packs/g03-class3-041/film-04.part",
+        "bytes": 1572864,
+        "sha256": "6a1d83e012259b3bb27db084b9b81b4ec15668f549b7771c650536e136b16520"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/fd082abcf90a05b9241725f6f84d44af72e2ae0b/nova/public/cinema/grade-packs/g03-class3-041/film-05.part",
+        "bytes": 1572864,
+        "sha256": "193b5d6a0f2da0719463bae2d7577f2e37436e0bf74148cf66f4305644bb857a"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/fd082abcf90a05b9241725f6f84d44af72e2ae0b/nova/public/cinema/grade-packs/g03-class3-041/film-06.part",
+        "bytes": 1572864,
+        "sha256": "8c7a8d6e6188993e6bc777e7da1ddc809ba7204a8c6c2abfe6ac424a544084cb"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/fd082abcf90a05b9241725f6f84d44af72e2ae0b/nova/public/cinema/grade-packs/g03-class3-041/film-07.part",
+        "bytes": 96850,
+        "sha256": "704bb925bec7d5e069d57865176c9cadfcf7e2f0307f850572aa5ac69895ae44"
+      }
+    ]
+  },
+  "nova-3-English-Santoor-Chanda Mama Counts the Stars": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 321.333333,
+    "bytes": 2709978,
+    "sha256": "6241646697c7c7bb0ce11c2cea8784d5c2c8ac67ad6821013f5d8ab40196a819",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/fd082abcf90a05b9241725f6f84d44af72e2ae0b/nova/public/cinema/grade-packs/g03-class3-011/film-00.part",
+        "bytes": 1572864,
+        "sha256": "d25354321a223f9303d45cdb98d57d27b4a22d95098350250a341cf4ed8ded57"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/fd082abcf90a05b9241725f6f84d44af72e2ae0b/nova/public/cinema/grade-packs/g03-class3-011/film-01.part",
+        "bytes": 1137114,
+        "sha256": "1ca84cb0b82435f83a62afeaa457544da29f2b7e14868f98591fb6f66654d141"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-पेड़ों की अम्मा ‘तिमक्का’": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 319.467,
+    "bytes": 2672976,
+    "sha256": "cb3375163a9f6400bbfd2dcc4c9d92f63cf13673b16cf617125c78868d665be9",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/fd082abcf90a05b9241725f6f84d44af72e2ae0b/nova/public/cinema/grade-packs/g03-class3-025/film-00.part",
+        "bytes": 1572864,
+        "sha256": "fbe706302ebc179e6fe99a60081da416a180f5b25691b08e2ad277c8a70a4881"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/fd082abcf90a05b9241725f6f84d44af72e2ae0b/nova/public/cinema/grade-packs/g03-class3-025/film-01.part",
+        "bytes": 1100112,
+        "sha256": "294d9a668dbad165621c842de0716aae5094ac4ccd9ced9a2e421956d8f8f21e"
+      }
+    ]
+  },
+  "nova-3-EVS-Our Wondrous World-Staying Healthy and Happy": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 323.933333,
+    "bytes": 2714445,
+    "sha256": "cd4b5c94991f97b430156d57d77db61c58908b60b4da35cfd80076274d6e3a6b",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/fd082abcf90a05b9241725f6f84d44af72e2ae0b/nova/public/cinema/grade-packs/g03-class3-053/film-00.part",
+        "bytes": 1572864,
+        "sha256": "be4e3f143bdf7ed1647f3fb99e3f0432e877b17700653b4f4cafc745b0179d0c"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/fd082abcf90a05b9241725f6f84d44af72e2ae0b/nova/public/cinema/grade-packs/g03-class3-053/film-01.part",
+        "bytes": 1141581,
+        "sha256": "b2499de0f6a193c76391c325c60fd59781a2f8a8e895453cd4f93ab54d329f04"
+      }
+    ]
+  },
+  "nova-3-Hindi-भाषा कौशल-काल": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 294.733333,
+    "bytes": 2251990,
+    "sha256": "3f3b780392482b8df40b9e1b467d01424002e331ecff3256f73574ccc81da76d",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/fd082abcf90a05b9241725f6f84d44af72e2ae0b/nova/public/cinema/grade-packs/g03-class3-067/film-00.part",
+        "bytes": 1572864,
+        "sha256": "1a972892f5517cdf4b7ef4a362601c1fe9dc8f992201ab27a76c06bc12cd1210"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/fd082abcf90a05b9241725f6f84d44af72e2ae0b/nova/public/cinema/grade-packs/g03-class3-067/film-01.part",
+        "bytes": 679126,
+        "sha256": "b1e39a906adb6581c44dfe333e7ab00ca60b8043aef00e46602fc5f02a7ee2f3"
+      }
+    ]
+  },
+  "nova-3-Physical Education-NOVA enrichment-Movement and balance": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 313.133333,
+    "bytes": 2735401,
+    "sha256": "604a9a699d578e366ad6e497a661b8305bdd10119930491c7ac8f55b18df3f5c",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/fd082abcf90a05b9241725f6f84d44af72e2ae0b/nova/public/cinema/grade-packs/g03-class3-081/film-00.part",
+        "bytes": 1572864,
+        "sha256": "c9ff41288b597cc9a24869497e52b7a4dfbb38eedc5ccdb933f4e41216883b80"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/fd082abcf90a05b9241725f6f84d44af72e2ae0b/nova/public/cinema/grade-packs/g03-class3-081/film-01.part",
+        "bytes": 1162537,
+        "sha256": "42fb4c4fe304699e05a59385de95c534d3b4f5e41b6a7d768c368f37ed1ef9c8"
+      }
+    ]
+  },
+  "grammar-gu-03-05": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 308.8,
+    "bytes": 2391902,
+    "sha256": "1054710f7db28bc7495858c503ab3551198a1166b43ee634cc2114dc220a292e",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/fd082abcf90a05b9241725f6f84d44af72e2ae0b/nova/public/cinema/grade-packs/g03-class3-095/film-00.part",
+        "bytes": 1572864,
+        "sha256": "ba21bb1d6b3474c55e7ceb6c28b83979ed63bd2cd79e1bd910855dd8b9f7ab90"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/fd082abcf90a05b9241725f6f84d44af72e2ae0b/nova/public/cinema/grade-packs/g03-class3-095/film-01.part",
+        "bytes": 819038,
+        "sha256": "acbec2068dad48044b1d0cfc5485aa8b4a0d4935523768220fbbf1a6802a3702"
+      }
+    ]
+  },
+  "nova-3-Mathematics-Maths Mela-Give and Take": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 794.867,
+    "bytes": 8816807,
+    "sha256": "d819ac186f38eb28cf5963066d4c301865257e7bfbff614e6cf8002011d6e40f",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/3492c207a53b97bb93a6f0dfb737e767bdd6dbd0/nova/public/cinema/grade-packs/g03-class3-042/film-00.part",
+        "bytes": 1572864,
+        "sha256": "2f8e83556c55f2cbd2ae2cbaa8b102026a74a43f369291709d1a6e86c3d00be7"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/3492c207a53b97bb93a6f0dfb737e767bdd6dbd0/nova/public/cinema/grade-packs/g03-class3-042/film-01.part",
+        "bytes": 1572864,
+        "sha256": "3e78945d8aff66663abeac692bf9356eaa36fc234e75a47d6fd6c21801853b41"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/3492c207a53b97bb93a6f0dfb737e767bdd6dbd0/nova/public/cinema/grade-packs/g03-class3-042/film-02.part",
+        "bytes": 1572864,
+        "sha256": "4b3aba39163faa00cb75a15c7375089e167c758bf23e27e22f28b7cc2a609c1f"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/3492c207a53b97bb93a6f0dfb737e767bdd6dbd0/nova/public/cinema/grade-packs/g03-class3-042/film-03.part",
+        "bytes": 1572864,
+        "sha256": "9a2f8f5accfac32fb37dcf5e4bf6a19f9315140ea8504d5dd87dc92d859ad38d"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/3492c207a53b97bb93a6f0dfb737e767bdd6dbd0/nova/public/cinema/grade-packs/g03-class3-042/film-04.part",
+        "bytes": 1572864,
+        "sha256": "630a61b07b356a8cdb86217c61ee6d9e76f9f872ae368706c75b992d41506b5c"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/3492c207a53b97bb93a6f0dfb737e767bdd6dbd0/nova/public/cinema/grade-packs/g03-class3-042/film-05.part",
+        "bytes": 952487,
+        "sha256": "c19098f26831a9d39a168f86e9f490a78bc6503e5105ced47d22abb31cefd503"
+      }
+    ]
+  },
+  "nova-3-English-Santoor-Chandrayaan": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 312.467,
+    "bytes": 2680091,
+    "sha256": "2819ceb4cc66f96c14f969523363440d6fc1aa9891d2a5803a8be4d234386ba1",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/3492c207a53b97bb93a6f0dfb737e767bdd6dbd0/nova/public/cinema/grade-packs/g03-class3-012/film-00.part",
+        "bytes": 1572864,
+        "sha256": "e2b7fe127a555dc231c6746dbb4de0dfafa5249e01dd9fb14a7abfa2107d9c9f"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/3492c207a53b97bb93a6f0dfb737e767bdd6dbd0/nova/public/cinema/grade-packs/g03-class3-012/film-01.part",
+        "bytes": 1107227,
+        "sha256": "e819e7d9c5c96cebb08f80ca1edf5a88f85513849bbe097180c73d716cd5ea14"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-किसान की होशियारी": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 318.733333,
+    "bytes": 2562830,
+    "sha256": "41d40a08145a434f243102dc9d041817bddf969f47b7cb666b55a64572a131ea",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/3492c207a53b97bb93a6f0dfb737e767bdd6dbd0/nova/public/cinema/grade-packs/g03-class3-026/film-00.part",
+        "bytes": 1572864,
+        "sha256": "173447723158ac0a0cbc852524ea1cfae2ab9480c3725540e23379561c025f53"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/3492c207a53b97bb93a6f0dfb737e767bdd6dbd0/nova/public/cinema/grade-packs/g03-class3-026/film-01.part",
+        "bytes": 989966,
+        "sha256": "c7468fa50639b7ce31431c5dc670389d54e15462766a6302460cf1b1a629cfdb"
+      }
+    ]
+  },
+  "nova-3-EVS-Our Wondrous World-This World of Things": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 309.133333,
+    "bytes": 2535055,
+    "sha256": "0bc72b2428abfb559b2c0a8acf9cfcdb5235ff116b939e86f59f478ffca1cb04",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/3492c207a53b97bb93a6f0dfb737e767bdd6dbd0/nova/public/cinema/grade-packs/g03-class3-054/film-00.part",
+        "bytes": 1572864,
+        "sha256": "c3e756269508c65f182dc2be0d0c3ebc09957df87b258e8434deaaa9d05fa93e"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/3492c207a53b97bb93a6f0dfb737e767bdd6dbd0/nova/public/cinema/grade-packs/g03-class3-054/film-01.part",
+        "bytes": 962191,
+        "sha256": "fe478df4109dc1a3aa4d571f392aa4f40cec8fbe7ccbbdaa0b2b8f3f7267c4c8"
+      }
+    ]
+  },
+  "nova-3-Hindi-भाषा कौशल-वचन और लिंग": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 308.133333,
+    "bytes": 2379350,
+    "sha256": "1293addc659f797dcf543e29d3ff82eb11716b2e164be6e7887e2dc4cdddcc37",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/3492c207a53b97bb93a6f0dfb737e767bdd6dbd0/nova/public/cinema/grade-packs/g03-class3-068/film-00.part",
+        "bytes": 1572864,
+        "sha256": "ba7b552f0993ed826a379701c5c21f8a71b370da043806f651bec017f0db8a7d"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/3492c207a53b97bb93a6f0dfb737e767bdd6dbd0/nova/public/cinema/grade-packs/g03-class3-068/film-01.part",
+        "bytes": 806486,
+        "sha256": "cf33a9963e0675ecea2e7424c162b8f4f5bbfe0f4eca7c1a5a3bd6dd63f47fd5"
+      }
+    ]
+  },
+  "nova-3-Physical Education-NOVA enrichment-Games and teamwork": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 315.133333,
+    "bytes": 2779828,
+    "sha256": "a445cfad424632aa854d337e8214edcbb06ff0decd0fc421b6411b657acd8d49",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/3492c207a53b97bb93a6f0dfb737e767bdd6dbd0/nova/public/cinema/grade-packs/g03-class3-082/film-00.part",
+        "bytes": 1572864,
+        "sha256": "645e7e7443411c0e3d36c774905f3358442f0c9650f47f8eac03e58d7e48d0f2"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/3492c207a53b97bb93a6f0dfb737e767bdd6dbd0/nova/public/cinema/grade-packs/g03-class3-082/film-01.part",
+        "bytes": 1206964,
+        "sha256": "506e7d66ab47107c6be62e90adfd848516a15167b53949cd6e6509062fcb3426"
+      }
+    ]
+  },
+  "grammar-gu-03-06": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 301.867,
+    "bytes": 2336910,
+    "sha256": "87813041d9a2fd72038213b9cd37c280baa87d979eb4b5565c0eb59b274b3be8",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/3492c207a53b97bb93a6f0dfb737e767bdd6dbd0/nova/public/cinema/grade-packs/g03-class3-096/film-00.part",
+        "bytes": 1572864,
+        "sha256": "852913e69d7cc6814a10567477c879f3a41bd2b350324e8f042482b0e2a1415d"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/3492c207a53b97bb93a6f0dfb737e767bdd6dbd0/nova/public/cinema/grade-packs/g03-class3-096/film-01.part",
+        "bytes": 764046,
+        "sha256": "fd614538e12cfdb97c1922fa0c11eb3738f0434b37b2c565970cecc7a17e8047"
+      }
+    ]
+  },
+  "nova-3-Mathematics-Maths Mela-Time Goes On": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 661.733333,
+    "bytes": 7490105,
+    "sha256": "329c6a875821791a12be6c771e13b79281b3e2c612d1fe0b55220dc2bf17b2ae",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f9367aafac1d07e82893c6a8ad77781aff6d1b82/nova/public/cinema/grade-packs/g03-class3-043/film-00.part",
+        "bytes": 1572864,
+        "sha256": "ab4071352db63cab4b0e358e45b0ddc43c65d2337ec07cdbec4897d14bef6784"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f9367aafac1d07e82893c6a8ad77781aff6d1b82/nova/public/cinema/grade-packs/g03-class3-043/film-01.part",
+        "bytes": 1572864,
+        "sha256": "5405449fbe670b310c1aeceee86e48b48d1f87cf6e10611117db9e1db60385fa"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f9367aafac1d07e82893c6a8ad77781aff6d1b82/nova/public/cinema/grade-packs/g03-class3-043/film-02.part",
+        "bytes": 1572864,
+        "sha256": "fcd11cdb9dd1b6c14681633f06280107093f32654056f9f0b6b20531af1f4e09"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f9367aafac1d07e82893c6a8ad77781aff6d1b82/nova/public/cinema/grade-packs/g03-class3-043/film-03.part",
+        "bytes": 1572864,
+        "sha256": "b4b69b9ea6f3c0ce00ab3e0ca8167b7ce02d2b41a6e6f30ea28b890d53cedc27"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f9367aafac1d07e82893c6a8ad77781aff6d1b82/nova/public/cinema/grade-packs/g03-class3-043/film-04.part",
+        "bytes": 1198649,
+        "sha256": "8141fb2f21bd3ae293dd4bdebb1592f593b27f811520d949cc5fc789ee12e968"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-सीखो": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 316.267,
+    "bytes": 2509911,
+    "sha256": "34ef420507d425c63f751e9b4b35ce94e9dfc11a2775b5e19a0af89525718e2d",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f9367aafac1d07e82893c6a8ad77781aff6d1b82/nova/public/cinema/grade-packs/g03-class3-013/film-00.part",
+        "bytes": 1572864,
+        "sha256": "fd80e068672dc526ccdc082e98fe01ce2d65cd29bed81103351d8bcfe02a07b0"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f9367aafac1d07e82893c6a8ad77781aff6d1b82/nova/public/cinema/grade-packs/g03-class3-013/film-01.part",
+        "bytes": 937047,
+        "sha256": "335eac4bc77360adbc8b5e28019b67423c01c9bd8c09f7c18c47b37d53658fed"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-भारत": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 309.8,
+    "bytes": 2420020,
+    "sha256": "9e35dc0213fa3ca192332e1170567507fb866f11c3dd13f2dab037a0c0219f8c",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f9367aafac1d07e82893c6a8ad77781aff6d1b82/nova/public/cinema/grade-packs/g03-class3-027/film-00.part",
+        "bytes": 1572864,
+        "sha256": "1dbdf4f82b18edc5a9b3c69a87b9baf16e11d711a19ad199bd3a96036bcdd28e"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f9367aafac1d07e82893c6a8ad77781aff6d1b82/nova/public/cinema/grade-packs/g03-class3-027/film-01.part",
+        "bytes": 847156,
+        "sha256": "cf36ca8c082822cd8e598c821f0236aba3a1e800b8bfbabeccd5fe0f5cc324d0"
+      }
+    ]
+  },
+  "nova-3-EVS-Our Wondrous World-Making Things": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 315.067,
+    "bytes": 2536162,
+    "sha256": "40d53637f2e0cde35b7206d9141c95fa9d64b1b7797895762a8f2870cf4d930e",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f9367aafac1d07e82893c6a8ad77781aff6d1b82/nova/public/cinema/grade-packs/g03-class3-055/film-00.part",
+        "bytes": 1572864,
+        "sha256": "08df6a048ca39bfa9bf308b72992b1d1d42d777ae88310f885ac609d48fbfd95"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f9367aafac1d07e82893c6a8ad77781aff6d1b82/nova/public/cinema/grade-packs/g03-class3-055/film-01.part",
+        "bytes": 963298,
+        "sha256": "4228823c6a5b3618e3c34e554752e9880ade76e2ea5cdd0a03a4b1d1b8f6844a"
+      }
+    ]
+  },
+  "nova-3-Hindi-भाषा कौशल-अनुच्छेद लेखन": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 320.333333,
+    "bytes": 2552994,
+    "sha256": "c2a589a2bbb3785e33cb44c5da59e416a6a12c57b07b590f80ae0563771188a9",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f9367aafac1d07e82893c6a8ad77781aff6d1b82/nova/public/cinema/grade-packs/g03-class3-069/film-00.part",
+        "bytes": 1572864,
+        "sha256": "b7e2d747c0b0f392d5ab99c0981eac74ec3ea9a4ed84fdf7ac44269d5e9fcfb5"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f9367aafac1d07e82893c6a8ad77781aff6d1b82/nova/public/cinema/grade-packs/g03-class3-069/film-01.part",
+        "bytes": 980130,
+        "sha256": "71e21fadfb9475f229c96ef1b840ea3195b36c56216957225210572db2a17f5d"
+      }
+    ]
+  },
+  "nova-3-Physical Education-NOVA enrichment-Fitness and wellbeing": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 327.667,
+    "bytes": 2889139,
+    "sha256": "3975414559a2e02d04248c40187ffe39670ab12b28ccd360bc436f78af5bc856",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f9367aafac1d07e82893c6a8ad77781aff6d1b82/nova/public/cinema/grade-packs/g03-class3-083/film-00.part",
+        "bytes": 1572864,
+        "sha256": "6807a067da95352ec66658882c2bde2c9f88b870c1ab65053ac2bd344e3b5a56"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f9367aafac1d07e82893c6a8ad77781aff6d1b82/nova/public/cinema/grade-packs/g03-class3-083/film-01.part",
+        "bytes": 1316275,
+        "sha256": "e72a0553e90620f26293180b7576f61add21405c60fef4fee28a1695f44f3ac7"
+      }
+    ]
+  },
+  "grammar-gu-03-07": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 308.2,
+    "bytes": 2427754,
+    "sha256": "af1a722891f4cfa861c404e3d04366218af8f2caf318d6d3534a06678ab713da",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f9367aafac1d07e82893c6a8ad77781aff6d1b82/nova/public/cinema/grade-packs/g03-class3-097/film-00.part",
+        "bytes": 1572864,
+        "sha256": "5a7cf19f4a7f98d8e99329e5d857d6aa5a8c293251e16d8561819f5f4b914645"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f9367aafac1d07e82893c6a8ad77781aff6d1b82/nova/public/cinema/grade-packs/g03-class3-097/film-01.part",
+        "bytes": 854890,
+        "sha256": "329d31a96c39fc0a2ec7ef4171d4ba5068fe20a6aa35df4fafaea952f69bea07"
+      }
+    ]
+  },
+  "nova-3-Mathematics-Maths Mela-The Surajkund Fair": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 723.133333,
+    "bytes": 8482283,
+    "sha256": "d94293b29e66aee9d94af4467a1a6c3b75c5403946141b72f69f281f8fa89283",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/2c751300959d4de9260399e8a295b0cd1dbc06fc/nova/public/cinema/grade-packs/g03-class3-044/film-00.part",
+        "bytes": 1572864,
+        "sha256": "ea08a079c8b49d7dfdc5f9f16b30bd8c9ec02406f63f78a5b3512b6d3989457f"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/2c751300959d4de9260399e8a295b0cd1dbc06fc/nova/public/cinema/grade-packs/g03-class3-044/film-01.part",
+        "bytes": 1572864,
+        "sha256": "21cdd1526370d68741edbcbe4848059f1e1dbd6580e6e0e1bf6aa60e1fe861c8"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/2c751300959d4de9260399e8a295b0cd1dbc06fc/nova/public/cinema/grade-packs/g03-class3-044/film-02.part",
+        "bytes": 1572864,
+        "sha256": "303e036db29d01bed2c0e9d97c52ba4e511052ab9439d94f44e22bd832da6a3a"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/2c751300959d4de9260399e8a295b0cd1dbc06fc/nova/public/cinema/grade-packs/g03-class3-044/film-03.part",
+        "bytes": 1572864,
+        "sha256": "1686f8ee89a0d0e929c0356778e57baaa0d547b1275cad5d2d8a379b3fd4747d"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/2c751300959d4de9260399e8a295b0cd1dbc06fc/nova/public/cinema/grade-packs/g03-class3-044/film-04.part",
+        "bytes": 1572864,
+        "sha256": "cece3a01554a7d5e9f885c0386399a903acd930e4b005927a7ee88c23aaff465"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/2c751300959d4de9260399e8a295b0cd1dbc06fc/nova/public/cinema/grade-packs/g03-class3-044/film-05.part",
+        "bytes": 617963,
+        "sha256": "d2be49d17027f143ba83da5fede95324f2ce40a35b40b1677379dd0c9e18a90b"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-चींटी": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 321.0,
+    "bytes": 2534422,
+    "sha256": "a61c968128a922b171b420fade52e084aa27d22cc860208f8f8f28ce59686d78",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/2c751300959d4de9260399e8a295b0cd1dbc06fc/nova/public/cinema/grade-packs/g03-class3-014/film-00.part",
+        "bytes": 1572864,
+        "sha256": "f72af07c9021afc984f513e46d38fe70901b29c11264ba56a199176d60f57676"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/2c751300959d4de9260399e8a295b0cd1dbc06fc/nova/public/cinema/grade-packs/g03-class3-014/film-01.part",
+        "bytes": 961558,
+        "sha256": "8aa6a1d421d2bfc09b297bdf04d74f20347857077326ae8a6e1d515baba23b4d"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-चंद्रयान": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 318.133333,
+    "bytes": 2573310,
+    "sha256": "203b6c5b9cf3e95112bad7cad179f9a3269032c07e698456fed642548fe96130",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/2c751300959d4de9260399e8a295b0cd1dbc06fc/nova/public/cinema/grade-packs/g03-class3-028/film-00.part",
+        "bytes": 1572864,
+        "sha256": "3c037946bb69f8133a51574a3822369d8aafac088176b94ec14bba642ca5de17"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/2c751300959d4de9260399e8a295b0cd1dbc06fc/nova/public/cinema/grade-packs/g03-class3-028/film-01.part",
+        "bytes": 1000446,
+        "sha256": "40fd48f1ffbc0211c17cd343fac683ce6fbf137845255b498c18ea59844a2d7c"
+      }
+    ]
+  },
+  "nova-3-EVS-Our Wondrous World-Taking Charge of Waste": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 315.267,
+    "bytes": 2626458,
+    "sha256": "0b928f9bccd377d5633804c4ab259948bf7528ac4b80922e13f3ace7afdd8c44",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/2c751300959d4de9260399e8a295b0cd1dbc06fc/nova/public/cinema/grade-packs/g03-class3-056/film-00.part",
+        "bytes": 1572864,
+        "sha256": "acfe7643c76f1a19a9569893c688ea6d6eee73c4d46a7c7f8f2d71102caec731"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/2c751300959d4de9260399e8a295b0cd1dbc06fc/nova/public/cinema/grade-packs/g03-class3-056/film-01.part",
+        "bytes": 1053594,
+        "sha256": "cc4124fd94e950fcd1bb8162221bbfc862dced4ecf034d907c251e89c8d8bd18"
+      }
+    ]
+  },
+  "nova-3-Hindi-भाषा कौशल-पत्र लेखन": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 306.467,
+    "bytes": 2364023,
+    "sha256": "2ee4f928de4bcfae99af1dedef9df6a639669000a736634f8c6e8d4fd29b3631",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/2c751300959d4de9260399e8a295b0cd1dbc06fc/nova/public/cinema/grade-packs/g03-class3-070/film-00.part",
+        "bytes": 1572864,
+        "sha256": "f1a3e9c820da95c08d24d6ec23bc6247668269dbf6d61e84546ebcb5b11f58a3"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/2c751300959d4de9260399e8a295b0cd1dbc06fc/nova/public/cinema/grade-packs/g03-class3-070/film-01.part",
+        "bytes": 791159,
+        "sha256": "d30bc6e6da1b757813eead62ffe569bb97da136ca66faafc6b30e5bd1a8eab19"
+      }
+    ]
+  },
+  "grammar-hi-03-01": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 316.733333,
+    "bytes": 2395053,
+    "sha256": "7a4df7ebaee75e1aa1223a5c51f4d6e03f70ed2ca9b507af6303f9a32c6cf619",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/2c751300959d4de9260399e8a295b0cd1dbc06fc/nova/public/cinema/grade-packs/g03-class3-084/film-00.part",
+        "bytes": 1572864,
+        "sha256": "131398fc51007f16595f23d6628b1e26ddc671d70f187c75273d07d617a59dd8"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/2c751300959d4de9260399e8a295b0cd1dbc06fc/nova/public/cinema/grade-packs/g03-class3-084/film-01.part",
+        "bytes": 822189,
+        "sha256": "d89449c5712a9887cb3e8c7fc349dfad59d1867a429d90b2554e1127499cfa3b"
+      }
+    ]
+  },
+  "grammar-sa-03-01": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 307.067,
+    "bytes": 2474038,
+    "sha256": "7ce031d5cceccc73eb130076fef8d2fdc8bdcc1f052f83af3ea2227b1b023735",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/2c751300959d4de9260399e8a295b0cd1dbc06fc/nova/public/cinema/grade-packs/g03-class3-098/film-00.part",
+        "bytes": 1572864,
+        "sha256": "42ca9264c00d1abff994ee4234e97bf1baf99693d2247889eecef4243f39b5ae"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/2c751300959d4de9260399e8a295b0cd1dbc06fc/nova/public/cinema/grade-packs/g03-class3-098/film-01.part",
+        "bytes": 901174,
+        "sha256": "1f2977aad1a4bdc1987e13d22b33179529a250b72a13f717fb54f8e44f4fce3f"
       }
     ]
   }
