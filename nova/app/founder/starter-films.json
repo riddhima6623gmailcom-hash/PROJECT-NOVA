@@ -2054,5 +2054,95 @@
         "sha256": "e5e976759d199e3d5cf8784853fcafd4c16fa4e34196388c2d007a7e54d856ef"
       }
     ]
+  },
+  "class6-Mathematics-Lines and Angles": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 269.733333,
+    "bytes": 2215616,
+    "sha256": "95a3fdb863d1ebd74a3c3137338e2aaf94f12576506f169abb807500263761d8",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-02/film-00.part",
+        "bytes": 1572864,
+        "sha256": "94090904cf4b8c4c1e957fc1f2fa6a3031a2cf3fcdc47266a32d6ee59ca03bdb"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-02/film-01.part",
+        "bytes": 642752,
+        "sha256": "53490aeeec700b3f26fd48d2b5e7a4d2c8435240b80430d2ae69183cac4e93f5"
+      }
+    ]
+  },
+  "NCERT/CBSE::6::Mathematics::fractions::part2": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 260.667,
+    "bytes": 2173413,
+    "sha256": "fbae0438ef1450e3756d10a4c89ee2127aa81826de5f1be949a214b90e3de5d0",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-08/film-00.part",
+        "bytes": 1572864,
+        "sha256": "cd19e39f6c78d08f8d88a122959e308845f66a187a0deb75373b8cfc5e42b6ba"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-08/film-01.part",
+        "bytes": 600549,
+        "sha256": "eca6e712e9a411e44ff358856534da66d4c8acb349d51a318dd9ba6048d0f38a"
+      }
+    ]
+  },
+  "class6-Mathematics-Playing with Constructions": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 262.2,
+    "bytes": 2270489,
+    "sha256": "5de3a61eb52d7b9af6473e56db8d97e5d2775761c0d2ca2c9a3aaf6db5ce3112",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-14/film-00.part",
+        "bytes": 1572864,
+        "sha256": "e4720d1f2cd37c2450629e6bcb0bcae6489c0c1227323fce0bcf04d192dee310"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-14/film-01.part",
+        "bytes": 697625,
+        "sha256": "7ac4534fffd7a5361c5e0ffd882be0139f073aa6661dfe4161b3ec70ff64bf2c"
+      }
+    ]
+  },
+  "class6-Social Science-Timeline and Sources of History": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 266.267,
+    "bytes": 2285918,
+    "sha256": "5cdd82b06e903f08e3db2705e9a1e1de5ee0a009c08890243ca7e15056660a6a",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-04/film-00.part",
+        "bytes": 1572864,
+        "sha256": "2dba7a22ecfa75248b3070810f47bb47f3f0c5984ccc173e8ac4447c0d346819"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-04/film-01.part",
+        "bytes": 713054,
+        "sha256": "857c65386e58b3babd64ffd51e216bb2bc2dcf8f1aa41f6b0af7403b8750e059"
+      }
+    ]
+  },
+  "nova-6-Social Science-Exploring Society: India and Beyond-Grassroots Democracy — Part 1: Governance": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 269.4,
+    "bytes": 2520289,
+    "sha256": "cc1a06ee5892abc05a5cfdf178860e7710e693002c4bd8acaed59b82b02d60d5",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-10/film-00.part",
+        "bytes": 1572864,
+        "sha256": "ef29bb736efb0fd4eea0bcfbc80c275c5c5cc2da42444559facdeff341209f17"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-10/film-01.part",
+        "bytes": 947425,
+        "sha256": "f8cbcdd816586e18a8590fc1deefdd9b2d73bde667efaaf2275aad6e7199be7b"
+      }
+    ]
   }
 }
