@@ -5650,7 +5650,7 @@
   },
   {
     "id": "nova-6-English-Poorvi-The Chair",
-    "key": "g06-auto-eng-01",
+    "key": "g06-ah-v2-eng-06",
     "grade": 6,
     "subject": "English",
     "chapter": "Friendship",
@@ -5667,10 +5667,16 @@
           "narration": "आज हम द चेयर नाम की कहानी का बड़ा आइडिया समझेंगे। क्या ज्यादा लोगों को जानना और ज्यादा अच्छे दोस्त होना बिल्कुल एक बात है? मान लो स्कूल में तुम्हारे साथ बहुत सारे बच्चे खेलते हैं। जब तुम्हें एक कठिन प्रोजेक्ट समझने में मदद चाहिए तब कौन धैर्य से सुनता है? किसी का साथ देना और सिर्फ मौज मस्ती करना दो अलग बातें हो सकती हैं। कहानी में मारियो और उसके दादा की एक चुनौती हमें इसी फर्क पर सोचने का मौका देती है। हम कैरेक्टर, एक्शन, इन्फरेंस और थीम को समझेंगे। कहानी का पूरा टेक्स्ट अपनी किताब से पढ़ना।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "chair",
             "main": "A chair and a question",
-            "detail": "What makes a friendship real?"
-          }
+            "detail": "What makes a friendship real?",
+            "picture": "chair"
+          },
+          "pictures": [
+            "chair",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "What makes a friendship real?"
         },
         {
           "title": "Mario's starting belief",
@@ -5680,10 +5686,16 @@
           "narration": "कैरेक्टर का मतलब कहानी में आने वाला व्यक्ति या जीव। मारियो शुरू में मानता है कि उसके काफी सारे दोस्त हैं। यह उसकी शुरुआती बिलीफ है। जब किसी कहानी में कैरेक्टर की सोच शुरुआत से अंत तक बदलती है, तो हम उसे कैरेक्टर डेवलपमेंट कह सकते हैं। अपने जीवन में सोचो कि किसी विषय को कठिन मानने के बाद अभ्यास करने से तुम्हारी सोच कैसे बदल सकती है। यह हमारा अपना उदाहरण है। इसी तरीके से कहानी पढ़ते समय मारियो की शुरुआत की राय पर ध्यान दो और फिर देखो कि नया अनुभव उसे दोस्ती के बारे में क्या समझाता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "chair",
             "main": "Mario's starting belief",
-            "detail": "A character's belief can change."
-          }
+            "detail": "A character's belief can change.",
+            "picture": "chair"
+          },
+          "pictures": [
+            "chair",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "A character's belief can change."
         },
         {
           "title": "The challenge as a device",
@@ -5693,10 +5705,16 @@
           "narration": "दादा की असामान्य चेयर वाली चुनौती कहानी में एक डिवाइस की तरह इस्तेमाल होती है। स्टोरी डिवाइस वह तरीका है जिससे लेखक किसी बात को रोचक बनाकर सामने लाता है। यहाँ चुनौती का उद्देश्य यह दिखाना है कि लोग किसी मुश्किल स्थिति में कैसे प्रतिक्रिया दे सकते हैं। पर ध्यान रखना कि असली जीवन में किसी को गिराकर या शर्मिंदा करके दोस्ती जांचना सही नहीं है। हमें ऐसी चुनौती खुद करके देखने की जरूरत नहीं। सुरक्षित उदाहरण है, तुम्हारी कॉपी छूट गई हो और कोई दोस्त उसे संभालकर तुम्हें लौटाए। इससे मदद करने का व्यवहार समझ आता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "chair",
             "main": "The challenge as a device",
-            "detail": "A story device reveals behaviour."
-          }
+            "detail": "A story device reveals behaviour.",
+            "picture": "chair"
+          },
+          "pictures": [
+            "chair",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "A story device reveals behaviour."
         },
         {
           "title": "Action, not only words",
@@ -5706,10 +5724,16 @@
           "narration": "कहानी में मारियो के आसपास के बच्चों के व्यवहार पर ध्यान दो। कुछ लोग हंसते हैं, जबकि कुछ मदद करते हैं। इससे हमें एक्शन और वर्ड्स का फर्क समझ आता है। कोई कह सकता है कि वह तुम्हारा अच्छा दोस्त है, लेकिन उसका व्यवहार क्या दिखाता है? मान लो तुमने किसी को अपना काम समझाते हुए देखा है। यह एक एक्शन है। उस एक्शन से केयरिंग या हेल्पफुल जैसे कैरेक्टर ट्रेट का अनुमान लग सकता है। लेकिन एक छोटी घटना से किसी इंसान के पूरे स्वभाव पर अंतिम फैसला करना ठीक नहीं। कहानी के संदर्भ और सारे जरूरी संकेत पढ़ना अच्छा तरीका है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "chair",
             "main": "Action, not only words",
-            "detail": "Actions give evidence of character."
-          }
+            "detail": "Actions give evidence of character.",
+            "picture": "chair"
+          },
+          "pictures": [
+            "chair",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Actions give evidence of character."
         },
         {
           "title": "Inference",
@@ -5719,10 +5743,16 @@
           "narration": "इन्फरेंस का अर्थ है टेक्स्ट में मौजूद क्लू और अपनी समझ की मदद से ऐसा निष्कर्ष निकालना जो सीधे लिखा न हो। मान लो एक काल्पनिक कहानी में रीना अपने क्लासमेट के लिए अपनी अतिरिक्त पेंसिल देती है और उसे सवाल समझाती है। लेखक ने सीधे नहीं कहा कि रीना हेल्पफुल है, फिर भी उसके एक्शन से ऐसा अनुमान लगाया जा सकता है। अब द चेयर में भी यही तरीका लगाओ। पहले कोई घटना पहचानो, फिर सोचो उससे कैरेक्टर के बारे में क्या संकेत मिलता है। एक अच्छा इन्फरेंस हमेशा किसी क्लू से जुड़ा होना चाहिए, केवल अंदाज नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "chair",
             "main": "Inference",
-            "detail": "Use clues to infer what is not directly stated."
-          }
+            "detail": "Use clues to infer what is not directly stated.",
+            "picture": "chair"
+          },
+          "pictures": [
+            "chair",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Use clues to infer what is not directly stated."
         },
         {
           "title": "Contrast",
@@ -5732,10 +5762,16 @@
           "narration": "कॉन्ट्रास्ट यानी दो चीजों के बीच फर्क को सामने लाना। कहानी में अलग तरह की प्रतिक्रियाएं देखकर दोस्ती के बारे में मारियो की सोच बदलने लगती है। यह कॉन्ट्रास्ट पाठक के लिए भी उपयोगी है। एक तरफ हंसना और दूसरी तरफ सहायता करना, दोनों व्यवहार अलग भाव दिखा सकते हैं। इस फर्क को समझाते समय सिर्फ एक को अच्छा और दूसरे को बुरा कहकर मत रुकना। यह बताओ कि किस काम से किस व्यक्ति को कैसा असर महसूस हो सकता है। कहानी के आधार पर बात करो और असली जीवन में दोस्तों से खुलकर और सम्मान से बातचीत करने को प्राथमिकता दो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "chair",
             "main": "Contrast",
-            "detail": "Contrast brings differences into focus."
-          }
+            "detail": "Contrast brings differences into focus.",
+            "picture": "chair"
+          },
+          "pictures": [
+            "chair",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Contrast brings differences into focus."
         },
         {
           "title": "Cause and effect",
@@ -5745,10 +5781,16 @@
           "narration": "कॉज और इफेक्ट का अर्थ कारण और परिणाम है। कोई घटना होती है और उसके बाद उससे जुड़ा बदलाव आ सकता है। हमारी कहानी के संदर्भ में चुनौती एक महत्वपूर्ण अनुभव बनती है, और उस अनुभव से मारियो दोस्ती के बारे में अलग तरीके से सोचने लगता है। एक मूल उदाहरण देखो। एक छात्र को पहले लगता है कि ग्रुप प्रोजेक्ट में उसका साथी काम नहीं करेगा। जब साथी समय पर जिम्मेदारी पूरी करता है तो छात्र की राय बदल जाती है। यहाँ साथी का काम कारण है और राय बदलना परिणाम। ऐसे संबंध पहचानने से कहानी का प्लॉट समझना आसान होता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "chair",
             "main": "Cause and effect",
-            "detail": "An experience can lead to a change in belief."
-          }
+            "detail": "An experience can lead to a change in belief.",
+            "picture": "chair"
+          },
+          "pictures": [
+            "chair",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "An experience can lead to a change in belief."
         },
         {
           "title": "Theme versus plot",
@@ -5758,10 +5800,16 @@
           "narration": "प्लॉट और थीम में अंतर बहुत जरूरी है। प्लॉट कहानी की घटनाओं का क्रम होता है। थीम उन घटनाओं से निकलने वाला बड़ा विचार है। द चेयर की घटनाओं को फिर से लिख देना हमेशा थीम का जवाब नहीं होगा। यहाँ दोस्ती की गुणवत्ता और मुश्किल समय में सहयोग का विचार महत्वपूर्ण है। एग्जाम में यदि थीम पूछी गई है तो पहले यह बड़ा विचार अपने शब्दों में लिखो। फिर किसी घटना से उसका संबंध बताओ। अगर प्लॉट पूछा गया है तो शुरुआत, बदलाव और नतीजे का संक्षिप्त क्रम दो। प्रश्न के अनुसार जवाब बदलना ही स्मार्ट रीडिंग है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "chair",
             "main": "Theme versus plot",
-            "detail": "Plot is what happens; theme is the larger idea."
-          }
+            "detail": "Plot is what happens; theme is the larger idea.",
+            "picture": "chair"
+          },
+          "pictures": [
+            "chair",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Plot is what happens; theme is the larger idea."
         },
         {
           "title": "Practice: character clue",
@@ -5771,9 +5819,9 @@
           "narration": "हेल्पफुलनेस एक सही उत्तर है। वह बच्चा दूसरे की परेशानी समझकर सहायता करता है, यह उसका एक्शन है। उत्तर में एक ट्रेट और उसके समर्थन में एक कारण देना बेहतर होगा। ध्यान रखना कि यह एक नया उदाहरण है, द चेयर की कोई अतिरिक्त घटना नहीं। टेक्स्ट के सवाल में अपनी किताब की वास्तविक घटना का उपयोग करो। एक्शन को पहचानकर ट्रेट बताने की स्किल कई कहानियों में काम आएगी। मारियो की कहानी में भी पढ़ते समय लोगों की प्रतिक्रियाओं और उनसे उसे मिलने वाली सीख को जोड़ने की कोशिश करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "chair",
             "main": "Practice: character clue",
-            "detail": "Helpful actions can show a character trait."
+            "detail": "Helpful actions can show a character trait.",
+            "picture": "chair"
           },
           "exercise": {
             "questionHindi": "यदि कोई बच्चा अपने सहपाठी को मुश्किल सवाल समझाता है, तो उसका कौन सा गुण दिखाई दे सकता है?",
@@ -5784,7 +5832,13 @@
           "quiz": {
             "question": "Which trait is suggested by a student helping a classmate?",
             "answer": "Helpfulness, supported by the action."
-          }
+          },
+          "pictures": [
+            "chair",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Helpful actions can show a character trait."
         },
         {
           "title": "Practice: plot or theme",
@@ -5794,9 +5848,9 @@
           "narration": "यह थीम है क्योंकि यह केवल किसी एक घटना का विवरण नहीं देता। यह कहानी से निकलने वाला विचार है जिसे हम अलग परिस्थितियों में भी समझ सकते हैं। प्लॉट में हम बताते कि कौन सी घटनाएं किस क्रम में हुईं। किसी थीम वाले जवाब में ऐसी घटना का उल्लेख उपयोगी हो सकता है जो विचार को स्पष्ट करे। लेकिन केवल पूरी कहानी बताने से प्रश्न का उत्तर पूरा नहीं होता। अपनी अंग्रेजी की कॉपी में एक लाइन में थीम और उसके नीचे दो लाइन में कारण लिखने का अभ्यास करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "chair",
             "main": "Practice: plot or theme",
-            "detail": "Friendship quality is a theme."
+            "detail": "Friendship quality is a theme.",
+            "picture": "chair"
           },
           "exercise": {
             "questionHindi": "सच्ची दोस्ती सिर्फ संख्या से नहीं, सहयोग से समझ आती है। यह प्लॉट है या थीम?",
@@ -5807,7 +5861,13 @@
           "quiz": {
             "question": "Is the value of supportive friendship a plot or a theme?",
             "answer": "A theme, because it is a broad idea."
-          }
+          },
+          "pictures": [
+            "chair",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Friendship quality is a theme."
         },
         {
           "title": "Practice: inference",
@@ -5817,9 +5877,9 @@
           "narration": "सही जवाब किसी खास काम का उल्लेख करेगा। मिसाल के तौर पर एक छात्र ने दूसरे को छूटा हुआ होमवर्क समझाया। यह वाक्य कारण बताता है। सिर्फ मुझे लगता है वह हेल्पफुल है, ऐसा लिखने से एविडेंस नहीं मिलता। जब कोई कहानी पढ़ते हो तो ट्रेट के साथ एक्शन लिखने की आदत बनाओ। कहानी में अगर एक से ज्यादा संकेत दिए हों तो सबसे प्रासंगिक संकेत चुनना। ऐसा करने से तुम्हारे उत्तर में स्पष्टता आती है और तुम्हारा निष्कर्ष टेक्स्ट पर आधारित दिखाई देता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "chair",
             "main": "Practice: inference",
-            "detail": "Support every inference with evidence."
+            "detail": "Support every inference with evidence.",
+            "picture": "chair"
           },
           "exercise": {
             "questionHindi": "अगर एक कैरेक्टर मुश्किल में किसी और की मदद करता है, तो उसे हेल्पफुल कहने का एविडेंस क्या है?",
@@ -5830,7 +5890,13 @@
           "quiz": {
             "question": "What evidence could support the inference that someone is helpful?",
             "answer": "A specific action in which they offer assistance."
-          }
+          },
+          "pictures": [
+            "chair",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Support every inference with evidence."
         },
         {
           "title": "Recap and notebook",
@@ -5840,10 +5906,16 @@
           "narration": "आज की क्लास के आखिर में चार शब्द याद रखो, कैरेक्टर, इन्फरेंस, कॉन्ट्रास्ट और थीम। अपनी नोटबुक में एक छोटा चार्ट बनाओ। पहले कैरेक्टर का नाम, फिर कहानी से उसका कोई महत्वपूर्ण काम, फिर उस काम से मिलने वाला संकेत लिखो। अब नीचे एक लाइन में बताओ कि इस कहानी से दोस्ती के बारे में क्या समझ आया। वास्तविक जीवन में किसी को असुरक्षित चुनौती देकर दोस्ती जांचने की कोशिश नहीं करनी चाहिए। इसके बजाय बात सुनना, सम्मान करना और सहयोग देना ज्यादा उपयोगी है। इस तरह हम कहानी की सीख और इंग्लिश रीडिंग स्किल दोनों को साथ सीखते हैं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "chair",
             "main": "Recap and notebook",
-            "detail": "Character + action + evidence + theme."
-          }
+            "detail": "Character + action + evidence + theme.",
+            "picture": "chair"
+          },
+          "pictures": [
+            "chair",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Character + action + evidence + theme."
         }
       ],
       "study": {
@@ -9630,7 +9702,7 @@
   },
   {
     "id": "nova-6-English-Language skills-Vocabulary",
-    "key": "g06-auto-eng-16",
+    "key": "g06-ah-v2-eng-18",
     "grade": 6,
     "subject": "English",
     "chapter": "Vocabulary",
@@ -9647,9 +9719,9 @@
           "narration": "वोकैबुलरी का मतलब शब्दों का ज्ञान है। सिर्फ हिंदी अनुवाद याद करना पर्याप्त नहीं होता। किसी शब्द को किस वाक्य में इस्तेमाल करेंगे यह भी समझना है। जैसे ब्राइट का अर्थ रोशनी वाला या बुद्धिमान भी हो सकता है। संदर्भ से अर्थ बदल सकता है। अब स्क्रीन पर दिए छोटे उदाहरण को ध्यान से पढ़ो। पहले अपना अनुमान बनाओ कि उसमें कौन सी बात समझाई जा रही है। फिर अभी बताए हुए नियम से उसे मिलाओ। इस तुलना से परिभाषा का वास्तविक उपयोग समझ आता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Words and meanings",
-            "detail": "Learn meaning and usage together."
+            "detail": "Learn meaning and usage together.",
+            "picture": "book"
           },
           "pictures": [
             "word-web",
@@ -9666,9 +9738,9 @@
           "narration": "हैप्पी और ग्लैड करीब अर्थ वाले शब्द हैं। बिग और लार्ज भी कई जगह समान हैं। लेकिन हर जगह एक शब्द को दूसरे से बदलना सही नहीं होगा। अ बिग डिसीजन स्वाभाविक है, अ लार्ज डिसीजन कम स्वाभाविक लगता है। इस्तेमाल को ध्यान से सीखो। अपने नोटबुक में दो अलग उदाहरण लिखकर उनके बीच का फर्क बताओ। सिर्फ शब्द की पहचान नहीं, उसकी वजह भी लिखने की कोशिश करो। यदि उदाहरण बदल जाए तो जांचो कि वही नियम उस नए वाक्य में सही बैठता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Synonyms",
-            "detail": "Synonyms have similar meanings, not always identical usage."
+            "detail": "Synonyms have similar meanings, not always identical usage.",
+            "picture": "book"
           },
           "pictures": [
             "magnify",
@@ -9685,9 +9757,9 @@
           "narration": "अर्ली का विपरीत लेट, ओपन का क्लोज्ड और काइंड का अनकाइंड हो सकता है। कुछ शब्द अलग अलग अर्थ रखते हैं इसलिए उनका अपोजिट भी संदर्भ से तय होता है। लाइट का विपरीत हेवी वजन के लिए और डार्क रोशनी के लिए हो सकता है। एक मिनट के लिए सोचो कि तुम्हें यह बात किसी छोटे विद्यार्थी को समझानी है। लंबी परिभाषा की जगह सरल उदाहरण चुनो और बताओ कि कौन सी बात उसे सही बनाती है। अपने उदाहरण को स्क्रीन के उदाहरण से मिलाकर देखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Antonyms",
-            "detail": "Antonyms have opposite meanings."
+            "detail": "Antonyms have opposite meanings.",
+            "picture": "book"
           },
           "pictures": [
             "book",
@@ -9704,9 +9776,9 @@
           "narration": "अनहैप्पी में अन शुरू में जुड़कर अर्थ बदलता है। रीराइट का री फिर से करने का संकेत देता है। अन और री प्रीफिक्स के उदाहरण हैं। हर शब्द के पहले मनचाहा प्रीफिक्स लगाकर नया शब्द नहीं बना सकते। सही शब्द और उपयोग की जांच करो। इस उदाहरण को पढ़ते हुए पहले पूरे वाक्य का अर्थ समझो। फिर जरूरी शब्दों या हिस्सों पर ध्यान दो। कोई छोटा बदलाव करने पर अर्थ या व्याकरण बदलता है या नहीं, यह जांचने से तुम्हारी समझ और मजबूत होगी।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Prefixes",
-            "detail": "A prefix is added before a word or root."
+            "detail": "A prefix is added before a word or root.",
+            "picture": "book"
           },
           "pictures": [
             "word-web",
@@ -9723,9 +9795,9 @@
           "narration": "हेल्प से हेल्पफुल में फुल जुड़ता है। टीच से टीचर में अर जुड़ता है। क्विक से क्विकली में ली जुड़ता है। इन उदाहरणों में शब्द का अर्थ या वाक्य में काम बदलता है। वर्ड फैमिली सीखने से कई शब्दों का संबंध समझ आता है। अब अपने आसपास से मिलता हुआ एक नया वाक्य या स्थिति सोचो। उसे पहले बताए नियम से जांचो। किताब के उदाहरण को केवल याद कर लेने की बजाय अपने बनाए उदाहरण के साथ प्रयोग करना अधिक उपयोगी होता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Suffixes",
-            "detail": "A suffix is added at the end and may change meaning or word class."
+            "detail": "A suffix is added at the end and may change meaning or word class.",
+            "picture": "book"
           },
           "pictures": [
             "magnify",
@@ -9742,9 +9814,9 @@
           "narration": "मेक अ डिसीजन एक प्रचलित शब्द जोड़ी है। डू अ डिसीजन मानक उपयोग नहीं है। टेक अ ब्रेक और स्ट्रॉन्ग विंड भी इसी तरह सामान्य हैं। वोकैबुलरी सीखते समय केवल अलग शब्द नहीं बल्कि उनकी स्वाभाविक जोड़ियां भी नोट करो। इस अवधारणा का उपयोग करते समय अक्सर दो विकल्प सही जैसे लग सकते हैं। पहले वाक्य का उद्देश्य और संदर्भ समझो। फिर सबसे उपयुक्त विकल्प चुनकर उसकी वजह बताओ। सही उत्तर के साथ स्पष्ट कारण रखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Collocations",
-            "detail": "Some words naturally occur together."
+            "detail": "Some words naturally occur together.",
+            "picture": "book"
           },
           "pictures": [
             "book",
@@ -9761,9 +9833,9 @@
           "narration": "नोटबुक में नया शब्द, उसका अर्थ और अपना नया वाक्य लिखो। अगर समान अर्थ या उल्टा अर्थ याद आता है तो जोड़ो। उच्चारण भी सही से सुनकर बोलने का अभ्यास करो। हर शब्द को एक नई स्थिति में उपयोग करने से वह याद रहता है। स्क्रीन के उदाहरण को नोटबुक में लिखने के बाद उसमें एक छोटा बदलाव करके नया उदाहरण बनाओ। ध्यान दो कि नया उदाहरण पहले जैसा नियम दिखाता है या अलग अवधारणा। यदि गलती आए तो मूल नियम दोबारा पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Word notebook",
-            "detail": "Record meaning, one example and a related word."
+            "detail": "Record meaning, one example and a related word.",
+            "picture": "book"
           },
           "pictures": [
             "word-web",
@@ -9780,9 +9852,9 @@
           "narration": "आज पांच नए शब्द पढ़े तो बाद में अर्थ छुपाकर खुद याद करो। फिर हर शब्द से एक वाक्य बोलो। सिर्फ सूची देखकर पहचान लेना और बिना सूची के अर्थ इस्तेमाल कर पाना अलग स्किल हैं। छोटी नियमित प्रैक्टिस अधिक उपयोगी हो सकती है। अब आज की इस स्किल का एक छोटा चेक करो। बिना स्क्रीन देखे अपने शब्दों में नियम समझाने की कोशिश करो। फिर स्क्रीन पर वापस देखकर जांचो कि कोई जरूरी बात छूट गई है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Recall and apply",
-            "detail": "Test yourself by using a word without looking."
+            "detail": "Test yourself by using a word without looking.",
+            "picture": "book"
           },
           "pictures": [
             "magnify",
@@ -9799,9 +9871,9 @@
           "narration": "एक शब्द चुनते हैं केयर। इससे केयरफुल और केयरफुली जैसे शब्द मिलते हैं। केयरफुल का अर्थ सावधानी से काम करने वाला हो सकता है। अ केयरफुल रीडर में व्यक्ति का वर्णन है। रीड केयरफुली में काम का तरीका बताया गया है। अब इसका विपरीत केयरलेस सोचो। यहां एक ही वर्ड फैमिली से कई अर्थ और रूप मिले। अपनी नोटबुक में पांच कॉलम बनाओ। वर्ड, मीनिंग, एग्जांपल, रिलेटेड वर्ड और चेक। चेक में खुद तय करो कि शब्द बिना सहायता के उपयोग कर पाए या नहीं। यह एक छोटा वोकैबुलरी सिस्टम है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Your personal word bank",
-            "detail": "Learn a new word through meaning, usage, related forms and recall."
+            "detail": "Learn a new word through meaning, usage, related forms and recall.",
+            "picture": "book"
           },
           "pictures": [
             "word-web",
@@ -9818,9 +9890,9 @@
           "narration": "हैप्पी और ग्लैड दोनों खुशी का भाव बताते हैं। लेट समय से संबंधित है। इसलिए हैप्पी सही जवाब है। समान शब्द हमेशा हर वाक्य में बदलने योग्य नहीं होते। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Practice 1",
-            "detail": "Happy."
+            "detail": "Happy.",
+            "picture": "book"
           },
           "pictures": [
             "word-web",
@@ -9836,7 +9908,8 @@
           "quiz": {
             "question": "Choose a synonym of glad: happy or late?",
             "answer": "Happy."
-          }
+          },
+          "visualExample": "Happy."
         },
         {
           "title": "Practice 2",
@@ -9846,9 +9919,9 @@
           "narration": "लेट। अर्ली यानी समय से पहले या जल्दी, लेट यानी देर से। द बस अराइव्ड अर्ली और द बस अराइव्ड लेट के अर्थ अलग हैं। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Practice 2",
-            "detail": "Late."
+            "detail": "Late.",
+            "picture": "book"
           },
           "pictures": [
             "word-web",
@@ -9864,7 +9937,8 @@
           "quiz": {
             "question": "What is an antonym of early?",
             "answer": "Late."
-          }
+          },
+          "visualExample": "Late."
         },
         {
           "title": "Practice 3",
@@ -9874,9 +9948,9 @@
           "narration": "री लगाते हैं और रीराइट बनता है। री यहां फिर से का अर्थ देता है। जैसे रीडू का मतलब कोई काम फिर से करना हो सकता है। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Practice 3",
-            "detail": "Rewrite."
+            "detail": "Rewrite.",
+            "picture": "book"
           },
           "pictures": [
             "word-web",
@@ -9892,7 +9966,8 @@
           "quiz": {
             "question": "Add a prefix to write to mean write again.",
             "answer": "Rewrite."
-          }
+          },
+          "visualExample": "Rewrite."
         },
         {
           "title": "Practice 4",
@@ -9902,9 +9977,9 @@
           "narration": "मेक अ डिसीजन प्रचलित कॉलोकेशन है। डू अ डिसीजन नहीं। शब्दों की प्राकृतिक जोड़ी सीखना बोलने और लिखने की फ्लुएंसी में मदद करता है। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Practice 4",
-            "detail": "Make a decision."
+            "detail": "Make a decision.",
+            "picture": "book"
           },
           "pictures": [
             "word-web",
@@ -9920,7 +9995,8 @@
           "quiz": {
             "question": "Choose: make / do a decision.",
             "answer": "Make a decision."
-          }
+          },
+          "visualExample": "Make a decision."
         },
         {
           "title": "Recap and revision",
@@ -9930,9 +10006,9 @@
           "narration": "अब पूरे लेसन का छोटा रिवीजन करो। स्क्रीन पर दिख रहे मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के लिए एक अपना उदाहरण बनाओ और बताओ कि वह उस नियम से कैसे जुड़ा है। आज के नोट्स में मुश्किल शब्दों के अर्थ भी लिखो। प्रैक्टिस सवाल हल करके अपने मुकाबले में खुद की समझ बढ़ाओ। यदि कोई जवाब गलत हुआ है तो सिर्फ सही उत्तर मत रटो, उसका कारण समझो। फिर अपने स्कूल की निर्धारित किताब से संबंधित अभ्यास पढ़कर उन्हें हल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Revision checklist",
-            "detail": "Recall • Apply • Check"
+            "detail": "Recall • Apply • Check",
+            "picture": "book"
           },
           "pictures": [
             "word-web",
@@ -14042,7 +14118,7 @@
   },
   {
     "id": "class6-Science-Measurement of Length and Motion",
-    "key": "g06-auto-sci-04",
+    "key": "g06-ah-v2-sci-02",
     "grade": 6,
     "subject": "Science",
     "chapter": "Measurement of Length and Motion",
@@ -14059,9 +14135,9 @@
           "narration": "अगर दो विद्यार्थी एक मेज को हाथ से नापें तो दोनों का जवाब अलग हो सकता है क्योंकि उनके हाथ अलग आकार के हैं। मापने के लिए हमें ऐसी यूनिट चाहिए जिसका अर्थ सबके लिए समान हो। लंबाई माप में संख्या और यूनिट दोनों जरूरी हैं। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "length",
             "main": "Why measure?",
-            "detail": "Measurement lets people compare using numbers and units."
+            "detail": "Measurement lets people compare using numbers and units.",
+            "picture": "length"
           },
           "pictures": [
             "length",
@@ -14078,9 +14154,9 @@
           "narration": "लंबाई की स्टैंडर्ड यूनिट मीटर है। छोटी लंबाई के लिए सेंटीमीटर और मिलीमीटर उपयोगी हैं, लंबी दूरी के लिए किलोमीटर। एक मीटर में सौ सेंटीमीटर और एक किलोमीटर में हजार मीटर होते हैं। सही यूनिट चुनने से माप लिखना आसान होता है। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "length",
             "main": "Standard units",
-            "detail": "Metre is the SI unit of length; cm and km are convenient scales."
+            "detail": "Metre is the SI unit of length; cm and km are convenient scales.",
+            "picture": "length"
           },
           "pictures": [
             "motion",
@@ -14097,9 +14173,9 @@
           "narration": "रूलर का जीरो मार्क वस्तु के एक छोर से मिलाओ। दूसरे छोर के सामने वाला निशान पढ़ो। आंख को सीधा उस निशान के ऊपर रखो ताकि गलत कोण से रीडिंग लेने की गलती कम हो। वस्तु और रूलर को स्थिर रखना भी जरूरी है। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "length",
             "main": "Using a ruler",
-            "detail": "Align the starting point with a mark and read at eye level."
+            "detail": "Align the starting point with a mark and read at eye level.",
+            "picture": "length"
           },
           "pictures": [
             "curve",
@@ -14116,9 +14192,9 @@
           "narration": "अगर रूलर का जीरो हिस्सा टूटा है तो किसी साफ मार्क से नाप शुरू कर सकते हो। मान लो एक छोर दो सेंटीमीटर पर और दूसरा नौ सेंटीमीटर पर है। लंबाई नौ में से दो घटाकर सात सेंटीमीटर है। केवल अंतिम रीडिंग लिखना गलत होगा। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "length",
             "main": "Broken zero mark",
-            "detail": "Length is final reading minus initial reading."
+            "detail": "Length is final reading minus initial reading.",
+            "picture": "length"
           },
           "pictures": [
             "length",
@@ -14135,9 +14211,9 @@
           "narration": "सीधी वस्तु को सीधा रूलर से नापना आसान है। कर्व लाइन के लिए एक धागे को रास्ते पर बिना खींचे रख सकते हैं। फिर धागे की संबंधित लंबाई सीधी करके रूलर से नापी जाती है। यह अनुमानित माप है और सावधानी से करने पर गलती कम हो सकती है। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "length",
             "main": "Curved lengths",
-            "detail": "A flexible thread can follow a curved outline, then be measured."
+            "detail": "A flexible thread can follow a curved outline, then be measured.",
+            "picture": "length"
           },
           "pictures": [
             "motion",
@@ -14154,9 +14230,9 @@
           "narration": "बस में बैठा विद्यार्थी सीट के मुकाबले स्थिर है लेकिन सड़क के पास खड़े पेड़ के मुकाबले उसकी स्थिति बदलती है। इसलिए रेस्ट और मोशन समझने के लिए रेफरेंस पॉइंट जरूरी है। केवल किसी वस्तु को देखकर हर स्थिति में उसका रेस्ट या मोशन तय नहीं कर सकते। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "length",
             "main": "Rest and motion",
-            "detail": "Motion is a change in position relative to a reference point."
+            "detail": "Motion is a change in position relative to a reference point.",
+            "picture": "length"
           },
           "pictures": [
             "curve",
@@ -14173,9 +14249,9 @@
           "narration": "सीधी लाइन में चलती वस्तु रेक्टिलीनियर मोशन का उदाहरण है। घूमते पंखे का एक पॉइंट सर्कुलर मोशन दिखा सकता है। झूले की आगे पीछे गति ऑसिलेटरी मोशन है। कई वास्तविक वस्तुओं में एक से ज्यादा प्रकार की गति साथ हो सकती है। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "length",
             "main": "Types of motion",
-            "detail": "Rectilinear, circular and oscillatory motion describe different paths or patterns."
+            "detail": "Rectilinear, circular and oscillatory motion describe different paths or patterns.",
+            "picture": "length"
           },
           "pictures": [
             "length",
@@ -14192,9 +14268,9 @@
           "narration": "माप दर्ज करते समय नंबर के साथ यूनिट लिखो। रूलर के निशान कितने छोटे हैं, उसकी भी सीमा होती है। एक ही माप को सावधानी से दोहराने से गलत रीडिंग पहचान सकते हो। सड़क पर खड़े होकर या चलती मशीन के पास मापने की कोशिश मत करो। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "length",
             "main": "Measure carefully",
-            "detail": "Record the value, unit and relevant measuring method."
+            "detail": "Record the value, unit and relevant measuring method.",
+            "picture": "length"
           },
           "pictures": [
             "motion",
@@ -14211,9 +14287,9 @@
           "narration": "एक क्लास की काल्पनिक एक्टिविटी में एक पेंसिल की शुरुआत रूलर के एक सेंटीमीटर मार्क पर और अंत बारह सेंटीमीटर पर है। लंबाई ग्यारह सेंटीमीटर है। दूसरी वस्तु की रीडिंग जीरो से आठ सेंटीमीटर है। उसकी लंबाई आठ सेंटीमीटर है। दोनों में सही फर्क तीन सेंटीमीटर है। हमने सीधे अंतिम निशान नहीं तुलना किए बल्कि पहले वास्तविक लंबाई निकाली। अपने नोटबुक में शुरुआत, अंत, लंबाई और यूनिट के लिए अलग कॉलम बना सकते हो। इस तरीके से गलत माप जल्दी पहचान में आ सकती है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "length",
             "main": "Measure two objects",
-            "detail": "Compare measurements with the same unit."
+            "detail": "Compare measurements with the same unit.",
+            "picture": "length"
           },
           "pictures": [
             "length",
@@ -14230,9 +14306,9 @@
           "narration": "एक मीटर में सौ सेंटीमीटर होते हैं। दो को सौ से गुणा करने पर दो सौ सेंटीमीटर मिलते हैं। संख्या के साथ यूनिट लिखना जरूरी है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "length",
             "main": "Practice 1",
-            "detail": "200 cm."
+            "detail": "200 cm.",
+            "picture": "length"
           },
           "pictures": [
             "length",
@@ -14248,7 +14324,8 @@
           "quiz": {
             "question": "Convert 2 metres to centimetres.",
             "answer": "200 cm."
-          }
+          },
+          "visualExample": "200 cm."
         },
         {
           "title": "Practice 2",
@@ -14258,9 +14335,9 @@
           "narration": "ग्यारह में से तीन घटाते हैं। आठ सेंटीमीटर उत्तर है। शुरुआती निशान जीरो नहीं था इसलिए केवल ग्यारह लिखना सही नहीं होगा। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "length",
             "main": "Practice 2",
-            "detail": "8 cm."
+            "detail": "8 cm.",
+            "picture": "length"
           },
           "pictures": [
             "length",
@@ -14276,7 +14353,8 @@
           "quiz": {
             "question": "A ruler reads 3 cm to 11 cm. Find the length.",
             "answer": "8 cm."
-          }
+          },
+          "visualExample": "8 cm."
         },
         {
           "title": "Practice 3",
@@ -14286,9 +14364,9 @@
           "narration": "ऑसिलेटरी मोशन। यह एक स्थिति के आसपास आगे पीछे गति का उदाहरण है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "length",
             "main": "Practice 3",
-            "detail": "Oscillatory motion."
+            "detail": "Oscillatory motion.",
+            "picture": "length"
           },
           "pictures": [
             "length",
@@ -14304,7 +14382,8 @@
           "quiz": {
             "question": "Which motion does a swing show?",
             "answer": "Oscillatory motion."
-          }
+          },
+          "visualExample": "Oscillatory motion."
         },
         {
           "title": "Practice 4",
@@ -14314,9 +14393,9 @@
           "narration": "हां, अगर सीट के मुकाबले उसकी स्थिति नहीं बदल रही है। लेकिन सड़क के मुकाबले वह चल सकता है। रेफरेंस पॉइंट जरूरी है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "length",
             "main": "Practice 4",
-            "detail": "Yes, relative to the seat."
+            "detail": "Yes, relative to the seat.",
+            "picture": "length"
           },
           "pictures": [
             "length",
@@ -14332,7 +14411,8 @@
           "quiz": {
             "question": "Is a seated passenger at rest relative to the bus seat?",
             "answer": "Yes, relative to the seat."
-          }
+          },
+          "visualExample": "Yes, relative to the seat."
         },
         {
           "title": "Recap and revision",
@@ -14342,9 +14422,9 @@
           "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "length",
             "main": "Revision checklist",
-            "detail": "Recall • Explain • Check"
+            "detail": "Recall • Explain • Check",
+            "picture": "length"
           },
           "pictures": [
             "length",
@@ -31196,12 +31276,12 @@
   },
   {
     "id": "NCERT/CBSE::6::Mathematics::fractions::part4",
-    "key": "g06-auto-math-10",
+    "key": "g06-ah-v2-math-10",
     "grade": 6,
     "subject": "Mathematics",
     "chapter": "Fractions",
     "topic": "Fractions — Part 4: Comparing fractions",
-    "targetSeconds": 420,
+    "targetSeconds": 660,
     "story": {
       "title": "Fractions — Part 4: Comparing fractions",
       "scenes": [
@@ -31225,6 +31305,46 @@
           "visualExample": "3/8 < 5/8"
         },
         {
+          "title": "Worked example 1A",
+          "points": [
+            "2/5 vs 3/5",
+            "3/5 is larger"
+          ],
+          "narration": "दोनों में पूरे के हिस्से बराबर आकार के हैं। अब ऊपर की संख्याएँ तुलना करो। तीन हिस्से दो हिस्सों से अधिक हैं, इसलिए तीन बटा पाँच बड़ा है। यह नियम तभी सीधा लागू होता है जब डिनॉमिनेटर बराबर हों। नंबर लाइन से भी सही तुलना देख सकते हो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2/5 vs 3/5",
+            "detail": "3/5 is larger"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2/5 vs 3/5 → 3/5 is larger"
+        },
+        {
+          "title": "Worked example 1B",
+          "points": [
+            "3/6 vs 4/6",
+            "4/6 is larger"
+          ],
+          "narration": "दोनों में पूरे के हिस्से बराबर आकार के हैं। अब ऊपर की संख्याएँ तुलना करो। चार हिस्से तीन हिस्सों से अधिक हैं, इसलिए चार बटा छह बड़ा है। यह नियम तभी सीधा लागू होता है जब डिनॉमिनेटर बराबर हों। नंबर लाइन से भी सही तुलना देख सकते हो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/6 vs 4/6",
+            "detail": "4/6 is larger"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/6 vs 4/6 → 4/6 is larger"
+        },
+        {
           "title": "Same numerator",
           "points": [
             "2/3 > 2/5"
@@ -31242,6 +31362,46 @@
             "pencil"
           ],
           "visualExample": "2/3 > 2/5"
+        },
+        {
+          "title": "Worked example 2A",
+          "points": [
+            "2/5 vs 2/7",
+            "2/5 is larger"
+          ],
+          "narration": "दोनों में दो दो हिस्से हैं। लेकिन पहले पूरे को पाँच हिस्सों में और दूसरे को सात हिस्सों में बाँटा है। अधिक हिस्से बनने पर हर हिस्सा छोटा होता है। इसलिए पहले फ्रैक्शन की मात्रा बड़ी है। दोनों पूरे बराबर आकार के होने चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2/5 vs 2/7",
+            "detail": "2/5 is larger"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2/5 vs 2/7 → 2/5 is larger"
+        },
+        {
+          "title": "Worked example 2B",
+          "points": [
+            "2/6 vs 2/8",
+            "2/6 is larger"
+          ],
+          "narration": "दोनों में दो दो हिस्से हैं। लेकिन पहले पूरे को छह हिस्सों में और दूसरे को आठ हिस्सों में बाँटा है। अधिक हिस्से बनने पर हर हिस्सा छोटा होता है। इसलिए पहले फ्रैक्शन की मात्रा बड़ी है। दोनों पूरे बराबर आकार के होने चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2/6 vs 2/8",
+            "detail": "2/6 is larger"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2/6 vs 2/8 → 2/6 is larger"
         },
         {
           "title": "Common denominator",
@@ -31263,6 +31423,46 @@
           "visualExample": "1/2 = 3/6; 2/3 = 4/6"
         },
         {
+          "title": "Worked example 3A",
+          "points": [
+            "2/3 vs 3/5",
+            "2/3"
+          ],
+          "narration": "दो अलग डिनॉमिनेटर हैं, इसलिए कॉमन यूनिट बनाते हैं। दोनों को बराबर डिनॉमिनेटर पंद्रह में बदलो। पहले के ऊपर दस और दूसरे के ऊपर नौ आता है। अब न्यूमरेटर की तुलना साफ है। क्रॉस गुणा भी इसी कॉमन डिनॉमिनेटर के विचार से आता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2/3 vs 3/5",
+            "detail": "2/3"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2/3 vs 3/5 → 2/3"
+        },
+        {
+          "title": "Worked example 3B",
+          "points": [
+            "3/4 vs 4/6",
+            "3/4"
+          ],
+          "narration": "दो अलग डिनॉमिनेटर हैं, इसलिए कॉमन यूनिट बनाते हैं। दोनों को बराबर डिनॉमिनेटर चौबीस में बदलो। पहले के ऊपर अठारह और दूसरे के ऊपर सोलह आता है। अब न्यूमरेटर की तुलना साफ है। क्रॉस गुणा भी इसी कॉमन डिनॉमिनेटर के विचार से आता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/4 vs 4/6",
+            "detail": "3/4"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/4 vs 4/6 → 3/4"
+        },
+        {
           "title": "Benchmark one half",
           "points": [
             "3/8 < 1/2 < 5/8"
@@ -31280,6 +31480,46 @@
             "pencil"
           ],
           "visualExample": "3/8 < 1/2 < 5/8"
+        },
+        {
+          "title": "Worked example 4A",
+          "points": [
+            "2/5 vs 3/5",
+            "3/5 is larger"
+          ],
+          "narration": "दोनों में पूरे के हिस्से बराबर आकार के हैं। अब ऊपर की संख्याएँ तुलना करो। तीन हिस्से दो हिस्सों से अधिक हैं, इसलिए तीन बटा पाँच बड़ा है। यह नियम तभी सीधा लागू होता है जब डिनॉमिनेटर बराबर हों। नंबर लाइन से भी सही तुलना देख सकते हो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2/5 vs 3/5",
+            "detail": "3/5 is larger"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2/5 vs 3/5 → 3/5 is larger"
+        },
+        {
+          "title": "Worked example 4B",
+          "points": [
+            "3/6 vs 4/6",
+            "4/6 is larger"
+          ],
+          "narration": "दोनों में पूरे के हिस्से बराबर आकार के हैं। अब ऊपर की संख्याएँ तुलना करो। चार हिस्से तीन हिस्सों से अधिक हैं, इसलिए चार बटा छह बड़ा है। यह नियम तभी सीधा लागू होता है जब डिनॉमिनेटर बराबर हों। नंबर लाइन से भी सही तुलना देख सकते हो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/6 vs 4/6",
+            "detail": "4/6 is larger"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/6 vs 4/6 → 4/6 is larger"
         },
         {
           "title": "Ordering examples",
@@ -31301,6 +31541,46 @@
           "visualExample": "1/4 < 1/2 < 3/4"
         },
         {
+          "title": "Worked example 5A",
+          "points": [
+            "2/5 vs 3/5",
+            "3/5 is larger"
+          ],
+          "narration": "दोनों में पूरे के हिस्से बराबर आकार के हैं। अब ऊपर की संख्याएँ तुलना करो। तीन हिस्से दो हिस्सों से अधिक हैं, इसलिए तीन बटा पाँच बड़ा है। यह नियम तभी सीधा लागू होता है जब डिनॉमिनेटर बराबर हों। नंबर लाइन से भी सही तुलना देख सकते हो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2/5 vs 3/5",
+            "detail": "3/5 is larger"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2/5 vs 3/5 → 3/5 is larger"
+        },
+        {
+          "title": "Worked example 5B",
+          "points": [
+            "3/6 vs 4/6",
+            "4/6 is larger"
+          ],
+          "narration": "दोनों में पूरे के हिस्से बराबर आकार के हैं। अब ऊपर की संख्याएँ तुलना करो। चार हिस्से तीन हिस्सों से अधिक हैं, इसलिए चार बटा छह बड़ा है। यह नियम तभी सीधा लागू होता है जब डिनॉमिनेटर बराबर हों। नंबर लाइन से भी सही तुलना देख सकते हो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/6 vs 4/6",
+            "detail": "4/6 is larger"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/6 vs 4/6 → 4/6 is larger"
+        },
+        {
           "title": "Cross-check",
           "points": [
             "3/5 vs 2/3: 9 vs 10"
@@ -31318,6 +31598,46 @@
             "pencil"
           ],
           "visualExample": "3/5 vs 2/3: 9 vs 10"
+        },
+        {
+          "title": "Worked example 6A",
+          "points": [
+            "2/3 vs 3/5",
+            "2/3"
+          ],
+          "narration": "दो अलग डिनॉमिनेटर हैं, इसलिए कॉमन यूनिट बनाते हैं। दोनों को बराबर डिनॉमिनेटर पंद्रह में बदलो। पहले के ऊपर दस और दूसरे के ऊपर नौ आता है। अब न्यूमरेटर की तुलना साफ है। क्रॉस गुणा भी इसी कॉमन डिनॉमिनेटर के विचार से आता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2/3 vs 3/5",
+            "detail": "2/3"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2/3 vs 3/5 → 2/3"
+        },
+        {
+          "title": "Worked example 6B",
+          "points": [
+            "3/4 vs 4/6",
+            "3/4"
+          ],
+          "narration": "दो अलग डिनॉमिनेटर हैं, इसलिए कॉमन यूनिट बनाते हैं। दोनों को बराबर डिनॉमिनेटर चौबीस में बदलो। पहले के ऊपर अठारह और दूसरे के ऊपर सोलह आता है। अब न्यूमरेटर की तुलना साफ है। क्रॉस गुणा भी इसी कॉमन डिनॉमिनेटर के विचार से आता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/4 vs 4/6",
+            "detail": "3/4"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/4 vs 4/6 → 3/4"
         },
         {
           "title": "Practice 1",
@@ -31468,6 +31788,162 @@
             "answer": "Yes",
             "answerHindi": "आधा चार बटा आठ है।"
           }
+        },
+        {
+          "title": "Challenge 1",
+          "points": [
+            "4/7 vs 5/7",
+            "5/7 is larger"
+          ],
+          "narration": "दोनों में पूरे के हिस्से बराबर आकार के हैं। अब ऊपर की संख्याएँ तुलना करो। पाँच हिस्से चार हिस्सों से अधिक हैं, इसलिए पाँच बटा सात बड़ा है। यह नियम तभी सीधा लागू होता है जब डिनॉमिनेटर बराबर हों। नंबर लाइन से भी सही तुलना देख सकते हो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "4/7 vs 5/7",
+            "detail": "5/7 is larger"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4/7 vs 5/7 → 5/7 is larger",
+          "exercise": {
+            "prompt": "4/7 vs 5/7",
+            "answer": "5/7 is larger",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "दोनों में पूरे के हिस्से बराबर आकार के हैं। अब ऊपर की संख्याएँ तुलना करो। पाँच हिस्से चार हिस्सों से अधिक हैं, इसलिए पाँच बटा सात बड़ा है। यह नियम तभी सीधा लागू होता है जब डिनॉमिनेटर बराबर हों। नंबर लाइन से भी सही तुलना देख सकते हो।"
+          }
+        },
+        {
+          "title": "Challenge 2",
+          "points": [
+            "2/7 vs 2/9",
+            "2/7 is larger"
+          ],
+          "narration": "दोनों में दो दो हिस्से हैं। लेकिन पहले पूरे को सात हिस्सों में और दूसरे को नौ हिस्सों में बाँटा है। अधिक हिस्से बनने पर हर हिस्सा छोटा होता है। इसलिए पहले फ्रैक्शन की मात्रा बड़ी है। दोनों पूरे बराबर आकार के होने चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2/7 vs 2/9",
+            "detail": "2/7 is larger"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2/7 vs 2/9 → 2/7 is larger",
+          "exercise": {
+            "prompt": "2/7 vs 2/9",
+            "answer": "2/7 is larger",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "दोनों में दो दो हिस्से हैं। लेकिन पहले पूरे को सात हिस्सों में और दूसरे को नौ हिस्सों में बाँटा है। अधिक हिस्से बनने पर हर हिस्सा छोटा होता है। इसलिए पहले फ्रैक्शन की मात्रा बड़ी है। दोनों पूरे बराबर आकार के होने चाहिए।"
+          }
+        },
+        {
+          "title": "Challenge 3",
+          "points": [
+            "4/5 vs 5/7",
+            "4/5"
+          ],
+          "narration": "दो अलग डिनॉमिनेटर हैं, इसलिए कॉमन यूनिट बनाते हैं। दोनों को बराबर डिनॉमिनेटर पैंतीस में बदलो। पहले के ऊपर अट्ठाईस और दूसरे के ऊपर पच्चीस आता है। अब न्यूमरेटर की तुलना साफ है। क्रॉस गुणा भी इसी कॉमन डिनॉमिनेटर के विचार से आता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "4/5 vs 5/7",
+            "detail": "4/5"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4/5 vs 5/7 → 4/5",
+          "exercise": {
+            "prompt": "4/5 vs 5/7",
+            "answer": "4/5",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "दो अलग डिनॉमिनेटर हैं, इसलिए कॉमन यूनिट बनाते हैं। दोनों को बराबर डिनॉमिनेटर पैंतीस में बदलो। पहले के ऊपर अट्ठाईस और दूसरे के ऊपर पच्चीस आता है। अब न्यूमरेटर की तुलना साफ है। क्रॉस गुणा भी इसी कॉमन डिनॉमिनेटर के विचार से आता है।"
+          }
+        },
+        {
+          "title": "Challenge 4",
+          "points": [
+            "4/7 vs 5/7",
+            "5/7 is larger"
+          ],
+          "narration": "दोनों में पूरे के हिस्से बराबर आकार के हैं। अब ऊपर की संख्याएँ तुलना करो। पाँच हिस्से चार हिस्सों से अधिक हैं, इसलिए पाँच बटा सात बड़ा है। यह नियम तभी सीधा लागू होता है जब डिनॉमिनेटर बराबर हों। नंबर लाइन से भी सही तुलना देख सकते हो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "4/7 vs 5/7",
+            "detail": "5/7 is larger"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4/7 vs 5/7 → 5/7 is larger",
+          "exercise": {
+            "prompt": "4/7 vs 5/7",
+            "answer": "5/7 is larger",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "दोनों में पूरे के हिस्से बराबर आकार के हैं। अब ऊपर की संख्याएँ तुलना करो। पाँच हिस्से चार हिस्सों से अधिक हैं, इसलिए पाँच बटा सात बड़ा है। यह नियम तभी सीधा लागू होता है जब डिनॉमिनेटर बराबर हों। नंबर लाइन से भी सही तुलना देख सकते हो।"
+          }
+        },
+        {
+          "title": "Challenge 5",
+          "points": [
+            "4/7 vs 5/7",
+            "5/7 is larger"
+          ],
+          "narration": "दोनों में पूरे के हिस्से बराबर आकार के हैं। अब ऊपर की संख्याएँ तुलना करो। पाँच हिस्से चार हिस्सों से अधिक हैं, इसलिए पाँच बटा सात बड़ा है। यह नियम तभी सीधा लागू होता है जब डिनॉमिनेटर बराबर हों। नंबर लाइन से भी सही तुलना देख सकते हो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "4/7 vs 5/7",
+            "detail": "5/7 is larger"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4/7 vs 5/7 → 5/7 is larger",
+          "exercise": {
+            "prompt": "4/7 vs 5/7",
+            "answer": "5/7 is larger",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "दोनों में पूरे के हिस्से बराबर आकार के हैं। अब ऊपर की संख्याएँ तुलना करो। पाँच हिस्से चार हिस्सों से अधिक हैं, इसलिए पाँच बटा सात बड़ा है। यह नियम तभी सीधा लागू होता है जब डिनॉमिनेटर बराबर हों। नंबर लाइन से भी सही तुलना देख सकते हो।"
+          }
+        },
+        {
+          "title": "Challenge 6",
+          "points": [
+            "4/5 vs 5/7",
+            "4/5"
+          ],
+          "narration": "दो अलग डिनॉमिनेटर हैं, इसलिए कॉमन यूनिट बनाते हैं। दोनों को बराबर डिनॉमिनेटर पैंतीस में बदलो। पहले के ऊपर अट्ठाईस और दूसरे के ऊपर पच्चीस आता है। अब न्यूमरेटर की तुलना साफ है। क्रॉस गुणा भी इसी कॉमन डिनॉमिनेटर के विचार से आता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "4/5 vs 5/7",
+            "detail": "4/5"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4/5 vs 5/7 → 4/5",
+          "exercise": {
+            "prompt": "4/5 vs 5/7",
+            "answer": "4/5",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "दो अलग डिनॉमिनेटर हैं, इसलिए कॉमन यूनिट बनाते हैं। दोनों को बराबर डिनॉमिनेटर पैंतीस में बदलो। पहले के ऊपर अट्ठाईस और दूसरे के ऊपर पच्चीस आता है। अब न्यूमरेटर की तुलना साफ है। क्रॉस गुणा भी इसी कॉमन डिनॉमिनेटर के विचार से आता है।"
+          }
         }
       ],
       "study": {
@@ -31496,6 +31972,30 @@
           {
             "title": "Cross-check",
             "body": "3/5 vs 2/3: 9 vs 10\nपंद्रह कॉमन डिनॉमिनेटर लो। तीन बटा पाँच नौ बटा पंद्रह और दो बटा तीन दस बटा पंद्रह। दस बड़ा है। इसलिए दो बटा तीन बड़ा फ्रैक्शन है।"
+          },
+          {
+            "title": "Worked example 1A",
+            "body": "2/5 vs 3/5 → 3/5 is larger का तरीका: दोनों में पूरे के हिस्से बराबर आकार के हैं। अब ऊपर की संख्याएँ तुलना करो। तीन हिस्से दो हिस्सों से अधिक हैं, इसलिए तीन बटा पाँच बड़ा है। यह नियम तभी सीधा लागू होता है जब डिनॉमिनेटर बराबर हों। नंबर लाइन से भी सही तुलना देख सकते हो।"
+          },
+          {
+            "title": "Worked example 2A",
+            "body": "2/5 vs 2/7 → 2/5 is larger का तरीका: दोनों में दो दो हिस्से हैं। लेकिन पहले पूरे को पाँच हिस्सों में और दूसरे को सात हिस्सों में बाँटा है। अधिक हिस्से बनने पर हर हिस्सा छोटा होता है। इसलिए पहले फ्रैक्शन की मात्रा बड़ी है। दोनों पूरे बराबर आकार के होने चाहिए।"
+          },
+          {
+            "title": "Worked example 3A",
+            "body": "2/3 vs 3/5 → 2/3 का तरीका: दो अलग डिनॉमिनेटर हैं, इसलिए कॉमन यूनिट बनाते हैं। दोनों को बराबर डिनॉमिनेटर पंद्रह में बदलो। पहले के ऊपर दस और दूसरे के ऊपर नौ आता है। अब न्यूमरेटर की तुलना साफ है। क्रॉस गुणा भी इसी कॉमन डिनॉमिनेटर के विचार से आता है।"
+          },
+          {
+            "title": "Worked example 4A",
+            "body": "2/5 vs 3/5 → 3/5 is larger का तरीका: दोनों में पूरे के हिस्से बराबर आकार के हैं। अब ऊपर की संख्याएँ तुलना करो। तीन हिस्से दो हिस्सों से अधिक हैं, इसलिए तीन बटा पाँच बड़ा है। यह नियम तभी सीधा लागू होता है जब डिनॉमिनेटर बराबर हों। नंबर लाइन से भी सही तुलना देख सकते हो।"
+          },
+          {
+            "title": "Worked example 5A",
+            "body": "2/5 vs 3/5 → 3/5 is larger का तरीका: दोनों में पूरे के हिस्से बराबर आकार के हैं। अब ऊपर की संख्याएँ तुलना करो। तीन हिस्से दो हिस्सों से अधिक हैं, इसलिए तीन बटा पाँच बड़ा है। यह नियम तभी सीधा लागू होता है जब डिनॉमिनेटर बराबर हों। नंबर लाइन से भी सही तुलना देख सकते हो।"
+          },
+          {
+            "title": "Worked example 6A",
+            "body": "2/3 vs 3/5 → 2/3 का तरीका: दो अलग डिनॉमिनेटर हैं, इसलिए कॉमन यूनिट बनाते हैं। दोनों को बराबर डिनॉमिनेटर पंद्रह में बदलो। पहले के ऊपर दस और दूसरे के ऊपर नौ आता है। अब न्यूमरेटर की तुलना साफ है। क्रॉस गुणा भी इसी कॉमन डिनॉमिनेटर के विचार से आता है।"
           }
         ],
         "practice": [
@@ -31522,6 +32022,30 @@
           {
             "question": "Is 5/8 greater than 1/2?",
             "answer": "Yes — आधा चार बटा आठ है।"
+          },
+          {
+            "question": "4/7 vs 5/7",
+            "answer": "5/7 is larger"
+          },
+          {
+            "question": "2/7 vs 2/9",
+            "answer": "2/7 is larger"
+          },
+          {
+            "question": "4/5 vs 5/7",
+            "answer": "4/5"
+          },
+          {
+            "question": "4/7 vs 5/7",
+            "answer": "5/7 is larger"
+          },
+          {
+            "question": "4/7 vs 5/7",
+            "answer": "5/7 is larger"
+          },
+          {
+            "question": "4/5 vs 5/7",
+            "answer": "4/5"
           }
         ]
       }
@@ -51509,332 +52033,299 @@
   },
   {
     "id": "class6-Science-Beyond Earth",
-    "key": "g06-auto-rem-036",
+    "key": "g06-ah-v2-sci-14",
     "grade": 6,
     "subject": "Science",
     "chapter": "Beyond Earth",
     "topic": "Beyond Earth",
-    "targetSeconds": 420,
+    "targetSeconds": 600,
     "story": {
-      "title": "Beyond Earth",
+      "title": "Beyond Earth — A Space Explorer’s Mission",
       "scenes": [
         {
-          "title": "Key idea 1",
+          "title": "Look up: the mystery of the night sky",
+          "visual": "space:roof",
           "points": [
-            "धरती सौरमंडल का एक ग्रह है।"
+            "Stars, planets and the Moon appear in our sky.",
+            "Look carefully: not every bright object is a star.",
+            "Make a sky journal."
           ],
-          "narration": "धरती सौरमंडल का एक ग्रह है। सूरज एक तारा है जो प्रकाश और ऊर्जा देता है। चंद्रमा धरती का प्राकृतिक उपग्रह है।",
-          "visual": "english-picture",
+          "narration": "सोचो, तुम रात में टेरेस पर खड़े हो और ऊपर देखते ही आसमान में ढेर सारी चमकती लाइट्स दिखती हैं। लेकिन क्या सारी लाइट्स स्टार्स हैं? बिल्कुल नहीं! कुछ प्लैनेट्स हो सकते हैं, कुछ इंसानों के बनाए सैटेलाइट्स, और हमारा मून भी। आज हम स्पेस एक्सप्लोरर बनने वाले हैं। एक छोटी स्काई जर्नल बनाओ। आज मून कैसा दिख रहा है, और बाकी चमकती चीजें कहाँ हैं, नोट करो। कुछ दिनों बाद फिर चेक करना। क्या कुछ चेंज हुआ? यही ऑब्जर्वेशन साइंस का पहला स्टेप है।",
           "graphic": {
-            "picture": "globe",
-            "main": "धरती सौरमंडल का एक ग्रह है।",
-            "detail": "धरती सौरमंडल का एक ग्रह है।"
+            "main": "Look up: the mystery of the night sky",
+            "detail": "Stars, planets and the Moon appear in our sky.",
+            "picture": "space-roof"
           },
           "pictures": [
-            "globe",
-            "book",
-            "pencil"
+            "space-roof",
+            "investigate",
+            "observation"
           ],
-          "visualExample": "धरती सौरमंडल का एक ग्रह है।"
+          "visualExample": "Look carefully: not every bright object is a star."
         },
         {
-          "title": "Key idea 2",
+          "title": "Our closest star: the Sun",
+          "visual": "space:sun",
           "points": [
-            "ग्रह तारे के चारों ओर परिक्रमा करते हैं।"
+            "A star produces its own light.",
+            "The Sun is our nearest star.",
+            "Never look directly at the Sun."
           ],
-          "narration": "ग्रह तारे के चारों ओर परिक्रमा करते हैं। हमारे सौरमंडल में आठ मान्यता प्राप्त ग्रह हैं। उनकी दूरी, आकार और परिस्थितियाँ अलग हैं।",
-          "visual": "english-picture",
+          "narration": "हमारा पहला स्टॉप है सन। एक बल्ब और एक बॉल सोचो। बल्ब खुद लाइट देता है, लेकिन बॉल तभी चमकती है जब बल्ब की लाइट उस पर पड़ती है। सन एक स्टार है, यानी वह खुद लाइट और हीट बनाता है। सनलाइट को अर्थ तक आने में करीब आठ मिनट लगते हैं। आसमान में दिखने वाले कई स्टार्स सन से भी बड़े हैं, फिर भी छोटे दिखते हैं क्योंकि वे बहुत दूर हैं। एक जरूरी सेफ्टी रूल। सन को कभी सीधे आँखों से या टेलिस्कोप से मत देखना, आँखों को नुकसान हो सकता है।",
           "graphic": {
-            "picture": "globe",
-            "main": "ग्रह तारे के चारों ओर परिक्रमा करते हैं।",
-            "detail": "ग्रह तारे के चारों ओर परिक्रमा करते हैं।"
+            "main": "Our closest star: the Sun",
+            "detail": "A star produces its own light.",
+            "picture": "space-sun"
           },
           "pictures": [
-            "globe",
-            "book",
-            "pencil"
+            "space-sun",
+            "investigate",
+            "observation"
           ],
-          "visualExample": "ग्रह तारे के चारों ओर परिक्रमा करते हैं।"
+          "visualExample": "The Sun is our nearest star."
         },
         {
-          "title": "Key idea 3",
+          "title": "Earth: a planet in motion",
+          "visual": "space:earth",
           "points": [
-            "चंद्रमा खुद अपना दृश्यमान प्रकाश नहीं बनाता।"
+            "Earth rotates on its axis: day and night.",
+            "Earth orbits the Sun: about one year.",
+            "A planet reflects light."
           ],
-          "narration": "चंद्रमा खुद अपना दृश्यमान प्रकाश नहीं बनाता। सूरज की रोशनी उसकी सतह से परावर्तित होती है। हमें समय के साथ अलग दिखाई देने वाले भाग चंद्र कलाएँ कहते हैं।",
-          "visual": "english-picture",
+          "narration": "अब स्पेस से अपने होम प्लैनेट को देखते हैं। अर्थ एक प्लैनेट है, स्टार नहीं। ये अपनी लाइट नहीं बनाता। जिस साइड पर सनलाइट पड़ती है वहाँ दिन होता है, दूसरी साइड पर रात। घर में एक टॉर्च और बॉल से इसे समझो। टॉर्च को एक जगह रखकर बॉल को धीरे घुमाओ। अर्थ अपने ऐक्सिस पर करीब चौबीस घंटे में एक रोटेशन पूरा करता है। इसी समय वह सन के चारों ओर भी घूमता रहता है। सन के चारों ओर एक पूरा चक्कर यानी एक रिवॉल्यूशन, करीब एक साल में पूरा होता है।",
           "graphic": {
-            "picture": "globe",
-            "main": "चंद्रमा खुद अपना दृश्यमान प्रकाश नहीं बनाता।",
-            "detail": "चंद्रमा खुद अपना दृश्यमान प्रकाश नहीं बनाता।"
+            "main": "Earth: a planet in motion",
+            "detail": "Earth rotates on its axis: day and night.",
+            "picture": "space-earth"
           },
           "pictures": [
-            "globe",
-            "book",
-            "pencil"
+            "space-earth",
+            "investigate",
+            "observation"
           ],
-          "visualExample": "चंद्रमा खुद अपना दृश्यमान प्रकाश नहीं बनाता।"
+          "visualExample": "Earth orbits the Sun: about one year."
         },
         {
-          "title": "Key idea 4",
+          "title": "Eight planets, one solar system",
+          "visual": "space:planets",
           "points": [
-            "तारे बहुत दूर होने के कारण छोटे चमकते बिंदु जैसे दिखते हैं।"
+            "Mercury • Venus • Earth • Mars",
+            "Jupiter • Saturn • Uranus • Neptune",
+            "Planets orbit the Sun; diagram not to scale."
           ],
-          "narration": "तारे बहुत दूर होने के कारण छोटे चमकते बिंदु जैसे दिखते हैं। सूर्य पास का तारा है। नक्षत्र तारों के दिखाई देने वाले समूहों के पैटर्न हैं।",
-          "visual": "english-picture",
+          "narration": "अब स्क्रीन पर हमारा सोलर सिस्टम देखो। बीच में सन है और उसके चारों ओर आठ प्लैनेट्स अपनी अपनी ऑर्बिट में घूमते हैं। सन के सबसे पास मर्करी, फिर वीनस, अर्थ और मार्स। उसके बाद जूपिटर, सैटर्न, यूरेनस और नेपच्यून आते हैं। पहले चार रॉकी प्लैनेट्स हैं। अगले चार काफी बड़े हैं। याद रखना, इस डायग्राम में प्लैनेट्स की असली साइज और दूरी स्केल पर नहीं दिखाई गई है। अब स्क्रीन से नजर हटाओ और सोचो, अर्थ के ठीक पहले और ठीक बाद कौन सा प्लैनेट है? वीनस और मार्स।",
           "graphic": {
-            "picture": "globe",
-            "main": "तारे बहुत दूर होने के कारण छोटे चमकते बिंदु जैसे दिखते हैं।",
-            "detail": "तारे बहुत दूर होने के कारण छोटे चमकते बिंदु जैसे दिखते हैं।"
+            "main": "Eight planets, one solar system",
+            "detail": "Mercury • Venus • Earth • Mars",
+            "picture": "space-planets"
           },
           "pictures": [
-            "globe",
-            "book",
-            "pencil"
+            "space-planets",
+            "investigate",
+            "observation"
           ],
-          "visualExample": "तारे बहुत दूर होने के कारण छोटे चमकते बिंदु जैसे दिखते हैं।"
+          "visualExample": "Jupiter • Saturn • Uranus • Neptune"
         },
         {
-          "title": "Key idea 5",
+          "title": "Rocky worlds: Mercury to Mars",
+          "visual": "space:rocky",
           "points": [
-            "आकाश देखने के लिए साफ अंधेरा स्थान और सुरक्षित तरीका उपयोगी है।"
+            "Mercury: closest to the Sun.",
+            "Venus: very hot, thick atmosphere.",
+            "Earth: liquid surface water; Mars: red, rocky world."
           ],
-          "narration": "आकाश देखने के लिए साफ अंधेरा स्थान और सुरक्षित तरीका उपयोगी है। सूरज को कभी बिना उचित प्रमाणित सौर सुरक्षा के सीधे न देखें।",
-          "visual": "english-picture",
+          "narration": "अब इनर प्लैनेट्स को थोड़ा क्लोज से देखते हैं। मर्करी सन के सबसे पास है और आठों में सबसे छोटा प्लैनेट है। लेकिन सबसे हॉट प्लैनेट वीनस है! ऐसा क्यों? उसका बहुत घना एटमॉस्फियर हीट को ट्रैप करता है। हमारी अर्थ पर एटमॉस्फियर, लिक्विड वॉटर और लाइफ मिलती है। मार्स की मिट्टी में आयरन ऑक्साइड है, इसलिए वह लाल दिखता है। इसे रेड प्लैनेट भी कहते हैं। क्विक क्वेश्चन। क्या सन के सबसे पास होने से कोई प्लैनेट हमेशा सबसे ज्यादा गर्म होगा? नहीं, एटमॉस्फियर भी टेम्परेचर पर असर करता है।",
           "graphic": {
-            "picture": "globe",
-            "main": "आकाश देखने के लिए साफ अंधेरा स्थान और सुरक्षित तरीका उपयोगी है।",
-            "detail": "आकाश देखने के लिए साफ अंधेरा स्थान और सुरक्षित तरीका उपयोगी है।"
+            "main": "Rocky worlds: Mercury to Mars",
+            "detail": "Mercury: closest to the Sun.",
+            "picture": "space-rocky"
           },
           "pictures": [
-            "globe",
-            "book",
-            "pencil"
+            "space-rocky",
+            "investigate",
+            "observation"
           ],
-          "visualExample": "आकाश देखने के लिए साफ अंधेरा स्थान और सुरक्षित तरीका उपयोगी है।"
+          "visualExample": "Venus: very hot, thick atmosphere."
         },
         {
-          "title": "Key idea 6",
+          "title": "The giant planets",
+          "visual": "space:giants",
           "points": [
-            "अंतरिक्ष वैज्ञानिक दूरबीन, उपग्रह और अंतरिक्ष यानों से जानकारी जुटाते हैं।"
+            "Jupiter: largest planet.",
+            "Saturn: famous rings.",
+            "Uranus and Neptune: ice giants."
           ],
-          "narration": "अंतरिक्ष वैज्ञानिक दूरबीन, उपग्रह और अंतरिक्ष यानों से जानकारी जुटाते हैं। मॉडल और वास्तविक दूरी में बहुत फर्क होता है। अपने चित्र को अनुपात का सही नक्शा मत समझो।",
-          "visual": "english-picture",
+          "narration": "अब आउटर प्लैनेट्स की बारी है। जूपिटर सबसे बड़ा प्लैनेट है। सैटर्न को उसके खूबसूरत रिंग्स से पहचान सकते हो। लेकिन रिंग्स कोई ठोस गोल प्लेट नहीं हैं। वे बर्फ और चट्टानों के ढेर सारे छोटे बड़े टुकड़ों से बने हैं। यूरेनस और नेपच्यून को आइस जायंट्स कहते हैं। इनकी बनावट जूपिटर और सैटर्न से अलग है। नेपच्यून सन से सबसे दूर वाला प्लैनेट है। सभी प्लैनेट्स एक ही स्पीड से ऑर्बिट नहीं करते। आम तौर पर दूर वाले प्लैनेट्स को सन का एक पूरा चक्कर लगाने में ज्यादा समय लगता है।",
           "graphic": {
-            "picture": "globe",
-            "main": "अंतरिक्ष वैज्ञानिक दूरबीन, उपग्रह और अंतरिक्ष यानों से जानकारी जुटाते हैं।",
-            "detail": "अंतरिक्ष वैज्ञानिक दूरबीन, उपग्रह और अंतरिक्ष यानों से जानकारी जुटाते हैं।"
+            "main": "The giant planets",
+            "detail": "Jupiter: largest planet.",
+            "picture": "space-giants"
           },
           "pictures": [
-            "globe",
-            "book",
-            "pencil"
+            "space-giants",
+            "investigate",
+            "observation"
           ],
-          "visualExample": "अंतरिक्ष वैज्ञानिक दूरबीन, उपग्रह और अंतरिक्ष यानों से जानकारी जुटाते हैं।"
+          "visualExample": "Saturn: famous rings."
         },
         {
-          "title": "Practice 1",
+          "title": "The Moon and its phases",
+          "visual": "space:moon",
           "points": [
-            "Star"
+            "The Moon is Earth’s natural satellite.",
+            "Moonlight is reflected sunlight.",
+            "We see different portions of its illuminated half."
           ],
-          "narration": "सही जवाब स्क्रीन पर देखो। धरती सौरमंडल का एक ग्रह है। सूरज एक तारा है जो प्रकाश और ऊर्जा देता है। चंद्रमा धरती का प्राकृतिक उपग्रह है।",
-          "visual": "english-picture",
+          "narration": "हमारे अपने मून की बात करते हैं। मून अर्थ का नैचुरल सैटेलाइट है, यानी वह अर्थ की ऑर्बिट में घूमता है। वह खुद लाइट नहीं बनाता। सनलाइट मून से रिफ्लेक्ट होकर हमारी आँखों तक आती है। कभी फुल मून, कभी हाफ मून, कभी पतला सा क्रेसेंट दिखता है। क्या मून की साइज सच में बदल जाती है? नहीं! सन हमेशा मून के लगभग आधे हिस्से पर लाइट डालता है। जैसे मून अर्थ के चारों ओर घूमता है, हमें उसका अलग अलग रोशन हिस्सा दिखता है। इन्हें मून फेजेज कहते हैं। न्यू मून से अगले न्यू मून तक करीब साढ़े उनतीस दिन लगते हैं।",
           "graphic": {
-            "picture": "globe",
-            "main": "Star",
-            "detail": "Sun is a?"
+            "main": "The Moon and its phases",
+            "detail": "The Moon is Earth’s natural satellite.",
+            "picture": "space-moon"
           },
           "pictures": [
-            "globe",
-            "pencil",
-            "book"
+            "space-moon",
+            "investigate",
+            "observation"
           ],
-          "visualExample": "Star",
-          "exercise": {
-            "prompt": "Sun is a?",
-            "questionHindi": "स्क्रीन पर सवाल पढ़ो। पहले अपने शब्दों में जवाब सोचो।",
-            "answer": "Star",
-            "answerHindi": "सही जवाब स्क्रीन पर देखो। धरती सौरमंडल का एक ग्रह है। सूरज एक तारा है जो प्रकाश और ऊर्जा देता है। चंद्रमा धरती का प्राकृतिक उपग्रह है।"
-          }
+          "visualExample": "Moonlight is reflected sunlight."
         },
         {
-          "title": "Practice 2",
+          "title": "Asteroids, comets and shooting stars",
+          "visual": "space:comet",
           "points": [
-            "Natural satellite"
+            "Asteroids: mostly rocky or metallic objects.",
+            "Comets: ice, dust and rock; tails form near the Sun.",
+            "A meteor is a streak of light in the atmosphere."
           ],
-          "narration": "सही जवाब स्क्रीन पर देखो। ग्रह तारे के चारों ओर परिक्रमा करते हैं। हमारे सौरमंडल में आठ मान्यता प्राप्त ग्रह हैं। उनकी दूरी, आकार और परिस्थितियाँ अलग हैं।",
-          "visual": "english-picture",
+          "narration": "स्पेस में सिर्फ स्टार्स और प्लैनेट्स नहीं हैं। ऐस्टरॉइड्स चट्टानों या मेटल से बने छोटे स्पेस ऑब्जेक्ट्स हैं। कॉमेट्स में बर्फ, धूल और चट्टानें होती हैं। जब कॉमेट सन के पास आता है, हीट की वजह से गैस और धूल निकलती हैं। सनलाइट और सोलर विंड उसकी टेल को सन से दूर की ओर फैलाते हैं। तुमने कभी शूटिंग स्टार देखा है? वह असली स्टार नहीं है। जब स्पेस का कोई छोटा कण अर्थ के एटमॉस्फियर में तेजी से आता है, तो चमकीली लकीर दिख सकती है। इसे मीटिऑर कहते हैं।",
           "graphic": {
-            "picture": "globe",
-            "main": "Natural satellite",
-            "detail": "Moon is Earth's?"
+            "main": "Asteroids, comets and shooting stars",
+            "detail": "Asteroids: mostly rocky or metallic objects.",
+            "picture": "space-comet"
           },
           "pictures": [
-            "globe",
-            "pencil",
-            "book"
+            "space-comet",
+            "investigate",
+            "observation"
           ],
-          "visualExample": "Natural satellite",
-          "exercise": {
-            "prompt": "Moon is Earth's?",
-            "questionHindi": "स्क्रीन पर सवाल पढ़ो। पहले अपने शब्दों में जवाब सोचो।",
-            "answer": "Natural satellite",
-            "answerHindi": "सही जवाब स्क्रीन पर देखो। ग्रह तारे के चारों ओर परिक्रमा करते हैं। हमारे सौरमंडल में आठ मान्यता प्राप्त ग्रह हैं। उनकी दूरी, आकार और परिस्थितियाँ अलग हैं।"
-          }
+          "visualExample": "Comets: ice, dust and rock; tails form near the Sun."
         },
         {
-          "title": "Practice 3",
+          "title": "Find patterns in the stars",
+          "visual": "space:stars",
           "points": [
-            "Eight"
+            "A constellation is a recognised region or star pattern.",
+            "The stars in a pattern may be far apart in space.",
+            "The pole star helps locate north in the northern hemisphere."
           ],
-          "narration": "सही जवाब स्क्रीन पर देखो। चंद्रमा खुद अपना दृश्यमान प्रकाश नहीं बनाता। सूरज की रोशनी उसकी सतह से परावर्तित होती है। हमें समय के साथ अलग दिखाई देने वाले भाग चंद्र कलाएँ कहते हैं।",
-          "visual": "english-picture",
+          "narration": "रात के आसमान में चमकते स्टार्स को देखकर लोगों ने बहुत पुराने समय से पैटर्न बनाए हैं। इससे कॉन्स्टेलेशन्स पहचानना आसान होता है। बिग डिपर, या सप्तर्षि, सात चमकीले स्टार्स का एक जाना पहचाना पैटर्न है। नॉर्दर्न हेमिस्फियर में पोल स्टार नॉर्थ डायरेक्शन पहचानने में मदद करता है। वह रात के आसमान में लगभग एक ही जगह दिखता है, जबकि दूसरे स्टार्स चलते हुए लगते हैं। और एक इंटरेस्टिंग बात। जो स्टार्स हमें पास पास दिखते हैं, असल स्पेस में वे एक दूसरे से बहुत दूर हो सकते हैं।",
           "graphic": {
-            "picture": "globe",
-            "main": "Eight",
-            "detail": "How many recognized planets?"
+            "main": "Find patterns in the stars",
+            "detail": "A constellation is a recognised region or star pattern.",
+            "picture": "space-stars"
           },
           "pictures": [
-            "globe",
-            "pencil",
-            "book"
+            "space-stars",
+            "investigate",
+            "observation"
           ],
-          "visualExample": "Eight",
-          "exercise": {
-            "prompt": "How many recognized planets?",
-            "questionHindi": "स्क्रीन पर सवाल पढ़ो। पहले अपने शब्दों में जवाब सोचो।",
-            "answer": "Eight",
-            "answerHindi": "सही जवाब स्क्रीन पर देखो। चंद्रमा खुद अपना दृश्यमान प्रकाश नहीं बनाता। सूरज की रोशनी उसकी सतह से परावर्तित होती है। हमें समय के साथ अलग दिखाई देने वाले भाग चंद्र कलाएँ कहते हैं।"
-          }
+          "visualExample": "The stars in a pattern may be far apart in space."
         },
         {
-          "title": "Practice 4",
+          "title": "Our galaxy and the universe",
+          "visual": "space:galaxy",
           "points": [
-            "Reflected sunlight"
+            "The Milky Way is our galaxy.",
+            "A galaxy contains many stars, gas and dust.",
+            "The universe includes galaxies beyond our own."
           ],
-          "narration": "सही जवाब स्क्रीन पर देखो। तारे बहुत दूर होने के कारण छोटे चमकते बिंदु जैसे दिखते हैं। सूर्य पास का तारा है। नक्षत्र तारों के दिखाई देने वाले समूहों के पैटर्न हैं।",
-          "visual": "english-picture",
+          "narration": "सोचो कि हम सोलर सिस्टम से बहुत दूर निकल गए। अब क्या मिलेगा? ढेर सारे स्टार्स! हमारी गैलेक्सी का नाम मिल्की वे है। इसमें बहुत सारे स्टार्स, गैस और धूल हैं। हमारा सन भी इसी गैलेक्सी का एक स्टार है। लेकिन मिल्की वे अकेली नहीं है। पूरे यूनिवर्स में और भी बहुत सारी गैलेक्सीज हैं। साइंटिस्ट्स टेलिस्कोप और स्पेसक्राफ्ट की मदद से इनकी जानकारी जुटाते हैं। जब भी तुम रात में ऊपर देखते हो, सोचो कि उस बड़े यूनिवर्स में हमें अभी कितना कुछ डिस्कवर करना बाकी है।",
           "graphic": {
-            "picture": "globe",
-            "main": "Reflected sunlight",
-            "detail": "Moonlight comes from?"
+            "main": "Our galaxy and the universe",
+            "detail": "The Milky Way is our galaxy.",
+            "picture": "space-galaxy"
           },
           "pictures": [
-            "globe",
-            "pencil",
-            "book"
+            "space-galaxy",
+            "investigate",
+            "observation"
           ],
-          "visualExample": "Reflected sunlight",
-          "exercise": {
-            "prompt": "Moonlight comes from?",
-            "questionHindi": "स्क्रीन पर सवाल पढ़ो। पहले अपने शब्दों में जवाब सोचो।",
-            "answer": "Reflected sunlight",
-            "answerHindi": "सही जवाब स्क्रीन पर देखो। तारे बहुत दूर होने के कारण छोटे चमकते बिंदु जैसे दिखते हैं। सूर्य पास का तारा है। नक्षत्र तारों के दिखाई देने वाले समूहों के पैटर्न हैं।"
-          }
+          "visualExample": "A galaxy contains many stars, gas and dust."
         },
         {
-          "title": "Practice 5",
+          "title": "Explorer challenge: check your discoveries",
+          "visual": "space:quiz",
           "points": [
-            "No, not without certified solar protection."
+            "What makes a star different from a planet?",
+            "Why does the Moon appear to change shape?",
+            "Name the largest planet and our galaxy."
           ],
-          "narration": "सही जवाब स्क्रीन पर देखो। आकाश देखने के लिए साफ अंधेरा स्थान और सुरक्षित तरीका उपयोगी है। सूरज को कभी बिना उचित प्रमाणित सौर सुरक्षा के सीधे न देखें।",
-          "visual": "english-picture",
+          "narration": "अब तुम्हारा क्विक रीकैप टाइम! पहला सवाल, स्टार और प्लैनेट में क्या फर्क है? सोचो। स्टार खुद लाइट बनाता है, प्लैनेट ज्यादातर स्टार की लाइट से चमकता है। दूसरा सवाल, मून की साइज बदलती है या उसका रोशन हिस्सा हमें अलग दिखता है? सही जवाब, रोशन हिस्सा अलग दिखता है। तीसरा सवाल, सबसे बड़ा प्लैनेट कौन सा है? जूपिटर। हमारी गैलेक्सी का नाम? मिल्की वे! अब अपने नोट्स में सन और आठ प्लैनेट्स सही ऑर्डर में ड्रॉ करो। इस मिशन के बाद भी नए सवाल पूछते रहना। वही एक अच्छे स्पेस एक्सप्लोरर की पहचान है।",
           "graphic": {
-            "picture": "globe",
-            "main": "No, not without certified solar protection.",
-            "detail": "Can we look directly at Sun?"
+            "main": "Explorer challenge: check your discoveries",
+            "detail": "What makes a star different from a planet?",
+            "picture": "space-quiz"
           },
           "pictures": [
-            "globe",
-            "pencil",
-            "book"
+            "space-quiz",
+            "investigate",
+            "observation"
           ],
-          "visualExample": "No, not without certified solar protection.",
-          "exercise": {
-            "prompt": "Can we look directly at Sun?",
-            "questionHindi": "स्क्रीन पर सवाल पढ़ो। पहले अपने शब्दों में जवाब सोचो।",
-            "answer": "No, not without certified solar protection.",
-            "answerHindi": "सही जवाब स्क्रीन पर देखो। आकाश देखने के लिए साफ अंधेरा स्थान और सुरक्षित तरीका उपयोगी है। सूरज को कभी बिना उचित प्रमाणित सौर सुरक्षा के सीधे न देखें।"
-          }
-        },
-        {
-          "title": "Practice 6",
-          "points": [
-            "Observe distant objects"
-          ],
-          "narration": "सही जवाब स्क्रीन पर देखो। अंतरिक्ष वैज्ञानिक दूरबीन, उपग्रह और अंतरिक्ष यानों से जानकारी जुटाते हैं। मॉडल और वास्तविक दूरी में बहुत फर्क होता है। अपने चित्र को अनुपात का सही नक्शा मत समझो।",
-          "visual": "english-picture",
-          "graphic": {
-            "picture": "globe",
-            "main": "Observe distant objects",
-            "detail": "Telescope helps us?"
-          },
-          "pictures": [
-            "globe",
-            "pencil",
-            "book"
-          ],
-          "visualExample": "Observe distant objects",
-          "exercise": {
-            "prompt": "Telescope helps us?",
-            "questionHindi": "स्क्रीन पर सवाल पढ़ो। पहले अपने शब्दों में जवाब सोचो।",
-            "answer": "Observe distant objects",
-            "answerHindi": "सही जवाब स्क्रीन पर देखो। अंतरिक्ष वैज्ञानिक दूरबीन, उपग्रह और अंतरिक्ष यानों से जानकारी जुटाते हैं। मॉडल और वास्तविक दूरी में बहुत फर्क होता है। अपने चित्र को अनुपात का सही नक्शा मत समझो।"
-          }
+          "visualExample": "Why does the Moon appear to change shape?"
         }
       ],
       "study": {
-        "summary": "Original NOVA Class 6 lesson with concepts and guided practice.",
+        "summary": "Explore the night sky, Sun, Earth, eight planets, the Moon, small Solar System objects, star patterns and our galaxy. These are original concept notes; compare prescribed chapter coverage before approval.",
         "sections": [
           {
-            "title": "Concept 1",
-            "body": "धरती सौरमंडल का एक ग्रह है। सूरज एक तारा है जो प्रकाश और ऊर्जा देता है। चंद्रमा धरती का प्राकृतिक उपग्रह है।"
+            "title": "Star vs planet",
+            "body": "A star emits its own light. A planet orbits a star and mainly reflects its light. The Sun is Earth's nearest star. Never look directly at the Sun."
           },
           {
-            "title": "Concept 2",
-            "body": "ग्रह तारे के चारों ओर परिक्रमा करते हैं। हमारे सौरमंडल में आठ मान्यता प्राप्त ग्रह हैं। उनकी दूरी, आकार और परिस्थितियाँ अलग हैं।"
+            "title": "Earth and the Sun",
+            "body": "Rotation around Earth's axis causes day and night (about 24 hours). Revolution around the Sun takes about one year. Rotation and revolution are different motions."
           },
           {
-            "title": "Concept 3",
-            "body": "चंद्रमा खुद अपना दृश्यमान प्रकाश नहीं बनाता। सूरज की रोशनी उसकी सतह से परावर्तित होती है। हमें समय के साथ अलग दिखाई देने वाले भाग चंद्र कलाएँ कहते हैं।"
+            "title": "The Solar System",
+            "body": "In order: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. The inner four are rocky; Jupiter and Saturn are gas giants; Uranus and Neptune are ice giants. Venus is the hottest planet; Jupiter is the largest."
           },
           {
-            "title": "Concept 4",
-            "body": "तारे बहुत दूर होने के कारण छोटे चमकते बिंदु जैसे दिखते हैं। सूर्य पास का तारा है। नक्षत्र तारों के दिखाई देने वाले समूहों के पैटर्न हैं।"
+            "title": "The Moon",
+            "body": "Earth's natural satellite reflects sunlight. Changing viewing geometry shows different portions of its lit half. The cycle of lunar phases is about 29.5 days."
           },
           {
-            "title": "Concept 5",
-            "body": "आकाश देखने के लिए साफ अंधेरा स्थान और सुरक्षित तरीका उपयोगी है। सूरज को कभी बिना उचित प्रमाणित सौर सुरक्षा के सीधे न देखें।"
+            "title": "Small objects",
+            "body": "Asteroids are mostly rocky or metallic; comets contain ice, dust and rock. Comet tails point generally away from the Sun. A meteor is the visible streak created when a small object enters the atmosphere."
           },
           {
-            "title": "Concept 6",
-            "body": "अंतरिक्ष वैज्ञानिक दूरबीन, उपग्रह और अंतरिक्ष यानों से जानकारी जुटाते हैं। मॉडल और वास्तविक दूरी में बहुत फर्क होता है। अपने चित्र को अनुपात का सही नक्शा मत समझो।"
+            "title": "Stars and galaxies",
+            "body": "Star patterns help locate regions of the sky. The Pole Star is useful for finding north in the Northern Hemisphere. The Sun belongs to the Milky Way galaxy."
           }
         ],
         "practice": [
           {
-            "question": "Sun is a?",
-            "answer": "Star"
+            "question": "Why does the Moon shine?",
+            "answer": "It reflects sunlight."
           },
           {
-            "question": "Moon is Earth's?",
-            "answer": "Natural satellite"
+            "question": "Which planet is hottest, and why?",
+            "answer": "Venus, because its thick atmosphere traps heat."
           },
           {
-            "question": "How many recognized planets?",
-            "answer": "Eight"
+            "question": "Which movement produces day and night?",
+            "answer": "Earth's rotation on its axis."
           },
           {
-            "question": "Moonlight comes from?",
-            "answer": "Reflected sunlight"
+            "question": "Name the four inner planets in order.",
+            "answer": "Mercury, Venus, Earth and Mars."
           },
           {
-            "question": "Can we look directly at Sun?",
-            "answer": "No, not without certified solar protection."
+            "question": "What is a comet's tail made of?",
+            "answer": "Gas and dust released as the comet approaches the Sun."
           },
           {
-            "question": "Telescope helps us?",
-            "answer": "Observe distant objects"
+            "question": "Which galaxy contains our Solar System?",
+            "answer": "The Milky Way."
           }
         ]
       }
