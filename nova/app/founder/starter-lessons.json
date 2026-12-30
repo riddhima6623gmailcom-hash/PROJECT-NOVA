@@ -73243,5 +73243,3115 @@
         ]
       }
     }
+  },
+  {
+    "id": "nova-3-Mathematics-Maths Mela-What’s in a Name?",
+    "grade": 3,
+    "subject": "Mathematics",
+    "book": "Maths Mela",
+    "chapter": "What’s in a Name?",
+    "topic": "What’s in a Name?",
+    "key": "g03-class3-031",
+    "targetSeconds": 660,
+    "story": {
+      "title": "What’s in a Name?",
+      "scenes": [
+        {
+          "title": "Method 1: Count letters",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "How many letters in Asha?",
+            "detail": "4"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "How many letters in Asha?",
+            "4"
+          ],
+          "visualExample": "4",
+          "narration": "अक्षर गिनते समय एक अक्षर को केवल एक बार गिनते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। नाम के हर अक्षर के नीचे एक निशान लगाओ। कुल निशान ४ हैं। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 1.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "How many letters in Asha?",
+            "detail": "4"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "How many letters in Asha?",
+            "4"
+          ],
+          "visualExample": "4",
+          "narration": "नाम के हर अक्षर के नीचे एक निशान लगाओ। कुल निशान ४ हैं। अक्षर गिनते समय एक अक्षर को केवल एक बार गिनते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 1.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "How many letters in Ravi?",
+            "detail": "4"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "How many letters in Ravi?",
+            "4"
+          ],
+          "visualExample": "4",
+          "narration": "नाम के हर अक्षर के नीचे एक निशान लगाओ। कुल निशान ४ हैं। अक्षर गिनते समय एक अक्षर को केवल एक बार गिनते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 1.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "How many letters in Meera?",
+            "detail": "5"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "How many letters in Meera?",
+            "5"
+          ],
+          "visualExample": "5",
+          "narration": "नाम के हर अक्षर के नीचे एक निशान लगाओ। कुल निशान ५ हैं। अक्षर गिनते समय एक अक्षर को केवल एक बार गिनते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "How many letters in Meera?",
+            "answer": "5",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "नाम के हर अक्षर के नीचे एक निशान लगाओ। कुल निशान ५ हैं। अक्षर गिनते समय एक अक्षर को केवल एक बार गिनते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 1.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "How many letters in Kabir?",
+            "detail": "5"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "How many letters in Kabir?",
+            "5"
+          ],
+          "visualExample": "5",
+          "narration": "नाम के हर अक्षर के नीचे एक निशान लगाओ। कुल निशान ५ हैं। अक्षर गिनते समय एक अक्षर को केवल एक बार गिनते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "How many letters in Kabir?",
+            "answer": "5",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "नाम के हर अक्षर के नीचे एक निशान लगाओ। कुल निशान ५ हैं। अक्षर गिनते समय एक अक्षर को केवल एक बार गिनते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 2: Compare lengths",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "Which name has more letters: Meera or Ishaan?",
+            "detail": "Ishaan"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which name has more letters: Meera or Ishaan?",
+            "Ishaan"
+          ],
+          "visualExample": "Ishaan",
+          "narration": "नाम की लंबाई अक्षरों की संख्या है, व्यक्ति की ऊँचाई नहीं। आज इसे एक छोटे उदाहरण से समझते हैं। पहले नाम में ५ और दूसरे में ६ अक्षर हैं। दोनों संख्याओं की तुलना करो। बड़ी संख्या ६ है। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 2.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "Which name has more letters: Meera or Ishaan?",
+            "detail": "Ishaan"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which name has more letters: Meera or Ishaan?",
+            "Ishaan"
+          ],
+          "visualExample": "Ishaan",
+          "narration": "पहले नाम में ५ और दूसरे में ६ अक्षर हैं। दोनों संख्याओं की तुलना करो। बड़ी संख्या ६ है। नाम की लंबाई अक्षरों की संख्या है, व्यक्ति की ऊँचाई नहीं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 2.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "Which name has more letters: Kabir or Sana?",
+            "detail": "Kabir"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which name has more letters: Kabir or Sana?",
+            "Kabir"
+          ],
+          "visualExample": "Kabir",
+          "narration": "पहले नाम में ५ और दूसरे में ४ अक्षर हैं। दोनों संख्याओं की तुलना करो। बड़ी संख्या ५ है। नाम की लंबाई अक्षरों की संख्या है, व्यक्ति की ऊँचाई नहीं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 2.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "Which name has more letters: Anaya or Om?",
+            "detail": "Anaya"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which name has more letters: Anaya or Om?",
+            "Anaya"
+          ],
+          "visualExample": "Anaya",
+          "narration": "पहले नाम में ५ और दूसरे में २ अक्षर हैं। दोनों संख्याओं की तुलना करो। बड़ी संख्या ५ है। नाम की लंबाई अक्षरों की संख्या है, व्यक्ति की ऊँचाई नहीं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "Which name has more letters: Anaya or Om?",
+            "answer": "Anaya",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "पहले नाम में ५ और दूसरे में २ अक्षर हैं। दोनों संख्याओं की तुलना करो। बड़ी संख्या ५ है। नाम की लंबाई अक्षरों की संख्या है, व्यक्ति की ऊँचाई नहीं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 2.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "Which name has more letters: Dev or Tara?",
+            "detail": "Tara"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which name has more letters: Dev or Tara?",
+            "Tara"
+          ],
+          "visualExample": "Tara",
+          "narration": "पहले नाम में ३ और दूसरे में ४ अक्षर हैं। दोनों संख्याओं की तुलना करो। बड़ी संख्या ४ है। नाम की लंबाई अक्षरों की संख्या है, व्यक्ति की ऊँचाई नहीं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "Which name has more letters: Dev or Tara?",
+            "answer": "Tara",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "पहले नाम में ३ और दूसरे में ४ अक्षर हैं। दोनों संख्याओं की तुलना करो। बड़ी संख्या ४ है। नाम की लंबाई अक्षरों की संख्या है, व्यक्ति की ऊँचाई नहीं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 3: Name tally",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bars",
+            "main": "There are 4 names with 4 letters and 5 with 5 letters. Total?",
+            "detail": "9"
+          },
+          "pictures": [
+            "bars",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "There are 4 names with 4 letters and 5 with 5 letters. Total?",
+            "9"
+          ],
+          "visualExample": "9",
+          "narration": "अलग समूहों की गिनती जोड़कर कुल संख्या निकालते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। चार अक्षर वाले नामों की गिनती ४ है और पाँच अक्षर वाले नामों की गिनती ५ है। दोनों को जोड़ने पर ९ मिलते हैं। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 3.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bars",
+            "main": "There are 4 names with 4 letters and 5 with 5 letters. Total?",
+            "detail": "9"
+          },
+          "pictures": [
+            "bars",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "There are 4 names with 4 letters and 5 with 5 letters. Total?",
+            "9"
+          ],
+          "visualExample": "9",
+          "narration": "चार अक्षर वाले नामों की गिनती ४ है और पाँच अक्षर वाले नामों की गिनती ५ है। दोनों को जोड़ने पर ९ मिलते हैं। अलग समूहों की गिनती जोड़कर कुल संख्या निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 3.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bars",
+            "main": "There are 5 names with 4 letters and 6 with 5 letters. Total?",
+            "detail": "11"
+          },
+          "pictures": [
+            "bars",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "There are 5 names with 4 letters and 6 with 5 letters. Total?",
+            "11"
+          ],
+          "visualExample": "11",
+          "narration": "चार अक्षर वाले नामों की गिनती ५ है और पाँच अक्षर वाले नामों की गिनती ६ है। दोनों को जोड़ने पर ११ मिलते हैं। अलग समूहों की गिनती जोड़कर कुल संख्या निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 3.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bars",
+            "main": "There are 6 names with 4 letters and 7 with 5 letters. Total?",
+            "detail": "13"
+          },
+          "pictures": [
+            "bars",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "There are 6 names with 4 letters and 7 with 5 letters. Total?",
+            "13"
+          ],
+          "visualExample": "13",
+          "narration": "चार अक्षर वाले नामों की गिनती ६ है और पाँच अक्षर वाले नामों की गिनती ७ है। दोनों को जोड़ने पर १३ मिलते हैं। अलग समूहों की गिनती जोड़कर कुल संख्या निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "There are 6 names with 4 letters and 7 with 5 letters. Total?",
+            "answer": "13",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "चार अक्षर वाले नामों की गिनती ६ है और पाँच अक्षर वाले नामों की गिनती ७ है। दोनों को जोड़ने पर १३ मिलते हैं। अलग समूहों की गिनती जोड़कर कुल संख्या निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 3.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bars",
+            "main": "There are 7 names with 4 letters and 8 with 5 letters. Total?",
+            "detail": "15"
+          },
+          "pictures": [
+            "bars",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "There are 7 names with 4 letters and 8 with 5 letters. Total?",
+            "15"
+          ],
+          "visualExample": "15",
+          "narration": "चार अक्षर वाले नामों की गिनती ७ है और पाँच अक्षर वाले नामों की गिनती ८ है। दोनों को जोड़ने पर १५ मिलते हैं। अलग समूहों की गिनती जोड़कर कुल संख्या निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "There are 7 names with 4 letters and 8 with 5 letters. Total?",
+            "answer": "15",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "चार अक्षर वाले नामों की गिनती ७ है और पाँच अक्षर वाले नामों की गिनती ८ है। दोनों को जोड़ने पर १५ मिलते हैं। अलग समूहों की गिनती जोड़कर कुल संख्या निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 4: Count letters",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "How many letters in Riya?",
+            "detail": "4"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "How many letters in Riya?",
+            "4"
+          ],
+          "visualExample": "4",
+          "narration": "अक्षर गिनते समय एक अक्षर को केवल एक बार गिनते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। नाम के हर अक्षर के नीचे एक निशान लगाओ। कुल निशान ४ हैं। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 4.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "How many letters in Riya?",
+            "detail": "4"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "How many letters in Riya?",
+            "4"
+          ],
+          "visualExample": "4",
+          "narration": "नाम के हर अक्षर के नीचे एक निशान लगाओ। कुल निशान ४ हैं। अक्षर गिनते समय एक अक्षर को केवल एक बार गिनते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 4.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "How many letters in Ishaan?",
+            "detail": "6"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "How many letters in Ishaan?",
+            "6"
+          ],
+          "visualExample": "6",
+          "narration": "नाम के हर अक्षर के नीचे एक निशान लगाओ। कुल निशान ६ हैं। अक्षर गिनते समय एक अक्षर को केवल एक बार गिनते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 4.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "How many letters in Sana?",
+            "detail": "4"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "How many letters in Sana?",
+            "4"
+          ],
+          "visualExample": "4",
+          "narration": "नाम के हर अक्षर के नीचे एक निशान लगाओ। कुल निशान ४ हैं। अक्षर गिनते समय एक अक्षर को केवल एक बार गिनते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "How many letters in Sana?",
+            "answer": "4",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "नाम के हर अक्षर के नीचे एक निशान लगाओ। कुल निशान ४ हैं। अक्षर गिनते समय एक अक्षर को केवल एक बार गिनते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 4.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "How many letters in Om?",
+            "detail": "2"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "How many letters in Om?",
+            "2"
+          ],
+          "visualExample": "2",
+          "narration": "नाम के हर अक्षर के नीचे एक निशान लगाओ। कुल निशान २ हैं। अक्षर गिनते समय एक अक्षर को केवल एक बार गिनते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "How many letters in Om?",
+            "answer": "2",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "नाम के हर अक्षर के नीचे एक निशान लगाओ। कुल निशान २ हैं। अक्षर गिनते समय एक अक्षर को केवल एक बार गिनते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 5: Compare lengths",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "Which name has more letters: Sana or Diya?",
+            "detail": "Equal"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which name has more letters: Sana or Diya?",
+            "Equal"
+          ],
+          "visualExample": "Equal",
+          "narration": "नाम की लंबाई अक्षरों की संख्या है, व्यक्ति की ऊँचाई नहीं। आज इसे एक छोटे उदाहरण से समझते हैं। पहले नाम में ४ और दूसरे में ४ अक्षर हैं। दोनों संख्याओं की तुलना करो। दोनों बराबर हैं। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 5.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "Which name has more letters: Sana or Diya?",
+            "detail": "Equal"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which name has more letters: Sana or Diya?",
+            "Equal"
+          ],
+          "visualExample": "Equal",
+          "narration": "पहले नाम में ४ और दूसरे में ४ अक्षर हैं। दोनों संख्याओं की तुलना करो। दोनों बराबर हैं। नाम की लंबाई अक्षरों की संख्या है, व्यक्ति की ऊँचाई नहीं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 5.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "Which name has more letters: Om or Reema?",
+            "detail": "Reema"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which name has more letters: Om or Reema?",
+            "Reema"
+          ],
+          "visualExample": "Reema",
+          "narration": "पहले नाम में २ और दूसरे में ५ अक्षर हैं। दोनों संख्याओं की तुलना करो। बड़ी संख्या ५ है। नाम की लंबाई अक्षरों की संख्या है, व्यक्ति की ऊँचाई नहीं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 5.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "Which name has more letters: Tara or Kunal?",
+            "detail": "Kunal"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which name has more letters: Tara or Kunal?",
+            "Kunal"
+          ],
+          "visualExample": "Kunal",
+          "narration": "पहले नाम में ४ और दूसरे में ५ अक्षर हैं। दोनों संख्याओं की तुलना करो। बड़ी संख्या ५ है। नाम की लंबाई अक्षरों की संख्या है, व्यक्ति की ऊँचाई नहीं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "Which name has more letters: Tara or Kunal?",
+            "answer": "Kunal",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "पहले नाम में ४ और दूसरे में ५ अक्षर हैं। दोनों संख्याओं की तुलना करो। बड़ी संख्या ५ है। नाम की लंबाई अक्षरों की संख्या है, व्यक्ति की ऊँचाई नहीं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 5.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "Which name has more letters: Aman or Asha?",
+            "detail": "Equal"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which name has more letters: Aman or Asha?",
+            "Equal"
+          ],
+          "visualExample": "Equal",
+          "narration": "पहले नाम में ४ और दूसरे में ४ अक्षर हैं। दोनों संख्याओं की तुलना करो। दोनों बराबर हैं। नाम की लंबाई अक्षरों की संख्या है, व्यक्ति की ऊँचाई नहीं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "Which name has more letters: Aman or Asha?",
+            "answer": "Equal",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "पहले नाम में ४ और दूसरे में ४ अक्षर हैं। दोनों संख्याओं की तुलना करो। दोनों बराबर हैं। नाम की लंबाई अक्षरों की संख्या है, व्यक्ति की ऊँचाई नहीं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 6: Name tally",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bars",
+            "main": "There are 4 names with 4 letters and 4 with 5 letters. Total?",
+            "detail": "8"
+          },
+          "pictures": [
+            "bars",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "There are 4 names with 4 letters and 4 with 5 letters. Total?",
+            "8"
+          ],
+          "visualExample": "8",
+          "narration": "अलग समूहों की गिनती जोड़कर कुल संख्या निकालते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। चार अक्षर वाले नामों की गिनती ४ है और पाँच अक्षर वाले नामों की गिनती ४ है। दोनों को जोड़ने पर ८ मिलते हैं। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 6.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bars",
+            "main": "There are 4 names with 4 letters and 4 with 5 letters. Total?",
+            "detail": "8"
+          },
+          "pictures": [
+            "bars",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "There are 4 names with 4 letters and 4 with 5 letters. Total?",
+            "8"
+          ],
+          "visualExample": "8",
+          "narration": "चार अक्षर वाले नामों की गिनती ४ है और पाँच अक्षर वाले नामों की गिनती ४ है। दोनों को जोड़ने पर ८ मिलते हैं। अलग समूहों की गिनती जोड़कर कुल संख्या निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 6.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bars",
+            "main": "There are 5 names with 4 letters and 5 with 5 letters. Total?",
+            "detail": "10"
+          },
+          "pictures": [
+            "bars",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "There are 5 names with 4 letters and 5 with 5 letters. Total?",
+            "10"
+          ],
+          "visualExample": "10",
+          "narration": "चार अक्षर वाले नामों की गिनती ५ है और पाँच अक्षर वाले नामों की गिनती ५ है। दोनों को जोड़ने पर १० मिलते हैं। अलग समूहों की गिनती जोड़कर कुल संख्या निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 6.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bars",
+            "main": "There are 6 names with 4 letters and 6 with 5 letters. Total?",
+            "detail": "12"
+          },
+          "pictures": [
+            "bars",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "There are 6 names with 4 letters and 6 with 5 letters. Total?",
+            "12"
+          ],
+          "visualExample": "12",
+          "narration": "चार अक्षर वाले नामों की गिनती ६ है और पाँच अक्षर वाले नामों की गिनती ६ है। दोनों को जोड़ने पर १२ मिलते हैं। अलग समूहों की गिनती जोड़कर कुल संख्या निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "There are 6 names with 4 letters and 6 with 5 letters. Total?",
+            "answer": "12",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "चार अक्षर वाले नामों की गिनती ६ है और पाँच अक्षर वाले नामों की गिनती ६ है। दोनों को जोड़ने पर १२ मिलते हैं। अलग समूहों की गिनती जोड़कर कुल संख्या निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 6.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "bars",
+            "main": "There are 7 names with 4 letters and 7 with 5 letters. Total?",
+            "detail": "14"
+          },
+          "pictures": [
+            "bars",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "There are 7 names with 4 letters and 7 with 5 letters. Total?",
+            "14"
+          ],
+          "visualExample": "14",
+          "narration": "चार अक्षर वाले नामों की गिनती ७ है और पाँच अक्षर वाले नामों की गिनती ७ है। दोनों को जोड़ने पर १४ मिलते हैं। अलग समूहों की गिनती जोड़कर कुल संख्या निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "There are 7 names with 4 letters and 7 with 5 letters. Total?",
+            "answer": "14",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "चार अक्षर वाले नामों की गिनती ७ है और पाँच अक्षर वाले नामों की गिनती ७ है। दोनों को जोड़ने पर १४ मिलते हैं। अलग समूहों की गिनती जोड़कर कुल संख्या निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "अक्षर गिनते समय एक अक्षर को केवल एक बार गिनते हैं। नाम की लंबाई अक्षरों की संख्या है, व्यक्ति की ऊँचाई नहीं। अलग समूहों की गिनती जोड़कर कुल संख्या निकालते हैं। अक्षर गिनते समय एक अक्षर को केवल एक बार गिनते हैं। नाम की लंबाई अक्षरों की संख्या है, व्यक्ति की ऊँचाई नहीं। अलग समूहों की गिनती जोड़कर कुल संख्या निकालते हैं।",
+        "sections": [
+          {
+            "title": "1. Count letters",
+            "body": "अक्षर गिनते समय एक अक्षर को केवल एक बार गिनते हैं।"
+          },
+          {
+            "title": "2. Compare lengths",
+            "body": "नाम की लंबाई अक्षरों की संख्या है, व्यक्ति की ऊँचाई नहीं।"
+          },
+          {
+            "title": "3. Name tally",
+            "body": "अलग समूहों की गिनती जोड़कर कुल संख्या निकालते हैं।"
+          },
+          {
+            "title": "4. Count letters",
+            "body": "अक्षर गिनते समय एक अक्षर को केवल एक बार गिनते हैं।"
+          },
+          {
+            "title": "5. Compare lengths",
+            "body": "नाम की लंबाई अक्षरों की संख्या है, व्यक्ति की ऊँचाई नहीं।"
+          },
+          {
+            "title": "6. Name tally",
+            "body": "अलग समूहों की गिनती जोड़कर कुल संख्या निकालते हैं।"
+          }
+        ],
+        "practice": [
+          {
+            "question": "How many letters in Meera?",
+            "answer": "5"
+          },
+          {
+            "question": "How many letters in Kabir?",
+            "answer": "5"
+          },
+          {
+            "question": "Which name has more letters: Anaya or Om?",
+            "answer": "Anaya"
+          },
+          {
+            "question": "Which name has more letters: Dev or Tara?",
+            "answer": "Tara"
+          },
+          {
+            "question": "There are 6 names with 4 letters and 7 with 5 letters. Total?",
+            "answer": "13"
+          },
+          {
+            "question": "There are 7 names with 4 letters and 8 with 5 letters. Total?",
+            "answer": "15"
+          },
+          {
+            "question": "How many letters in Sana?",
+            "answer": "4"
+          },
+          {
+            "question": "How many letters in Om?",
+            "answer": "2"
+          },
+          {
+            "question": "Which name has more letters: Tara or Kunal?",
+            "answer": "Kunal"
+          },
+          {
+            "question": "Which name has more letters: Aman or Asha?",
+            "answer": "Equal"
+          },
+          {
+            "question": "There are 6 names with 4 letters and 6 with 5 letters. Total?",
+            "answer": "12"
+          },
+          {
+            "question": "There are 7 names with 4 letters and 7 with 5 letters. Total?",
+            "answer": "14"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-English-Santoor-Colours",
+    "grade": 3,
+    "subject": "English",
+    "book": "Santoor",
+    "chapter": "Colours",
+    "topic": "Colours",
+    "key": "g03-class3-001",
+    "targetSeconds": 330,
+    "story": {
+      "title": "Colours",
+      "scenes": [
+        {
+          "title": "Colours around us",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "plants",
+            "main": "Colours around us",
+            "detail": "What colour is grass?"
+          },
+          "pictures": [
+            "plants",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Colours around us",
+            "What colour is grass?"
+          ],
+          "visualExample": "What colour is grass?",
+          "narration": "लाल फूल, नीला आसमान और हरी पत्ती हमें अलग रंग पहचानने में मदद करते हैं। अंग्रेजी में रेड, ब्लू और ग्रीन बोलते हैं।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "plants",
+            "main": "What colour is grass?",
+            "detail": "Green"
+          },
+          "pictures": [
+            "plants",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "What colour is grass?",
+            "Green"
+          ],
+          "visualExample": "Green",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। लाल फूल, नीला आसमान और हरी पत्ती हमें अलग रंग पहचानने में मदद करते हैं। अंग्रेजी में रेड, ब्लू और ग्रीन बोलते हैं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Colour words",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "Colour words",
+            "detail": "What colour is milk?"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Colour words",
+            "What colour is milk?"
+          ],
+          "visualExample": "What colour is milk?",
+          "narration": "येलो मतलब पीला, व्हाइट मतलब सफेद और ब्लैक मतलब काला। अपने कमरे में हर रंग की एक वस्तु खोजो।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "What colour is milk?",
+            "detail": "White"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "What colour is milk?",
+            "White"
+          ],
+          "visualExample": "White",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। येलो मतलब पीला, व्हाइट मतलब सफेद और ब्लैक मतलब काला। अपने कमरे में हर रंग की एक वस्तु खोजो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Rhyme and description",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "poem",
+            "main": "Rhyme and description",
+            "detail": "Complete: A banana is __."
+          },
+          "pictures": [
+            "poem",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Rhyme and description",
+            "Complete: A banana is __."
+          ],
+          "visualExample": "Complete: A banana is __.",
+          "narration": "कविता में रंगों से चित्र बनता है। अंग्रेजी में आई सी अ रेड फ्लावर जैसा छोटा वाक्य बनाकर रंग का नाम बोलो।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "poem",
+            "main": "Complete: A banana is __.",
+            "detail": "Yellow"
+          },
+          "pictures": [
+            "poem",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Complete: A banana is __.",
+            "Yellow"
+          ],
+          "visualExample": "Yellow",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। कविता में रंगों से चित्र बनता है। अंग्रेजी में आई सी अ रेड फ्लावर जैसा छोटा वाक्य बनाकर रंग का नाम बोलो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "plants",
+            "main": "Colours around us",
+            "detail": "Green"
+          },
+          "pictures": [
+            "plants",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Colours around us",
+            "Green"
+          ],
+          "visualExample": "Green",
+          "narration": "लाल फूल, नीला आसमान और हरी पत्ती हमें अलग रंग पहचानने में मदद करते हैं। अंग्रेजी में रेड, ब्लू और ग्रीन बोलते हैं।",
+          "exercise": {
+            "prompt": "What colour is grass?",
+            "answer": "Green",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। लाल फूल, नीला आसमान और हरी पत्ती हमें अलग रंग पहचानने में मदद करते हैं। अंग्रेजी में रेड, ब्लू और ग्रीन बोलते हैं।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "plants",
+            "main": "Colours around us",
+            "detail": "Green"
+          },
+          "pictures": [
+            "plants",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Colours around us",
+            "Green"
+          ],
+          "visualExample": "Green",
+          "narration": "लाल फूल, नीला आसमान और हरी पत्ती हमें अलग रंग पहचानने में मदद करते हैं। अंग्रेजी में रेड, ब्लू और ग्रीन बोलते हैं।",
+          "exercise": {
+            "prompt": "What colour is grass? Choose: Green / White",
+            "answer": "Green",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। लाल फूल, नीला आसमान और हरी पत्ती हमें अलग रंग पहचानने में मदद करते हैं। अंग्रेजी में रेड, ब्लू और ग्रीन बोलते हैं।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "Colour words",
+            "detail": "White"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Colour words",
+            "White"
+          ],
+          "visualExample": "White",
+          "narration": "येलो मतलब पीला, व्हाइट मतलब सफेद और ब्लैक मतलब काला। अपने कमरे में हर रंग की एक वस्तु खोजो।",
+          "exercise": {
+            "prompt": "What colour is milk?",
+            "answer": "White",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। येलो मतलब पीला, व्हाइट मतलब सफेद और ब्लैक मतलब काला। अपने कमरे में हर रंग की एक वस्तु खोजो।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "Colour words",
+            "detail": "White"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Colour words",
+            "White"
+          ],
+          "visualExample": "White",
+          "narration": "येलो मतलब पीला, व्हाइट मतलब सफेद और ब्लैक मतलब काला। अपने कमरे में हर रंग की एक वस्तु खोजो।",
+          "exercise": {
+            "prompt": "What colour is milk? Choose: White / Yellow",
+            "answer": "White",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। येलो मतलब पीला, व्हाइट मतलब सफेद और ब्लैक मतलब काला। अपने कमरे में हर रंग की एक वस्तु खोजो।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "poem",
+            "main": "Rhyme and description",
+            "detail": "Yellow"
+          },
+          "pictures": [
+            "poem",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Rhyme and description",
+            "Yellow"
+          ],
+          "visualExample": "Yellow",
+          "narration": "कविता में रंगों से चित्र बनता है। अंग्रेजी में आई सी अ रेड फ्लावर जैसा छोटा वाक्य बनाकर रंग का नाम बोलो।",
+          "exercise": {
+            "prompt": "Complete: A banana is __.",
+            "answer": "Yellow",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। कविता में रंगों से चित्र बनता है। अंग्रेजी में आई सी अ रेड फ्लावर जैसा छोटा वाक्य बनाकर रंग का नाम बोलो।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "poem",
+            "main": "Rhyme and description",
+            "detail": "Yellow"
+          },
+          "pictures": [
+            "poem",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Rhyme and description",
+            "Yellow"
+          ],
+          "visualExample": "Yellow",
+          "narration": "कविता में रंगों से चित्र बनता है। अंग्रेजी में आई सी अ रेड फ्लावर जैसा छोटा वाक्य बनाकर रंग का नाम बोलो।",
+          "exercise": {
+            "prompt": "Complete: A banana is __. Choose: Yellow / Green",
+            "answer": "Yellow",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। कविता में रंगों से चित्र बनता है। अंग्रेजी में आई सी अ रेड फ्लावर जैसा छोटा वाक्य बनाकर रंग का नाम बोलो।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "लाल फूल, नीला आसमान और हरी पत्ती हमें अलग रंग पहचानने में मदद करते हैं। अंग्रेजी में रेड, ब्लू और ग्रीन बोलते हैं। What colour is grass? Green येलो मतलब पीला, व्हाइट मतलब सफेद और ब्लैक मतलब काला। अपने कमरे में हर रंग की एक वस्तु खोजो। What colour is milk? White कविता में रंगों से चित्र बनता है। अंग्रेजी में आई सी अ रेड फ्लावर जैसा छोटा वाक्य बनाकर रंग का नाम बोलो। Complete: A banana is __. Yellow",
+        "sections": [
+          {
+            "title": "Colours around us",
+            "body": "लाल फूल, नीला आसमान और हरी पत्ती हमें अलग रंग पहचानने में मदद करते हैं। अंग्रेजी में रेड, ब्लू और ग्रीन बोलते हैं। What colour is grass? Green"
+          },
+          {
+            "title": "Colour words",
+            "body": "येलो मतलब पीला, व्हाइट मतलब सफेद और ब्लैक मतलब काला। अपने कमरे में हर रंग की एक वस्तु खोजो। What colour is milk? White"
+          },
+          {
+            "title": "Rhyme and description",
+            "body": "कविता में रंगों से चित्र बनता है। अंग्रेजी में आई सी अ रेड फ्लावर जैसा छोटा वाक्य बनाकर रंग का नाम बोलो। Complete: A banana is __. Yellow"
+          }
+        ],
+        "practice": [
+          {
+            "question": "What colour is grass?",
+            "answer": "Green"
+          },
+          {
+            "question": "What colour is grass? Choose: Green / White",
+            "answer": "Green"
+          },
+          {
+            "question": "What colour is milk?",
+            "answer": "White"
+          },
+          {
+            "question": "What colour is milk? Choose: White / Yellow",
+            "answer": "White"
+          },
+          {
+            "question": "Complete: A banana is __.",
+            "answer": "Yellow"
+          },
+          {
+            "question": "Complete: A banana is __. Choose: Yellow / Green",
+            "answer": "Yellow"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-Hindi-Veena-कितने पैर?",
+    "grade": 3,
+    "subject": "Hindi",
+    "book": "Veena",
+    "chapter": "कितने पैर?",
+    "topic": "कितने पैर?",
+    "key": "g03-class3-015",
+    "targetSeconds": 330,
+    "story": {
+      "title": "कितने पैर?",
+      "scenes": [
+        {
+          "title": "दो चार छह पैर",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "दो चार छह पैर",
+            "detail": "पक्षी के कितने पैर?"
+          },
+          "pictures": [
+            "habitat",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "दो चार छह पैर",
+            "पक्षी के कितने पैर?"
+          ],
+          "visualExample": "पक्षी के कितने पैर?",
+          "narration": "पक्षियों के दो पैर होते हैं, कुत्ते के चार और चींटी के छह। अलग जीवों की अलग विशेषताएँ होती हैं।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "पक्षी के कितने पैर?",
+            "detail": "दो"
+          },
+          "pictures": [
+            "habitat",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "पक्षी के कितने पैर?",
+            "दो"
+          ],
+          "visualExample": "दो",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। पक्षियों के दो पैर होते हैं, कुत्ते के चार और चींटी के छह। अलग जीवों की अलग विशेषताएँ होती हैं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "आठ पैर",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "classification",
+            "main": "आठ पैर",
+            "detail": "मकड़ी के कितने पैर?"
+          },
+          "pictures": [
+            "classification",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "आठ पैर",
+            "मकड़ी के कितने पैर?"
+          ],
+          "visualExample": "मकड़ी के कितने पैर?",
+          "narration": "मकड़ी के आठ पैर होते हैं। वह कीट नहीं है। जीवों को ध्यान से देखकर समान गुण वाले समूह में रख सकते हैं।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "classification",
+            "main": "मकड़ी के कितने पैर?",
+            "detail": "आठ"
+          },
+          "pictures": [
+            "classification",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "मकड़ी के कितने पैर?",
+            "आठ"
+          ],
+          "visualExample": "आठ",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। मकड़ी के आठ पैर होते हैं। वह कीट नहीं है। जीवों को ध्यान से देखकर समान गुण वाले समूह में रख सकते हैं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "संख्या वाले शब्द",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "संख्या वाले शब्द",
+            "detail": "चतुष्पाद का अर्थ?"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "संख्या वाले शब्द",
+            "चतुष्पाद का अर्थ?"
+          ],
+          "visualExample": "चतुष्पाद का अर्थ?",
+          "narration": "द्वि का मतलब दो और चतुर् का अर्थ चार होता है। दो पैर वाले और चार पैर वाले जीवों की सूची बनाओ।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "चतुष्पाद का अर्थ?",
+            "detail": "चार पैर वाला जीव"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "चतुष्पाद का अर्थ?",
+            "चार पैर वाला जीव"
+          ],
+          "visualExample": "चार पैर वाला जीव",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। द्वि का मतलब दो और चतुर् का अर्थ चार होता है। दो पैर वाले और चार पैर वाले जीवों की सूची बनाओ। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "दो चार छह पैर",
+            "detail": "दो"
+          },
+          "pictures": [
+            "habitat",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "दो चार छह पैर",
+            "दो"
+          ],
+          "visualExample": "दो",
+          "narration": "पक्षियों के दो पैर होते हैं, कुत्ते के चार और चींटी के छह। अलग जीवों की अलग विशेषताएँ होती हैं।",
+          "exercise": {
+            "prompt": "पक्षी के कितने पैर?",
+            "answer": "दो",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। पक्षियों के दो पैर होते हैं, कुत्ते के चार और चींटी के छह। अलग जीवों की अलग विशेषताएँ होती हैं।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "दो चार छह पैर",
+            "detail": "दो"
+          },
+          "pictures": [
+            "habitat",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "दो चार छह पैर",
+            "दो"
+          ],
+          "visualExample": "दो",
+          "narration": "पक्षियों के दो पैर होते हैं, कुत्ते के चार और चींटी के छह। अलग जीवों की अलग विशेषताएँ होती हैं।",
+          "exercise": {
+            "prompt": "पक्षी के कितने पैर? Choose: दो / आठ",
+            "answer": "दो",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। पक्षियों के दो पैर होते हैं, कुत्ते के चार और चींटी के छह। अलग जीवों की अलग विशेषताएँ होती हैं।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "classification",
+            "main": "आठ पैर",
+            "detail": "आठ"
+          },
+          "pictures": [
+            "classification",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "आठ पैर",
+            "आठ"
+          ],
+          "visualExample": "आठ",
+          "narration": "मकड़ी के आठ पैर होते हैं। वह कीट नहीं है। जीवों को ध्यान से देखकर समान गुण वाले समूह में रख सकते हैं।",
+          "exercise": {
+            "prompt": "मकड़ी के कितने पैर?",
+            "answer": "आठ",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। मकड़ी के आठ पैर होते हैं। वह कीट नहीं है। जीवों को ध्यान से देखकर समान गुण वाले समूह में रख सकते हैं।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "classification",
+            "main": "आठ पैर",
+            "detail": "आठ"
+          },
+          "pictures": [
+            "classification",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "आठ पैर",
+            "आठ"
+          ],
+          "visualExample": "आठ",
+          "narration": "मकड़ी के आठ पैर होते हैं। वह कीट नहीं है। जीवों को ध्यान से देखकर समान गुण वाले समूह में रख सकते हैं।",
+          "exercise": {
+            "prompt": "मकड़ी के कितने पैर? Choose: आठ / चार पैर वाला जीव",
+            "answer": "आठ",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। मकड़ी के आठ पैर होते हैं। वह कीट नहीं है। जीवों को ध्यान से देखकर समान गुण वाले समूह में रख सकते हैं।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "संख्या वाले शब्द",
+            "detail": "चार पैर वाला जीव"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "संख्या वाले शब्द",
+            "चार पैर वाला जीव"
+          ],
+          "visualExample": "चार पैर वाला जीव",
+          "narration": "द्वि का मतलब दो और चतुर् का अर्थ चार होता है। दो पैर वाले और चार पैर वाले जीवों की सूची बनाओ।",
+          "exercise": {
+            "prompt": "चतुष्पाद का अर्थ?",
+            "answer": "चार पैर वाला जीव",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। द्वि का मतलब दो और चतुर् का अर्थ चार होता है। दो पैर वाले और चार पैर वाले जीवों की सूची बनाओ।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "संख्या वाले शब्द",
+            "detail": "चार पैर वाला जीव"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "संख्या वाले शब्द",
+            "चार पैर वाला जीव"
+          ],
+          "visualExample": "चार पैर वाला जीव",
+          "narration": "द्वि का मतलब दो और चतुर् का अर्थ चार होता है। दो पैर वाले और चार पैर वाले जीवों की सूची बनाओ।",
+          "exercise": {
+            "prompt": "चतुष्पाद का अर्थ? Choose: चार पैर वाला जीव / दो",
+            "answer": "चार पैर वाला जीव",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। द्वि का मतलब दो और चतुर् का अर्थ चार होता है। दो पैर वाले और चार पैर वाले जीवों की सूची बनाओ।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "पक्षियों के दो पैर होते हैं, कुत्ते के चार और चींटी के छह। अलग जीवों की अलग विशेषताएँ होती हैं। पक्षी के कितने पैर? दो मकड़ी के आठ पैर होते हैं। वह कीट नहीं है। जीवों को ध्यान से देखकर समान गुण वाले समूह में रख सकते हैं। मकड़ी के कितने पैर? आठ द्वि का मतलब दो और चतुर् का अर्थ चार होता है। दो पैर वाले और चार पैर वाले जीवों की सूची बनाओ। चतुष्पाद का अर्थ? चार पैर वाला जीव",
+        "sections": [
+          {
+            "title": "दो चार छह पैर",
+            "body": "पक्षियों के दो पैर होते हैं, कुत्ते के चार और चींटी के छह। अलग जीवों की अलग विशेषताएँ होती हैं। पक्षी के कितने पैर? दो"
+          },
+          {
+            "title": "आठ पैर",
+            "body": "मकड़ी के आठ पैर होते हैं। वह कीट नहीं है। जीवों को ध्यान से देखकर समान गुण वाले समूह में रख सकते हैं। मकड़ी के कितने पैर? आठ"
+          },
+          {
+            "title": "संख्या वाले शब्द",
+            "body": "द्वि का मतलब दो और चतुर् का अर्थ चार होता है। दो पैर वाले और चार पैर वाले जीवों की सूची बनाओ। चतुष्पाद का अर्थ? चार पैर वाला जीव"
+          }
+        ],
+        "practice": [
+          {
+            "question": "पक्षी के कितने पैर?",
+            "answer": "दो"
+          },
+          {
+            "question": "पक्षी के कितने पैर? Choose: दो / आठ",
+            "answer": "दो"
+          },
+          {
+            "question": "मकड़ी के कितने पैर?",
+            "answer": "आठ"
+          },
+          {
+            "question": "मकड़ी के कितने पैर? Choose: आठ / चार पैर वाला जीव",
+            "answer": "आठ"
+          },
+          {
+            "question": "चतुष्पाद का अर्थ?",
+            "answer": "चार पैर वाला जीव"
+          },
+          {
+            "question": "चतुष्पाद का अर्थ? Choose: चार पैर वाला जीव / दो",
+            "answer": "चार पैर वाला जीव"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-Hindi-Veena-बोलने वाली माँद",
+    "grade": 3,
+    "subject": "Hindi",
+    "book": "Veena",
+    "chapter": "बोलने वाली माँद",
+    "topic": "बोलने वाली माँद",
+    "key": "g03-class3-029",
+    "targetSeconds": 330,
+    "story": {
+      "title": "बोलने वाली माँद",
+      "scenes": [
+        {
+          "title": "माँद का अर्थ",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "माँद का अर्थ",
+            "detail": "माँद क्या होती है?"
+          },
+          "pictures": [
+            "habitat",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "माँद का अर्थ",
+            "माँद क्या होती है?"
+          ],
+          "visualExample": "माँद क्या होती है?",
+          "narration": "माँद जंगली जीव की रहने की जगह हो सकती है। इस कहानी में बोलने वाली माँद के विचार से आश्चर्य पैदा होता है।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "माँद क्या होती है?",
+            "detail": "जीव का रहने का ठिकाना"
+          },
+          "pictures": [
+            "habitat",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "माँद क्या होती है?",
+            "जीव का रहने का ठिकाना"
+          ],
+          "visualExample": "जीव का रहने का ठिकाना",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। माँद जंगली जीव की रहने की जगह हो सकती है। इस कहानी में बोलने वाली माँद के विचार से आश्चर्य पैदा होता है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "बुद्धि और सावधानी",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "story-path",
+            "main": "बुद्धि और सावधानी",
+            "detail": "संदेह होने पर क्या करें?"
+          },
+          "pictures": [
+            "story-path",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "बुद्धि और सावधानी",
+            "संदेह होने पर क्या करें?"
+          ],
+          "visualExample": "संदेह होने पर क्या करें?",
+          "narration": "कहानी पढ़ते समय सोचो कि पात्र किसी खतरे या अनजानी बात को कैसे पहचानता है। प्रमाण देखकर निर्णय करना समझदारी है।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "story-path",
+            "main": "संदेह होने पर क्या करें?",
+            "detail": "सावधानी से सोचें"
+          },
+          "pictures": [
+            "story-path",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "संदेह होने पर क्या करें?",
+            "सावधानी से सोचें"
+          ],
+          "visualExample": "सावधानी से सोचें",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। कहानी पढ़ते समय सोचो कि पात्र किसी खतरे या अनजानी बात को कैसे पहचानता है। प्रमाण देखकर निर्णय करना समझदारी है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "कथा का क्रम",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "कथा का क्रम",
+            "detail": "कथा का आखिरी भाग क्या बताता है?"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "कथा का क्रम",
+            "कथा का आखिरी भाग क्या बताता है?"
+          ],
+          "visualExample": "कथा का आखिरी भाग क्या बताता है?",
+          "narration": "घटना के पहले, बीच और अंत को तीन वाक्यों में लिखो। पाठ के पात्रों का निर्णय किताब देखकर अपने शब्दों में बताओ।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "कथा का आखिरी भाग क्या बताता है?",
+            "detail": "परिणाम"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "कथा का आखिरी भाग क्या बताता है?",
+            "परिणाम"
+          ],
+          "visualExample": "परिणाम",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। घटना के पहले, बीच और अंत को तीन वाक्यों में लिखो। पाठ के पात्रों का निर्णय किताब देखकर अपने शब्दों में बताओ। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "माँद का अर्थ",
+            "detail": "जीव का रहने का ठिकाना"
+          },
+          "pictures": [
+            "habitat",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "माँद का अर्थ",
+            "जीव का रहने का ठिकाना"
+          ],
+          "visualExample": "जीव का रहने का ठिकाना",
+          "narration": "माँद जंगली जीव की रहने की जगह हो सकती है। इस कहानी में बोलने वाली माँद के विचार से आश्चर्य पैदा होता है।",
+          "exercise": {
+            "prompt": "माँद क्या होती है?",
+            "answer": "जीव का रहने का ठिकाना",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। माँद जंगली जीव की रहने की जगह हो सकती है। इस कहानी में बोलने वाली माँद के विचार से आश्चर्य पैदा होता है।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "माँद का अर्थ",
+            "detail": "जीव का रहने का ठिकाना"
+          },
+          "pictures": [
+            "habitat",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "माँद का अर्थ",
+            "जीव का रहने का ठिकाना"
+          ],
+          "visualExample": "जीव का रहने का ठिकाना",
+          "narration": "माँद जंगली जीव की रहने की जगह हो सकती है। इस कहानी में बोलने वाली माँद के विचार से आश्चर्य पैदा होता है।",
+          "exercise": {
+            "prompt": "माँद क्या होती है? Choose: जीव का रहने का ठिकाना / सावधानी से सोचें",
+            "answer": "जीव का रहने का ठिकाना",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। माँद जंगली जीव की रहने की जगह हो सकती है। इस कहानी में बोलने वाली माँद के विचार से आश्चर्य पैदा होता है।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "story-path",
+            "main": "बुद्धि और सावधानी",
+            "detail": "सावधानी से सोचें"
+          },
+          "pictures": [
+            "story-path",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "बुद्धि और सावधानी",
+            "सावधानी से सोचें"
+          ],
+          "visualExample": "सावधानी से सोचें",
+          "narration": "कहानी पढ़ते समय सोचो कि पात्र किसी खतरे या अनजानी बात को कैसे पहचानता है। प्रमाण देखकर निर्णय करना समझदारी है।",
+          "exercise": {
+            "prompt": "संदेह होने पर क्या करें?",
+            "answer": "सावधानी से सोचें",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। कहानी पढ़ते समय सोचो कि पात्र किसी खतरे या अनजानी बात को कैसे पहचानता है। प्रमाण देखकर निर्णय करना समझदारी है।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "story-path",
+            "main": "बुद्धि और सावधानी",
+            "detail": "सावधानी से सोचें"
+          },
+          "pictures": [
+            "story-path",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "बुद्धि और सावधानी",
+            "सावधानी से सोचें"
+          ],
+          "visualExample": "सावधानी से सोचें",
+          "narration": "कहानी पढ़ते समय सोचो कि पात्र किसी खतरे या अनजानी बात को कैसे पहचानता है। प्रमाण देखकर निर्णय करना समझदारी है।",
+          "exercise": {
+            "prompt": "संदेह होने पर क्या करें? Choose: सावधानी से सोचें / परिणाम",
+            "answer": "सावधानी से सोचें",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। कहानी पढ़ते समय सोचो कि पात्र किसी खतरे या अनजानी बात को कैसे पहचानता है। प्रमाण देखकर निर्णय करना समझदारी है।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "कथा का क्रम",
+            "detail": "परिणाम"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "कथा का क्रम",
+            "परिणाम"
+          ],
+          "visualExample": "परिणाम",
+          "narration": "घटना के पहले, बीच और अंत को तीन वाक्यों में लिखो। पाठ के पात्रों का निर्णय किताब देखकर अपने शब्दों में बताओ।",
+          "exercise": {
+            "prompt": "कथा का आखिरी भाग क्या बताता है?",
+            "answer": "परिणाम",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। घटना के पहले, बीच और अंत को तीन वाक्यों में लिखो। पाठ के पात्रों का निर्णय किताब देखकर अपने शब्दों में बताओ।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "कथा का क्रम",
+            "detail": "परिणाम"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "कथा का क्रम",
+            "परिणाम"
+          ],
+          "visualExample": "परिणाम",
+          "narration": "घटना के पहले, बीच और अंत को तीन वाक्यों में लिखो। पाठ के पात्रों का निर्णय किताब देखकर अपने शब्दों में बताओ।",
+          "exercise": {
+            "prompt": "कथा का आखिरी भाग क्या बताता है? Choose: परिणाम / जीव का रहने का ठिकाना",
+            "answer": "परिणाम",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। घटना के पहले, बीच और अंत को तीन वाक्यों में लिखो। पाठ के पात्रों का निर्णय किताब देखकर अपने शब्दों में बताओ।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "माँद जंगली जीव की रहने की जगह हो सकती है। इस कहानी में बोलने वाली माँद के विचार से आश्चर्य पैदा होता है। माँद क्या होती है? जीव का रहने का ठिकाना कहानी पढ़ते समय सोचो कि पात्र किसी खतरे या अनजानी बात को कैसे पहचानता है। प्रमाण देखकर निर्णय करना समझदारी है। संदेह होने पर क्या करें? सावधानी से सोचें घटना के पहले, बीच और अंत को तीन वाक्यों में लिखो। पाठ के पात्रों का निर्णय किताब देखकर अपने शब्दों में बताओ। कथा का आखिरी भाग क्या बताता है? परिणाम",
+        "sections": [
+          {
+            "title": "माँद का अर्थ",
+            "body": "माँद जंगली जीव की रहने की जगह हो सकती है। इस कहानी में बोलने वाली माँद के विचार से आश्चर्य पैदा होता है। माँद क्या होती है? जीव का रहने का ठिकाना"
+          },
+          {
+            "title": "बुद्धि और सावधानी",
+            "body": "कहानी पढ़ते समय सोचो कि पात्र किसी खतरे या अनजानी बात को कैसे पहचानता है। प्रमाण देखकर निर्णय करना समझदारी है। संदेह होने पर क्या करें? सावधानी से सोचें"
+          },
+          {
+            "title": "कथा का क्रम",
+            "body": "घटना के पहले, बीच और अंत को तीन वाक्यों में लिखो। पाठ के पात्रों का निर्णय किताब देखकर अपने शब्दों में बताओ। कथा का आखिरी भाग क्या बताता है? परिणाम"
+          }
+        ],
+        "practice": [
+          {
+            "question": "माँद क्या होती है?",
+            "answer": "जीव का रहने का ठिकाना"
+          },
+          {
+            "question": "माँद क्या होती है? Choose: जीव का रहने का ठिकाना / सावधानी से सोचें",
+            "answer": "जीव का रहने का ठिकाना"
+          },
+          {
+            "question": "संदेह होने पर क्या करें?",
+            "answer": "सावधानी से सोचें"
+          },
+          {
+            "question": "संदेह होने पर क्या करें? Choose: सावधानी से सोचें / परिणाम",
+            "answer": "सावधानी से सोचें"
+          },
+          {
+            "question": "कथा का आखिरी भाग क्या बताता है?",
+            "answer": "परिणाम"
+          },
+          {
+            "question": "कथा का आखिरी भाग क्या बताता है? Choose: परिणाम / जीव का रहने का ठिकाना",
+            "answer": "परिणाम"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-English-Language skills-Reading comprehension",
+    "grade": 3,
+    "subject": "English",
+    "book": "Language skills",
+    "chapter": "Reading comprehension",
+    "topic": "Reading comprehension",
+    "key": "g03-class3-057",
+    "targetSeconds": 330,
+    "story": {
+      "title": "Reading comprehension",
+      "scenes": [
+        {
+          "title": "Read for meaning",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Read for meaning",
+            "detail": "Where did Reena go?"
+          },
+          "pictures": [
+            "book",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Read for meaning",
+            "Where did Reena go?"
+          ],
+          "visualExample": "Where did Reena go?",
+          "narration": "किसी छोटे पैराग्राफ को पहले धीरे पढ़ो। कौन, क्या और कहाँ जैसे सवाल पहचानो। हमारे उदाहरण में रीना पार्क गई और उसने पत्ते गिने।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Where did Reena go?",
+            "detail": "Park"
+          },
+          "pictures": [
+            "book",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Where did Reena go?",
+            "Park"
+          ],
+          "visualExample": "Park",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। किसी छोटे पैराग्राफ को पहले धीरे पढ़ो। कौन, क्या और कहाँ जैसे सवाल पहचानो। हमारे उदाहरण में रीना पार्क गई और उसने पत्ते गिने। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Find evidence",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnify",
+            "main": "Find evidence",
+            "detail": "What did Reena count?"
+          },
+          "pictures": [
+            "magnify",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Find evidence",
+            "What did Reena count?"
+          ],
+          "visualExample": "What did Reena count?",
+          "narration": "उत्तर वही लिखो जो पढ़े हुए वाक्य से पता चलता हो। यदि बात नहीं लिखी है तो उसे निश्चित तथ्य मत मानो।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnify",
+            "main": "What did Reena count?",
+            "detail": "Leaves"
+          },
+          "pictures": [
+            "magnify",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "What did Reena count?",
+            "Leaves"
+          ],
+          "visualExample": "Leaves",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। उत्तर वही लिखो जो पढ़े हुए वाक्य से पता चलता हो। यदि बात नहीं लिखी है तो उसे निश्चित तथ्य मत मानो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Main idea",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "paragraph",
+            "main": "Main idea",
+            "detail": "What is a main idea?"
+          },
+          "pictures": [
+            "paragraph",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Main idea",
+            "What is a main idea?"
+          ],
+          "visualExample": "What is a main idea?",
+          "narration": "मुख्य विचार पूरे पैराग्राफ की खास बात है। पहले शीर्षक देखो, फिर दोबारा पढ़कर एक लाइन में अपने शब्दों में बताओ।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "paragraph",
+            "main": "What is a main idea?",
+            "detail": "The main point"
+          },
+          "pictures": [
+            "paragraph",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "What is a main idea?",
+            "The main point"
+          ],
+          "visualExample": "The main point",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। मुख्य विचार पूरे पैराग्राफ की खास बात है। पहले शीर्षक देखो, फिर दोबारा पढ़कर एक लाइन में अपने शब्दों में बताओ। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Read for meaning",
+            "detail": "Park"
+          },
+          "pictures": [
+            "book",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Read for meaning",
+            "Park"
+          ],
+          "visualExample": "Park",
+          "narration": "किसी छोटे पैराग्राफ को पहले धीरे पढ़ो। कौन, क्या और कहाँ जैसे सवाल पहचानो। हमारे उदाहरण में रीना पार्क गई और उसने पत्ते गिने।",
+          "exercise": {
+            "prompt": "Where did Reena go?",
+            "answer": "Park",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। किसी छोटे पैराग्राफ को पहले धीरे पढ़ो। कौन, क्या और कहाँ जैसे सवाल पहचानो। हमारे उदाहरण में रीना पार्क गई और उसने पत्ते गिने।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Read for meaning",
+            "detail": "Park"
+          },
+          "pictures": [
+            "book",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Read for meaning",
+            "Park"
+          ],
+          "visualExample": "Park",
+          "narration": "किसी छोटे पैराग्राफ को पहले धीरे पढ़ो। कौन, क्या और कहाँ जैसे सवाल पहचानो। हमारे उदाहरण में रीना पार्क गई और उसने पत्ते गिने।",
+          "exercise": {
+            "prompt": "Where did Reena go? Choose: Park / Leaves",
+            "answer": "Park",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। किसी छोटे पैराग्राफ को पहले धीरे पढ़ो। कौन, क्या और कहाँ जैसे सवाल पहचानो। हमारे उदाहरण में रीना पार्क गई और उसने पत्ते गिने।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnify",
+            "main": "Find evidence",
+            "detail": "Leaves"
+          },
+          "pictures": [
+            "magnify",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Find evidence",
+            "Leaves"
+          ],
+          "visualExample": "Leaves",
+          "narration": "उत्तर वही लिखो जो पढ़े हुए वाक्य से पता चलता हो। यदि बात नहीं लिखी है तो उसे निश्चित तथ्य मत मानो।",
+          "exercise": {
+            "prompt": "What did Reena count?",
+            "answer": "Leaves",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। उत्तर वही लिखो जो पढ़े हुए वाक्य से पता चलता हो। यदि बात नहीं लिखी है तो उसे निश्चित तथ्य मत मानो।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnify",
+            "main": "Find evidence",
+            "detail": "Leaves"
+          },
+          "pictures": [
+            "magnify",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Find evidence",
+            "Leaves"
+          ],
+          "visualExample": "Leaves",
+          "narration": "उत्तर वही लिखो जो पढ़े हुए वाक्य से पता चलता हो। यदि बात नहीं लिखी है तो उसे निश्चित तथ्य मत मानो।",
+          "exercise": {
+            "prompt": "What did Reena count? Choose: Leaves / The main point",
+            "answer": "Leaves",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। उत्तर वही लिखो जो पढ़े हुए वाक्य से पता चलता हो। यदि बात नहीं लिखी है तो उसे निश्चित तथ्य मत मानो।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "paragraph",
+            "main": "Main idea",
+            "detail": "The main point"
+          },
+          "pictures": [
+            "paragraph",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Main idea",
+            "The main point"
+          ],
+          "visualExample": "The main point",
+          "narration": "मुख्य विचार पूरे पैराग्राफ की खास बात है। पहले शीर्षक देखो, फिर दोबारा पढ़कर एक लाइन में अपने शब्दों में बताओ।",
+          "exercise": {
+            "prompt": "What is a main idea?",
+            "answer": "The main point",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। मुख्य विचार पूरे पैराग्राफ की खास बात है। पहले शीर्षक देखो, फिर दोबारा पढ़कर एक लाइन में अपने शब्दों में बताओ।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "paragraph",
+            "main": "Main idea",
+            "detail": "The main point"
+          },
+          "pictures": [
+            "paragraph",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Main idea",
+            "The main point"
+          ],
+          "visualExample": "The main point",
+          "narration": "मुख्य विचार पूरे पैराग्राफ की खास बात है। पहले शीर्षक देखो, फिर दोबारा पढ़कर एक लाइन में अपने शब्दों में बताओ।",
+          "exercise": {
+            "prompt": "What is a main idea? Choose: The main point / Park",
+            "answer": "The main point",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। मुख्य विचार पूरे पैराग्राफ की खास बात है। पहले शीर्षक देखो, फिर दोबारा पढ़कर एक लाइन में अपने शब्दों में बताओ।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "किसी छोटे पैराग्राफ को पहले धीरे पढ़ो। कौन, क्या और कहाँ जैसे सवाल पहचानो। हमारे उदाहरण में रीना पार्क गई और उसने पत्ते गिने। Where did Reena go? Park उत्तर वही लिखो जो पढ़े हुए वाक्य से पता चलता हो। यदि बात नहीं लिखी है तो उसे निश्चित तथ्य मत मानो। What did Reena count? Leaves मुख्य विचार पूरे पैराग्राफ की खास बात है। पहले शीर्षक देखो, फिर दोबारा पढ़कर एक लाइन में अपने शब्दों में बताओ। What is a main idea? The main point",
+        "sections": [
+          {
+            "title": "Read for meaning",
+            "body": "किसी छोटे पैराग्राफ को पहले धीरे पढ़ो। कौन, क्या और कहाँ जैसे सवाल पहचानो। हमारे उदाहरण में रीना पार्क गई और उसने पत्ते गिने। Where did Reena go? Park"
+          },
+          {
+            "title": "Find evidence",
+            "body": "उत्तर वही लिखो जो पढ़े हुए वाक्य से पता चलता हो। यदि बात नहीं लिखी है तो उसे निश्चित तथ्य मत मानो। What did Reena count? Leaves"
+          },
+          {
+            "title": "Main idea",
+            "body": "मुख्य विचार पूरे पैराग्राफ की खास बात है। पहले शीर्षक देखो, फिर दोबारा पढ़कर एक लाइन में अपने शब्दों में बताओ। What is a main idea? The main point"
+          }
+        ],
+        "practice": [
+          {
+            "question": "Where did Reena go?",
+            "answer": "Park"
+          },
+          {
+            "question": "Where did Reena go? Choose: Park / Leaves",
+            "answer": "Park"
+          },
+          {
+            "question": "What did Reena count?",
+            "answer": "Leaves"
+          },
+          {
+            "question": "What did Reena count? Choose: Leaves / The main point",
+            "answer": "Leaves"
+          },
+          {
+            "question": "What is a main idea?",
+            "answer": "The main point"
+          },
+          {
+            "question": "What is a main idea? Choose: The main point / Park",
+            "answer": "The main point"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-Computer Science-NOVA enrichment-Computer basics",
+    "grade": 3,
+    "subject": "Computer Science",
+    "book": "NOVA enrichment",
+    "chapter": "Computer basics",
+    "topic": "Computer basics",
+    "key": "g03-class3-071",
+    "targetSeconds": 330,
+    "story": {
+      "title": "Computer basics",
+      "scenes": [
+        {
+          "title": "Computer parts",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Computer parts",
+            "detail": "What displays information?"
+          },
+          "pictures": [
+            "book",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Computer parts",
+            "What displays information?"
+          ],
+          "visualExample": "What displays information?",
+          "narration": "कंप्यूटर जानकारी पर काम करने वाली मशीन है। स्क्रीन हमें परिणाम दिखाती है, कीबोर्ड से लिखते हैं और माउस से चुनते हैं।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "What displays information?",
+            "detail": "Monitor"
+          },
+          "pictures": [
+            "book",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "What displays information?",
+            "Monitor"
+          ],
+          "visualExample": "Monitor",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। कंप्यूटर जानकारी पर काम करने वाली मशीन है। स्क्रीन हमें परिणाम दिखाती है, कीबोर्ड से लिखते हैं और माउस से चुनते हैं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Input and output",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "work",
+            "main": "Input and output",
+            "detail": "Name one input device."
+          },
+          "pictures": [
+            "work",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Input and output",
+            "Name one input device."
+          ],
+          "visualExample": "Name one input device.",
+          "narration": "कीबोर्ड और माउस इनपुट देते हैं। स्क्रीन और स्पीकर आउटपुट के उदाहरण हैं। कंप्यूटर निर्देशों पर काम करता है।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "work",
+            "main": "Name one input device.",
+            "detail": "Keyboard"
+          },
+          "pictures": [
+            "work",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Name one input device.",
+            "Keyboard"
+          ],
+          "visualExample": "Keyboard",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। कीबोर्ड और माउस इनपुट देते हैं। स्क्रीन और स्पीकर आउटपुट के उदाहरण हैं। कंप्यूटर निर्देशों पर काम करता है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Use carefully",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pencil",
+            "main": "Use carefully",
+            "detail": "Who helps with electrical connections?"
+          },
+          "pictures": [
+            "pencil",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Use carefully",
+            "Who helps with electrical connections?"
+          ],
+          "visualExample": "Who helps with electrical connections?",
+          "narration": "कंप्यूटर पर साफ हाथों से काम करो। तारों और बिजली की चीजों को मत छुओ। मदद चाहिए तो शिक्षक या बड़े को बताओ।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pencil",
+            "main": "Who helps with electrical connections?",
+            "detail": "An adult"
+          },
+          "pictures": [
+            "pencil",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Who helps with electrical connections?",
+            "An adult"
+          ],
+          "visualExample": "An adult",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। कंप्यूटर पर साफ हाथों से काम करो। तारों और बिजली की चीजों को मत छुओ। मदद चाहिए तो शिक्षक या बड़े को बताओ। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Computer parts",
+            "detail": "Monitor"
+          },
+          "pictures": [
+            "book",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Computer parts",
+            "Monitor"
+          ],
+          "visualExample": "Monitor",
+          "narration": "कंप्यूटर जानकारी पर काम करने वाली मशीन है। स्क्रीन हमें परिणाम दिखाती है, कीबोर्ड से लिखते हैं और माउस से चुनते हैं।",
+          "exercise": {
+            "prompt": "What displays information?",
+            "answer": "Monitor",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। कंप्यूटर जानकारी पर काम करने वाली मशीन है। स्क्रीन हमें परिणाम दिखाती है, कीबोर्ड से लिखते हैं और माउस से चुनते हैं।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Computer parts",
+            "detail": "Monitor"
+          },
+          "pictures": [
+            "book",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Computer parts",
+            "Monitor"
+          ],
+          "visualExample": "Monitor",
+          "narration": "कंप्यूटर जानकारी पर काम करने वाली मशीन है। स्क्रीन हमें परिणाम दिखाती है, कीबोर्ड से लिखते हैं और माउस से चुनते हैं।",
+          "exercise": {
+            "prompt": "What displays information? Choose: Monitor / Keyboard",
+            "answer": "Monitor",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। कंप्यूटर जानकारी पर काम करने वाली मशीन है। स्क्रीन हमें परिणाम दिखाती है, कीबोर्ड से लिखते हैं और माउस से चुनते हैं।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "work",
+            "main": "Input and output",
+            "detail": "Keyboard"
+          },
+          "pictures": [
+            "work",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Input and output",
+            "Keyboard"
+          ],
+          "visualExample": "Keyboard",
+          "narration": "कीबोर्ड और माउस इनपुट देते हैं। स्क्रीन और स्पीकर आउटपुट के उदाहरण हैं। कंप्यूटर निर्देशों पर काम करता है।",
+          "exercise": {
+            "prompt": "Name one input device.",
+            "answer": "Keyboard",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। कीबोर्ड और माउस इनपुट देते हैं। स्क्रीन और स्पीकर आउटपुट के उदाहरण हैं। कंप्यूटर निर्देशों पर काम करता है।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "work",
+            "main": "Input and output",
+            "detail": "Keyboard"
+          },
+          "pictures": [
+            "work",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Input and output",
+            "Keyboard"
+          ],
+          "visualExample": "Keyboard",
+          "narration": "कीबोर्ड और माउस इनपुट देते हैं। स्क्रीन और स्पीकर आउटपुट के उदाहरण हैं। कंप्यूटर निर्देशों पर काम करता है।",
+          "exercise": {
+            "prompt": "Name one input device. Choose: Keyboard / An adult",
+            "answer": "Keyboard",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। कीबोर्ड और माउस इनपुट देते हैं। स्क्रीन और स्पीकर आउटपुट के उदाहरण हैं। कंप्यूटर निर्देशों पर काम करता है।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pencil",
+            "main": "Use carefully",
+            "detail": "An adult"
+          },
+          "pictures": [
+            "pencil",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Use carefully",
+            "An adult"
+          ],
+          "visualExample": "An adult",
+          "narration": "कंप्यूटर पर साफ हाथों से काम करो। तारों और बिजली की चीजों को मत छुओ। मदद चाहिए तो शिक्षक या बड़े को बताओ।",
+          "exercise": {
+            "prompt": "Who helps with electrical connections?",
+            "answer": "An adult",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। कंप्यूटर पर साफ हाथों से काम करो। तारों और बिजली की चीजों को मत छुओ। मदद चाहिए तो शिक्षक या बड़े को बताओ।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pencil",
+            "main": "Use carefully",
+            "detail": "An adult"
+          },
+          "pictures": [
+            "pencil",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Use carefully",
+            "An adult"
+          ],
+          "visualExample": "An adult",
+          "narration": "कंप्यूटर पर साफ हाथों से काम करो। तारों और बिजली की चीजों को मत छुओ। मदद चाहिए तो शिक्षक या बड़े को बताओ।",
+          "exercise": {
+            "prompt": "Who helps with electrical connections? Choose: An adult / Monitor",
+            "answer": "An adult",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। कंप्यूटर पर साफ हाथों से काम करो। तारों और बिजली की चीजों को मत छुओ। मदद चाहिए तो शिक्षक या बड़े को बताओ।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "कंप्यूटर जानकारी पर काम करने वाली मशीन है। स्क्रीन हमें परिणाम दिखाती है, कीबोर्ड से लिखते हैं और माउस से चुनते हैं। What displays information? Monitor कीबोर्ड और माउस इनपुट देते हैं। स्क्रीन और स्पीकर आउटपुट के उदाहरण हैं। कंप्यूटर निर्देशों पर काम करता है। Name one input device. Keyboard कंप्यूटर पर साफ हाथों से काम करो। तारों और बिजली की चीजों को मत छुओ। मदद चाहिए तो शिक्षक या बड़े को बताओ। Who helps with electrical connections? An adult",
+        "sections": [
+          {
+            "title": "Computer parts",
+            "body": "कंप्यूटर जानकारी पर काम करने वाली मशीन है। स्क्रीन हमें परिणाम दिखाती है, कीबोर्ड से लिखते हैं और माउस से चुनते हैं। What displays information? Monitor"
+          },
+          {
+            "title": "Input and output",
+            "body": "कीबोर्ड और माउस इनपुट देते हैं। स्क्रीन और स्पीकर आउटपुट के उदाहरण हैं। कंप्यूटर निर्देशों पर काम करता है। Name one input device. Keyboard"
+          },
+          {
+            "title": "Use carefully",
+            "body": "कंप्यूटर पर साफ हाथों से काम करो। तारों और बिजली की चीजों को मत छुओ। मदद चाहिए तो शिक्षक या बड़े को बताओ। Who helps with electrical connections? An adult"
+          }
+        ],
+        "practice": [
+          {
+            "question": "What displays information?",
+            "answer": "Monitor"
+          },
+          {
+            "question": "What displays information? Choose: Monitor / Keyboard",
+            "answer": "Monitor"
+          },
+          {
+            "question": "Name one input device.",
+            "answer": "Keyboard"
+          },
+          {
+            "question": "Name one input device. Choose: Keyboard / An adult",
+            "answer": "Keyboard"
+          },
+          {
+            "question": "Who helps with electrical connections?",
+            "answer": "An adult"
+          },
+          {
+            "question": "Who helps with electrical connections? Choose: An adult / Monitor",
+            "answer": "An adult"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "grammar-hi-03-02",
+    "grade": 3,
+    "subject": "Hindi",
+    "chapter": "सर्वनाम",
+    "topic": "सर्वनाम",
+    "book": "हिंदी व्याकरण · Vyakaran / Grammar",
+    "board": "NOVA grammar progression (verify prescribed syllabus)",
+    "order": 2,
+    "source": "Original NOVA grammar lesson for Class 3: सर्वनाम. Explain the Hindi grammar with original examples in the target language, conversational explanation, guided practice, and answers. Verify board and book before claiming prescribed coverage.",
+    "key": "g03-class3-085",
+    "targetSeconds": 330,
+    "story": {
+      "title": "सर्वनाम",
+      "scenes": [
+        {
+          "title": "मैं और हम",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "मैं और हम",
+            "detail": "अपने समूह के लिए कौन सा शब्द?"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "मैं और हम",
+            "अपने समूह के लिए कौन सा शब्द?"
+          ],
+          "visualExample": "अपने समूह के लिए कौन सा शब्द?",
+          "narration": "मैं अपने बारे में बोलता है और हम अपने समूह के बारे में। ये संज्ञा के स्थान पर आने वाले सर्वनाम हैं।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "अपने समूह के लिए कौन सा शब्द?",
+            "detail": "हम"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "अपने समूह के लिए कौन सा शब्द?",
+            "हम"
+          ],
+          "visualExample": "हम",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। मैं अपने बारे में बोलता है और हम अपने समूह के बारे में। ये संज्ञा के स्थान पर आने वाले सर्वनाम हैं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "तुम और आप",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "dialogue",
+            "main": "तुम और आप",
+            "detail": "आदर से बोलने का शब्द?"
+          },
+          "pictures": [
+            "dialogue",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "तुम और आप",
+            "आदर से बोलने का शब्द?"
+          ],
+          "visualExample": "आदर से बोलने का शब्द?",
+          "narration": "सामने वाले व्यक्ति से बात करते समय तुम या आप का इस्तेमाल हो सकता है। आप आदर दिखा सकता है।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "dialogue",
+            "main": "आदर से बोलने का शब्द?",
+            "detail": "आप"
+          },
+          "pictures": [
+            "dialogue",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "आदर से बोलने का शब्द?",
+            "आप"
+          ],
+          "visualExample": "आप",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। सामने वाले व्यक्ति से बात करते समय तुम या आप का इस्तेमाल हो सकता है। आप आदर दिखा सकता है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "वह और वे",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "वह और वे",
+            "detail": "वह किसकी जगह आया?"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "वह और वे",
+            "वह किसकी जगह आया?"
+          ],
+          "visualExample": "वह किसकी जगह आया?",
+          "narration": "रीना पढ़ती है, वह किताब खोलती है। यहाँ वह रीना के स्थान पर आया है। दो या अधिक लोगों के लिए वे कह सकते हैं।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "वह किसकी जगह आया?",
+            "detail": "रीना"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "वह किसकी जगह आया?",
+            "रीना"
+          ],
+          "visualExample": "रीना",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। रीना पढ़ती है, वह किताब खोलती है। यहाँ वह रीना के स्थान पर आया है। दो या अधिक लोगों के लिए वे कह सकते हैं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "मैं और हम",
+            "detail": "हम"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "मैं और हम",
+            "हम"
+          ],
+          "visualExample": "हम",
+          "narration": "मैं अपने बारे में बोलता है और हम अपने समूह के बारे में। ये संज्ञा के स्थान पर आने वाले सर्वनाम हैं।",
+          "exercise": {
+            "prompt": "अपने समूह के लिए कौन सा शब्द?",
+            "answer": "हम",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। मैं अपने बारे में बोलता है और हम अपने समूह के बारे में। ये संज्ञा के स्थान पर आने वाले सर्वनाम हैं।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "मैं और हम",
+            "detail": "हम"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "मैं और हम",
+            "हम"
+          ],
+          "visualExample": "हम",
+          "narration": "मैं अपने बारे में बोलता है और हम अपने समूह के बारे में। ये संज्ञा के स्थान पर आने वाले सर्वनाम हैं।",
+          "exercise": {
+            "prompt": "अपने समूह के लिए कौन सा शब्द? Choose: हम / आप",
+            "answer": "हम",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। मैं अपने बारे में बोलता है और हम अपने समूह के बारे में। ये संज्ञा के स्थान पर आने वाले सर्वनाम हैं।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "dialogue",
+            "main": "तुम और आप",
+            "detail": "आप"
+          },
+          "pictures": [
+            "dialogue",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "तुम और आप",
+            "आप"
+          ],
+          "visualExample": "आप",
+          "narration": "सामने वाले व्यक्ति से बात करते समय तुम या आप का इस्तेमाल हो सकता है। आप आदर दिखा सकता है।",
+          "exercise": {
+            "prompt": "आदर से बोलने का शब्द?",
+            "answer": "आप",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। सामने वाले व्यक्ति से बात करते समय तुम या आप का इस्तेमाल हो सकता है। आप आदर दिखा सकता है।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "dialogue",
+            "main": "तुम और आप",
+            "detail": "आप"
+          },
+          "pictures": [
+            "dialogue",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "तुम और आप",
+            "आप"
+          ],
+          "visualExample": "आप",
+          "narration": "सामने वाले व्यक्ति से बात करते समय तुम या आप का इस्तेमाल हो सकता है। आप आदर दिखा सकता है।",
+          "exercise": {
+            "prompt": "आदर से बोलने का शब्द? Choose: आप / रीना",
+            "answer": "आप",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। सामने वाले व्यक्ति से बात करते समय तुम या आप का इस्तेमाल हो सकता है। आप आदर दिखा सकता है।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "वह और वे",
+            "detail": "रीना"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "वह और वे",
+            "रीना"
+          ],
+          "visualExample": "रीना",
+          "narration": "रीना पढ़ती है, वह किताब खोलती है। यहाँ वह रीना के स्थान पर आया है। दो या अधिक लोगों के लिए वे कह सकते हैं।",
+          "exercise": {
+            "prompt": "वह किसकी जगह आया?",
+            "answer": "रीना",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। रीना पढ़ती है, वह किताब खोलती है। यहाँ वह रीना के स्थान पर आया है। दो या अधिक लोगों के लिए वे कह सकते हैं।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "वह और वे",
+            "detail": "रीना"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "वह और वे",
+            "रीना"
+          ],
+          "visualExample": "रीना",
+          "narration": "रीना पढ़ती है, वह किताब खोलती है। यहाँ वह रीना के स्थान पर आया है। दो या अधिक लोगों के लिए वे कह सकते हैं।",
+          "exercise": {
+            "prompt": "वह किसकी जगह आया? Choose: रीना / हम",
+            "answer": "रीना",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। रीना पढ़ती है, वह किताब खोलती है। यहाँ वह रीना के स्थान पर आया है। दो या अधिक लोगों के लिए वे कह सकते हैं।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "मैं अपने बारे में बोलता है और हम अपने समूह के बारे में। ये संज्ञा के स्थान पर आने वाले सर्वनाम हैं। अपने समूह के लिए कौन सा शब्द? हम सामने वाले व्यक्ति से बात करते समय तुम या आप का इस्तेमाल हो सकता है। आप आदर दिखा सकता है। आदर से बोलने का शब्द? आप रीना पढ़ती है, वह किताब खोलती है। यहाँ वह रीना के स्थान पर आया है। दो या अधिक लोगों के लिए वे कह सकते हैं। वह किसकी जगह आया? रीना",
+        "sections": [
+          {
+            "title": "मैं और हम",
+            "body": "मैं अपने बारे में बोलता है और हम अपने समूह के बारे में। ये संज्ञा के स्थान पर आने वाले सर्वनाम हैं। अपने समूह के लिए कौन सा शब्द? हम"
+          },
+          {
+            "title": "तुम और आप",
+            "body": "सामने वाले व्यक्ति से बात करते समय तुम या आप का इस्तेमाल हो सकता है। आप आदर दिखा सकता है। आदर से बोलने का शब्द? आप"
+          },
+          {
+            "title": "वह और वे",
+            "body": "रीना पढ़ती है, वह किताब खोलती है। यहाँ वह रीना के स्थान पर आया है। दो या अधिक लोगों के लिए वे कह सकते हैं। वह किसकी जगह आया? रीना"
+          }
+        ],
+        "practice": [
+          {
+            "question": "अपने समूह के लिए कौन सा शब्द?",
+            "answer": "हम"
+          },
+          {
+            "question": "अपने समूह के लिए कौन सा शब्द? Choose: हम / आप",
+            "answer": "हम"
+          },
+          {
+            "question": "आदर से बोलने का शब्द?",
+            "answer": "आप"
+          },
+          {
+            "question": "आदर से बोलने का शब्द? Choose: आप / रीना",
+            "answer": "आप"
+          },
+          {
+            "question": "वह किसकी जगह आया?",
+            "answer": "रीना"
+          },
+          {
+            "question": "वह किसकी जगह आया? Choose: रीना / हम",
+            "answer": "रीना"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "grammar-sa-03-02",
+    "grade": 3,
+    "subject": "Sanskrit",
+    "chapter": "एकवचन-द्विवचन-बहुवचनम्",
+    "topic": "एकवचन-द्विवचन-बहुवचनम्",
+    "book": "संस्कृत व्याकरण · Vyakaran / Grammar",
+    "board": "NOVA grammar progression (verify prescribed syllabus)",
+    "order": 2,
+    "source": "Original NOVA grammar lesson for Class 3: एकवचन-द्विवचन-बहुवचनम्. Explain the Sanskrit grammar with original examples in the target language, conversational explanation, guided practice, and answers. Verify board and book before claiming prescribed coverage.",
+    "key": "g03-class3-099",
+    "targetSeconds": 330,
+    "story": {
+      "title": "एकवचन-द्विवचन-बहुवचनम्",
+      "scenes": [
+        {
+          "title": "एकवचनम्",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "एकवचनम्",
+            "detail": "एक बालक का रूप?"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "एकवचनम्",
+            "एक बालक का रूप?"
+          ],
+          "visualExample": "एक बालक का रूप?",
+          "narration": "एक बालक के लिए बालकः बोलते हैं। संस्कृत में एक, दो और दो से अधिक के लिए अलग वचन होते हैं।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "एक बालक का रूप?",
+            "detail": "बालकः"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "एक बालक का रूप?",
+            "बालकः"
+          ],
+          "visualExample": "बालकः",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। एक बालक के लिए बालकः बोलते हैं। संस्कृत में एक, दो और दो से अधिक के लिए अलग वचन होते हैं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "द्विवचनम्",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "द्विवचनम्",
+            "detail": "दो बालकों का रूप?"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "द्विवचनम्",
+            "दो बालकों का रूप?"
+          ],
+          "visualExample": "दो बालकों का रूप?",
+          "narration": "दो बालकों के लिए बालकौ कहा जाता है। द्वि का अर्थ दो है। दो फलों के लिए फले रूप भी देखो।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "दो बालकों का रूप?",
+            "detail": "बालकौ"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "दो बालकों का रूप?",
+            "बालकौ"
+          ],
+          "visualExample": "बालकौ",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। दो बालकों के लिए बालकौ कहा जाता है। द्वि का अर्थ दो है। दो फलों के लिए फले रूप भी देखो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "बहुवचनम्",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "बहुवचनम्",
+            "detail": "बालकाः किस वचन में?"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "बहुवचनम्",
+            "बालकाः किस वचन में?"
+          ],
+          "visualExample": "बालकाः किस वचन में?",
+          "narration": "तीन या अधिक बालकों के लिए बालकाः रूप आता है। फलम्, फले और फलानि से तीनों वचन का अभ्यास करो।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "बालकाः किस वचन में?",
+            "detail": "बहुवचनम्"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "बालकाः किस वचन में?",
+            "बहुवचनम्"
+          ],
+          "visualExample": "बहुवचनम्",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। तीन या अधिक बालकों के लिए बालकाः रूप आता है। फलम्, फले और फलानि से तीनों वचन का अभ्यास करो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "एकवचनम्",
+            "detail": "बालकः"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "एकवचनम्",
+            "बालकः"
+          ],
+          "visualExample": "बालकः",
+          "narration": "एक बालक के लिए बालकः बोलते हैं। संस्कृत में एक, दो और दो से अधिक के लिए अलग वचन होते हैं।",
+          "exercise": {
+            "prompt": "एक बालक का रूप?",
+            "answer": "बालकः",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। एक बालक के लिए बालकः बोलते हैं। संस्कृत में एक, दो और दो से अधिक के लिए अलग वचन होते हैं।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "एकवचनम्",
+            "detail": "बालकः"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "एकवचनम्",
+            "बालकः"
+          ],
+          "visualExample": "बालकः",
+          "narration": "एक बालक के लिए बालकः बोलते हैं। संस्कृत में एक, दो और दो से अधिक के लिए अलग वचन होते हैं।",
+          "exercise": {
+            "prompt": "एक बालक का रूप? Choose: बालकः / बालकौ",
+            "answer": "बालकः",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। एक बालक के लिए बालकः बोलते हैं। संस्कृत में एक, दो और दो से अधिक के लिए अलग वचन होते हैं।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "द्विवचनम्",
+            "detail": "बालकौ"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "द्विवचनम्",
+            "बालकौ"
+          ],
+          "visualExample": "बालकौ",
+          "narration": "दो बालकों के लिए बालकौ कहा जाता है। द्वि का अर्थ दो है। दो फलों के लिए फले रूप भी देखो।",
+          "exercise": {
+            "prompt": "दो बालकों का रूप?",
+            "answer": "बालकौ",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। दो बालकों के लिए बालकौ कहा जाता है। द्वि का अर्थ दो है। दो फलों के लिए फले रूप भी देखो।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "द्विवचनम्",
+            "detail": "बालकौ"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "द्विवचनम्",
+            "बालकौ"
+          ],
+          "visualExample": "बालकौ",
+          "narration": "दो बालकों के लिए बालकौ कहा जाता है। द्वि का अर्थ दो है। दो फलों के लिए फले रूप भी देखो।",
+          "exercise": {
+            "prompt": "दो बालकों का रूप? Choose: बालकौ / बहुवचनम्",
+            "answer": "बालकौ",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। दो बालकों के लिए बालकौ कहा जाता है। द्वि का अर्थ दो है। दो फलों के लिए फले रूप भी देखो।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "बहुवचनम्",
+            "detail": "बहुवचनम्"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "बहुवचनम्",
+            "बहुवचनम्"
+          ],
+          "visualExample": "बहुवचनम्",
+          "narration": "तीन या अधिक बालकों के लिए बालकाः रूप आता है। फलम्, फले और फलानि से तीनों वचन का अभ्यास करो।",
+          "exercise": {
+            "prompt": "बालकाः किस वचन में?",
+            "answer": "बहुवचनम्",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। तीन या अधिक बालकों के लिए बालकाः रूप आता है। फलम्, फले और फलानि से तीनों वचन का अभ्यास करो।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "बहुवचनम्",
+            "detail": "बहुवचनम्"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "बहुवचनम्",
+            "बहुवचनम्"
+          ],
+          "visualExample": "बहुवचनम्",
+          "narration": "तीन या अधिक बालकों के लिए बालकाः रूप आता है। फलम्, फले और फलानि से तीनों वचन का अभ्यास करो।",
+          "exercise": {
+            "prompt": "बालकाः किस वचन में? Choose: बहुवचनम् / बालकः",
+            "answer": "बहुवचनम्",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। तीन या अधिक बालकों के लिए बालकाः रूप आता है। फलम्, फले और फलानि से तीनों वचन का अभ्यास करो।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "एक बालक के लिए बालकः बोलते हैं। संस्कृत में एक, दो और दो से अधिक के लिए अलग वचन होते हैं। एक बालक का रूप? बालकः दो बालकों के लिए बालकौ कहा जाता है। द्वि का अर्थ दो है। दो फलों के लिए फले रूप भी देखो। दो बालकों का रूप? बालकौ तीन या अधिक बालकों के लिए बालकाः रूप आता है। फलम्, फले और फलानि से तीनों वचन का अभ्यास करो। बालकाः किस वचन में? बहुवचनम्",
+        "sections": [
+          {
+            "title": "एकवचनम्",
+            "body": "एक बालक के लिए बालकः बोलते हैं। संस्कृत में एक, दो और दो से अधिक के लिए अलग वचन होते हैं। एक बालक का रूप? बालकः"
+          },
+          {
+            "title": "द्विवचनम्",
+            "body": "दो बालकों के लिए बालकौ कहा जाता है। द्वि का अर्थ दो है। दो फलों के लिए फले रूप भी देखो। दो बालकों का रूप? बालकौ"
+          },
+          {
+            "title": "बहुवचनम्",
+            "body": "तीन या अधिक बालकों के लिए बालकाः रूप आता है। फलम्, फले और फलानि से तीनों वचन का अभ्यास करो। बालकाः किस वचन में? बहुवचनम्"
+          }
+        ],
+        "practice": [
+          {
+            "question": "एक बालक का रूप?",
+            "answer": "बालकः"
+          },
+          {
+            "question": "एक बालक का रूप? Choose: बालकः / बालकौ",
+            "answer": "बालकः"
+          },
+          {
+            "question": "दो बालकों का रूप?",
+            "answer": "बालकौ"
+          },
+          {
+            "question": "दो बालकों का रूप? Choose: बालकौ / बहुवचनम्",
+            "answer": "बालकौ"
+          },
+          {
+            "question": "बालकाः किस वचन में?",
+            "answer": "बहुवचनम्"
+          },
+          {
+            "question": "बालकाः किस वचन में? Choose: बहुवचनम् / बालकः",
+            "answer": "बहुवचनम्"
+          }
+        ]
+      }
+    }
   }
 ]
