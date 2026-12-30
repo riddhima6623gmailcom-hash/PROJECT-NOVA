@@ -73243,5 +73243,2778 @@
         ]
       }
     }
+  },
+  {
+    "id": "nova-3-Mathematics-Maths Mela-Give and Take",
+    "grade": 3,
+    "subject": "Mathematics",
+    "book": "Maths Mela",
+    "chapter": "Give and Take",
+    "topic": "Give and Take",
+    "key": "g03-class3-042",
+    "targetSeconds": 660,
+    "story": {
+      "title": "Give and Take",
+      "scenes": [
+        {
+          "title": "Method 1: Addition",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹48 + ₹17 = ?",
+            "detail": "65"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹48 + ₹17 = ?",
+            "65"
+          ],
+          "visualExample": "65",
+          "narration": "जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। पहली संख्या ४८ और दूसरी १७ है। इकाई जोड़ो, फिर दहाई जोड़ो। अगर दस या अधिक इकाइयाँ हों तो एक दहाई बनाओ। सही कुल ६५ है। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 1.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹48 + ₹17 = ?",
+            "detail": "65"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹48 + ₹17 = ?",
+            "65"
+          ],
+          "visualExample": "65",
+          "narration": "पहली संख्या ४८ और दूसरी १७ है। इकाई जोड़ो, फिर दहाई जोड़ो। अगर दस या अधिक इकाइयाँ हों तो एक दहाई बनाओ। सही कुल ६५ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 1.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹55 + ₹18 = ?",
+            "detail": "73"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹55 + ₹18 = ?",
+            "73"
+          ],
+          "visualExample": "73",
+          "narration": "पहली संख्या ५५ और दूसरी १८ है। इकाई जोड़ो, फिर दहाई जोड़ो। अगर दस या अधिक इकाइयाँ हों तो एक दहाई बनाओ। सही कुल ७३ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 1.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹62 + ₹19 = ?",
+            "detail": "81"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹62 + ₹19 = ?",
+            "81"
+          ],
+          "visualExample": "81",
+          "narration": "पहली संख्या ६२ और दूसरी १९ है। इकाई जोड़ो, फिर दहाई जोड़ो। अगर दस या अधिक इकाइयाँ हों तो एक दहाई बनाओ। सही कुल ८१ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "₹62 + ₹19 = ?",
+            "answer": "81",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "पहली संख्या ६२ और दूसरी १९ है। इकाई जोड़ो, फिर दहाई जोड़ो। अगर दस या अधिक इकाइयाँ हों तो एक दहाई बनाओ। सही कुल ८१ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 1.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹69 + ₹20 = ?",
+            "detail": "89"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹69 + ₹20 = ?",
+            "89"
+          ],
+          "visualExample": "89",
+          "narration": "पहली संख्या ६९ और दूसरी २० है। इकाई जोड़ो, फिर दहाई जोड़ो। अगर दस या अधिक इकाइयाँ हों तो एक दहाई बनाओ। सही कुल ८९ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "₹69 + ₹20 = ?",
+            "answer": "89",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "पहली संख्या ६९ और दूसरी २० है। इकाई जोड़ो, फिर दहाई जोड़ो। अगर दस या अधिक इकाइयाँ हों तो एक दहाई बनाओ। सही कुल ८९ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 2: Subtraction",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹57 − ₹20 = ?",
+            "detail": "37"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹57 − ₹20 = ?",
+            "37"
+          ],
+          "visualExample": "37",
+          "narration": "जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। ५७ में से २० घटाने हैं। पहले इकाई और फिर दहाई घटाओ। इकाई कम हो तो एक दहाई को दस इकाइयाँ बनाओ। अंतर ३७ है। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 2.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹57 − ₹20 = ?",
+            "detail": "37"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹57 − ₹20 = ?",
+            "37"
+          ],
+          "visualExample": "37",
+          "narration": "५७ में से २० घटाने हैं। पहले इकाई और फिर दहाई घटाओ। इकाई कम हो तो एक दहाई को दस इकाइयाँ बनाओ। अंतर ३७ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 2.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹64 − ₹21 = ?",
+            "detail": "43"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹64 − ₹21 = ?",
+            "43"
+          ],
+          "visualExample": "43",
+          "narration": "६४ में से २१ घटाने हैं। पहले इकाई और फिर दहाई घटाओ। इकाई कम हो तो एक दहाई को दस इकाइयाँ बनाओ। अंतर ४३ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 2.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹71 − ₹22 = ?",
+            "detail": "49"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹71 − ₹22 = ?",
+            "49"
+          ],
+          "visualExample": "49",
+          "narration": "७१ में से २२ घटाने हैं। पहले इकाई और फिर दहाई घटाओ। इकाई कम हो तो एक दहाई को दस इकाइयाँ बनाओ। अंतर ४९ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "₹71 − ₹22 = ?",
+            "answer": "49",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "७१ में से २२ घटाने हैं। पहले इकाई और फिर दहाई घटाओ। इकाई कम हो तो एक दहाई को दस इकाइयाँ बनाओ। अंतर ४९ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 2.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹78 − ₹23 = ?",
+            "detail": "55"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹78 − ₹23 = ?",
+            "55"
+          ],
+          "visualExample": "55",
+          "narration": "७८ में से २३ घटाने हैं। पहले इकाई और फिर दहाई घटाओ। इकाई कम हो तो एक दहाई को दस इकाइयाँ बनाओ। अंतर ५५ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "₹78 − ₹23 = ?",
+            "answer": "55",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "७८ में से २३ घटाने हैं। पहले इकाई और फिर दहाई घटाओ। इकाई कम हो तो एक दहाई को दस इकाइयाँ बनाओ। अंतर ५५ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 3: Addition",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹66 + ₹23 = ?",
+            "detail": "89"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹66 + ₹23 = ?",
+            "89"
+          ],
+          "visualExample": "89",
+          "narration": "जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। पहली संख्या ६६ और दूसरी २३ है। इकाई जोड़ो, फिर दहाई जोड़ो। अगर दस या अधिक इकाइयाँ हों तो एक दहाई बनाओ। सही कुल ८९ है। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 3.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹66 + ₹23 = ?",
+            "detail": "89"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹66 + ₹23 = ?",
+            "89"
+          ],
+          "visualExample": "89",
+          "narration": "पहली संख्या ६६ और दूसरी २३ है। इकाई जोड़ो, फिर दहाई जोड़ो। अगर दस या अधिक इकाइयाँ हों तो एक दहाई बनाओ। सही कुल ८९ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 3.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹73 + ₹24 = ?",
+            "detail": "97"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹73 + ₹24 = ?",
+            "97"
+          ],
+          "visualExample": "97",
+          "narration": "पहली संख्या ७३ और दूसरी २४ है। इकाई जोड़ो, फिर दहाई जोड़ो। अगर दस या अधिक इकाइयाँ हों तो एक दहाई बनाओ। सही कुल ९७ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 3.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹80 + ₹25 = ?",
+            "detail": "105"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹80 + ₹25 = ?",
+            "105"
+          ],
+          "visualExample": "105",
+          "narration": "पहली संख्या ८० और दूसरी २५ है। इकाई जोड़ो, फिर दहाई जोड़ो। अगर दस या अधिक इकाइयाँ हों तो एक दहाई बनाओ। सही कुल १०५ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "₹80 + ₹25 = ?",
+            "answer": "105",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "पहली संख्या ८० और दूसरी २५ है। इकाई जोड़ो, फिर दहाई जोड़ो। अगर दस या अधिक इकाइयाँ हों तो एक दहाई बनाओ। सही कुल १०५ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 3.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹87 + ₹26 = ?",
+            "detail": "113"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹87 + ₹26 = ?",
+            "113"
+          ],
+          "visualExample": "113",
+          "narration": "पहली संख्या ८७ और दूसरी २६ है। इकाई जोड़ो, फिर दहाई जोड़ो। अगर दस या अधिक इकाइयाँ हों तो एक दहाई बनाओ। सही कुल ११३ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "₹87 + ₹26 = ?",
+            "answer": "113",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "पहली संख्या ८७ और दूसरी २६ है। इकाई जोड़ो, फिर दहाई जोड़ो। अगर दस या अधिक इकाइयाँ हों तो एक दहाई बनाओ। सही कुल ११३ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 4: Subtraction",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹75 − ₹26 = ?",
+            "detail": "49"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹75 − ₹26 = ?",
+            "49"
+          ],
+          "visualExample": "49",
+          "narration": "जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। ७५ में से २६ घटाने हैं। पहले इकाई और फिर दहाई घटाओ। इकाई कम हो तो एक दहाई को दस इकाइयाँ बनाओ। अंतर ४९ है। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 4.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹75 − ₹26 = ?",
+            "detail": "49"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹75 − ₹26 = ?",
+            "49"
+          ],
+          "visualExample": "49",
+          "narration": "७५ में से २६ घटाने हैं। पहले इकाई और फिर दहाई घटाओ। इकाई कम हो तो एक दहाई को दस इकाइयाँ बनाओ। अंतर ४९ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 4.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹82 − ₹27 = ?",
+            "detail": "55"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹82 − ₹27 = ?",
+            "55"
+          ],
+          "visualExample": "55",
+          "narration": "८२ में से २७ घटाने हैं। पहले इकाई और फिर दहाई घटाओ। इकाई कम हो तो एक दहाई को दस इकाइयाँ बनाओ। अंतर ५५ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 4.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹89 − ₹28 = ?",
+            "detail": "61"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹89 − ₹28 = ?",
+            "61"
+          ],
+          "visualExample": "61",
+          "narration": "८९ में से २८ घटाने हैं। पहले इकाई और फिर दहाई घटाओ। इकाई कम हो तो एक दहाई को दस इकाइयाँ बनाओ। अंतर ६१ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "₹89 − ₹28 = ?",
+            "answer": "61",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "८९ में से २८ घटाने हैं। पहले इकाई और फिर दहाई घटाओ। इकाई कम हो तो एक दहाई को दस इकाइयाँ बनाओ। अंतर ६१ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 4.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹96 − ₹29 = ?",
+            "detail": "67"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹96 − ₹29 = ?",
+            "67"
+          ],
+          "visualExample": "67",
+          "narration": "९६ में से २९ घटाने हैं। पहले इकाई और फिर दहाई घटाओ। इकाई कम हो तो एक दहाई को दस इकाइयाँ बनाओ। अंतर ६७ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "₹96 − ₹29 = ?",
+            "answer": "67",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "९६ में से २९ घटाने हैं। पहले इकाई और फिर दहाई घटाओ। इकाई कम हो तो एक दहाई को दस इकाइयाँ बनाओ। अंतर ६७ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 5: Addition",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹84 + ₹29 = ?",
+            "detail": "113"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹84 + ₹29 = ?",
+            "113"
+          ],
+          "visualExample": "113",
+          "narration": "जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। पहली संख्या ८४ और दूसरी २९ है। इकाई जोड़ो, फिर दहाई जोड़ो। अगर दस या अधिक इकाइयाँ हों तो एक दहाई बनाओ। सही कुल ११३ है। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 5.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹84 + ₹29 = ?",
+            "detail": "113"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹84 + ₹29 = ?",
+            "113"
+          ],
+          "visualExample": "113",
+          "narration": "पहली संख्या ८४ और दूसरी २९ है। इकाई जोड़ो, फिर दहाई जोड़ो। अगर दस या अधिक इकाइयाँ हों तो एक दहाई बनाओ। सही कुल ११३ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 5.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹91 + ₹30 = ?",
+            "detail": "121"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹91 + ₹30 = ?",
+            "121"
+          ],
+          "visualExample": "121",
+          "narration": "पहली संख्या ९१ और दूसरी ३० है। इकाई जोड़ो, फिर दहाई जोड़ो। अगर दस या अधिक इकाइयाँ हों तो एक दहाई बनाओ। सही कुल १२१ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 5.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹98 + ₹31 = ?",
+            "detail": "129"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹98 + ₹31 = ?",
+            "129"
+          ],
+          "visualExample": "129",
+          "narration": "पहली संख्या ९८ और दूसरी ३१ है। इकाई जोड़ो, फिर दहाई जोड़ो। अगर दस या अधिक इकाइयाँ हों तो एक दहाई बनाओ। सही कुल १२९ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "₹98 + ₹31 = ?",
+            "answer": "129",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "पहली संख्या ९८ और दूसरी ३१ है। इकाई जोड़ो, फिर दहाई जोड़ो। अगर दस या अधिक इकाइयाँ हों तो एक दहाई बनाओ। सही कुल १२९ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 5.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹105 + ₹32 = ?",
+            "detail": "137"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹105 + ₹32 = ?",
+            "137"
+          ],
+          "visualExample": "137",
+          "narration": "पहली संख्या १०५ और दूसरी ३२ है। इकाई जोड़ो, फिर दहाई जोड़ो। अगर दस या अधिक इकाइयाँ हों तो एक दहाई बनाओ। सही कुल १३७ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "₹105 + ₹32 = ?",
+            "answer": "137",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "पहली संख्या १०५ और दूसरी ३२ है। इकाई जोड़ो, फिर दहाई जोड़ो। अगर दस या अधिक इकाइयाँ हों तो एक दहाई बनाओ। सही कुल १३७ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 6: Subtraction",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹93 − ₹32 = ?",
+            "detail": "61"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹93 − ₹32 = ?",
+            "61"
+          ],
+          "visualExample": "61",
+          "narration": "जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। ९३ में से ३२ घटाने हैं। पहले इकाई और फिर दहाई घटाओ। इकाई कम हो तो एक दहाई को दस इकाइयाँ बनाओ। अंतर ६१ है। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 6.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹93 − ₹32 = ?",
+            "detail": "61"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹93 − ₹32 = ?",
+            "61"
+          ],
+          "visualExample": "61",
+          "narration": "९३ में से ३२ घटाने हैं। पहले इकाई और फिर दहाई घटाओ। इकाई कम हो तो एक दहाई को दस इकाइयाँ बनाओ। अंतर ६१ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 6.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹100 − ₹33 = ?",
+            "detail": "67"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹100 − ₹33 = ?",
+            "67"
+          ],
+          "visualExample": "67",
+          "narration": "१०० में से ३३ घटाने हैं। पहले इकाई और फिर दहाई घटाओ। इकाई कम हो तो एक दहाई को दस इकाइयाँ बनाओ। अंतर ६७ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 6.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹107 − ₹34 = ?",
+            "detail": "73"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹107 − ₹34 = ?",
+            "73"
+          ],
+          "visualExample": "73",
+          "narration": "१०७ में से ३४ घटाने हैं। पहले इकाई और फिर दहाई घटाओ। इकाई कम हो तो एक दहाई को दस इकाइयाँ बनाओ। अंतर ७३ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "₹107 − ₹34 = ?",
+            "answer": "73",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "१०७ में से ३४ घटाने हैं। पहले इकाई और फिर दहाई घटाओ। इकाई कम हो तो एक दहाई को दस इकाइयाँ बनाओ। अंतर ७३ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 6.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "₹114 − ₹35 = ?",
+            "detail": "79"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "₹114 − ₹35 = ?",
+            "79"
+          ],
+          "visualExample": "79",
+          "narration": "११४ में से ३५ घटाने हैं। पहले इकाई और फिर दहाई घटाओ। इकाई कम हो तो एक दहाई को दस इकाइयाँ बनाओ। अंतर ७९ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "₹114 − ₹35 = ?",
+            "answer": "79",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "११४ में से ३५ घटाने हैं। पहले इकाई और फिर दहाई घटाओ। इकाई कम हो तो एक दहाई को दस इकाइयाँ बनाओ। अंतर ७९ है। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं। जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं।",
+        "sections": [
+          {
+            "title": "1. Addition",
+            "body": "जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं।"
+          },
+          {
+            "title": "2. Subtraction",
+            "body": "जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं।"
+          },
+          {
+            "title": "3. Addition",
+            "body": "जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं।"
+          },
+          {
+            "title": "4. Subtraction",
+            "body": "जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं।"
+          },
+          {
+            "title": "5. Addition",
+            "body": "जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं।"
+          },
+          {
+            "title": "6. Subtraction",
+            "body": "जोड़ में मिलाते हैं, घटाव में अंतर या बची मात्रा निकालते हैं।"
+          }
+        ],
+        "practice": [
+          {
+            "question": "₹62 + ₹19 = ?",
+            "answer": "81"
+          },
+          {
+            "question": "₹69 + ₹20 = ?",
+            "answer": "89"
+          },
+          {
+            "question": "₹71 − ₹22 = ?",
+            "answer": "49"
+          },
+          {
+            "question": "₹78 − ₹23 = ?",
+            "answer": "55"
+          },
+          {
+            "question": "₹80 + ₹25 = ?",
+            "answer": "105"
+          },
+          {
+            "question": "₹87 + ₹26 = ?",
+            "answer": "113"
+          },
+          {
+            "question": "₹89 − ₹28 = ?",
+            "answer": "61"
+          },
+          {
+            "question": "₹96 − ₹29 = ?",
+            "answer": "67"
+          },
+          {
+            "question": "₹98 + ₹31 = ?",
+            "answer": "129"
+          },
+          {
+            "question": "₹105 + ₹32 = ?",
+            "answer": "137"
+          },
+          {
+            "question": "₹107 − ₹34 = ?",
+            "answer": "73"
+          },
+          {
+            "question": "₹114 − ₹35 = ?",
+            "answer": "79"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-English-Santoor-Chandrayaan",
+    "grade": 3,
+    "subject": "English",
+    "book": "Santoor",
+    "chapter": "Chandrayaan",
+    "topic": "Chandrayaan",
+    "key": "g03-class3-012",
+    "targetSeconds": 330,
+    "story": {
+      "title": "Chandrayaan",
+      "scenes": [
+        {
+          "title": "Moon mission",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "space-moon",
+            "main": "Moon mission",
+            "detail": "What does Chandrayaan study?"
+          },
+          "pictures": [
+            "space-moon",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Moon mission",
+            "What does Chandrayaan study?"
+          ],
+          "visualExample": "What does Chandrayaan study?",
+          "narration": "चंद्रयान भारत के चंद्रमा अध्ययन मिशनों का नाम है। इसका लक्ष्य चाँद के बारे में जानकारी जुटाना है।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "space-moon",
+            "main": "What does Chandrayaan study?",
+            "detail": "The Moon"
+          },
+          "pictures": [
+            "space-moon",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "What does Chandrayaan study?",
+            "The Moon"
+          ],
+          "visualExample": "The Moon",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। चंद्रयान भारत के चंद्रमा अध्ययन मिशनों का नाम है। इसका लक्ष्य चाँद के बारे में जानकारी जुटाना है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Science and teamwork",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "space-comet",
+            "main": "Science and teamwork",
+            "detail": "Who designs and studies space missions?"
+          },
+          "pictures": [
+            "space-comet",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Science and teamwork",
+            "Who designs and studies space missions?"
+          ],
+          "visualExample": "Who designs and studies space missions?",
+          "narration": "रॉकेट यान को अंतरिक्ष की ओर ले जाता है। वैज्ञानिक, इंजीनियर और कई दूसरे लोग मिलकर मिशन तैयार करते हैं।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "space-comet",
+            "main": "Who designs and studies space missions?",
+            "detail": "Scientists and engineers"
+          },
+          "pictures": [
+            "space-comet",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Who designs and studies space missions?",
+            "Scientists and engineers"
+          ],
+          "visualExample": "Scientists and engineers",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। रॉकेट यान को अंतरिक्ष की ओर ले जाता है। वैज्ञानिक, इंजीनियर और कई दूसरे लोग मिलकर मिशन तैयार करते हैं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Space vocabulary",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "Space vocabulary",
+            "detail": "Meaning of mission?"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Space vocabulary",
+            "Meaning of mission?"
+          ],
+          "visualExample": "Meaning of mission?",
+          "narration": "मून चाँद, रॉकेट प्रक्षेपण यान और मिशन किसी लक्ष्य के लिए योजना है। एक वाक्य बोलो कि हम चाँद का अध्ययन क्यों करते हैं।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "Meaning of mission?",
+            "detail": "A planned task"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Meaning of mission?",
+            "A planned task"
+          ],
+          "visualExample": "A planned task",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। मून चाँद, रॉकेट प्रक्षेपण यान और मिशन किसी लक्ष्य के लिए योजना है। एक वाक्य बोलो कि हम चाँद का अध्ययन क्यों करते हैं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "space-moon",
+            "main": "Moon mission",
+            "detail": "The Moon"
+          },
+          "pictures": [
+            "space-moon",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Moon mission",
+            "The Moon"
+          ],
+          "visualExample": "The Moon",
+          "narration": "चंद्रयान भारत के चंद्रमा अध्ययन मिशनों का नाम है। इसका लक्ष्य चाँद के बारे में जानकारी जुटाना है।",
+          "exercise": {
+            "prompt": "What does Chandrayaan study?",
+            "answer": "The Moon",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। चंद्रयान भारत के चंद्रमा अध्ययन मिशनों का नाम है। इसका लक्ष्य चाँद के बारे में जानकारी जुटाना है।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "space-moon",
+            "main": "Moon mission",
+            "detail": "The Moon"
+          },
+          "pictures": [
+            "space-moon",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Moon mission",
+            "The Moon"
+          ],
+          "visualExample": "The Moon",
+          "narration": "चंद्रयान भारत के चंद्रमा अध्ययन मिशनों का नाम है। इसका लक्ष्य चाँद के बारे में जानकारी जुटाना है।",
+          "exercise": {
+            "prompt": "What does Chandrayaan study? Choose: The Moon / Scientists and engineers",
+            "answer": "The Moon",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। चंद्रयान भारत के चंद्रमा अध्ययन मिशनों का नाम है। इसका लक्ष्य चाँद के बारे में जानकारी जुटाना है।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "space-comet",
+            "main": "Science and teamwork",
+            "detail": "Scientists and engineers"
+          },
+          "pictures": [
+            "space-comet",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Science and teamwork",
+            "Scientists and engineers"
+          ],
+          "visualExample": "Scientists and engineers",
+          "narration": "रॉकेट यान को अंतरिक्ष की ओर ले जाता है। वैज्ञानिक, इंजीनियर और कई दूसरे लोग मिलकर मिशन तैयार करते हैं।",
+          "exercise": {
+            "prompt": "Who designs and studies space missions?",
+            "answer": "Scientists and engineers",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। रॉकेट यान को अंतरिक्ष की ओर ले जाता है। वैज्ञानिक, इंजीनियर और कई दूसरे लोग मिलकर मिशन तैयार करते हैं।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "space-comet",
+            "main": "Science and teamwork",
+            "detail": "Scientists and engineers"
+          },
+          "pictures": [
+            "space-comet",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Science and teamwork",
+            "Scientists and engineers"
+          ],
+          "visualExample": "Scientists and engineers",
+          "narration": "रॉकेट यान को अंतरिक्ष की ओर ले जाता है। वैज्ञानिक, इंजीनियर और कई दूसरे लोग मिलकर मिशन तैयार करते हैं।",
+          "exercise": {
+            "prompt": "Who designs and studies space missions? Choose: Scientists and engineers / A planned task",
+            "answer": "Scientists and engineers",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। रॉकेट यान को अंतरिक्ष की ओर ले जाता है। वैज्ञानिक, इंजीनियर और कई दूसरे लोग मिलकर मिशन तैयार करते हैं।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "Space vocabulary",
+            "detail": "A planned task"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Space vocabulary",
+            "A planned task"
+          ],
+          "visualExample": "A planned task",
+          "narration": "मून चाँद, रॉकेट प्रक्षेपण यान और मिशन किसी लक्ष्य के लिए योजना है। एक वाक्य बोलो कि हम चाँद का अध्ययन क्यों करते हैं।",
+          "exercise": {
+            "prompt": "Meaning of mission?",
+            "answer": "A planned task",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। मून चाँद, रॉकेट प्रक्षेपण यान और मिशन किसी लक्ष्य के लिए योजना है। एक वाक्य बोलो कि हम चाँद का अध्ययन क्यों करते हैं।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "Space vocabulary",
+            "detail": "A planned task"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Space vocabulary",
+            "A planned task"
+          ],
+          "visualExample": "A planned task",
+          "narration": "मून चाँद, रॉकेट प्रक्षेपण यान और मिशन किसी लक्ष्य के लिए योजना है। एक वाक्य बोलो कि हम चाँद का अध्ययन क्यों करते हैं।",
+          "exercise": {
+            "prompt": "Meaning of mission? Choose: A planned task / The Moon",
+            "answer": "A planned task",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। मून चाँद, रॉकेट प्रक्षेपण यान और मिशन किसी लक्ष्य के लिए योजना है। एक वाक्य बोलो कि हम चाँद का अध्ययन क्यों करते हैं।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "चंद्रयान भारत के चंद्रमा अध्ययन मिशनों का नाम है। इसका लक्ष्य चाँद के बारे में जानकारी जुटाना है। What does Chandrayaan study? The Moon रॉकेट यान को अंतरिक्ष की ओर ले जाता है। वैज्ञानिक, इंजीनियर और कई दूसरे लोग मिलकर मिशन तैयार करते हैं। Who designs and studies space missions? Scientists and engineers मून चाँद, रॉकेट प्रक्षेपण यान और मिशन किसी लक्ष्य के लिए योजना है। एक वाक्य बोलो कि हम चाँद का अध्ययन क्यों करते हैं। Meaning of mission? A planned task",
+        "sections": [
+          {
+            "title": "Moon mission",
+            "body": "चंद्रयान भारत के चंद्रमा अध्ययन मिशनों का नाम है। इसका लक्ष्य चाँद के बारे में जानकारी जुटाना है। What does Chandrayaan study? The Moon"
+          },
+          {
+            "title": "Science and teamwork",
+            "body": "रॉकेट यान को अंतरिक्ष की ओर ले जाता है। वैज्ञानिक, इंजीनियर और कई दूसरे लोग मिलकर मिशन तैयार करते हैं। Who designs and studies space missions? Scientists and engineers"
+          },
+          {
+            "title": "Space vocabulary",
+            "body": "मून चाँद, रॉकेट प्रक्षेपण यान और मिशन किसी लक्ष्य के लिए योजना है। एक वाक्य बोलो कि हम चाँद का अध्ययन क्यों करते हैं। Meaning of mission? A planned task"
+          }
+        ],
+        "practice": [
+          {
+            "question": "What does Chandrayaan study?",
+            "answer": "The Moon"
+          },
+          {
+            "question": "What does Chandrayaan study? Choose: The Moon / Scientists and engineers",
+            "answer": "The Moon"
+          },
+          {
+            "question": "Who designs and studies space missions?",
+            "answer": "Scientists and engineers"
+          },
+          {
+            "question": "Who designs and studies space missions? Choose: Scientists and engineers / A planned task",
+            "answer": "Scientists and engineers"
+          },
+          {
+            "question": "Meaning of mission?",
+            "answer": "A planned task"
+          },
+          {
+            "question": "Meaning of mission? Choose: A planned task / The Moon",
+            "answer": "A planned task"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-Hindi-Veena-किसान की होशियारी",
+    "grade": 3,
+    "subject": "Hindi",
+    "book": "Veena",
+    "chapter": "किसान की होशियारी",
+    "topic": "किसान की होशियारी",
+    "key": "g03-class3-026",
+    "targetSeconds": 330,
+    "story": {
+      "title": "किसान की होशियारी",
+      "scenes": [
+        {
+          "title": "किसान का काम",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "plants",
+            "main": "किसान का काम",
+            "detail": "फसल उगाने वाला कौन?"
+          },
+          "pictures": [
+            "plants",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "किसान का काम",
+            "फसल उगाने वाला कौन?"
+          ],
+          "visualExample": "फसल उगाने वाला कौन?",
+          "narration": "किसान मिट्टी, मौसम और पानी को ध्यान में रखकर फसल उगाते हैं। शीर्षक में होशियारी समस्या का सोचकर हल निकालने की ओर इशारा करती है।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "plants",
+            "main": "फसल उगाने वाला कौन?",
+            "detail": "किसान"
+          },
+          "pictures": [
+            "plants",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "फसल उगाने वाला कौन?",
+            "किसान"
+          ],
+          "visualExample": "किसान",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। किसान मिट्टी, मौसम और पानी को ध्यान में रखकर फसल उगाते हैं। शीर्षक में होशियारी समस्या का सोचकर हल निकालने की ओर इशारा करती है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "सोचकर समाधान",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "story-path",
+            "main": "सोचकर समाधान",
+            "detail": "समस्या हल करने का पहला कदम?"
+          },
+          "pictures": [
+            "story-path",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "सोचकर समाधान",
+            "समस्या हल करने का पहला कदम?"
+          ],
+          "visualExample": "समस्या हल करने का पहला कदम?",
+          "narration": "पाठ में समस्या, किसान का तरीका और परिणाम खोजो। किसी समस्या पर तुरंत अनुमान न लगाकर कई विकल्प सोचने का अभ्यास करो।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "story-path",
+            "main": "समस्या हल करने का पहला कदम?",
+            "detail": "समस्या समझना"
+          },
+          "pictures": [
+            "story-path",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "समस्या हल करने का पहला कदम?",
+            "समस्या समझना"
+          ],
+          "visualExample": "समस्या समझना",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। पाठ में समस्या, किसान का तरीका और परिणाम खोजो। किसी समस्या पर तुरंत अनुमान न लगाकर कई विकल्प सोचने का अभ्यास करो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "खेती के शब्द",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "खेती के शब्द",
+            "detail": "बीज कहाँ बोते हैं?"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "खेती के शब्द",
+            "बीज कहाँ बोते हैं?"
+          ],
+          "visualExample": "बीज कहाँ बोते हैं?",
+          "narration": "बीज, मिट्टी, फसल और खेत का अर्थ समझो। खेती पर एक नया वाक्य बनाओ।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "बीज कहाँ बोते हैं?",
+            "detail": "मिट्टी में"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "बीज कहाँ बोते हैं?",
+            "मिट्टी में"
+          ],
+          "visualExample": "मिट्टी में",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। बीज, मिट्टी, फसल और खेत का अर्थ समझो। खेती पर एक नया वाक्य बनाओ। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "plants",
+            "main": "किसान का काम",
+            "detail": "किसान"
+          },
+          "pictures": [
+            "plants",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "किसान का काम",
+            "किसान"
+          ],
+          "visualExample": "किसान",
+          "narration": "किसान मिट्टी, मौसम और पानी को ध्यान में रखकर फसल उगाते हैं। शीर्षक में होशियारी समस्या का सोचकर हल निकालने की ओर इशारा करती है।",
+          "exercise": {
+            "prompt": "फसल उगाने वाला कौन?",
+            "answer": "किसान",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। किसान मिट्टी, मौसम और पानी को ध्यान में रखकर फसल उगाते हैं। शीर्षक में होशियारी समस्या का सोचकर हल निकालने की ओर इशारा करती है।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "plants",
+            "main": "किसान का काम",
+            "detail": "किसान"
+          },
+          "pictures": [
+            "plants",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "किसान का काम",
+            "किसान"
+          ],
+          "visualExample": "किसान",
+          "narration": "किसान मिट्टी, मौसम और पानी को ध्यान में रखकर फसल उगाते हैं। शीर्षक में होशियारी समस्या का सोचकर हल निकालने की ओर इशारा करती है।",
+          "exercise": {
+            "prompt": "फसल उगाने वाला कौन? Choose: किसान / समस्या समझना",
+            "answer": "किसान",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। किसान मिट्टी, मौसम और पानी को ध्यान में रखकर फसल उगाते हैं। शीर्षक में होशियारी समस्या का सोचकर हल निकालने की ओर इशारा करती है।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "story-path",
+            "main": "सोचकर समाधान",
+            "detail": "समस्या समझना"
+          },
+          "pictures": [
+            "story-path",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "सोचकर समाधान",
+            "समस्या समझना"
+          ],
+          "visualExample": "समस्या समझना",
+          "narration": "पाठ में समस्या, किसान का तरीका और परिणाम खोजो। किसी समस्या पर तुरंत अनुमान न लगाकर कई विकल्प सोचने का अभ्यास करो।",
+          "exercise": {
+            "prompt": "समस्या हल करने का पहला कदम?",
+            "answer": "समस्या समझना",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। पाठ में समस्या, किसान का तरीका और परिणाम खोजो। किसी समस्या पर तुरंत अनुमान न लगाकर कई विकल्प सोचने का अभ्यास करो।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "story-path",
+            "main": "सोचकर समाधान",
+            "detail": "समस्या समझना"
+          },
+          "pictures": [
+            "story-path",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "सोचकर समाधान",
+            "समस्या समझना"
+          ],
+          "visualExample": "समस्या समझना",
+          "narration": "पाठ में समस्या, किसान का तरीका और परिणाम खोजो। किसी समस्या पर तुरंत अनुमान न लगाकर कई विकल्प सोचने का अभ्यास करो।",
+          "exercise": {
+            "prompt": "समस्या हल करने का पहला कदम? Choose: समस्या समझना / मिट्टी में",
+            "answer": "समस्या समझना",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। पाठ में समस्या, किसान का तरीका और परिणाम खोजो। किसी समस्या पर तुरंत अनुमान न लगाकर कई विकल्प सोचने का अभ्यास करो।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "खेती के शब्द",
+            "detail": "मिट्टी में"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "खेती के शब्द",
+            "मिट्टी में"
+          ],
+          "visualExample": "मिट्टी में",
+          "narration": "बीज, मिट्टी, फसल और खेत का अर्थ समझो। खेती पर एक नया वाक्य बनाओ।",
+          "exercise": {
+            "prompt": "बीज कहाँ बोते हैं?",
+            "answer": "मिट्टी में",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। बीज, मिट्टी, फसल और खेत का अर्थ समझो। खेती पर एक नया वाक्य बनाओ।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "खेती के शब्द",
+            "detail": "मिट्टी में"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "खेती के शब्द",
+            "मिट्टी में"
+          ],
+          "visualExample": "मिट्टी में",
+          "narration": "बीज, मिट्टी, फसल और खेत का अर्थ समझो। खेती पर एक नया वाक्य बनाओ।",
+          "exercise": {
+            "prompt": "बीज कहाँ बोते हैं? Choose: मिट्टी में / किसान",
+            "answer": "मिट्टी में",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। बीज, मिट्टी, फसल और खेत का अर्थ समझो। खेती पर एक नया वाक्य बनाओ।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "किसान मिट्टी, मौसम और पानी को ध्यान में रखकर फसल उगाते हैं। शीर्षक में होशियारी समस्या का सोचकर हल निकालने की ओर इशारा करती है। फसल उगाने वाला कौन? किसान पाठ में समस्या, किसान का तरीका और परिणाम खोजो। किसी समस्या पर तुरंत अनुमान न लगाकर कई विकल्प सोचने का अभ्यास करो। समस्या हल करने का पहला कदम? समस्या समझना बीज, मिट्टी, फसल और खेत का अर्थ समझो। खेती पर एक नया वाक्य बनाओ। बीज कहाँ बोते हैं? मिट्टी में",
+        "sections": [
+          {
+            "title": "किसान का काम",
+            "body": "किसान मिट्टी, मौसम और पानी को ध्यान में रखकर फसल उगाते हैं। शीर्षक में होशियारी समस्या का सोचकर हल निकालने की ओर इशारा करती है। फसल उगाने वाला कौन? किसान"
+          },
+          {
+            "title": "सोचकर समाधान",
+            "body": "पाठ में समस्या, किसान का तरीका और परिणाम खोजो। किसी समस्या पर तुरंत अनुमान न लगाकर कई विकल्प सोचने का अभ्यास करो। समस्या हल करने का पहला कदम? समस्या समझना"
+          },
+          {
+            "title": "खेती के शब्द",
+            "body": "बीज, मिट्टी, फसल और खेत का अर्थ समझो। खेती पर एक नया वाक्य बनाओ। बीज कहाँ बोते हैं? मिट्टी में"
+          }
+        ],
+        "practice": [
+          {
+            "question": "फसल उगाने वाला कौन?",
+            "answer": "किसान"
+          },
+          {
+            "question": "फसल उगाने वाला कौन? Choose: किसान / समस्या समझना",
+            "answer": "किसान"
+          },
+          {
+            "question": "समस्या हल करने का पहला कदम?",
+            "answer": "समस्या समझना"
+          },
+          {
+            "question": "समस्या हल करने का पहला कदम? Choose: समस्या समझना / मिट्टी में",
+            "answer": "समस्या समझना"
+          },
+          {
+            "question": "बीज कहाँ बोते हैं?",
+            "answer": "मिट्टी में"
+          },
+          {
+            "question": "बीज कहाँ बोते हैं? Choose: मिट्टी में / किसान",
+            "answer": "मिट्टी में"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-EVS-Our Wondrous World-This World of Things",
+    "grade": 3,
+    "subject": "EVS",
+    "book": "Our Wondrous World",
+    "chapter": "This World of Things",
+    "topic": "This World of Things",
+    "key": "g03-class3-054",
+    "targetSeconds": 330,
+    "story": {
+      "title": "This World of Things",
+      "scenes": [
+        {
+          "title": "Objects and materials",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "materials",
+            "main": "Objects and materials",
+            "detail": "Name one material."
+          },
+          "pictures": [
+            "materials",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Objects and materials",
+            "Name one material."
+          ],
+          "visualExample": "Name one material.",
+          "narration": "कुर्सी लकड़ी या प्लास्टिक से बन सकती है। वस्तु का आकार और बनाने की सामग्री अलग बातें हैं।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "materials",
+            "main": "Name one material.",
+            "detail": "Wood"
+          },
+          "pictures": [
+            "materials",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Name one material.",
+            "Wood"
+          ],
+          "visualExample": "Wood",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। कुर्सी लकड़ी या प्लास्टिक से बन सकती है। वस्तु का आकार और बनाने की सामग्री अलग बातें हैं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Material properties",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "transparency",
+            "main": "Material properties",
+            "detail": "Which material may be transparent?"
+          },
+          "pictures": [
+            "transparency",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Material properties",
+            "Which material may be transparent?"
+          ],
+          "visualExample": "Which material may be transparent?",
+          "narration": "काँच से प्रकाश गुजर सकता है, लकड़ी से सामान्यतः नहीं। वस्तुओं के कठोर, मुलायम या लचीले होने की तुलना करो।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "transparency",
+            "main": "Which material may be transparent?",
+            "detail": "Glass"
+          },
+          "pictures": [
+            "transparency",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which material may be transparent?",
+            "Glass"
+          ],
+          "visualExample": "Glass",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। काँच से प्रकाश गुजर सकता है, लकड़ी से सामान्यतः नहीं। वस्तुओं के कठोर, मुलायम या लचीले होने की तुलना करो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Choose a material",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "classification",
+            "main": "Choose a material",
+            "detail": "Why choose waterproof material for a raincoat?"
+          },
+          "pictures": [
+            "classification",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Choose a material",
+            "Why choose waterproof material for a raincoat?"
+          ],
+          "visualExample": "Why choose waterproof material for a raincoat?",
+          "narration": "बरसाती के लिए पानी रोकने वाली सामग्री उपयोगी है। किताब के पन्ने हल्के और लिखने योग्य होने चाहिए।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "classification",
+            "main": "Why choose waterproof material for a raincoat?",
+            "detail": "Keep rain out"
+          },
+          "pictures": [
+            "classification",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Why choose waterproof material for a raincoat?",
+            "Keep rain out"
+          ],
+          "visualExample": "Keep rain out",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। बरसाती के लिए पानी रोकने वाली सामग्री उपयोगी है। किताब के पन्ने हल्के और लिखने योग्य होने चाहिए। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "materials",
+            "main": "Objects and materials",
+            "detail": "Wood"
+          },
+          "pictures": [
+            "materials",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Objects and materials",
+            "Wood"
+          ],
+          "visualExample": "Wood",
+          "narration": "कुर्सी लकड़ी या प्लास्टिक से बन सकती है। वस्तु का आकार और बनाने की सामग्री अलग बातें हैं।",
+          "exercise": {
+            "prompt": "Name one material.",
+            "answer": "Wood",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। कुर्सी लकड़ी या प्लास्टिक से बन सकती है। वस्तु का आकार और बनाने की सामग्री अलग बातें हैं।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "materials",
+            "main": "Objects and materials",
+            "detail": "Wood"
+          },
+          "pictures": [
+            "materials",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Objects and materials",
+            "Wood"
+          ],
+          "visualExample": "Wood",
+          "narration": "कुर्सी लकड़ी या प्लास्टिक से बन सकती है। वस्तु का आकार और बनाने की सामग्री अलग बातें हैं।",
+          "exercise": {
+            "prompt": "Name one material. Choose: Wood / Glass",
+            "answer": "Wood",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। कुर्सी लकड़ी या प्लास्टिक से बन सकती है। वस्तु का आकार और बनाने की सामग्री अलग बातें हैं।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "transparency",
+            "main": "Material properties",
+            "detail": "Glass"
+          },
+          "pictures": [
+            "transparency",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Material properties",
+            "Glass"
+          ],
+          "visualExample": "Glass",
+          "narration": "काँच से प्रकाश गुजर सकता है, लकड़ी से सामान्यतः नहीं। वस्तुओं के कठोर, मुलायम या लचीले होने की तुलना करो।",
+          "exercise": {
+            "prompt": "Which material may be transparent?",
+            "answer": "Glass",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। काँच से प्रकाश गुजर सकता है, लकड़ी से सामान्यतः नहीं। वस्तुओं के कठोर, मुलायम या लचीले होने की तुलना करो।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "transparency",
+            "main": "Material properties",
+            "detail": "Glass"
+          },
+          "pictures": [
+            "transparency",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Material properties",
+            "Glass"
+          ],
+          "visualExample": "Glass",
+          "narration": "काँच से प्रकाश गुजर सकता है, लकड़ी से सामान्यतः नहीं। वस्तुओं के कठोर, मुलायम या लचीले होने की तुलना करो।",
+          "exercise": {
+            "prompt": "Which material may be transparent? Choose: Glass / Keep rain out",
+            "answer": "Glass",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। काँच से प्रकाश गुजर सकता है, लकड़ी से सामान्यतः नहीं। वस्तुओं के कठोर, मुलायम या लचीले होने की तुलना करो।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "classification",
+            "main": "Choose a material",
+            "detail": "Keep rain out"
+          },
+          "pictures": [
+            "classification",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Choose a material",
+            "Keep rain out"
+          ],
+          "visualExample": "Keep rain out",
+          "narration": "बरसाती के लिए पानी रोकने वाली सामग्री उपयोगी है। किताब के पन्ने हल्के और लिखने योग्य होने चाहिए।",
+          "exercise": {
+            "prompt": "Why choose waterproof material for a raincoat?",
+            "answer": "Keep rain out",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। बरसाती के लिए पानी रोकने वाली सामग्री उपयोगी है। किताब के पन्ने हल्के और लिखने योग्य होने चाहिए।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "classification",
+            "main": "Choose a material",
+            "detail": "Keep rain out"
+          },
+          "pictures": [
+            "classification",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Choose a material",
+            "Keep rain out"
+          ],
+          "visualExample": "Keep rain out",
+          "narration": "बरसाती के लिए पानी रोकने वाली सामग्री उपयोगी है। किताब के पन्ने हल्के और लिखने योग्य होने चाहिए।",
+          "exercise": {
+            "prompt": "Why choose waterproof material for a raincoat? Choose: Keep rain out / Wood",
+            "answer": "Keep rain out",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। बरसाती के लिए पानी रोकने वाली सामग्री उपयोगी है। किताब के पन्ने हल्के और लिखने योग्य होने चाहिए।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "कुर्सी लकड़ी या प्लास्टिक से बन सकती है। वस्तु का आकार और बनाने की सामग्री अलग बातें हैं। Name one material. Wood काँच से प्रकाश गुजर सकता है, लकड़ी से सामान्यतः नहीं। वस्तुओं के कठोर, मुलायम या लचीले होने की तुलना करो। Which material may be transparent? Glass बरसाती के लिए पानी रोकने वाली सामग्री उपयोगी है। किताब के पन्ने हल्के और लिखने योग्य होने चाहिए। Why choose waterproof material for a raincoat? Keep rain out",
+        "sections": [
+          {
+            "title": "Objects and materials",
+            "body": "कुर्सी लकड़ी या प्लास्टिक से बन सकती है। वस्तु का आकार और बनाने की सामग्री अलग बातें हैं। Name one material. Wood"
+          },
+          {
+            "title": "Material properties",
+            "body": "काँच से प्रकाश गुजर सकता है, लकड़ी से सामान्यतः नहीं। वस्तुओं के कठोर, मुलायम या लचीले होने की तुलना करो। Which material may be transparent? Glass"
+          },
+          {
+            "title": "Choose a material",
+            "body": "बरसाती के लिए पानी रोकने वाली सामग्री उपयोगी है। किताब के पन्ने हल्के और लिखने योग्य होने चाहिए। Why choose waterproof material for a raincoat? Keep rain out"
+          }
+        ],
+        "practice": [
+          {
+            "question": "Name one material.",
+            "answer": "Wood"
+          },
+          {
+            "question": "Name one material. Choose: Wood / Glass",
+            "answer": "Wood"
+          },
+          {
+            "question": "Which material may be transparent?",
+            "answer": "Glass"
+          },
+          {
+            "question": "Which material may be transparent? Choose: Glass / Keep rain out",
+            "answer": "Glass"
+          },
+          {
+            "question": "Why choose waterproof material for a raincoat?",
+            "answer": "Keep rain out"
+          },
+          {
+            "question": "Why choose waterproof material for a raincoat? Choose: Keep rain out / Wood",
+            "answer": "Keep rain out"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-Hindi-भाषा कौशल-वचन और लिंग",
+    "grade": 3,
+    "subject": "Hindi",
+    "book": "भाषा कौशल",
+    "chapter": "वचन और लिंग",
+    "topic": "वचन और लिंग",
+    "key": "g03-class3-068",
+    "targetSeconds": 330,
+    "story": {
+      "title": "वचन और लिंग",
+      "scenes": [
+        {
+          "title": "एक और अनेक",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "एक और अनेक",
+            "detail": "किताब का बहुवचन?"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "एक और अनेक",
+            "किताब का बहुवचन?"
+          ],
+          "visualExample": "किताब का बहुवचन?",
+          "narration": "किताब एकवचन और किताबें बहुवचन हैं। एक से अधिक चीजों के लिए कई शब्दों का रूप बदलता है।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "किताब का बहुवचन?",
+            "detail": "किताबें"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "किताब का बहुवचन?",
+            "किताबें"
+          ],
+          "visualExample": "किताबें",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। किताब एकवचन और किताबें बहुवचन हैं। एक से अधिक चीजों के लिए कई शब्दों का रूप बदलता है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "लिंग",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "लिंग",
+            "detail": "लड़का का स्त्रीलिंग?"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "लिंग",
+            "लड़का का स्त्रीलिंग?"
+          ],
+          "visualExample": "लड़का का स्त्रीलिंग?",
+          "narration": "हिंदी में कई संज्ञाओं का व्याकरणिक लिंग पुल्लिंग या स्त्रीलिंग होता है। लड़का और लड़की अलग रूप हैं।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "लड़का का स्त्रीलिंग?",
+            "detail": "लड़की"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "लड़का का स्त्रीलिंग?",
+            "लड़की"
+          ],
+          "visualExample": "लड़की",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। हिंदी में कई संज्ञाओं का व्याकरणिक लिंग पुल्लिंग या स्त्रीलिंग होता है। लड़का और लड़की अलग रूप हैं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "वाक्य का मेल",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "वाक्य का मेल",
+            "detail": "छोटी के साथ लड़की या लड़का?"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "वाक्य का मेल",
+            "छोटी के साथ लड़की या लड़का?"
+          ],
+          "visualExample": "छोटी के साथ लड़की या लड़का?",
+          "narration": "छोटा लड़का और छोटी लड़की में विशेषण का रूप संज्ञा के लिंग के अनुसार बदलता है। लड़के खेलते हैं में संख्या का मेल देखो।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "छोटी के साथ लड़की या लड़का?",
+            "detail": "लड़की"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "छोटी के साथ लड़की या लड़का?",
+            "लड़की"
+          ],
+          "visualExample": "लड़की",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। छोटा लड़का और छोटी लड़की में विशेषण का रूप संज्ञा के लिंग के अनुसार बदलता है। लड़के खेलते हैं में संख्या का मेल देखो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "एक और अनेक",
+            "detail": "किताबें"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "एक और अनेक",
+            "किताबें"
+          ],
+          "visualExample": "किताबें",
+          "narration": "किताब एकवचन और किताबें बहुवचन हैं। एक से अधिक चीजों के लिए कई शब्दों का रूप बदलता है।",
+          "exercise": {
+            "prompt": "किताब का बहुवचन?",
+            "answer": "किताबें",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। किताब एकवचन और किताबें बहुवचन हैं। एक से अधिक चीजों के लिए कई शब्दों का रूप बदलता है।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "एक और अनेक",
+            "detail": "किताबें"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "एक और अनेक",
+            "किताबें"
+          ],
+          "visualExample": "किताबें",
+          "narration": "किताब एकवचन और किताबें बहुवचन हैं। एक से अधिक चीजों के लिए कई शब्दों का रूप बदलता है।",
+          "exercise": {
+            "prompt": "किताब का बहुवचन? Choose: किताबें / लड़की",
+            "answer": "किताबें",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। किताब एकवचन और किताबें बहुवचन हैं। एक से अधिक चीजों के लिए कई शब्दों का रूप बदलता है।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "लिंग",
+            "detail": "लड़की"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "लिंग",
+            "लड़की"
+          ],
+          "visualExample": "लड़की",
+          "narration": "हिंदी में कई संज्ञाओं का व्याकरणिक लिंग पुल्लिंग या स्त्रीलिंग होता है। लड़का और लड़की अलग रूप हैं।",
+          "exercise": {
+            "prompt": "लड़का का स्त्रीलिंग?",
+            "answer": "लड़की",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। हिंदी में कई संज्ञाओं का व्याकरणिक लिंग पुल्लिंग या स्त्रीलिंग होता है। लड़का और लड़की अलग रूप हैं।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "लिंग",
+            "detail": "लड़की"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "लिंग",
+            "लड़की"
+          ],
+          "visualExample": "लड़की",
+          "narration": "हिंदी में कई संज्ञाओं का व्याकरणिक लिंग पुल्लिंग या स्त्रीलिंग होता है। लड़का और लड़की अलग रूप हैं।",
+          "exercise": {
+            "prompt": "Explain: लड़का का स्त्रीलिंग?",
+            "answer": "लड़की",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। हिंदी में कई संज्ञाओं का व्याकरणिक लिंग पुल्लिंग या स्त्रीलिंग होता है। लड़का और लड़की अलग रूप हैं।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "वाक्य का मेल",
+            "detail": "लड़की"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "वाक्य का मेल",
+            "लड़की"
+          ],
+          "visualExample": "लड़की",
+          "narration": "छोटा लड़का और छोटी लड़की में विशेषण का रूप संज्ञा के लिंग के अनुसार बदलता है। लड़के खेलते हैं में संख्या का मेल देखो।",
+          "exercise": {
+            "prompt": "छोटी के साथ लड़की या लड़का?",
+            "answer": "लड़की",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। छोटा लड़का और छोटी लड़की में विशेषण का रूप संज्ञा के लिंग के अनुसार बदलता है। लड़के खेलते हैं में संख्या का मेल देखो।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "वाक्य का मेल",
+            "detail": "लड़की"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "वाक्य का मेल",
+            "लड़की"
+          ],
+          "visualExample": "लड़की",
+          "narration": "छोटा लड़का और छोटी लड़की में विशेषण का रूप संज्ञा के लिंग के अनुसार बदलता है। लड़के खेलते हैं में संख्या का मेल देखो।",
+          "exercise": {
+            "prompt": "छोटी के साथ लड़की या लड़का? Choose: लड़की / किताबें",
+            "answer": "लड़की",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। छोटा लड़का और छोटी लड़की में विशेषण का रूप संज्ञा के लिंग के अनुसार बदलता है। लड़के खेलते हैं में संख्या का मेल देखो।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "किताब एकवचन और किताबें बहुवचन हैं। एक से अधिक चीजों के लिए कई शब्दों का रूप बदलता है। किताब का बहुवचन? किताबें हिंदी में कई संज्ञाओं का व्याकरणिक लिंग पुल्लिंग या स्त्रीलिंग होता है। लड़का और लड़की अलग रूप हैं। लड़का का स्त्रीलिंग? लड़की छोटा लड़का और छोटी लड़की में विशेषण का रूप संज्ञा के लिंग के अनुसार बदलता है। लड़के खेलते हैं में संख्या का मेल देखो। छोटी के साथ लड़की या लड़का? लड़की",
+        "sections": [
+          {
+            "title": "एक और अनेक",
+            "body": "किताब एकवचन और किताबें बहुवचन हैं। एक से अधिक चीजों के लिए कई शब्दों का रूप बदलता है। किताब का बहुवचन? किताबें"
+          },
+          {
+            "title": "लिंग",
+            "body": "हिंदी में कई संज्ञाओं का व्याकरणिक लिंग पुल्लिंग या स्त्रीलिंग होता है। लड़का और लड़की अलग रूप हैं। लड़का का स्त्रीलिंग? लड़की"
+          },
+          {
+            "title": "वाक्य का मेल",
+            "body": "छोटा लड़का और छोटी लड़की में विशेषण का रूप संज्ञा के लिंग के अनुसार बदलता है। लड़के खेलते हैं में संख्या का मेल देखो। छोटी के साथ लड़की या लड़का? लड़की"
+          }
+        ],
+        "practice": [
+          {
+            "question": "किताब का बहुवचन?",
+            "answer": "किताबें"
+          },
+          {
+            "question": "किताब का बहुवचन? Choose: किताबें / लड़की",
+            "answer": "किताबें"
+          },
+          {
+            "question": "लड़का का स्त्रीलिंग?",
+            "answer": "लड़की"
+          },
+          {
+            "question": "Explain: लड़का का स्त्रीलिंग?",
+            "answer": "लड़की"
+          },
+          {
+            "question": "छोटी के साथ लड़की या लड़का?",
+            "answer": "लड़की"
+          },
+          {
+            "question": "छोटी के साथ लड़की या लड़का? Choose: लड़की / किताबें",
+            "answer": "लड़की"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-Physical Education-NOVA enrichment-Games and teamwork",
+    "grade": 3,
+    "subject": "Physical Education",
+    "book": "NOVA enrichment",
+    "chapter": "Games and teamwork",
+    "topic": "Games and teamwork",
+    "key": "g03-class3-082",
+    "targetSeconds": 330,
+    "story": {
+      "title": "Games and teamwork",
+      "scenes": [
+        {
+          "title": "Rules of games",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Rules of games",
+            "detail": "Why follow game rules?"
+          },
+          "pictures": [
+            "sport",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Rules of games",
+            "Why follow game rules?"
+          ],
+          "visualExample": "Why follow game rules?",
+          "narration": "नियम से खेल सबके लिए सुरक्षित और निष्पक्ष रहता है। खेलने से पहले शिक्षक के निर्देश और खेल की सीमा समझो।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Why follow game rules?",
+            "detail": "Safety and fairness"
+          },
+          "pictures": [
+            "sport",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Why follow game rules?",
+            "Safety and fairness"
+          ],
+          "visualExample": "Safety and fairness",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। नियम से खेल सबके लिए सुरक्षित और निष्पक्ष रहता है। खेलने से पहले शिक्षक के निर्देश और खेल की सीमा समझो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Teamwork",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Teamwork",
+            "detail": "What helps a team?"
+          },
+          "pictures": [
+            "friendship",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Teamwork",
+            "What helps a team?"
+          ],
+          "visualExample": "What helps a team?",
+          "narration": "टीम में हर बच्चे को योगदान का मौका मिलना चाहिए। बारी देना, ध्यान से सुनना और मदद करना अच्छा सहयोग है।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "What helps a team?",
+            "detail": "Cooperation"
+          },
+          "pictures": [
+            "friendship",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "What helps a team?",
+            "Cooperation"
+          ],
+          "visualExample": "Cooperation",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। टीम में हर बच्चे को योगदान का मौका मिलना चाहिए। बारी देना, ध्यान से सुनना और मदद करना अच्छा सहयोग है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Winning and losing",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "fair-play",
+            "main": "Winning and losing",
+            "detail": "How should we treat opponents?"
+          },
+          "pictures": [
+            "fair-play",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Winning and losing",
+            "How should we treat opponents?"
+          ],
+          "visualExample": "How should we treat opponents?",
+          "narration": "जीतने पर खुश हो सकते हैं और हारने पर सीख सकते हैं। दूसरे दल का मजाक मत बनाओ। चोट लगे तो खेल रोककर मदद लो।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "fair-play",
+            "main": "How should we treat opponents?",
+            "detail": "With respect"
+          },
+          "pictures": [
+            "fair-play",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "How should we treat opponents?",
+            "With respect"
+          ],
+          "visualExample": "With respect",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। जीतने पर खुश हो सकते हैं और हारने पर सीख सकते हैं। दूसरे दल का मजाक मत बनाओ। चोट लगे तो खेल रोककर मदद लो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Rules of games",
+            "detail": "Safety and fairness"
+          },
+          "pictures": [
+            "sport",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Rules of games",
+            "Safety and fairness"
+          ],
+          "visualExample": "Safety and fairness",
+          "narration": "नियम से खेल सबके लिए सुरक्षित और निष्पक्ष रहता है। खेलने से पहले शिक्षक के निर्देश और खेल की सीमा समझो।",
+          "exercise": {
+            "prompt": "Why follow game rules?",
+            "answer": "Safety and fairness",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। नियम से खेल सबके लिए सुरक्षित और निष्पक्ष रहता है। खेलने से पहले शिक्षक के निर्देश और खेल की सीमा समझो।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "Rules of games",
+            "detail": "Safety and fairness"
+          },
+          "pictures": [
+            "sport",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Rules of games",
+            "Safety and fairness"
+          ],
+          "visualExample": "Safety and fairness",
+          "narration": "नियम से खेल सबके लिए सुरक्षित और निष्पक्ष रहता है। खेलने से पहले शिक्षक के निर्देश और खेल की सीमा समझो।",
+          "exercise": {
+            "prompt": "Why follow game rules? Choose: Safety and fairness / Cooperation",
+            "answer": "Safety and fairness",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। नियम से खेल सबके लिए सुरक्षित और निष्पक्ष रहता है। खेलने से पहले शिक्षक के निर्देश और खेल की सीमा समझो।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Teamwork",
+            "detail": "Cooperation"
+          },
+          "pictures": [
+            "friendship",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Teamwork",
+            "Cooperation"
+          ],
+          "visualExample": "Cooperation",
+          "narration": "टीम में हर बच्चे को योगदान का मौका मिलना चाहिए। बारी देना, ध्यान से सुनना और मदद करना अच्छा सहयोग है।",
+          "exercise": {
+            "prompt": "What helps a team?",
+            "answer": "Cooperation",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। टीम में हर बच्चे को योगदान का मौका मिलना चाहिए। बारी देना, ध्यान से सुनना और मदद करना अच्छा सहयोग है।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Teamwork",
+            "detail": "Cooperation"
+          },
+          "pictures": [
+            "friendship",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Teamwork",
+            "Cooperation"
+          ],
+          "visualExample": "Cooperation",
+          "narration": "टीम में हर बच्चे को योगदान का मौका मिलना चाहिए। बारी देना, ध्यान से सुनना और मदद करना अच्छा सहयोग है।",
+          "exercise": {
+            "prompt": "What helps a team? Choose: Cooperation / With respect",
+            "answer": "Cooperation",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। टीम में हर बच्चे को योगदान का मौका मिलना चाहिए। बारी देना, ध्यान से सुनना और मदद करना अच्छा सहयोग है।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "fair-play",
+            "main": "Winning and losing",
+            "detail": "With respect"
+          },
+          "pictures": [
+            "fair-play",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Winning and losing",
+            "With respect"
+          ],
+          "visualExample": "With respect",
+          "narration": "जीतने पर खुश हो सकते हैं और हारने पर सीख सकते हैं। दूसरे दल का मजाक मत बनाओ। चोट लगे तो खेल रोककर मदद लो।",
+          "exercise": {
+            "prompt": "How should we treat opponents?",
+            "answer": "With respect",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। जीतने पर खुश हो सकते हैं और हारने पर सीख सकते हैं। दूसरे दल का मजाक मत बनाओ। चोट लगे तो खेल रोककर मदद लो।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "fair-play",
+            "main": "Winning and losing",
+            "detail": "With respect"
+          },
+          "pictures": [
+            "fair-play",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Winning and losing",
+            "With respect"
+          ],
+          "visualExample": "With respect",
+          "narration": "जीतने पर खुश हो सकते हैं और हारने पर सीख सकते हैं। दूसरे दल का मजाक मत बनाओ। चोट लगे तो खेल रोककर मदद लो।",
+          "exercise": {
+            "prompt": "How should we treat opponents? Choose: With respect / Safety and fairness",
+            "answer": "With respect",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। जीतने पर खुश हो सकते हैं और हारने पर सीख सकते हैं। दूसरे दल का मजाक मत बनाओ। चोट लगे तो खेल रोककर मदद लो।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "नियम से खेल सबके लिए सुरक्षित और निष्पक्ष रहता है। खेलने से पहले शिक्षक के निर्देश और खेल की सीमा समझो। Why follow game rules? Safety and fairness टीम में हर बच्चे को योगदान का मौका मिलना चाहिए। बारी देना, ध्यान से सुनना और मदद करना अच्छा सहयोग है। What helps a team? Cooperation जीतने पर खुश हो सकते हैं और हारने पर सीख सकते हैं। दूसरे दल का मजाक मत बनाओ। चोट लगे तो खेल रोककर मदद लो। How should we treat opponents? With respect",
+        "sections": [
+          {
+            "title": "Rules of games",
+            "body": "नियम से खेल सबके लिए सुरक्षित और निष्पक्ष रहता है। खेलने से पहले शिक्षक के निर्देश और खेल की सीमा समझो। Why follow game rules? Safety and fairness"
+          },
+          {
+            "title": "Teamwork",
+            "body": "टीम में हर बच्चे को योगदान का मौका मिलना चाहिए। बारी देना, ध्यान से सुनना और मदद करना अच्छा सहयोग है। What helps a team? Cooperation"
+          },
+          {
+            "title": "Winning and losing",
+            "body": "जीतने पर खुश हो सकते हैं और हारने पर सीख सकते हैं। दूसरे दल का मजाक मत बनाओ। चोट लगे तो खेल रोककर मदद लो। How should we treat opponents? With respect"
+          }
+        ],
+        "practice": [
+          {
+            "question": "Why follow game rules?",
+            "answer": "Safety and fairness"
+          },
+          {
+            "question": "Why follow game rules? Choose: Safety and fairness / Cooperation",
+            "answer": "Safety and fairness"
+          },
+          {
+            "question": "What helps a team?",
+            "answer": "Cooperation"
+          },
+          {
+            "question": "What helps a team? Choose: Cooperation / With respect",
+            "answer": "Cooperation"
+          },
+          {
+            "question": "How should we treat opponents?",
+            "answer": "With respect"
+          },
+          {
+            "question": "How should we treat opponents? Choose: With respect / Safety and fairness",
+            "answer": "With respect"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "grammar-gu-03-06",
+    "grade": 3,
+    "subject": "Gujarati",
+    "chapter": "વચન",
+    "topic": "વચન",
+    "book": "ગુજરાતી વ્યાકરણ · Vyakaran / Grammar",
+    "board": "NOVA grammar progression (verify prescribed syllabus)",
+    "order": 6,
+    "source": "Original NOVA grammar lesson for Class 3: વચન. Explain the Gujarati grammar with original examples in the target language, conversational explanation, guided practice, and answers. Verify board and book before claiming prescribed coverage.",
+    "key": "g03-class3-096",
+    "targetSeconds": 330,
+    "story": {
+      "title": "વચન",
+      "scenes": [
+        {
+          "title": "એકવચન",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "એકવચન",
+            "detail": "એક પુસ્તક કયા વચનમાં?"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "એકવચન",
+            "એક પુસ્તક કયા વચનમાં?"
+          ],
+          "visualExample": "એક પુસ્તક કયા વચનમાં?",
+          "narration": "એક વ્યક્તિ અથવા વસ્તુ માટે એકવચન વપરાય છે. એક છોકરો અને એક પુસ્તક ઉદાહરણ છે."
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "એક પુસ્તક કયા વચનમાં?",
+            "detail": "એકવચન"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "એક પુસ્તક કયા વચનમાં?",
+            "એકવચન"
+          ],
+          "visualExample": "એકવચન",
+          "narration": "હવે ચિત્ર અને પ્રશ્ન ધ્યાનથી જુઓ. જવાબ સમજવા માટે આપણે પહેલાંનો મુદ્દો યાદ કરીએ. એક વ્યક્તિ અથવા વસ્તુ માટે એકવચન વપરાય છે. એક છોકરો અને એક પુસ્તક ઉદાહરણ છે. હવે તમારા પોતાના શબ્દોમાં જવાબ બોલો."
+        },
+        {
+          "title": "બહુવચન",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "બહુવચન",
+            "detail": "પુસ્તકનું બહુવચન?"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "બહુવચન",
+            "પુસ્તકનું બહુવચન?"
+          ],
+          "visualExample": "પુસ્તકનું બહુવચન?",
+          "narration": "ઘણા છોકરાઓ, ઘણી છોકરીઓ અને ઘણા પુસ્તકો બહુવચન છે. એકથી વધુ માટે શબ્દનો રૂપ બદલાય છે."
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "પુસ્તકનું બહુવચન?",
+            "detail": "પુસ્તકો"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "પુસ્તકનું બહુવચન?",
+            "પુસ્તકો"
+          ],
+          "visualExample": "પુસ્તકો",
+          "narration": "હવે ચિત્ર અને પ્રશ્ન ધ્યાનથી જુઓ. જવાબ સમજવા માટે આપણે પહેલાંનો મુદ્દો યાદ કરીએ. ઘણા છોકરાઓ, ઘણી છોકરીઓ અને ઘણા પુસ્તકો બહુવચન છે. એકથી વધુ માટે શબ્દનો રૂપ બદલાય છે. હવે તમારા પોતાના શબ્દોમાં જવાબ બોલો."
+        },
+        {
+          "title": "વાક્યમાં રૂપ",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "વાક્યમાં રૂપ",
+            "detail": "છોકરાઓ કયા વચનમાં?"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "વાક્યમાં રૂપ",
+            "છોકરાઓ કયા વચનમાં?"
+          ],
+          "visualExample": "છોકરાઓ કયા વચનમાં?",
+          "narration": "છોકરો રમે છે અને છોકરાઓ રમે છે માં નામનો ફેર જુઓ. એક અને ઘણા માટે પોતાના બે વાક્ય બનાવો."
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "છોકરાઓ કયા વચનમાં?",
+            "detail": "બહુવચન"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "છોકરાઓ કયા વચનમાં?",
+            "બહુવચન"
+          ],
+          "visualExample": "બહુવચન",
+          "narration": "હવે ચિત્ર અને પ્રશ્ન ધ્યાનથી જુઓ. જવાબ સમજવા માટે આપણે પહેલાંનો મુદ્દો યાદ કરીએ. છોકરો રમે છે અને છોકરાઓ રમે છે માં નામનો ફેર જુઓ. એક અને ઘણા માટે પોતાના બે વાક્ય બનાવો. હવે તમારા પોતાના શબ્દોમાં જવાબ બોલો."
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "એકવચન",
+            "detail": "એકવચન"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "એકવચન",
+            "એકવચન"
+          ],
+          "visualExample": "એકવચન",
+          "narration": "એક વ્યક્તિ અથવા વસ્તુ માટે એકવચન વપરાય છે. એક છોકરો અને એક પુસ્તક ઉદાહરણ છે.",
+          "exercise": {
+            "prompt": "એક પુસ્તક કયા વચનમાં?",
+            "answer": "એકવચન",
+            "questionHindi": "સ્ક્રીન પરનો પ્રશ્ન વાંચો અને સાચો જવાબ વિચારો.",
+            "answerHindi": "જવાબ સ્ક્રીન પર જુઓ. એક વ્યક્તિ અથવા વસ્તુ માટે એકવચન વપરાય છે. એક છોકરો અને એક પુસ્તક ઉદાહરણ છે."
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "એકવચન",
+            "detail": "એકવચન"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "એકવચન",
+            "એકવચન"
+          ],
+          "visualExample": "એકવચન",
+          "narration": "એક વ્યક્તિ અથવા વસ્તુ માટે એકવચન વપરાય છે. એક છોકરો અને એક પુસ્તક ઉદાહરણ છે.",
+          "exercise": {
+            "prompt": "એક પુસ્તક કયા વચનમાં? Choose: એકવચન / પુસ્તકો",
+            "answer": "એકવચન",
+            "questionHindi": "બે વિકલ્પ જુઓ અને યોગ્ય જવાબ પસંદ કરો. કારણ પણ વિચારજો.",
+            "answerHindi": "જવાબ સ્ક્રીન પર જુઓ. એક વ્યક્તિ અથવા વસ્તુ માટે એકવચન વપરાય છે. એક છોકરો અને એક પુસ્તક ઉદાહરણ છે."
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "બહુવચન",
+            "detail": "પુસ્તકો"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "બહુવચન",
+            "પુસ્તકો"
+          ],
+          "visualExample": "પુસ્તકો",
+          "narration": "ઘણા છોકરાઓ, ઘણી છોકરીઓ અને ઘણા પુસ્તકો બહુવચન છે. એકથી વધુ માટે શબ્દનો રૂપ બદલાય છે.",
+          "exercise": {
+            "prompt": "પુસ્તકનું બહુવચન?",
+            "answer": "પુસ્તકો",
+            "questionHindi": "સ્ક્રીન પરનો પ્રશ્ન વાંચો અને સાચો જવાબ વિચારો.",
+            "answerHindi": "જવાબ સ્ક્રીન પર જુઓ. ઘણા છોકરાઓ, ઘણી છોકરીઓ અને ઘણા પુસ્તકો બહુવચન છે. એકથી વધુ માટે શબ્દનો રૂપ બદલાય છે."
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "બહુવચન",
+            "detail": "પુસ્તકો"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "બહુવચન",
+            "પુસ્તકો"
+          ],
+          "visualExample": "પુસ્તકો",
+          "narration": "ઘણા છોકરાઓ, ઘણી છોકરીઓ અને ઘણા પુસ્તકો બહુવચન છે. એકથી વધુ માટે શબ્દનો રૂપ બદલાય છે.",
+          "exercise": {
+            "prompt": "પુસ્તકનું બહુવચન? Choose: પુસ્તકો / બહુવચન",
+            "answer": "પુસ્તકો",
+            "questionHindi": "બે વિકલ્પ જુઓ અને યોગ્ય જવાબ પસંદ કરો. કારણ પણ વિચારજો.",
+            "answerHindi": "જવાબ સ્ક્રીન પર જુઓ. ઘણા છોકરાઓ, ઘણી છોકરીઓ અને ઘણા પુસ્તકો બહુવચન છે. એકથી વધુ માટે શબ્દનો રૂપ બદલાય છે."
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "વાક્યમાં રૂપ",
+            "detail": "બહુવચન"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "વાક્યમાં રૂપ",
+            "બહુવચન"
+          ],
+          "visualExample": "બહુવચન",
+          "narration": "છોકરો રમે છે અને છોકરાઓ રમે છે માં નામનો ફેર જુઓ. એક અને ઘણા માટે પોતાના બે વાક્ય બનાવો.",
+          "exercise": {
+            "prompt": "છોકરાઓ કયા વચનમાં?",
+            "answer": "બહુવચન",
+            "questionHindi": "સ્ક્રીન પરનો પ્રશ્ન વાંચો અને સાચો જવાબ વિચારો.",
+            "answerHindi": "જવાબ સ્ક્રીન પર જુઓ. છોકરો રમે છે અને છોકરાઓ રમે છે માં નામનો ફેર જુઓ. એક અને ઘણા માટે પોતાના બે વાક્ય બનાવો."
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "વાક્યમાં રૂપ",
+            "detail": "બહુવચન"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "વાક્યમાં રૂપ",
+            "બહુવચન"
+          ],
+          "visualExample": "બહુવચન",
+          "narration": "છોકરો રમે છે અને છોકરાઓ રમે છે માં નામનો ફેર જુઓ. એક અને ઘણા માટે પોતાના બે વાક્ય બનાવો.",
+          "exercise": {
+            "prompt": "છોકરાઓ કયા વચનમાં? Choose: બહુવચન / એકવચન",
+            "answer": "બહુવચન",
+            "questionHindi": "બે વિકલ્પ જુઓ અને યોગ્ય જવાબ પસંદ કરો. કારણ પણ વિચારજો.",
+            "answerHindi": "જવાબ સ્ક્રીન પર જુઓ. છોકરો રમે છે અને છોકરાઓ રમે છે માં નામનો ફેર જુઓ. એક અને ઘણા માટે પોતાના બે વાક્ય બનાવો."
+          }
+        }
+      ],
+      "study": {
+        "summary": "એક વ્યક્તિ અથવા વસ્તુ માટે એકવચન વપરાય છે. એક છોકરો અને એક પુસ્તક ઉદાહરણ છે. એક પુસ્તક કયા વચનમાં? એકવચન ઘણા છોકરાઓ, ઘણી છોકરીઓ અને ઘણા પુસ્તકો બહુવચન છે. એકથી વધુ માટે શબ્દનો રૂપ બદલાય છે. પુસ્તકનું બહુવચન? પુસ્તકો છોકરો રમે છે અને છોકરાઓ રમે છે માં નામનો ફેર જુઓ. એક અને ઘણા માટે પોતાના બે વાક્ય બનાવો. છોકરાઓ કયા વચનમાં? બહુવચન",
+        "sections": [
+          {
+            "title": "એકવચન",
+            "body": "એક વ્યક્તિ અથવા વસ્તુ માટે એકવચન વપરાય છે. એક છોકરો અને એક પુસ્તક ઉદાહરણ છે. એક પુસ્તક કયા વચનમાં? એકવચન"
+          },
+          {
+            "title": "બહુવચન",
+            "body": "ઘણા છોકરાઓ, ઘણી છોકરીઓ અને ઘણા પુસ્તકો બહુવચન છે. એકથી વધુ માટે શબ્દનો રૂપ બદલાય છે. પુસ્તકનું બહુવચન? પુસ્તકો"
+          },
+          {
+            "title": "વાક્યમાં રૂપ",
+            "body": "છોકરો રમે છે અને છોકરાઓ રમે છે માં નામનો ફેર જુઓ. એક અને ઘણા માટે પોતાના બે વાક્ય બનાવો. છોકરાઓ કયા વચનમાં? બહુવચન"
+          }
+        ],
+        "practice": [
+          {
+            "question": "એક પુસ્તક કયા વચનમાં?",
+            "answer": "એકવચન"
+          },
+          {
+            "question": "એક પુસ્તક કયા વચનમાં? Choose: એકવચન / પુસ્તકો",
+            "answer": "એકવચન"
+          },
+          {
+            "question": "પુસ્તકનું બહુવચન?",
+            "answer": "પુસ્તકો"
+          },
+          {
+            "question": "પુસ્તકનું બહુવચન? Choose: પુસ્તકો / બહુવચન",
+            "answer": "પુસ્તકો"
+          },
+          {
+            "question": "છોકરાઓ કયા વચનમાં?",
+            "answer": "બહુવચન"
+          },
+          {
+            "question": "છોકરાઓ કયા વચનમાં? Choose: બહુવચન / એકવચન",
+            "answer": "બહુવચન"
+          }
+        ]
+      }
+    }
   }
 ]
