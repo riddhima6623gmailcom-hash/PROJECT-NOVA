@@ -2594,5 +2594,129 @@
         "sha256": "38799133d4e80c9b317809d7a81479bd2eb76baa062ab2abfd9808072ccf6d49"
       }
     ]
+  },
+  "nova-6-Hindi-Malhar-परीक्षा (कहानी)": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 226.0,
+    "bytes": 1712836,
+    "sha256": "2c6d5d145919515345533cec4da370aa85ca962d08391b66c57498915e83113c",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-010/film-00.part",
+        "bytes": 1572864,
+        "sha256": "884ae87c0fdd2bb9564d49720a8b3673409cba6973d55cc72f4d7678c1df313b"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-010/film-01.part",
+        "bytes": 139972,
+        "sha256": "24134f4cca6e78a95a3ad5aa98042dea7085d553cd71adf2b939adcc5cdf41f4"
+      }
+    ]
+  },
+  "nova-6-Sanskrit-Deepakam-शूराः वयं धीराः वयम्": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 213.2,
+    "bytes": 1480812,
+    "sha256": "a0ac4b7edeb9ea9aa882b2f273f3e77b5013186b18f39c2426c896308d0cbc69",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-020/film-00.part",
+        "bytes": 1480812,
+        "sha256": "a0ac4b7edeb9ea9aa882b2f273f3e77b5013186b18f39c2426c896308d0cbc69"
+      }
+    ]
+  },
+  "class6-Computer Science-Computer basics": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 276.2,
+    "bytes": 2260989,
+    "sha256": "717f8625e2c912e750bdda7f5893b7d8e794450040180ac1935b3e2d02eb114a",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-030/film-00.part",
+        "bytes": 1572864,
+        "sha256": "58d506cc7c0ff2578ce6d9bf68767e53133efd57a563f8f958423375b7390aa7"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-030/film-01.part",
+        "bytes": 688125,
+        "sha256": "146619466de4898f9a0cfbb555b722ecad28a60bb866552e5c7ee5bc2f9a3a05"
+      }
+    ]
+  },
+  "class6-Gujarati-કાળ": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 201.133333,
+    "bytes": 1334655,
+    "sha256": "53a31602d050b7bb80dc50c4d0ea54d037e489789920ff757593594dedbb25e8",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-040/film-00.part",
+        "bytes": 1334655,
+        "sha256": "53a31602d050b7bb80dc50c4d0ea54d037e489789920ff757593594dedbb25e8"
+      }
+    ]
+  },
+  "grammar-sa-06-07": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 210.4,
+    "bytes": 1490655,
+    "sha256": "0f2e33611049d5a2e3914c910008686dcef9a6d6413e9fa28dc3b2519b1cbbab",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-050/film-00.part",
+        "bytes": 1490655,
+        "sha256": "0f2e33611049d5a2e3914c910008686dcef9a6d6413e9fa28dc3b2519b1cbbab"
+      }
+    ]
+  },
+  "nova-6-Physical Education-NOVA enrichment-Games and teamwork": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 263.067,
+    "bytes": 2178594,
+    "sha256": "a3415f0551fa985f06d6abc0559af2aafd3c06e485f38df44b3445d2fef75593",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-060/film-00.part",
+        "bytes": 1572864,
+        "sha256": "105ba8eda35ef4370910bfd6b134b30915cae9d26acab7ca1577006ce27ebed7"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-060/film-01.part",
+        "bytes": 605730,
+        "sha256": "3f22de9f4fd6d0966eec2bfec8cec8b2b4cff54453812e34c009e87d0338594d"
+      }
+    ]
+  },
+  "class6-Hindi-कहानी की समीक्षा": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 213.467,
+    "bytes": 1490809,
+    "sha256": "a0c846860d0e5e505bffec3b49ef667ecce17697f599fdca59de9d2423e75e06",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-070/film-00.part",
+        "bytes": 1490809,
+        "sha256": "a0c846860d0e5e505bffec3b49ef667ecce17697f599fdca59de9d2423e75e06"
+      }
+    ]
+  },
+  "class6-Sanskrit-विभक्ति परिचय": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 222.867,
+    "bytes": 1643571,
+    "sha256": "f1bbdbb8606ca6e6ca63015d0411369f9f7e2b74692140f43c9c7511a52b3f2a",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-080/film-00.part",
+        "bytes": 1572864,
+        "sha256": "693499882e09a4127644e51a590a96ee641a57921bc20e63cf7eb436aee04f50"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-080/film-01.part",
+        "bytes": 70707,
+        "sha256": "0391c39f64e2ad33de2f056f83d19f1b4d0e3e961667cc9ab16883af73aa9e87"
+      }
+    ]
   }
 }
