@@ -4837,7 +4837,7 @@
   },
   {
     "id": "nova-6-English-Poorvi-Rama to the Rescue",
-    "key": "g06-english-rescue",
+    "key": "g06-ah-v2-eng-03",
     "grade": 6,
     "subject": "English",
     "chapter": "Fables and Folk Tales",
@@ -4855,8 +4855,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Rescue = help",
-            "detail": "A problem needs a safe response."
-          }
+            "detail": "A problem needs a safe response.",
+            "picture": "story-path"
+          },
+          "pictures": [
+            "story-path",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Help someone out of danger"
         },
         {
           "title": "Read a comic",
@@ -4867,8 +4874,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Panel + speech bubble",
-            "detail": "Pictures provide clues."
-          }
+            "detail": "Pictures provide clues.",
+            "picture": "book"
+          },
+          "pictures": [
+            "book",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Panels combine pictures and text"
         },
         {
           "title": "Setting and conflict",
@@ -4879,8 +4893,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Setting → conflict",
-            "detail": "A couple needs help."
-          }
+            "detail": "A couple needs help.",
+            "picture": "pencil"
+          },
+          "pictures": [
+            "pencil",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "The story begins with a problem"
         },
         {
           "title": "Character roles",
@@ -4891,8 +4912,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Couple → Rama",
-            "detail": "Cooperation brings help."
-          }
+            "detail": "Cooperation brings help.",
+            "picture": "story-path"
+          },
+          "pictures": [
+            "story-path",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "The couple and Rama have different roles"
         },
         {
           "title": "Plot structure",
@@ -4903,8 +4931,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Beginning → Resolution",
-            "detail": "Trace four stages."
-          }
+            "detail": "Trace four stages.",
+            "picture": "book"
+          },
+          "pictures": [
+            "book",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Beginning, problem, response, resolution"
         },
         {
           "title": "Theme of cooperation",
@@ -4915,8 +4950,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Calm + cooperation + help",
-            "detail": "Ask a trusted person for support."
-          }
+            "detail": "Ask a trusted person for support.",
+            "picture": "pencil"
+          },
+          "pictures": [
+            "pencil",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Good decisions are stronger together"
         },
         {
           "title": "Dialogue and inference",
@@ -4927,8 +4969,15 @@
           "visual": "concept",
           "graphic": {
             "main": "What is said vs. what is meant",
-            "detail": "Look at context and facial expressions."
-          }
+            "detail": "Look at context and facial expressions.",
+            "picture": "story-path"
+          },
+          "pictures": [
+            "story-path",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Dialogue reveals what people think"
         },
         {
           "title": "Language focus",
@@ -4939,8 +4988,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Four useful words",
-            "detail": "Use adjectives and verbs accurately."
-          }
+            "detail": "Use adjectives and verbs accurately.",
+            "picture": "book"
+          },
+          "pictures": [
+            "book",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Rescue • alert • calm • clever"
         },
         {
           "title": "Grammar from pictures",
@@ -4951,8 +5007,15 @@
           "visual": "concept",
           "graphic": {
             "main": "heard • thought • called",
-            "detail": "Past verbs report earlier actions."
-          }
+            "detail": "Past verbs report earlier actions.",
+            "picture": "pencil"
+          },
+          "pictures": [
+            "pencil",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Describe an action using the past tense"
         },
         {
           "title": "Answer and recap",
@@ -4963,8 +5026,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Point + visual clue + reason",
-            "detail": "Read the comic alongside the quiz."
-          }
+            "detail": "Read the comic alongside the quiz.",
+            "picture": "story-path"
+          },
+          "pictures": [
+            "story-path",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Explain using evidence from a panel"
         },
         {
           "title": "Identify the role",
@@ -4976,14 +5046,21 @@
           "visual": "concept",
           "graphic": {
             "main": "The village kotwal.",
-            "detail": "Explain in your own words"
+            "detail": "Explain in your own words",
+            "picture": "book"
           },
           "exercise": {
             "prompt": "Who is Rama in the story?",
             "answer": "The village kotwal.",
             "questionHindi": "रामा का कहानी में क्या रोल है?",
             "answerHindi": "रामा गांव के कोतवाल हैं। कहानी में उनका रोल मदद और सुरक्षा से जुड़ा है। उनके आने से मुख्य मुश्किल सुलझने में मदद मिलती है।"
-          }
+          },
+          "pictures": [
+            "book",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "The village kotwal."
         },
         {
           "title": "Comic skill",
@@ -4995,14 +5072,21 @@
           "visual": "concept",
           "graphic": {
             "main": "They show actions, expressions and context.",
-            "detail": "Explain in your own words"
+            "detail": "Explain in your own words",
+            "picture": "pencil"
           },
           "exercise": {
             "prompt": "Why are pictures important in a comic?",
             "answer": "They show actions, expressions and context.",
             "questionHindi": "कॉमिक में पिक्चर्स क्यों जरूरी होती हैं?",
             "answerHindi": "चित्र बताते हैं कि कौन क्या कर रहा है, उसका मूड क्या है और बातचीत किस स्थिति में हो रही है। इसलिए चित्र और शब्द दोनों पढ़ना जरूरी है।"
-          }
+          },
+          "pictures": [
+            "pencil",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "They show actions, expressions and context."
         },
         {
           "title": "Theme",
@@ -5014,14 +5098,21 @@
           "visual": "concept",
           "graphic": {
             "main": "Cooperation and presence of mind.",
-            "detail": "Explain in your own words"
+            "detail": "Explain in your own words",
+            "picture": "story-path"
           },
           "exercise": {
             "prompt": "Name a main theme.",
             "answer": "Cooperation and presence of mind.",
             "questionHindi": "कहानी का एक बड़ा आइडिया कौन सा है?",
             "answerHindi": "मुश्किल के समय शांत रहना और सहयोग करना। कहानी से इसका एक सही उदाहरण अपने शब्दों में भी जोड़ सकते हो।"
-          }
+          },
+          "pictures": [
+            "story-path",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Cooperation and presence of mind."
         },
         {
           "title": "Grammar practice",
@@ -5033,14 +5124,21 @@
           "visual": "concept",
           "graphic": {
             "main": "heard; thought.",
-            "detail": "Explain in your own words"
+            "detail": "Explain in your own words",
+            "picture": "book"
           },
           "exercise": {
             "prompt": "Give the past form of hear and think.",
             "answer": "heard; thought.",
             "questionHindi": "हियर और थिंक की पास्ट फॉर्म क्या होती है?",
             "answerHindi": "हियर की पास्ट फॉर्म हर्ड और थिंक की थॉट होती है। दोनों इरेगुलर वर्ब्स हैं। इनमें सिर्फ ई डी जोड़ना सही नहीं होगा।"
-          }
+          },
+          "pictures": [
+            "book",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "heard; thought."
         }
       ],
       "study": {
@@ -8605,7 +8703,7 @@
   },
   {
     "id": "nova-6-English-Poorvi-What a Bird Thought",
-    "key": "g06-auto-eng-03",
+    "key": "g06-ah-v2-eng-15",
     "grade": 6,
     "subject": "English",
     "chapter": "Nurturing Nature",
@@ -8622,15 +8720,16 @@
           "narration": "आज व्हॉट अ बर्ड थॉट नाम की पोएम समझते हैं। सोचो, कोई बच्चा पहली बार अपने घर से बाहर किसी बड़े पार्क में जाता है। पहले उसे अपना कमरा ही बहुत बड़ा लगता था, पर अब उसे अलग दुनिया दिखाई देती है। यह हमारा अपना उदाहरण है। पोएम में एक छोटे पक्षी के अनुभवों की मदद से नजरिये का ऐसा ही बदलाव समझ आता है। अपना ध्यान पक्षी की सोच पर रखना। वह शुरुआत में क्या समझता होगा और नए अनुभव से उसकी समझ कैसे बड़ी हो सकती है? आज हम पर्सपेक्टिव, इमेजरी, सीक्वेंस और थीम सीखेंगे।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "bird",
             "main": "A world that grows",
-            "detail": "A young bird's view changes as it explores."
+            "detail": "A young bird's view changes as it explores.",
+            "picture": "bird"
           },
           "pictures": [
             "egg",
             "nest",
             "flight"
-          ]
+          ],
+          "visualExample": "A young bird's view changes as it explores."
         },
         {
           "title": "Perspective",
@@ -8640,15 +8739,16 @@
           "narration": "पर्सपेक्टिव का मतलब किसी चीज को देखने और समझने का नजरिया है। एक छोटे पक्षी का अनुभव एक बड़े इंसान के अनुभव से अलग होगा। वह जिन जगहों और चीजों से परिचित होता है, उनके आधार पर अपनी दुनिया के बारे में सोच सकता है। अपनी कल्पना में ऐसा दृश्य बनाओ जहां एक छोटा बच्चा सिर्फ अपनी गली पहचानता है और फिर शहर के दूसरे हिस्से के बारे में जानता है। नया अनुभव उसके पुराने विचार को बदल सकता है। पोएम पढ़ते समय पहचानो कि स्पीकर की समझ कब बदलती है और बदलाव का संकेत कहां मिलता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "bird",
             "main": "Perspective",
-            "detail": "Perspective is how a character sees the world."
+            "detail": "Perspective is how a character sees the world.",
+            "picture": "bird"
           },
           "pictures": [
             "nest",
             "landscape",
             "book"
-          ]
+          ],
+          "visualExample": "Perspective is how a character sees the world."
         },
         {
           "title": "From small to wider",
@@ -8658,15 +8758,16 @@
           "narration": "कविता में अंडे, घोंसले और बाहर की दुनिया से जुड़े व्यापक विचार आते हैं। यह क्रम हमें दिखाता है कि किसी जीव का अनुभव पहले सीमित और बाद में विस्तृत हो सकता है। एक अंडे के अंदर की जगह और खुले आसमान की तुलना सोचो। दोनों एक दूसरे से बहुत अलग हैं। पोएम के वास्तविक शब्द अपनी किताब में पढ़ना, क्योंकि हम यहां उसका पाठ नहीं दोहरा रहे। हम यह समझ रहे हैं कि कवि छोटे और बड़े स्थानों के जरिए बढ़ती समझ को कैसे व्यक्त कर सकता है। इसे सीखने और जिज्ञासा के विचार से जोड़कर देखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "bird",
             "main": "From small to wider",
-            "detail": "New places can change an earlier belief."
+            "detail": "New places can change an earlier belief.",
+            "picture": "bird"
           },
           "pictures": [
             "egg",
             "nest",
             "flight"
-          ]
+          ],
+          "visualExample": "New places can change an earlier belief."
         },
         {
           "title": "Imagery",
@@ -8676,15 +8777,16 @@
           "narration": "इमेजरी एक पोएटिक टेक्नीक है जिसमें शब्द हमारे मन में कोई तस्वीर, आवाज या अनुभव बना सकते हैं। जैसे हमारे बनाए हुए उदाहरण में कहें कि सुबह नीला आसमान खुला था और हल्की हवा चल रही थी। इसे पढ़कर मन में एक दृश्य बन सकता है। पक्षी की दुनिया से जुड़ी पोएम में भी स्थान और अनुभवों के वर्णन पर ध्यान देना उपयोगी होगा। कोई चित्र दिखना और कोई इमेजरी पढ़ना अलग चीजें हैं, लेकिन दोनों समझने में मदद कर सकते हैं। किताब में ऐसा वर्णन ढूंढो जिससे तुम्हें पक्षी की छोटी या बड़ी दुनिया महसूस होती है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "bird",
             "main": "Imagery",
-            "detail": "Imagery helps us picture a scene."
+            "detail": "Imagery helps us picture a scene.",
+            "picture": "bird"
           },
           "pictures": [
             "landscape",
             "bird",
             "book"
-          ]
+          ],
+          "visualExample": "Imagery helps us picture a scene."
         },
         {
           "title": "First-person voice",
@@ -8694,15 +8796,16 @@
           "narration": "फर्स्ट पर्सन वॉइस में कोई स्पीकर अपने अनुभव के बारे में मैं या मेरा जैसे शब्दों का उपयोग करके बता सकता है। इंग्लिश में आई, मी और माय इसके उदाहरण हैं। थर्ड पर्सन में हम ही, शी, या दे जैसे शब्दों से किसी और के अनुभव के बारे में बोल सकते हैं। जब पोएम किसी पक्षी के नजरिये से अनुभव दिखाती है, तो पाठक उसकी सोच के करीब पहुंच सकता है। अब अपनी किताब में स्पीकर को पहचानने वाले शब्द ढूंढो। उन शब्दों की मदद से बताओ कि अनुभव किसका है और पाठक उसे किस तरह जानता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "bird",
             "main": "First-person voice",
-            "detail": "First person uses I, me or my."
+            "detail": "First person uses I, me or my.",
+            "picture": "bird"
           },
           "pictures": [
             "bird",
             "book",
             "nest"
-          ]
+          ],
+          "visualExample": "First person uses I, me or my."
         },
         {
           "title": "Sequence",
@@ -8712,15 +8815,16 @@
           "narration": "सीक्वेंस का अर्थ है चीजों का क्रम। कई बार कविता में जगह और अनुभव बदलते हैं, जिससे हम शुरुआत, बीच और आगे होने वाले बदलाव का संबंध समझते हैं। एक नया उदाहरण लो। पहले तुम अपनी क्लास में एक पौधे को देखते हो, फिर स्कूल के गार्डन में जाते हो और आखिर में एक बड़े जंगल की तस्वीर देखते हो। इन अनुभवों का क्रम प्रकृति के बारे में तुम्हारी समझ बढ़ा सकता है। जब पोएम के अलग हिस्से पढ़ो, तो हर हिस्से में स्पीकर क्या देखता या समझता है, यह नोट करना। इससे कविता की प्रोग्रेशन समझ आएगी।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "bird",
             "main": "Sequence",
-            "detail": "Sequence means events in a meaningful order."
+            "detail": "Sequence means events in a meaningful order.",
+            "picture": "bird"
           },
           "pictures": [
             "egg",
             "nest",
             "landscape"
-          ]
+          ],
+          "visualExample": "Sequence means events in a meaningful order."
         },
         {
           "title": "Curiosity",
@@ -8730,15 +8834,16 @@
           "narration": "क्यूरियोसिटी का मतलब नई बात जानने की इच्छा। कोई चीज पहली बार दिखे तो सवाल उठना बिल्कुल सामान्य है। जैसे अगर आसमान में अलग रंग दिखाई दें तो तुम सोच सकते हो कि ये कब और क्यों दिखाई देते हैं। इसी तरह किसी कहानी या पोएम के कैरेक्टर की खोज उसके बारे में नई समझ दे सकती है। क्यूरियोसिटी का मतलब बिना सोचे किसी खतरे में जाना नहीं होता। सुरक्षित तरीके से देखना, पूछना और सीखना जरूरी है। पक्षी के अनुभव के संदर्भ में जिज्ञासा और दुनिया को जानने का आइडिया सोचो और बताओ कि यह पोएम की थीम से कैसे जुड़ता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "bird",
             "main": "Curiosity",
-            "detail": "Curiosity is the wish to know more."
+            "detail": "Curiosity is the wish to know more.",
+            "picture": "bird"
           },
           "pictures": [
             "flight",
             "landscape",
             "book"
-          ]
+          ],
+          "visualExample": "Curiosity is the wish to know more."
         },
         {
           "title": "Explain the theme",
@@ -8748,15 +8853,16 @@
           "narration": "इस पोएम का महत्वपूर्ण विचार यह हो सकता है कि अनुभव से हमारी समझ बढ़ती है। थीम बताते समय केवल लिख देना कि पोएम पक्षी के बारे में है, काफी नहीं होगा। वह तो विषय है। थीम में तुम बता सकते हो कि पक्षी की दुनिया के अनुभवों में बदलाव सीखने और बदलते नजरिये को दिखाता है। फिर अपनी किताब से किसी प्रासंगिक हिस्से का अर्थ अपने शब्दों में समझाओ। अगर तुम्हें कोई और उचित विचार दिखाई देता है तो उसका कारण भी लिख सकते हो। याद रखो कि कविता का पूरा पाठ कॉपी करने के बजाय अपनी समझ दिखाने पर ध्यान दो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "bird",
             "main": "Explain the theme",
-            "detail": "A theme is the broad idea of a poem."
+            "detail": "A theme is the broad idea of a poem.",
+            "picture": "bird"
           },
           "pictures": [
             "nest",
             "flight",
             "book"
-          ]
+          ],
+          "visualExample": "A theme is the broad idea of a poem."
         },
         {
           "title": "Practice: perspective",
@@ -8766,9 +8872,9 @@
           "narration": "यहां पर्सपेक्टिव बदलता है क्योंकि कैरेक्टर को नया अनुभव मिलता है। पहले वह केवल सीमित जगह से परिचित था। अब उसे उससे अलग जगह और चीजें दिखाई देती हैं। यदि एग्जाम में क्यों पूछा जाए तो यही कारण लिखना। एक ही शब्द का जवाब छोटा हो सकता है, लेकिन कारण जोड़ने पर उत्तर स्पष्ट होता है। यह जरूरी नहीं कि नए अनुभव से हर पुराना विचार पूरी तरह गलत हो जाए। कई बार हमारी पुरानी जानकारी के साथ नई जानकारी जुड़ती है और हमारी समझ ज्यादा विस्तृत बनती है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "bird",
             "main": "Practice: perspective",
-            "detail": "A new experience changes what we know."
+            "detail": "A new experience changes what we know.",
+            "picture": "bird"
           },
           "pictures": [
             "egg",
@@ -8784,7 +8890,8 @@
           "quiz": {
             "question": "What changes when a character encounters a wider world?",
             "answer": "Its perspective or understanding."
-          }
+          },
+          "visualExample": "A new experience changes what we know."
         },
         {
           "title": "Practice: imagery",
@@ -8794,9 +8901,9 @@
           "narration": "सही जवाब इमेजरी है। वर्णन हमें अपने मन में एक दृश्य बनाने में मदद करता है। इमेजरी सिर्फ देखने वाली तस्वीर तक सीमित नहीं है। कोई राइटर आवाज, खुशबू या दूसरे अनुभव का वर्णन भी कर सकता है। हमारे उदाहरण में नीले आसमान और धूप का वर्णन देखने से संबंधित है। अब अपनी किताब में ऐसे शब्द ढूंढो जो तुम्हें दृश्य का अनुभव देते हैं। उनके आगे लिखो कि वह कौन सा अनुभव पैदा करते हैं। इससे पोएम की भाषा के बारे में तुम्हारा उत्तर ज्यादा ठोस बनेगा।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "bird",
             "main": "Practice: imagery",
-            "detail": "Descriptive words create a mental picture."
+            "detail": "Descriptive words create a mental picture.",
+            "picture": "bird"
           },
           "pictures": [
             "landscape",
@@ -8812,7 +8919,8 @@
           "quiz": {
             "question": "Which device helps readers imagine a blue sky and sunlight?",
             "answer": "Imagery."
-          }
+          },
+          "visualExample": "Descriptive words create a mental picture."
         },
         {
           "title": "Practice: first person",
@@ -8822,9 +8930,9 @@
           "narration": "यह फर्स्ट पर्सन का उदाहरण है क्योंकि आई बोलने वाले के अपने अनुभव को दिखाता है। अब इसकी तुलना शी सीज अ ट्री से करो। यहां हम किसी दूसरे व्यक्ति के बारे में बात कर रहे हैं। इस फर्क को समझने से पोएम का स्पीकर पहचानना आसान होता है। एग्जाम में फर्स्ट पर्सन का केवल नाम नहीं, जरूरत पड़ने पर आई या माय जैसे प्रोनाउन का उल्लेख भी करो। ध्यान रखो कि फर्स्ट पर्सन वॉइस में लिखा हुआ हर अनुभव जरूरी नहीं कि पोएट की अपनी वास्तविक जीवन की घटना हो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "bird",
             "main": "Practice: first person",
-            "detail": "I and my indicate first person."
+            "detail": "I and my indicate first person.",
+            "picture": "bird"
           },
           "pictures": [
             "bird",
@@ -8840,7 +8948,8 @@
           "quiz": {
             "question": "Is 'I see a tree' first person or third person?",
             "answer": "First person."
-          }
+          },
+          "visualExample": "I and my indicate first person."
         },
         {
           "title": "Recap",
@@ -8850,15 +8959,16 @@
           "narration": "आज के लेसन के बाद अपनी कॉपी में एक छोटा डायग्राम बनाओ जिसमें अंडा, घोंसला और खुली दुनिया जैसे तीन विचार हों। हर भाग के नीचे अपने शब्दों में लिखो कि नई जगह का अनुभव किसी की समझ में क्या बदलाव ला सकता है। अब अपनी किताब में पोएम पढ़ो और उस क्रम की तुलना टेक्स्ट में दिए अनुभवों से करो। हमने पर्सपेक्टिव, इमेजरी, फर्स्ट पर्सन और थीम सीखी है। अगली कविता में इन्हीं सवालों का उपयोग करना। कौन बोल रहा है, क्या अनुभव है, शब्द क्या दिखाते हैं और बड़ा संदेश क्या है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "bird",
             "main": "Recap",
-            "detail": "Perspective, imagery, sequence and theme."
+            "detail": "Perspective, imagery, sequence and theme.",
+            "picture": "bird"
           },
           "pictures": [
             "egg",
             "nest",
             "flight"
-          ]
+          ],
+          "visualExample": "Perspective, imagery, sequence and theme."
         }
       ],
       "study": {
@@ -12933,7 +13043,7 @@
   },
   {
     "id": "class6-English-Vocabulary in context",
-    "key": "g06-auto-eng-19",
+    "key": "g06-ah-v2-eng-27",
     "grade": 6,
     "subject": "English",
     "chapter": "Vocabulary in context",
@@ -12950,9 +13060,9 @@
           "narration": "कई बार टेक्स्ट में कोई अनजान शब्द दिखता है। सीधे रुकने की बजाय उस पूरे वाक्य को पढ़ो। उससे पहले और बाद की बात भी देखो। हो सकता है लेखक ने अर्थ का संकेत दिया हो। कॉन्टेक्स्ट क्लू एक तरह का अनुमान लगाने का साधन है। अब स्क्रीन पर दिए छोटे उदाहरण को ध्यान से पढ़ो। पहले अपना अनुमान बनाओ कि उसमें कौन सी बात समझाई जा रही है। फिर अभी बताए हुए नियम से उसे मिलाओ। इस तुलना से परिभाषा का वास्तविक उपयोग समझ आता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Meaning from context",
-            "detail": "Use nearby words and sentences to infer meaning."
+            "detail": "Use nearby words and sentences to infer meaning.",
+            "picture": "book"
           },
           "pictures": [
             "magnify",
@@ -12969,9 +13079,9 @@
           "narration": "अ हैबिटैट, ऑर नैचरल होम, इज व्हेयर एन एनिमल लिव्ज। यहां ऑर नैचरल होम हैबिटैट का अर्थ समझाता है। कॉमा के अंदर दिया विवरण या इज जैसे शब्द परिभाषा का संकेत दे सकते हैं। लेकिन हर कॉमा परिभाषा नहीं बताता। अपने नोटबुक में दो अलग उदाहरण लिखकर उनके बीच का फर्क बताओ। सिर्फ शब्द की पहचान नहीं, उसकी वजह भी लिखने की कोशिश करो। यदि उदाहरण बदल जाए तो जांचो कि वही नियम उस नए वाक्य में सही बैठता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Definition clues",
-            "detail": "A writer may explain a word directly in the same sentence."
+            "detail": "A writer may explain a word directly in the same sentence.",
+            "picture": "book"
           },
           "pictures": [
             "word-web",
@@ -12988,9 +13098,9 @@
           "narration": "अनलाइक हर नॉइजी ब्रदर, मीरा वॉज क्वाइट। अनलाइक विरोध का संकेत है। नॉइजी और क्वाइट एक दूसरे से अलग व्यवहार बताते हैं। बट, हाउएवर और अनलाइक जैसे शब्दों से समझ सकते हो कि लेखक कोई अंतर बता रहा है। बाकी वाक्य को भी पढ़ना जरूरी है। एक मिनट के लिए सोचो कि तुम्हें यह बात किसी छोटे विद्यार्थी को समझानी है। लंबी परिभाषा की जगह सरल उदाहरण चुनो और बताओ कि कौन सी बात उसे सही बनाती है। अपने उदाहरण को स्क्रीन के उदाहरण से मिलाकर देखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Contrast clues",
-            "detail": "Opposite ideas can reveal meaning."
+            "detail": "Opposite ideas can reveal meaning.",
+            "picture": "book"
           },
           "pictures": [
             "book",
@@ -13007,9 +13117,9 @@
           "narration": "फ्रूट्स सच ऐज ऑरेंजेज एंड लेमन्स आर सिट्रस फ्रूट्स। यहां ऑरेंज और लेमन उदाहरण हैं। सच ऐज या फॉर एग्जांपल के बाद उदाहरण आ सकते हैं। उनसे अनजान कैटेगरी का सामान्य अर्थ समझ सकते हैं। सटीक परिभाषा बाद में डिक्शनरी से जांचो। इस उदाहरण को पढ़ते हुए पहले पूरे वाक्य का अर्थ समझो। फिर जरूरी शब्दों या हिस्सों पर ध्यान दो। कोई छोटा बदलाव करने पर अर्थ या व्याकरण बदलता है या नहीं, यह जांचने से तुम्हारी समझ और मजबूत होगी।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Example clues",
-            "detail": "Examples can help identify a category."
+            "detail": "Examples can help identify a category.",
+            "picture": "book"
           },
           "pictures": [
             "magnify",
@@ -13026,9 +13136,9 @@
           "narration": "द फ्रैजाइल ग्लास ब्रोक व्हेन इट फेल। यहां फ्रैजाइल की परिभाषा सीधे नहीं दी गई। लेकिन कांच के आसानी से टूटने का संकेत है। अनुमान लगा सकते हैं कि फ्रैजाइल का अर्थ आसानी से टूटने वाला है। फिर शब्दकोश में अर्थ की पुष्टि करो। अब अपने आसपास से मिलता हुआ एक नया वाक्य या स्थिति सोचो। उसे पहले बताए नियम से जांचो। किताब के उदाहरण को केवल याद कर लेने की बजाय अपने बनाए उदाहरण के साथ प्रयोग करना अधिक उपयोगी होता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Inference clues",
-            "detail": "Sometimes the meaning is implied rather than stated."
+            "detail": "Sometimes the meaning is implied rather than stated.",
+            "picture": "book"
           },
           "pictures": [
             "word-web",
@@ -13045,9 +13155,9 @@
           "narration": "बैंक शब्द नदी के किनारे या पैसे रखने वाली संस्था के लिए आ सकता है। दे सैट ऑन द रिवर बैंक में नदी का किनारा अर्थ है। शी डिपॉजिटेड मनी इन द बैंक में वित्तीय संस्था अर्थ है। एक अनुवाद हर जगह सही नहीं होगा। इस अवधारणा का उपयोग करते समय अक्सर दो विकल्प सही जैसे लग सकते हैं। पहले वाक्य का उद्देश्य और संदर्भ समझो। फिर सबसे उपयुक्त विकल्प चुनकर उसकी वजह बताओ। सही उत्तर के साथ स्पष्ट कारण रखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Multiple meanings",
-            "detail": "The same word may have different meanings in different contexts."
+            "detail": "The same word may have different meanings in different contexts.",
+            "picture": "book"
           },
           "pictures": [
             "book",
@@ -13064,9 +13174,9 @@
           "narration": "अगर किसी शब्द का अनुमान लगाया है तो उसी जगह आसान अर्थ रखकर वाक्य फिर पढ़ो। फ्रैजाइल ग्लास की जगह ईजिली ब्रोकन ग्लास सोच सकते हो। अर्थ फिट बैठता है। अगर वाक्य अजीब लगे तो अनुमान बदलो या अन्य संकेत देखो। स्क्रीन के उदाहरण को नोटबुक में लिखने के बाद उसमें एक छोटा बदलाव करके नया उदाहरण बनाओ। ध्यान दो कि नया उदाहरण पहले जैसा नियम दिखाता है या अलग अवधारणा। यदि गलती आए तो मूल नियम दोबारा पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Substitution check",
-            "detail": "Replace the unknown word with your guessed meaning and reread."
+            "detail": "Replace the unknown word with your guessed meaning and reread.",
+            "picture": "book"
           },
           "pictures": [
             "magnify",
@@ -13083,9 +13193,9 @@
           "narration": "डिक्शनरी खोलने पर शब्द के कई मीनिंग मिल सकते हैं। सबसे पहला अर्थ हमेशा सही नहीं होता। अपने वाक्य से मिलाकर सही मीनिंग चुनो। पार्ट ऑफ स्पीच, उदाहरण और उच्चारण भी देख सकते हो। इस तरह अनुमान और पुष्टि दोनों काम आते हैं। अब आज की इस स्किल का एक छोटा चेक करो। बिना स्क्रीन देखे अपने शब्दों में नियम समझाने की कोशिश करो। फिर स्क्रीन पर वापस देखकर जांचो कि कोई जरूरी बात छूट गई है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Dictionary confirmation",
-            "detail": "Check the relevant definition and example."
+            "detail": "Check the relevant definition and example.",
+            "picture": "book"
           },
           "pictures": [
             "word-web",
@@ -13102,9 +13212,9 @@
           "narration": "एक नया उदाहरण सुनो। मीरा वॉज रेलक्टंट टू स्पीक इन क्लास। शी डिड नॉट वॉन्ट टू आंसर एट फर्स्ट। बट हर फ्रेंड एन्करेज्ड हर। दूसरे वाक्य में संकेत है कि शुरू में मीरा जवाब नहीं देना चाहती थी। इसलिए रेलक्टंट का अर्थ किसी काम के लिए तैयार या इच्छुक न होना हो सकता है। बट के बाद स्थिति में बदलाव है। एन्करेज्ड का अर्थ हिम्मत देना समझ सकते हो। अब दोनों अनुमान नोट करो और पाठ के संकेतों को उनके साथ लिखो। केवल अर्थ याद करने के बजाय बताओ कि वह अर्थ क्यों सही बैठता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Read a mini passage",
-            "detail": "Use clues in an original paragraph about a library."
+            "detail": "Use clues in an original paragraph about a library.",
+            "picture": "book"
           },
           "pictures": [
             "magnify",
@@ -13121,9 +13231,9 @@
           "narration": "ईजिली ब्रोकन, यानी जो आसानी से टूट जाए। संकेत कप का आसानी से टूटना है। इस अर्थ को वाक्य में रखकर जांच सकते हो। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Practice 1",
-            "detail": "Easily broken."
+            "detail": "Easily broken.",
+            "picture": "book"
           },
           "pictures": [
             "magnify",
@@ -13139,7 +13249,8 @@
           "quiz": {
             "question": "Meaning of fragile in 'The fragile cup broke easily'?",
             "answer": "Easily broken."
-          }
+          },
+          "visualExample": "Easily broken."
         },
         {
           "title": "Practice 2",
@@ -13149,9 +13260,9 @@
           "narration": "नदी का किनारा। रिवर शब्द स्पष्ट संकेत देता है। यहां पैसे की संस्था का अर्थ नहीं बैठेगा। संदर्भ के अनुसार सही अर्थ चुनना है। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Practice 2",
-            "detail": "The edge of the river."
+            "detail": "The edge of the river.",
+            "picture": "book"
           },
           "pictures": [
             "magnify",
@@ -13167,7 +13278,8 @@
           "quiz": {
             "question": "Meaning of bank in 'They sat by the river bank'?",
             "answer": "The edge of the river."
-          }
+          },
+          "visualExample": "The edge of the river."
         },
         {
           "title": "Practice 3",
@@ -13177,9 +13289,9 @@
           "narration": "कॉन्ट्रास्ट क्लू। अनलाइक दो चीजों का अंतर बताता है। दूसरे हिस्से के अर्थ से अनजान शब्द को समझने में मदद मिल सकती है। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Practice 3",
-            "detail": "A contrast clue."
+            "detail": "A contrast clue.",
+            "picture": "book"
           },
           "pictures": [
             "magnify",
@@ -13195,7 +13307,8 @@
           "quiz": {
             "question": "Which clue is 'unlike'?",
             "answer": "A contrast clue."
-          }
+          },
+          "visualExample": "A contrast clue."
         },
         {
           "title": "Practice 4",
@@ -13205,9 +13318,9 @@
           "narration": "आसान अर्थ को उसी वाक्य में रखकर पढ़ो। फिर डिक्शनरी में उपयुक्त उदाहरण और अर्थ से मिलाओ। ऐसा करने से गलत अनुमान सुधार सकते हैं। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Practice 4",
-            "detail": "Reread with the guessed meaning and check a dictionary."
+            "detail": "Reread with the guessed meaning and check a dictionary.",
+            "picture": "book"
           },
           "pictures": [
             "magnify",
@@ -13223,7 +13336,8 @@
           "quiz": {
             "question": "How do you verify a guessed word meaning?",
             "answer": "Reread with the guessed meaning and check a dictionary."
-          }
+          },
+          "visualExample": "Reread with the guessed meaning and check a dictionary."
         },
         {
           "title": "Recap and revision",
@@ -13233,9 +13347,9 @@
           "narration": "अब पूरे लेसन का छोटा रिवीजन करो। स्क्रीन पर दिख रहे मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के लिए एक अपना उदाहरण बनाओ और बताओ कि वह उस नियम से कैसे जुड़ा है। आज के नोट्स में मुश्किल शब्दों के अर्थ भी लिखो। प्रैक्टिस सवाल हल करके अपने मुकाबले में खुद की समझ बढ़ाओ। यदि कोई जवाब गलत हुआ है तो सिर्फ सही उत्तर मत रटो, उसका कारण समझो। फिर अपने स्कूल की निर्धारित किताब से संबंधित अभ्यास पढ़कर उन्हें हल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "book",
             "main": "Revision checklist",
-            "detail": "Recall • Apply • Check"
+            "detail": "Recall • Apply • Check",
+            "picture": "book"
           },
           "pictures": [
             "magnify",
@@ -17417,7 +17531,7 @@
   },
   {
     "id": "class6-Science-Exploring Magnets",
-    "key": "g06-auto-sci-03",
+    "key": "g06-ah-v2-sci-11",
     "grade": 6,
     "subject": "Science",
     "chapter": "Exploring Magnets",
@@ -17434,9 +17548,9 @@
           "narration": "मैग्नेट ऐसी वस्तु है जो कुछ पदार्थों को आकर्षित कर सकती है। आयरन इसके सामान्य उदाहरणों में से एक है। हर मेटल मैग्नेट की तरफ एक जैसा नहीं खिंचता। लकड़ी और कागज सामान्य मैग्नेट से आकर्षित नहीं होते। पदार्थ पहचानने के लिए सुरक्षित उदाहरण और शिक्षक की मदद उपयोगी है। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "magnet",
             "main": "Magnetic attraction",
-            "detail": "Magnets attract certain materials, not every metal."
+            "detail": "Magnets attract certain materials, not every metal.",
+            "picture": "magnet"
           },
           "pictures": [
             "magnet",
@@ -17453,9 +17567,9 @@
           "narration": "मैग्नेटिक और नॉन मैग्नेटिक का फर्क टेस्ट के संदर्भ में देख सकते हैं। अगर कोई चीज साधारण मैग्नेट से स्पष्ट रूप से खिंचती है तो उसे इस गतिविधि में मैग्नेटिक कह सकते हैं। एल्युमिनियम जैसे पदार्थ साधारण टेस्ट में आयरन जैसा व्यवहार नहीं करते। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "magnet",
             "main": "Magnetic and nonmagnetic",
-            "detail": "Classify materials by their response to a magnet."
+            "detail": "Classify materials by their response to a magnet.",
+            "picture": "magnet"
           },
           "pictures": [
             "poles",
@@ -17472,9 +17586,9 @@
           "narration": "बार मैग्नेट के दो छोर को नॉर्थ पोल और साउथ पोल कहते हैं। कई मैग्नेट में आकर्षण छोर के पास मजबूत महसूस हो सकता है। पोल के नाम पृथ्वी की दिशाओं से जुड़े हैं। मैग्नेट के अंदर केवल एक पोल अलग कर पाना साधारण तरीके से संभव नहीं है। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "magnet",
             "main": "Magnet poles",
-            "detail": "A typical bar magnet has north and south poles."
+            "detail": "A typical bar magnet has north and south poles.",
+            "picture": "magnet"
           },
           "pictures": [
             "compass",
@@ -17491,9 +17605,9 @@
           "narration": "दो मैग्नेट के नॉर्थ पोल पास लाने पर वे एक दूसरे को दूर धकेल सकते हैं। नॉर्थ और साउथ पास लाने पर आकर्षण होता है। समान पोल रिपेल और अलग पोल अट्रैक्ट करते हैं। मैग्नेट को छोटे बच्चों और इलेक्ट्रॉनिक या मेडिकल उपकरणों के पास मत ले जाओ। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "magnet",
             "main": "Attraction and repulsion",
-            "detail": "Like poles repel; unlike poles attract."
+            "detail": "Like poles repel; unlike poles attract.",
+            "picture": "magnet"
           },
           "pictures": [
             "magnet",
@@ -17510,9 +17624,9 @@
           "narration": "कम्पस में छोटी मैग्नेटिक नीडल होती है जो घूम सकती है। पृथ्वी के मैग्नेटिक फील्ड के कारण वह लगभग नॉर्थ साउथ दिशा में रहती है। पास के मैग्नेट या धातु का असर रीडिंग पर पड़ सकता है। शिक्षक के साथ कम्पस का सुरक्षित निरीक्षण करो। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "magnet",
             "main": "Direction and compass",
-            "detail": "A freely turning magnet aligns approximately north–south."
+            "detail": "A freely turning magnet aligns approximately north–south.",
+            "picture": "magnet"
           },
           "pictures": [
             "poles",
@@ -17529,9 +17643,9 @@
           "narration": "मैग्नेट किसी आयरन की चीज को बिना छुए भी खींच सकता है, अगर दूरी और मैग्नेट की ताकत उपयुक्त हो। जैसे दूरी बढ़ती है, साधारण स्थिति में आकर्षण का प्रभाव कम हो सकता है। हर मैग्नेट की ताकत और हर वस्तु की प्रतिक्रिया समान नहीं होती। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "magnet",
             "main": "Magnetic force at a distance",
-            "detail": "Magnetic effects can occur without direct contact."
+            "detail": "Magnetic effects can occur without direct contact.",
+            "picture": "magnet"
           },
           "pictures": [
             "compass",
@@ -17548,9 +17662,9 @@
           "narration": "कम्पस, कुछ दरवाजों के क्लोजर और स्पीकर जैसे उपकरणों में अलग तरीकों से मैग्नेट उपयोग होते हैं। यह मत मानो कि कोई भी मैग्नेट किसी भी मशीन में इस्तेमाल कर सकते हैं। डिजाइन और सुरक्षा के हिसाब से सही मैग्नेट चाहिए। डिवाइस खोलकर प्रयोग मत करो। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "magnet",
             "main": "Uses of magnets",
-            "detail": "Magnets are used in compasses, closures and many devices."
+            "detail": "Magnets are used in compasses, closures and many devices.",
+            "picture": "magnet"
           },
           "pictures": [
             "magnet",
@@ -17567,9 +17681,9 @@
           "narration": "मैग्नेट का प्रयोग शिक्षक के साथ रहकर करो। छोटे मजबूत मैग्नेट निगलना बहुत खतरनाक हो सकता है। इन्हें मुंह में न डालो और छोटे बच्चों से दूर रखो। बड़े सुरक्षित मैग्नेट के साथ पोल की दिशा और पदार्थ की प्रतिक्रिया का रिकॉर्ड बनाना सीख सकते हैं। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "magnet",
             "main": "Safe investigation",
-            "detail": "Use classroom-safe magnets and avoid small loose magnets."
+            "detail": "Use classroom-safe magnets and avoid small loose magnets.",
+            "picture": "magnet"
           },
           "pictures": [
             "poles",
@@ -17586,9 +17700,9 @@
           "narration": "शिक्षक ने क्लास में कुछ सुरक्षित वस्तुओं की तस्वीरें दीं, जैसे लोहे की पेपर क्लिप, लकड़ी का टुकड़ा और कागज। पहले अंदाजा लगाते हैं कि इनमें से कौन साधारण मैग्नेट से आकर्षित हो सकता है। लोहे की क्लिप के लिए हां और लकड़ी तथा कागज के लिए नहीं का अनुमान है। फिर शिक्षक की निगरानी में वास्तविक वस्तुओं की तुलना की जा सकती है। नतीजे लिखो और अनुमान से मिलाओ। यदि कोई वस्तु दिखने में मेटल है लेकिन खिंचती नहीं, तो तुरंत मैग्नेट खराब मत मानो। हर मेटल की मैग्नेटिक प्रतिक्रिया एक जैसी नहीं होती।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "magnet",
             "main": "A material comparison",
-            "detail": "Predict, compare and record using safe classroom objects."
+            "detail": "Predict, compare and record using safe classroom objects.",
+            "picture": "magnet"
           },
           "pictures": [
             "magnet",
@@ -17605,9 +17719,9 @@
           "narration": "नहीं। आयरन सामान्य तौर पर स्पष्ट आकर्षण दिखाता है लेकिन कई दूसरे मेटल वैसा व्यवहार नहीं करते। टेस्ट में निष्कर्ष वस्तु के पदार्थ पर निर्भर करता है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "magnet",
             "main": "Practice 1",
-            "detail": "No; iron is a familiar strongly attracted example."
+            "detail": "No; iron is a familiar strongly attracted example.",
+            "picture": "magnet"
           },
           "pictures": [
             "magnet",
@@ -17623,7 +17737,8 @@
           "quiz": {
             "question": "Do all metals stick to an ordinary magnet?",
             "answer": "No; iron is a familiar strongly attracted example."
-          }
+          },
+          "visualExample": "No; iron is a familiar strongly attracted example."
         },
         {
           "title": "Practice 2",
@@ -17633,9 +17748,9 @@
           "narration": "वे रिपेल करते हैं, यानी एक दूसरे से दूर जाने की प्रवृत्ति दिखाते हैं। नॉर्थ और साउथ अलग पोल हैं, उनमें आकर्षण हो सकता है। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "magnet",
             "main": "Practice 2",
-            "detail": "They repel."
+            "detail": "They repel.",
+            "picture": "magnet"
           },
           "pictures": [
             "magnet",
@@ -17651,7 +17766,8 @@
           "quiz": {
             "question": "What happens when two north poles approach?",
             "answer": "They repel."
-          }
+          },
+          "visualExample": "They repel."
         },
         {
           "title": "Practice 3",
@@ -17661,9 +17777,9 @@
           "narration": "कम्पस। नीडल पृथ्वी के मैग्नेटिक फील्ड में लगभग नॉर्थ साउथ की दिशा में व्यवस्थित होती है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "magnet",
             "main": "Practice 3",
-            "detail": "A compass."
+            "detail": "A compass.",
+            "picture": "magnet"
           },
           "pictures": [
             "magnet",
@@ -17679,7 +17795,8 @@
           "quiz": {
             "question": "What device uses a freely turning magnetic needle?",
             "answer": "A compass."
-          }
+          },
+          "visualExample": "A compass."
         },
         {
           "title": "Practice 4",
@@ -17689,9 +17806,9 @@
           "narration": "हां, उचित दूरी पर मैग्नेट किसी मैग्नेटिक पदार्थ पर असर डाल सकता है। असर दूरी और मैग्नेट पर निर्भर करता है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "magnet",
             "main": "Practice 4",
-            "detail": "Yes, over an appropriate distance."
+            "detail": "Yes, over an appropriate distance.",
+            "picture": "magnet"
           },
           "pictures": [
             "magnet",
@@ -17707,7 +17824,8 @@
           "quiz": {
             "question": "Can magnetic force act without contact?",
             "answer": "Yes, over an appropriate distance."
-          }
+          },
+          "visualExample": "Yes, over an appropriate distance."
         },
         {
           "title": "Recap and revision",
@@ -17717,9 +17835,9 @@
           "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "magnet",
             "main": "Revision checklist",
-            "detail": "Recall • Explain • Check"
+            "detail": "Recall • Explain • Check",
+            "picture": "magnet"
           },
           "pictures": [
             "magnet",
@@ -26201,12 +26319,12 @@
   },
   {
     "id": "NCERT/CBSE::6::Mathematics::fractions::part1",
-    "key": "g06-auto-math-07",
+    "key": "g06-ah-v2-math-07",
     "grade": 6,
     "subject": "Mathematics",
     "chapter": "Fractions",
     "topic": "Fractions — Part 1: Equal parts and types",
-    "targetSeconds": 420,
+    "targetSeconds": 660,
     "story": {
       "title": "Fractions — Part 1: Equal parts and types",
       "scenes": [
@@ -26230,6 +26348,46 @@
           "visualExample": "3/4: three of four equal parts"
         },
         {
+          "title": "Worked example 1A",
+          "points": [
+            "Shade 2 of 5 equal parts",
+            "2/5"
+          ],
+          "narration": "एक ही पूरे को पाँच बराबर हिस्सों में बाँटो। उनमें से दो हिस्से रंगो। नीचे वाली संख्या पूरे के बराबर हिस्से बताती है और ऊपर वाली संख्या चुने हुए हिस्से। इसलिए फ्रैक्शन दो बटा पाँच है। अलग आकार के हिस्से हों तो पहले उन्हें बराबर बनाना जरूरी है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Shade 2 of 5 equal parts",
+            "detail": "2/5"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Shade 2 of 5 equal parts → 2/5"
+        },
+        {
+          "title": "Worked example 1B",
+          "points": [
+            "Shade 2 of 6 equal parts",
+            "2/6"
+          ],
+          "narration": "एक ही पूरे को छह बराबर हिस्सों में बाँटो। उनमें से दो हिस्से रंगो। नीचे वाली संख्या पूरे के बराबर हिस्से बताती है और ऊपर वाली संख्या चुने हुए हिस्से। इसलिए फ्रैक्शन दो बटा छह है। अलग आकार के हिस्से हों तो पहले उन्हें बराबर बनाना जरूरी है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Shade 2 of 6 equal parts",
+            "detail": "2/6"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Shade 2 of 6 equal parts → 2/6"
+        },
+        {
           "title": "Numerator and denominator",
           "points": [
             "3/4: numerator 3, denominator 4"
@@ -26247,6 +26405,46 @@
             "pencil"
           ],
           "visualExample": "3/4: numerator 3, denominator 4"
+        },
+        {
+          "title": "Worked example 2A",
+          "points": [
+            "Shade 3 of 5 equal parts",
+            "3/5"
+          ],
+          "narration": "एक ही पूरे को पाँच बराबर हिस्सों में बाँटो। उनमें से तीन हिस्से रंगो। नीचे वाली संख्या पूरे के बराबर हिस्से बताती है और ऊपर वाली संख्या चुने हुए हिस्से। इसलिए फ्रैक्शन तीन बटा पाँच है। अलग आकार के हिस्से हों तो पहले उन्हें बराबर बनाना जरूरी है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Shade 3 of 5 equal parts",
+            "detail": "3/5"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Shade 3 of 5 equal parts → 3/5"
+        },
+        {
+          "title": "Worked example 2B",
+          "points": [
+            "Shade 3 of 6 equal parts",
+            "3/6"
+          ],
+          "narration": "एक ही पूरे को छह बराबर हिस्सों में बाँटो। उनमें से तीन हिस्से रंगो। नीचे वाली संख्या पूरे के बराबर हिस्से बताती है और ऊपर वाली संख्या चुने हुए हिस्से। इसलिए फ्रैक्शन तीन बटा छह है। अलग आकार के हिस्से हों तो पहले उन्हें बराबर बनाना जरूरी है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Shade 3 of 6 equal parts",
+            "detail": "3/6"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Shade 3 of 6 equal parts → 3/6"
         },
         {
           "title": "Proper and improper",
@@ -26268,6 +26466,46 @@
           "visualExample": "2/5 < 1; 7/5 > 1"
         },
         {
+          "title": "Worked example 3A",
+          "points": [
+            "9/5 proper?",
+            "Improper"
+          ],
+          "narration": "न्यूमरेटर डिनॉमिनेटर से बड़ा है। एक पूरे में पाँच हिस्से हैं और हमारे पास नौ हिस्से हैं। इसलिए एक पूरे से अधिक मात्रा है। इसे इम्प्रॉपर फ्रैक्शन कहते हैं। इसका अर्थ गलत फ्रैक्शन नहीं है, यह बस एक प्रकार है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "9/5 proper?",
+            "detail": "Improper"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "9/5 proper? → Improper"
+        },
+        {
+          "title": "Worked example 3B",
+          "points": [
+            "10/6 proper?",
+            "Improper"
+          ],
+          "narration": "न्यूमरेटर डिनॉमिनेटर से बड़ा है। एक पूरे में छह हिस्से हैं और हमारे पास दस हिस्से हैं। इसलिए एक पूरे से अधिक मात्रा है। इसे इम्प्रॉपर फ्रैक्शन कहते हैं। इसका अर्थ गलत फ्रैक्शन नहीं है, यह बस एक प्रकार है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "10/6 proper?",
+            "detail": "Improper"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "10/6 proper? → Improper"
+        },
+        {
           "title": "Mixed numbers",
           "points": [
             "7/5 = 1 2/5"
@@ -26285,6 +26523,46 @@
             "pencil"
           ],
           "visualExample": "7/5 = 1 2/5"
+        },
+        {
+          "title": "Worked example 4A",
+          "points": [
+            "7/5 mixed number",
+            "1 2/5"
+          ],
+          "narration": "पहले पूरे हिस्से निकालो। पाँच हिस्से एक पूरा बनाते हैं। सात में से पाँच हटाने पर दो हिस्से बचते हैं। इसलिए एक पूरा और दो बटा पाँच है। वापस इम्प्रॉपर फॉर्म में बदलकर जांच कर सकते हो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "7/5 mixed number",
+            "detail": "1 2/5"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "7/5 mixed number → 1 2/5"
+        },
+        {
+          "title": "Worked example 4B",
+          "points": [
+            "8/6 mixed number",
+            "1 2/6"
+          ],
+          "narration": "पहले पूरे हिस्से निकालो। छह हिस्से एक पूरा बनाते हैं। आठ में से छह हटाने पर दो हिस्से बचते हैं। इसलिए एक पूरा और दो बटा छह है। वापस इम्प्रॉपर फॉर्म में बदलकर जांच कर सकते हो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "8/6 mixed number",
+            "detail": "1 2/6"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "8/6 mixed number → 1 2/6"
         },
         {
           "title": "Whole and zero",
@@ -26306,6 +26584,46 @@
           "visualExample": "4/4 = 1; 0/4 = 0"
         },
         {
+          "title": "Worked example 5A",
+          "points": [
+            "5/5 & 0/5",
+            "1 & 0"
+          ],
+          "narration": "जब सारे बराबर हिस्से लिए जाते हैं, तो न्यूमरेटर और डिनॉमिनेटर बराबर होते हैं। मात्रा एक पूरा है। कोई भी हिस्सा न लेने पर न्यूमरेटर शून्य होगा और मात्रा शून्य। डिनॉमिनेटर में शून्य नहीं रखते क्योंकि पूरे को शून्य हिस्सों में नहीं बाँट सकते।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "5/5 & 0/5",
+            "detail": "1 & 0"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "5/5 & 0/5 → 1 & 0"
+        },
+        {
+          "title": "Worked example 5B",
+          "points": [
+            "6/6 & 0/6",
+            "1 & 0"
+          ],
+          "narration": "जब सारे बराबर हिस्से लिए जाते हैं, तो न्यूमरेटर और डिनॉमिनेटर बराबर होते हैं। मात्रा एक पूरा है। कोई भी हिस्सा न लेने पर न्यूमरेटर शून्य होगा और मात्रा शून्य। डिनॉमिनेटर में शून्य नहीं रखते क्योंकि पूरे को शून्य हिस्सों में नहीं बाँट सकते।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "6/6 & 0/6",
+            "detail": "1 & 0"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "6/6 & 0/6 → 1 & 0"
+        },
+        {
           "title": "Represent in different ways",
           "points": [
             "2/3: draw 3 equal boxes; shade 2"
@@ -26323,6 +26641,46 @@
             "pencil"
           ],
           "visualExample": "2/3: draw 3 equal boxes; shade 2"
+        },
+        {
+          "title": "Worked example 6A",
+          "points": [
+            "Shade 4 of 5 equal parts",
+            "4/5"
+          ],
+          "narration": "एक ही पूरे को पाँच बराबर हिस्सों में बाँटो। उनमें से चार हिस्से रंगो। नीचे वाली संख्या पूरे के बराबर हिस्से बताती है और ऊपर वाली संख्या चुने हुए हिस्से। इसलिए फ्रैक्शन चार बटा पाँच है। अलग आकार के हिस्से हों तो पहले उन्हें बराबर बनाना जरूरी है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Shade 4 of 5 equal parts",
+            "detail": "4/5"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Shade 4 of 5 equal parts → 4/5"
+        },
+        {
+          "title": "Worked example 6B",
+          "points": [
+            "Shade 4 of 6 equal parts",
+            "4/6"
+          ],
+          "narration": "एक ही पूरे को छह बराबर हिस्सों में बाँटो। उनमें से चार हिस्से रंगो। नीचे वाली संख्या पूरे के बराबर हिस्से बताती है और ऊपर वाली संख्या चुने हुए हिस्से। इसलिए फ्रैक्शन चार बटा छह है। अलग आकार के हिस्से हों तो पहले उन्हें बराबर बनाना जरूरी है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Shade 4 of 6 equal parts",
+            "detail": "4/6"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Shade 4 of 6 equal parts → 4/6"
         },
         {
           "title": "Practice 1",
@@ -26473,6 +26831,162 @@
             "answer": "No",
             "answerHindi": "जीरो बराबर हिस्सों में विभाजन परिभाषित नहीं है।"
           }
+        },
+        {
+          "title": "Challenge 1",
+          "points": [
+            "Shade 2 of 7 equal parts",
+            "2/7"
+          ],
+          "narration": "एक ही पूरे को सात बराबर हिस्सों में बाँटो। उनमें से दो हिस्से रंगो। नीचे वाली संख्या पूरे के बराबर हिस्से बताती है और ऊपर वाली संख्या चुने हुए हिस्से। इसलिए फ्रैक्शन दो बटा सात है। अलग आकार के हिस्से हों तो पहले उन्हें बराबर बनाना जरूरी है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Shade 2 of 7 equal parts",
+            "detail": "2/7"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Shade 2 of 7 equal parts → 2/7",
+          "exercise": {
+            "prompt": "Shade 2 of 7 equal parts",
+            "answer": "2/7",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "एक ही पूरे को सात बराबर हिस्सों में बाँटो। उनमें से दो हिस्से रंगो। नीचे वाली संख्या पूरे के बराबर हिस्से बताती है और ऊपर वाली संख्या चुने हुए हिस्से। इसलिए फ्रैक्शन दो बटा सात है। अलग आकार के हिस्से हों तो पहले उन्हें बराबर बनाना जरूरी है।"
+          }
+        },
+        {
+          "title": "Challenge 2",
+          "points": [
+            "Shade 3 of 7 equal parts",
+            "3/7"
+          ],
+          "narration": "एक ही पूरे को सात बराबर हिस्सों में बाँटो। उनमें से तीन हिस्से रंगो। नीचे वाली संख्या पूरे के बराबर हिस्से बताती है और ऊपर वाली संख्या चुने हुए हिस्से। इसलिए फ्रैक्शन तीन बटा सात है। अलग आकार के हिस्से हों तो पहले उन्हें बराबर बनाना जरूरी है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Shade 3 of 7 equal parts",
+            "detail": "3/7"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Shade 3 of 7 equal parts → 3/7",
+          "exercise": {
+            "prompt": "Shade 3 of 7 equal parts",
+            "answer": "3/7",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "एक ही पूरे को सात बराबर हिस्सों में बाँटो। उनमें से तीन हिस्से रंगो। नीचे वाली संख्या पूरे के बराबर हिस्से बताती है और ऊपर वाली संख्या चुने हुए हिस्से। इसलिए फ्रैक्शन तीन बटा सात है। अलग आकार के हिस्से हों तो पहले उन्हें बराबर बनाना जरूरी है।"
+          }
+        },
+        {
+          "title": "Challenge 3",
+          "points": [
+            "11/7 proper?",
+            "Improper"
+          ],
+          "narration": "न्यूमरेटर डिनॉमिनेटर से बड़ा है। एक पूरे में सात हिस्से हैं और हमारे पास ग्यारह हिस्से हैं। इसलिए एक पूरे से अधिक मात्रा है। इसे इम्प्रॉपर फ्रैक्शन कहते हैं। इसका अर्थ गलत फ्रैक्शन नहीं है, यह बस एक प्रकार है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "11/7 proper?",
+            "detail": "Improper"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "11/7 proper? → Improper",
+          "exercise": {
+            "prompt": "11/7 proper?",
+            "answer": "Improper",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "न्यूमरेटर डिनॉमिनेटर से बड़ा है। एक पूरे में सात हिस्से हैं और हमारे पास ग्यारह हिस्से हैं। इसलिए एक पूरे से अधिक मात्रा है। इसे इम्प्रॉपर फ्रैक्शन कहते हैं। इसका अर्थ गलत फ्रैक्शन नहीं है, यह बस एक प्रकार है।"
+          }
+        },
+        {
+          "title": "Challenge 4",
+          "points": [
+            "9/7 mixed number",
+            "1 2/7"
+          ],
+          "narration": "पहले पूरे हिस्से निकालो। सात हिस्से एक पूरा बनाते हैं। नौ में से सात हटाने पर दो हिस्से बचते हैं। इसलिए एक पूरा और दो बटा सात है। वापस इम्प्रॉपर फॉर्म में बदलकर जांच कर सकते हो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "9/7 mixed number",
+            "detail": "1 2/7"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "9/7 mixed number → 1 2/7",
+          "exercise": {
+            "prompt": "9/7 mixed number",
+            "answer": "1 2/7",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "पहले पूरे हिस्से निकालो। सात हिस्से एक पूरा बनाते हैं। नौ में से सात हटाने पर दो हिस्से बचते हैं। इसलिए एक पूरा और दो बटा सात है। वापस इम्प्रॉपर फॉर्म में बदलकर जांच कर सकते हो।"
+          }
+        },
+        {
+          "title": "Challenge 5",
+          "points": [
+            "7/7 & 0/7",
+            "1 & 0"
+          ],
+          "narration": "जब सारे बराबर हिस्से लिए जाते हैं, तो न्यूमरेटर और डिनॉमिनेटर बराबर होते हैं। मात्रा एक पूरा है। कोई भी हिस्सा न लेने पर न्यूमरेटर शून्य होगा और मात्रा शून्य। डिनॉमिनेटर में शून्य नहीं रखते क्योंकि पूरे को शून्य हिस्सों में नहीं बाँट सकते।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "7/7 & 0/7",
+            "detail": "1 & 0"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "7/7 & 0/7 → 1 & 0",
+          "exercise": {
+            "prompt": "7/7 & 0/7",
+            "answer": "1 & 0",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "जब सारे बराबर हिस्से लिए जाते हैं, तो न्यूमरेटर और डिनॉमिनेटर बराबर होते हैं। मात्रा एक पूरा है। कोई भी हिस्सा न लेने पर न्यूमरेटर शून्य होगा और मात्रा शून्य। डिनॉमिनेटर में शून्य नहीं रखते क्योंकि पूरे को शून्य हिस्सों में नहीं बाँट सकते।"
+          }
+        },
+        {
+          "title": "Challenge 6",
+          "points": [
+            "Shade 4 of 7 equal parts",
+            "4/7"
+          ],
+          "narration": "एक ही पूरे को सात बराबर हिस्सों में बाँटो। उनमें से चार हिस्से रंगो। नीचे वाली संख्या पूरे के बराबर हिस्से बताती है और ऊपर वाली संख्या चुने हुए हिस्से। इसलिए फ्रैक्शन चार बटा सात है। अलग आकार के हिस्से हों तो पहले उन्हें बराबर बनाना जरूरी है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Shade 4 of 7 equal parts",
+            "detail": "4/7"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Shade 4 of 7 equal parts → 4/7",
+          "exercise": {
+            "prompt": "Shade 4 of 7 equal parts",
+            "answer": "4/7",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "एक ही पूरे को सात बराबर हिस्सों में बाँटो। उनमें से चार हिस्से रंगो। नीचे वाली संख्या पूरे के बराबर हिस्से बताती है और ऊपर वाली संख्या चुने हुए हिस्से। इसलिए फ्रैक्शन चार बटा सात है। अलग आकार के हिस्से हों तो पहले उन्हें बराबर बनाना जरूरी है।"
+          }
         }
       ],
       "study": {
@@ -26501,6 +27015,30 @@
           {
             "title": "Represent in different ways",
             "body": "2/3: draw 3 equal boxes; shade 2\nएक रेक्टेंगल को तीन बराबर बॉक्स में बाँटो और दो रंग भरो। वही फ्रैक्शन तीन बराबर लंबाई के हिस्सों, तीन बराबर क्षेत्रों या तीन समूहों में दिख सकता है। चित्र देखकर पूरे और चुने हिस्से अलग पहचानो।"
+          },
+          {
+            "title": "Worked example 1A",
+            "body": "Shade 2 of 5 equal parts → 2/5 का तरीका: एक ही पूरे को पाँच बराबर हिस्सों में बाँटो। उनमें से दो हिस्से रंगो। नीचे वाली संख्या पूरे के बराबर हिस्से बताती है और ऊपर वाली संख्या चुने हुए हिस्से। इसलिए फ्रैक्शन दो बटा पाँच है। अलग आकार के हिस्से हों तो पहले उन्हें बराबर बनाना जरूरी है।"
+          },
+          {
+            "title": "Worked example 2A",
+            "body": "Shade 3 of 5 equal parts → 3/5 का तरीका: एक ही पूरे को पाँच बराबर हिस्सों में बाँटो। उनमें से तीन हिस्से रंगो। नीचे वाली संख्या पूरे के बराबर हिस्से बताती है और ऊपर वाली संख्या चुने हुए हिस्से। इसलिए फ्रैक्शन तीन बटा पाँच है। अलग आकार के हिस्से हों तो पहले उन्हें बराबर बनाना जरूरी है।"
+          },
+          {
+            "title": "Worked example 3A",
+            "body": "9/5 proper? → Improper का तरीका: न्यूमरेटर डिनॉमिनेटर से बड़ा है। एक पूरे में पाँच हिस्से हैं और हमारे पास नौ हिस्से हैं। इसलिए एक पूरे से अधिक मात्रा है। इसे इम्प्रॉपर फ्रैक्शन कहते हैं। इसका अर्थ गलत फ्रैक्शन नहीं है, यह बस एक प्रकार है।"
+          },
+          {
+            "title": "Worked example 4A",
+            "body": "7/5 mixed number → 1 2/5 का तरीका: पहले पूरे हिस्से निकालो। पाँच हिस्से एक पूरा बनाते हैं। सात में से पाँच हटाने पर दो हिस्से बचते हैं। इसलिए एक पूरा और दो बटा पाँच है। वापस इम्प्रॉपर फॉर्म में बदलकर जांच कर सकते हो।"
+          },
+          {
+            "title": "Worked example 5A",
+            "body": "5/5 & 0/5 → 1 & 0 का तरीका: जब सारे बराबर हिस्से लिए जाते हैं, तो न्यूमरेटर और डिनॉमिनेटर बराबर होते हैं। मात्रा एक पूरा है। कोई भी हिस्सा न लेने पर न्यूमरेटर शून्य होगा और मात्रा शून्य। डिनॉमिनेटर में शून्य नहीं रखते क्योंकि पूरे को शून्य हिस्सों में नहीं बाँट सकते।"
+          },
+          {
+            "title": "Worked example 6A",
+            "body": "Shade 4 of 5 equal parts → 4/5 का तरीका: एक ही पूरे को पाँच बराबर हिस्सों में बाँटो। उनमें से चार हिस्से रंगो। नीचे वाली संख्या पूरे के बराबर हिस्से बताती है और ऊपर वाली संख्या चुने हुए हिस्से। इसलिए फ्रैक्शन चार बटा पाँच है। अलग आकार के हिस्से हों तो पहले उन्हें बराबर बनाना जरूरी है।"
           }
         ],
         "practice": [
@@ -26527,6 +27065,30 @@
           {
             "question": "Can denominator be 0?",
             "answer": "No — जीरो बराबर हिस्सों में विभाजन परिभाषित नहीं है।"
+          },
+          {
+            "question": "Shade 2 of 7 equal parts",
+            "answer": "2/7"
+          },
+          {
+            "question": "Shade 3 of 7 equal parts",
+            "answer": "3/7"
+          },
+          {
+            "question": "11/7 proper?",
+            "answer": "Improper"
+          },
+          {
+            "question": "9/7 mixed number",
+            "answer": "1 2/7"
+          },
+          {
+            "question": "7/7 & 0/7",
+            "answer": "1 & 0"
+          },
+          {
+            "question": "Shade 4 of 7 equal parts",
+            "answer": "4/7"
           }
         ]
       }
