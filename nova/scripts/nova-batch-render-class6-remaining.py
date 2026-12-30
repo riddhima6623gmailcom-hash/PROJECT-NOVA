@@ -592,7 +592,7 @@ def window_slide(l,s,i,beat,phase='concept'):
  pictures=s.get('pictures') or [s['graphic'].get('picture','book'),'book']
  theme=pictures[beat%len(pictures)]
  art=Image.new('RGB',(W,H),'#192d48')
- thematic_art(ImageDraw.Draw(art),s['graphic']['picture'],s.get('visualExample',s['points'][0]) if phase!='answer' else s['exercise']['prompt'])
+ thematic_art(ImageDraw.Draw(art),theme,s.get('visualExample',s['points'][0]) if phase!='answer' else s['exercise']['prompt'])
  art=art.crop((110,208,521,539))
  text=s['exercise']['answer'] if phase=='answer' else (s.get('visualExample',s['points'][0]) if beat%3==1 else s['points'][0])
  if beat%3==0:
