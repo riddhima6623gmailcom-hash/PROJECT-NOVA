@@ -4291,7 +4291,7 @@
   },
   {
     "id": "nova-6-English-Poorvi-A Bottle of Dew",
-    "key": "g06-english-dew",
+    "key": "g06-ah-v2-eng-01",
     "grade": 6,
     "subject": "English",
     "chapter": "Fables and Folk Tales",
@@ -4309,8 +4309,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Shortcut or strategy?",
-            "detail": "Check evidence before believing a promise."
-          }
+            "detail": "Check evidence before believing a promise.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Quick wealth vs. skills"
         },
         {
           "title": "Meet the characters",
@@ -4321,8 +4328,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Rama Natha • Madhumati • Mahipati",
-            "detail": "Three characters, three roles."
-          }
+            "detail": "Three characters, three roles.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Beliefs, concerns and guidance"
         },
         {
           "title": "The turning point",
@@ -4333,8 +4347,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Belief → Action → Result → Realization",
-            "detail": "A character changes through experience."
-          }
+            "detail": "A character changes through experience.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Work creates value"
         },
         {
           "title": "What does the title mean?",
@@ -4345,8 +4366,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Literal: a container of dew",
-            "detail": "Deeper: a belief that changes."
-          }
+            "detail": "Deeper: a belief that changes.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Literal meaning and deeper meaning"
         },
         {
           "title": "Theme and moral",
@@ -4357,8 +4385,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Theme: effort and wisdom",
-            "detail": "Moral: practice is better than false promises."
-          }
+            "detail": "Moral: practice is better than false promises.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "A theme is not the whole plot"
         },
         {
           "title": "Vocabulary in context",
@@ -4369,8 +4404,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Word + context + your sentence",
-            "detail": "Meaning becomes clear through use."
-          }
+            "detail": "Meaning becomes clear through use.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Dew • potion • sage • effort"
         },
         {
           "title": "Reading skill",
@@ -4381,8 +4423,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Claim → Evidence → Explain",
-            "detail": "Use a real event from the reading."
-          }
+            "detail": "Use a real event from the reading.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Claim → evidence → explanation"
         },
         {
           "title": "English grammar in context",
@@ -4393,8 +4442,15 @@
           "visual": "concept",
           "graphic": {
             "main": "plant → planted; sell → sold",
-            "detail": "Regular and irregular verbs."
-          }
+            "detail": "Regular and irregular verbs.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Simple past shows completed action"
         },
         {
           "title": "Write a strong answer",
@@ -4405,8 +4461,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Answer first. Support it. Finish clearly.",
-            "detail": "Use your own words."
-          }
+            "detail": "Use your own words.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Topic sentence • supporting idea • conclusion"
         },
         {
           "title": "Recap in sixty seconds",
@@ -4417,8 +4480,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Think, explain, apply",
-            "detail": "Check the chapter in your textbook."
-          }
+            "detail": "Check the chapter in your textbook.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Belief • action • result • lesson"
         },
         {
           "title": "Character check",
@@ -4430,14 +4500,21 @@
           "visual": "concept",
           "graphic": {
             "main": "Madhumati.",
-            "detail": "Check using your own words"
+            "detail": "Check using your own words",
+            "picture": "tree"
           },
           "exercise": {
             "prompt": "Who is concerned about the family's money?",
             "answer": "Madhumati.",
             "questionHindi": "किस कैरेक्टर को घर के पैसों की चिंता है? सोचकर जवाब दो।",
             "answerHindi": "मधुमती। इससे पता चलता है कि वह फैसलों के प्रैक्टिकल असर को समझती हैं। उनका रोल सिर्फ किसी की पत्नी होना नहीं है। वह कहानी में जिम्मेदारी और सही योजना का आइडिया भी दिखाती हैं।"
-          }
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Madhumati."
         },
         {
           "title": "Identify the theme",
@@ -4449,14 +4526,21 @@
           "visual": "concept",
           "graphic": {
             "main": "Patient effort, supported by a real example.",
-            "detail": "Check using your own words"
+            "detail": "Check using your own words",
+            "picture": "tree"
           },
           "exercise": {
             "prompt": "Which idea is stronger: luck or patient effort? Explain.",
             "answer": "Patient effort, supported by a real example.",
             "questionHindi": "कहानी में लक और सही मेहनत में से कौन सा आइडिया ज्यादा मजबूत है? एक कारण भी सोचो।",
             "answerHindi": "पेशेंट एफर्ट। यानी धैर्य के साथ सही कोशिश। जवाब में सिर्फ एक वर्ड मत देना। कहानी से काम और कमाई का संबंध समझाने वाला अपना उदाहरण जोड़ना।"
-          }
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Patient effort, supported by a real example."
         },
         {
           "title": "Vocabulary check",
@@ -4468,14 +4552,21 @@
           "visual": "concept",
           "graphic": {
             "main": "Small drops of water on a cool surface.",
-            "detail": "Check using your own words"
+            "detail": "Check using your own words",
+            "picture": "tree"
           },
           "exercise": {
             "prompt": "Choose a meaning for dew.",
             "answer": "Small drops of water on a cool surface.",
             "questionHindi": "ड्यू का क्या मीनिंग होता है? पानी की बूंदें, सोना या फल?",
             "answerHindi": "ड्यू छोटी पानी की बूंदें होती हैं, जो ठंडी सतह पर दिख सकती हैं। इस वर्ड को एक नए सेंटेंस में इस्तेमाल करो। फॉर एग्जाम्पल, द लीव्ज वर कवर्ड विद ड्यू।"
-          }
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Small drops of water on a cool surface."
         },
         {
           "title": "Apply your learning",
@@ -4487,14 +4578,21 @@
           "visual": "concept",
           "graphic": {
             "main": "Name the habit and explain its benefit.",
-            "detail": "Check using your own words"
+            "detail": "Check using your own words",
+            "picture": "tree"
           },
           "exercise": {
             "prompt": "Write two lines about a useful study habit.",
             "answer": "Name the habit and explain its benefit.",
             "questionHindi": "अब अपने जीवन से एक स्टडी हैबिट सोचो। दो लाइन्स में बताओ कि वह क्यों काम आती है।",
             "answerHindi": "तुम लिख सकते हो, आई रिवाइज माय नोट्स एवरी डे। इट हेल्प्स मी रिमेम्बर न्यू आइडियाज। यह सिर्फ एक उदाहरण है। अपनी हैबिट बताओ और उसका कारण अपने शब्दों में लिखो।"
-          }
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Name the habit and explain its benefit."
         }
       ],
       "study": {
@@ -7907,7 +8005,7 @@
   },
   {
     "id": "nova-6-English-Poorvi-The Winner",
-    "key": "g06-auto-eng-06",
+    "key": "g06-ah-v2-eng-13",
     "grade": 6,
     "subject": "English",
     "chapter": "Sports and Wellness",
@@ -7924,15 +8022,16 @@
           "narration": "कल्पना करो शाम के समय बच्चे मैदान में खेल रहे हैं। आसमान की रोशनी धीरे धीरे बदलती है और खेल खत्म होने का समय पास आता है। द विनर पोएम हमें इसी अनुभव के बारे में सोचने देती है। पढ़ते समय देखो कि खेल और प्रकृति का रिश्ता कैसे दिखता है। अपने मन में मैदान का दृश्य बनाओ। क्या तुम गेंद की आवाज सुन सकते हो? क्या आसमान का रंग बदलता हुआ महसूस होता है? ऐसा दृश्य पढ़ने से पहले विषय की भावना को समझने में मदद करता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "A game outdoors",
-            "detail": "The poem explores outdoor play and approaching darkness."
+            "detail": "The poem explores outdoor play and approaching darkness.",
+            "picture": "sport"
           },
           "pictures": [
             "court",
             "shuttle",
             "fair-play"
-          ]
+          ],
+          "visualExample": "The poem explores outdoor play and approaching darkness."
         },
         {
           "title": "Imagery",
@@ -7942,15 +8041,16 @@
           "narration": "इमेजरी ऐसे शब्दों का इस्तेमाल है जिनसे दिमाग में तस्वीर बनती है। मैदान की घास, बदलती रोशनी और खेल की आवाज जैसे अपने उदाहरण सोचो। पाठ पढ़ते समय ऐसे शब्द खोजो जो तुम्हें कोई दृश्य देखने या कोई आवाज सुनने का अनुभव दें। एक वाक्य में केवल शाम लिखना और दूसरे में धीमी होती रोशनी का वर्णन करना अलग असर पैदा करता है। दूसरे वाक्य में पाठक खुद जगह की कल्पना कर सकता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Imagery",
-            "detail": "Imagery creates pictures through sensory details."
+            "detail": "Imagery creates pictures through sensory details.",
+            "picture": "sport"
           },
           "pictures": [
             "shuttle",
             "fair-play",
             "sport"
-          ]
+          ],
+          "visualExample": "Imagery creates pictures through sensory details."
         },
         {
           "title": "Time as a theme",
@@ -7960,15 +8060,16 @@
           "narration": "खेलते हुए समय जल्दी बीतता हुआ लगता है। जब अंधेरा आने लगता है तो बच्चे खेल रोकते हैं। इस अनुभव में समय का महत्व दिखता है। पोएम का आनंद केवल स्कोर में नहीं बल्कि साथ खेलने और उस पल को महसूस करने में हो सकता है। समय का अनुभव घड़ी के अंक से अलग भी होता है। मजेदार गतिविधि में हमें लगता है कि मिनट जल्दी बीते। यही अनुभव कविता के बड़े विचार से जुड़ सकता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Time as a theme",
-            "detail": "Even enjoyable moments have an ending."
+            "detail": "Even enjoyable moments have an ending.",
+            "picture": "sport"
           },
           "pictures": [
             "fair-play",
             "sport",
             "court"
-          ]
+          ],
+          "visualExample": "Even enjoyable moments have an ending."
         },
         {
           "title": "Meaning of the title",
@@ -7978,15 +8079,16 @@
           "narration": "विनर सुनते ही हमें किसी प्रतियोगिता का विजेता याद आता है। लेकिन पोएम में टाइटल का मतलब केवल किसी खिलाड़ी की जीत नहीं भी हो सकता है। पढ़कर देखो कि खेल समाप्त करने वाली चीज क्या है। अपनी व्याख्या को पाठ के संकेतों से जोड़ो। किसी पोएम का टाइटल पढ़कर पहला अनुमान बनाओ। बाद में कविता खत्म करके अनुमान जांचो। यदि पहले की समझ बदले तो यह अच्छी रीडिंग का हिस्सा है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Meaning of the title",
-            "detail": "A title may have a playful symbolic meaning."
+            "detail": "A title may have a playful symbolic meaning.",
+            "picture": "sport"
           },
           "pictures": [
             "sport",
             "court",
             "shuttle"
-          ]
+          ],
+          "visualExample": "A title may have a playful symbolic meaning."
         },
         {
           "title": "Mood",
@@ -7996,15 +8098,16 @@
           "narration": "मूड उस एहसास का नाम है जो पढ़ते समय हमारे मन में बनता है। बाहर खेलना खुशी और उत्साह जगा सकता है। शाम का बदलना शांत या थोड़ा उदास अहसास दे सकता है। अपनी पसंद का मूड बताओ और उसके पीछे कोई सही संकेत खोजो। मूड के सवाल में केवल खुशी या उदासी लिखना अधूरा हो सकता है। बताओ कि कौन सा दृश्य या शब्द वह भावना बनाता है। पाठ से संबंध जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Mood",
-            "detail": "Mood is the feeling created for the reader."
+            "detail": "Mood is the feeling created for the reader.",
+            "picture": "sport"
           },
           "pictures": [
             "court",
             "shuttle",
             "fair-play"
-          ]
+          ],
+          "visualExample": "Mood is the feeling created for the reader."
         },
         {
           "title": "Personification",
@@ -8014,15 +8117,16 @@
           "narration": "जब हम कहते हैं कि शाम ने मैदान को चुप कर दिया, तो शाम को एक इंसान जैसी हरकत दे रहे हैं। यह एक नया उदाहरण है। कविता में ऐसी भाषा का असर समझो। यह जरूरी नहीं कि शब्दों को हमेशा सचमुच की घटना मान लिया जाए। पर्सोनिफिकेशन पहचानने के लिए पूछो कि क्या कोई निर्जीव चीज इंसान की तरह काम कर रही है। यदि हां, तो उस तुलना का भाव समझो। हर रूपक को वास्तविक घटना मत समझो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Personification",
-            "detail": "Human qualities can be given to an idea or object."
+            "detail": "Human qualities can be given to an idea or object.",
+            "picture": "sport"
           },
           "pictures": [
             "shuttle",
             "fair-play",
             "sport"
-          ]
+          ],
+          "visualExample": "Human qualities can be given to an idea or object."
         },
         {
           "title": "Description",
@@ -8032,15 +8136,16 @@
           "narration": "एक साधारण वाक्य है बच्चे खेले। इसे बेहतर बनाने के लिए जगह, समय और कोई आवाज जोड़ सकते हो। जैसे शाम के मैदान में गेंद की टप्प की आवाज सुनाई दी। यह किसी पोएम की लाइन नहीं, हमारा अपना उदाहरण है। ऐसे विवरण से दृश्य साफ होता है। विवरण में सबसे महत्वपूर्ण दो बातों को चुनो। बहुत सारे विशेषण जोड़कर वाक्य भारी मत बनाओ। सही क्रिया और एक सटीक विवरण अक्सर दृश्य को मजबूत बनाते हैं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Description",
-            "detail": "Specific details make writing vivid."
+            "detail": "Specific details make writing vivid.",
+            "picture": "sport"
           },
           "pictures": [
             "fair-play",
             "sport",
             "court"
-          ]
+          ],
+          "visualExample": "Specific details make writing vivid."
         },
         {
           "title": "Answer with evidence",
@@ -8050,15 +8155,16 @@
           "narration": "अगर सवाल आए कि पोएम का टाइटल क्यों अच्छा है, तो सिर्फ कहो कि यह अच्छी पोएम है, ऐसा मत करना। पहले अपनी समझ लिखो। फिर खेल, समय या अंधेरे के बारे में पाठ का संकेत चुनो। अंत में बताओ कि संकेत तुम्हारी बात को कैसे साबित करता है। यदि दो विद्यार्थियों की व्याख्या अलग हो तो दोनों पाठ से आधार दे सकते हैं। कविता समझने में सटीक संकेत और तार्किक कारण महत्वपूर्ण होते हैं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Answer with evidence",
-            "detail": "Give your interpretation and support it."
+            "detail": "Give your interpretation and support it.",
+            "picture": "sport"
           },
           "pictures": [
             "sport",
             "court",
             "shuttle"
-          ]
+          ],
+          "visualExample": "Give your interpretation and support it."
         },
         {
           "title": "A changing scene",
@@ -8068,15 +8174,16 @@
           "narration": "अपने शब्दों में दो छोटे दृश्य सोचो। पहले दृश्य में शाम की हल्की धूप है, बच्चे मैदान में गेंद के पीछे दौड़ रहे हैं और खेल का उत्साह है। दूसरे दृश्य में आसमान गहरा होता जा रहा है और बच्चे घर जाने के लिए तैयार हैं। ध्यान दो कि जगह वही है लेकिन समय और एहसास बदल गए हैं। पहले दृश्य के लिए एक्टिव और जॉयफुल जैसे शब्द चुन सकते हो। दूसरे के लिए क्वाइट या कैल्म जैसे शब्द ठीक हो सकते हैं। इन नए उदाहरणों से समझ आता है कि पोएम में समय और दृश्य के बदलाव का कितना असर हो सकता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "A changing scene",
-            "detail": "Describe the same playground at two different times."
+            "detail": "Describe the same playground at two different times.",
+            "picture": "sport"
           },
           "pictures": [
             "court",
             "shuttle",
             "fair-play"
-          ]
+          ],
+          "visualExample": "Describe the same playground at two different times."
         },
         {
           "title": "Practice 1",
@@ -8086,9 +8193,9 @@
           "narration": "ऐसे शब्द जिनसे तस्वीर, आवाज या कोई अनुभव दिमाग में बन सके। उदाहरण में मैदान की घास और गेंद की आवाज याद करो। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Practice 1",
-            "detail": "Language that helps a reader imagine sensory experience."
+            "detail": "Language that helps a reader imagine sensory experience.",
+            "picture": "sport"
           },
           "pictures": [
             "court",
@@ -8104,7 +8211,8 @@
           "quiz": {
             "question": "What is imagery?",
             "answer": "Language that helps a reader imagine sensory experience."
-          }
+          },
+          "visualExample": "Language that helps a reader imagine sensory experience."
         },
         {
           "title": "Practice 2",
@@ -8114,9 +8222,9 @@
           "narration": "शाम बढ़ने पर रोशनी कम होती है। समय बदलता है और बच्चों को खेल रोकना पड़ता है। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Practice 2",
-            "detail": "Approaching darkness brings the playtime to an end."
+            "detail": "Approaching darkness brings the playtime to an end.",
+            "picture": "sport"
           },
           "pictures": [
             "shuttle",
@@ -8132,7 +8240,8 @@
           "quiz": {
             "question": "Why does outdoor play end?",
             "answer": "Approaching darkness brings the playtime to an end."
-          }
+          },
+          "visualExample": "Approaching darkness brings the playtime to an end."
         },
         {
           "title": "Practice 3",
@@ -8142,9 +8251,9 @@
           "narration": "टाइटल सिर्फ स्कोर का विजेता नहीं बताता। समय और प्रकृति जैसे बड़े विचार से जुड़ सकता है। अपनी बात पाठ से समझाओ। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Practice 3",
-            "detail": "It can point to a larger idea beyond the literal meaning."
+            "detail": "It can point to a larger idea beyond the literal meaning.",
+            "picture": "sport"
           },
           "pictures": [
             "fair-play",
@@ -8160,7 +8269,8 @@
           "quiz": {
             "question": "How can a title be symbolic?",
             "answer": "It can point to a larger idea beyond the literal meaning."
-          }
+          },
+          "visualExample": "It can point to a larger idea beyond the literal meaning."
         },
         {
           "title": "Recap and revision",
@@ -8170,15 +8280,16 @@
           "narration": "आज हमने द विनर को खेल, समय और प्रकृति के संदर्भ में पढ़ा। इमेजरी, मूड, पर्सोनिफिकेशन और प्रतीक के विचार सीखे। बाहर खेलना आनंद का अनुभव है और समय बदलने पर खेल समाप्त हो सकता है। कविता की व्याख्या में पाठ का आधार रखना जरूरी है। अब स्क्रीन के मुख्य बिंदुओं को देखकर अपनी नोटबुक में तीन जरूरी शब्द और उनके अर्थ लिखो। फिर आज के पाठ से एक ऐसा विचार चुनो जिसे तुम किसी दोस्त को समझा सकते हो। बिना वीडियो देखे दो वाक्य बोलकर अपनी समझ जांचो। अगर किसी शब्द का अर्थ साफ नहीं है तो नोट्स खोलकर उसे फिर पढ़ो। पाठ के अभ्यास सवाल अपने शब्दों में हल करो। मूल पाठ को साथ में पढ़ना मत भूलना।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Recap and revision",
-            "detail": "Recall the key ideas and complete the practice."
+            "detail": "Recall the key ideas and complete the practice.",
+            "picture": "sport"
           },
           "pictures": [
             "court",
             "shuttle",
             "fair-play"
-          ]
+          ],
+          "visualExample": "Recall the key ideas and complete the practice."
         }
       ],
       "study": {
@@ -12199,7 +12310,7 @@
   },
   {
     "id": "class6-English-Paragraph writing",
-    "key": "g06-auto-eng-22",
+    "key": "g06-ah-v2-eng-25",
     "grade": 6,
     "subject": "English",
     "chapter": "Paragraph writing",
@@ -12216,9 +12327,9 @@
           "narration": "पैराग्राफ लिखने से पहले एक मुख्य विचार चुनो। हमारा स्कूल गार्डन सुंदर है और सीखने में मदद करता है। इसे लेकर कुछ विवरण सोच सकते हैं। अगर अगला वाक्य अचानक घर के पालतू कुत्ते पर हो, तो शायद विषय बदल गया है। हर वाक्य का मुख्य विचार से संबंध होना चाहिए। अब स्क्रीन पर दिए छोटे उदाहरण को ध्यान से पढ़ो। पहले अपना अनुमान बनाओ कि उसमें कौन सी बात समझाई जा रही है। फिर अभी बताए हुए नियम से उसे मिलाओ। इस तुलना से परिभाषा का वास्तविक उपयोग समझ आता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Choose one idea",
-            "detail": "One paragraph should develop one central thought."
+            "detail": "One paragraph should develop one central thought.",
+            "picture": "letter"
           },
           "pictures": [
             "paragraph",
@@ -12235,9 +12346,9 @@
           "narration": "ड्राफ्ट से पहले जल्दी से तीन बातें नोट करो। गार्डन में प्लांट्स, बच्चों का सहयोग और पौधों की ग्रोथ देखना। इनसे सीखने का मुख्य विचार मजबूत हो सकता है। सभी विवरण लिखने की जरूरत नहीं है। सबसे उपयोगी और स्पष्ट उदाहरण चुनो। अपने नोटबुक में दो अलग उदाहरण लिखकर उनके बीच का फर्क बताओ। सिर्फ शब्द की पहचान नहीं, उसकी वजह भी लिखने की कोशिश करो। यदि उदाहरण बदल जाए तो जांचो कि वही नियम उस नए वाक्य में सही बैठता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Brainstorm",
-            "detail": "Plan two or three useful supporting details."
+            "detail": "Plan two or three useful supporting details.",
+            "picture": "letter"
           },
           "pictures": [
             "pencil",
@@ -12254,9 +12365,9 @@
           "narration": "आवर स्कूल गार्डन हेल्प्स अस लर्न अबाउट नेचर। यह शुरुआत पाठक को बताती है कि आगे किस बात का वर्णन होगा। टॉपिक सेंटेंस इतना व्यापक हो कि अगले विवरण फिट बैठें। लेकिन बहुत खाली या सामान्य न हो, जैसे समथिंग इज गुड। एक मिनट के लिए सोचो कि तुम्हें यह बात किसी छोटे विद्यार्थी को समझानी है। लंबी परिभाषा की जगह सरल उदाहरण चुनो और बताओ कि कौन सी बात उसे सही बनाती है। अपने उदाहरण को स्क्रीन के उदाहरण से मिलाकर देखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Topic sentence",
-            "detail": "A topic sentence introduces the main idea clearly."
+            "detail": "A topic sentence introduces the main idea clearly.",
+            "picture": "letter"
           },
           "pictures": [
             "proofread",
@@ -12273,9 +12384,9 @@
           "narration": "वी ऑब्जर्व प्लांट ग्रोथ। वी शेयर वॉटरिंग टास्क्स। ये दो बात गार्डन से सीखने के बारे में जानकारी देती हैं। हर सपोर्टिंग सेंटेंस में एक उपयोगी विवरण जोड़ो। टॉपिक सेंटेंस का वही विचार अलग शब्दों में बार बार लिखना पर्याप्त नहीं है। इस उदाहरण को पढ़ते हुए पहले पूरे वाक्य का अर्थ समझो। फिर जरूरी शब्दों या हिस्सों पर ध्यान दो। कोई छोटा बदलाव करने पर अर्थ या व्याकरण बदलता है या नहीं, यह जांचने से तुम्हारी समझ और मजबूत होगी।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Supporting details",
-            "detail": "Add relevant examples, reasons and descriptions."
+            "detail": "Add relevant examples, reasons and descriptions.",
+            "picture": "letter"
           },
           "pictures": [
             "paragraph",
@@ -12292,9 +12403,9 @@
           "narration": "ऑल्सो नया जुड़ा विवरण बताता है। फॉर एग्जांपल उदाहरण शुरू कर सकता है। देरफोर निष्कर्ष या परिणाम की ओर इशारा कर सकता है। हर वाक्य में कनेक्टर लगाना जरूरी नहीं। जहां विचारों का रिश्ता साफ करना हो वहां उपयुक्त शब्द इस्तेमाल करो। अब अपने आसपास से मिलता हुआ एक नया वाक्य या स्थिति सोचो। उसे पहले बताए नियम से जांचो। किताब के उदाहरण को केवल याद कर लेने की बजाय अपने बनाए उदाहरण के साथ प्रयोग करना अधिक उपयोगी होता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Transitions",
-            "detail": "Connect ideas with suitable words and logical order."
+            "detail": "Connect ideas with suitable words and logical order.",
+            "picture": "letter"
           },
           "pictures": [
             "pencil",
@@ -12311,9 +12422,9 @@
           "narration": "द गार्डन मेक्स आवर लर्निंग मोर प्रैक्टिकल एक अच्छा समापन हो सकता है। यह पहले की बातों का अर्थ जोड़ता है। आखिर में अचानक किसी नए विषय की शुरुआत मत करो। निष्कर्ष में मुख्य बात का छोटा, स्पष्ट रूप रखो। इस अवधारणा का उपयोग करते समय अक्सर दो विकल्प सही जैसे लग सकते हैं। पहले वाक्य का उद्देश्य और संदर्भ समझो। फिर सबसे उपयुक्त विकल्प चुनकर उसकी वजह बताओ। सही उत्तर के साथ स्पष्ट कारण रखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Concluding sentence",
-            "detail": "Finish the main idea without adding a new unrelated topic."
+            "detail": "Finish the main idea without adding a new unrelated topic.",
+            "picture": "letter"
           },
           "pictures": [
             "proofread",
@@ -12330,9 +12441,9 @@
           "narration": "पहले टॉपिक सेंटेंस, फिर उदाहरण और आखिर में समापन रखना शुरुआती अभ्यास में उपयोगी है। अगर विवरण समय के क्रम में है तो उसी क्रम में लिखो। अगर कारण और परिणाम है तो उनके बीच संबंध दिखाओ। वाक्यों को पढ़कर देखो कि उनका क्रम समझ में आता है। स्क्रीन के उदाहरण को नोटबुक में लिखने के बाद उसमें एक छोटा बदलाव करके नया उदाहरण बनाओ। ध्यान दो कि नया उदाहरण पहले जैसा नियम दिखाता है या अलग अवधारणा। यदि गलती आए तो मूल नियम दोबारा पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Coherence and unity",
-            "detail": "Arrange ideas so the reader can follow them."
+            "detail": "Arrange ideas so the reader can follow them.",
+            "picture": "letter"
           },
           "pictures": [
             "paragraph",
@@ -12349,9 +12460,9 @@
           "narration": "पहले ड्राफ्ट में गलतियां आ सकती हैं। एडिट करते समय विषय से बाहर का वाक्य हटाओ। फिर टेंस और सब्जेक्ट वर्ब एग्रीमेंट जांचो। एक वाक्य बहुत लंबा है तो दो छोटे वाक्य बना सकते हो। अच्छे लेखन का हिस्सा सुधार करना है। अब आज की इस स्किल का एक छोटा चेक करो। बिना स्क्रीन देखे अपने शब्दों में नियम समझाने की कोशिश करो। फिर स्क्रीन पर वापस देखकर जांचो कि कोई जरूरी बात छूट गई है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Revise and edit",
-            "detail": "Check relevance, grammar, capitals, spelling and punctuation."
+            "detail": "Check relevance, grammar, capitals, spelling and punctuation.",
+            "picture": "letter"
           },
           "pictures": [
             "pencil",
@@ -12368,9 +12479,9 @@
           "narration": "एक कमजोर ड्राफ्ट सुनो। आवर गार्डन इज नाइस। वी हैव प्लांट्स। आई लाइक मूवीज। द गार्डन इज नाइस। यहां पहला और आखिरी वाक्य एक ही बात दोहराते हैं। मूवीज वाला वाक्य विषय से बाहर है। अब नया ड्राफ्ट सुनो। आवर स्कूल गार्डन हेल्प्स अस लर्न। वी ऑब्जर्व प्लांट ग्रोथ एंड शेयर स्मॉल टास्क्स। वी ऑल्सो नोटिस इन्सेक्ट्स। द गार्डन मेक्स लर्निंग प्रैक्टिकल। अब मुख्य विचार, उपयोगी विवरण, एक कनेक्टर और निष्कर्ष है। अपने नोटबुक में किसी दूसरे आसान विषय पर इसी तरह चार वाक्य लिखो और फिर एडिट करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Revise a draft",
-            "detail": "Transform a weak paragraph into a focused one."
+            "detail": "Transform a weak paragraph into a focused one.",
+            "picture": "letter"
           },
           "pictures": [
             "paragraph",
@@ -12387,9 +12498,9 @@
           "narration": "गार्डन बच्चों को नेचर के बारे में सीखने में मदद करता है। पौधों को देखना और पानी देने के काम में सहयोग करना उसके समर्थन में विवरण हैं। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Practice 1",
-            "detail": "The garden helps students learn about nature."
+            "detail": "The garden helps students learn about nature.",
+            "picture": "letter"
           },
           "pictures": [
             "paragraph",
@@ -12405,7 +12516,8 @@
           "quiz": {
             "question": "Main idea of a school garden paragraph?",
             "answer": "The garden helps students learn about nature."
-          }
+          },
+          "visualExample": "The garden helps students learn about nature."
         },
         {
           "title": "Practice 2",
@@ -12415,9 +12527,9 @@
           "narration": "फिल्म टिकट। वह स्कूल गार्डन और पौधों से सीखने की मुख्य बात का समर्थन नहीं करता। यदि कोई विशेष संबंध नहीं है तो उसे निकाल दो। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Practice 2",
-            "detail": "A film ticket."
+            "detail": "A film ticket.",
+            "picture": "letter"
           },
           "pictures": [
             "paragraph",
@@ -12433,7 +12545,8 @@
           "quiz": {
             "question": "Which detail is unrelated: plant growth or a film ticket?",
             "answer": "A film ticket."
-          }
+          },
+          "visualExample": "A film ticket."
         },
         {
           "title": "Practice 3",
@@ -12443,9 +12556,9 @@
           "narration": "फॉर एग्जांपल। इससे पढ़ने वाले को पता चलता है कि अगला हिस्सा पहले की बात का उदाहरण है। सही जगह पर इसका उपयोग करो। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Practice 3",
-            "detail": "For example."
+            "detail": "For example.",
+            "picture": "letter"
           },
           "pictures": [
             "paragraph",
@@ -12461,7 +12574,8 @@
           "quiz": {
             "question": "Which connector introduces an example?",
             "answer": "For example."
-          }
+          },
+          "visualExample": "For example."
         },
         {
           "title": "Practice 4",
@@ -12471,9 +12585,9 @@
           "narration": "मुख्य विचार का अच्छा समापन करना। नया असंबंधित विषय नहीं जोड़ना। पहले के विवरणों को एक सार्थक निष्कर्ष से जोड़ सकता है। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Practice 4",
-            "detail": "It brings the main idea to a clear close."
+            "detail": "It brings the main idea to a clear close.",
+            "picture": "letter"
           },
           "pictures": [
             "paragraph",
@@ -12489,7 +12603,8 @@
           "quiz": {
             "question": "What does a concluding sentence do?",
             "answer": "It brings the main idea to a clear close."
-          }
+          },
+          "visualExample": "It brings the main idea to a clear close."
         },
         {
           "title": "Recap and revision",
@@ -12499,9 +12614,9 @@
           "narration": "अब पूरे लेसन का छोटा रिवीजन करो। स्क्रीन पर दिख रहे मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के लिए एक अपना उदाहरण बनाओ और बताओ कि वह उस नियम से कैसे जुड़ा है। आज के नोट्स में मुश्किल शब्दों के अर्थ भी लिखो। प्रैक्टिस सवाल हल करके अपने मुकाबले में खुद की समझ बढ़ाओ। यदि कोई जवाब गलत हुआ है तो सिर्फ सही उत्तर मत रटो, उसका कारण समझो। फिर अपने स्कूल की निर्धारित किताब से संबंधित अभ्यास पढ़कर उन्हें हल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Revision checklist",
-            "detail": "Recall • Apply • Check"
+            "detail": "Recall • Apply • Check",
+            "picture": "letter"
           },
           "pictures": [
             "paragraph",
@@ -16667,7 +16782,7 @@
   },
   {
     "id": "class6-Science-Temperature and its Measurement",
-    "key": "g06-auto-sci-06",
+    "key": "g06-ah-v2-sci-09",
     "grade": 6,
     "subject": "Science",
     "chapter": "Temperature and its Measurement",
@@ -16684,9 +16799,9 @@
           "narration": "कभी पानी ठंडा और कभी गर्म लगता है। तापमान हमें गर्म या ठंडा होने की मात्रा के बारे में संख्या देता है। केवल हाथ से अंदाजा हमेशा भरोसेमंद नहीं होता। गर्म वस्तु को छूना खतरनाक भी हो सकता है। तापमान मापने के लिए सही उपकरण इस्तेमाल करते हैं। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "temperature",
             "main": "Hot and cold",
-            "detail": "Temperature describes how hot or cold something is."
+            "detail": "Temperature describes how hot or cold something is.",
+            "picture": "temperature"
           },
           "pictures": [
             "temperature",
@@ -16703,9 +16818,9 @@
           "narration": "अगर एक हाथ पहले ठंडी जगह में था और दूसरा सामान्य जगह में, तो समान वातावरण अलग महसूस हो सकता है। उदाहरण से पता चलता है कि महसूस करना तुलना के लिए पर्याप्त नहीं है। हम वास्तविक टेस्ट में गर्म या ठंडी चीजों को छूकर जोखिम नहीं लेते। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "temperature",
             "main": "Why sensations can differ",
-            "detail": "Touch is subjective; use an appropriate thermometer."
+            "detail": "Touch is subjective; use an appropriate thermometer.",
+            "picture": "temperature"
           },
           "pictures": [
             "scale",
@@ -16722,9 +16837,9 @@
           "narration": "डिग्री सेल्सियस तापमान लिखने की आम यूनिट है। जैसे बीस डिग्री सेल्सियस एक संभावित तापमान की रीडिंग है। दूसरे स्केल भी होते हैं। संख्या के साथ स्केल लिखना जरूरी है वरना बीस किस यूनिट में है यह साफ नहीं होगा। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "temperature",
             "main": "Temperature scales",
-            "detail": "Celsius is commonly used in school measurements."
+            "detail": "Celsius is commonly used in school measurements.",
+            "picture": "temperature"
           },
           "pictures": [
             "chart",
@@ -16741,9 +16856,9 @@
           "narration": "क्लिनिकल थर्मामीटर शरीर का तापमान मापने के लिए बनाया जाता है। डिजिटल उपकरण की स्क्रीन पर रीडिंग दिखाई दे सकती है। उपकरण के निर्देश और किसी भरोसेमंद बड़े की मदद जरूरी है। शरीर के तापमान से बीमारी की खुद जांच या इलाज तय नहीं करना चाहिए। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "temperature",
             "main": "Digital clinical thermometer",
-            "detail": "Clinical thermometers are designed for body temperature."
+            "detail": "Clinical thermometers are designed for body temperature.",
+            "picture": "temperature"
           },
           "pictures": [
             "temperature",
@@ -16760,9 +16875,9 @@
           "narration": "लैब थर्मामीटर प्रयोग में पदार्थ का तापमान मापने के लिए अलग रेंज में बनाया जा सकता है। उपकरण की रेंज और निर्देश देखना जरूरी है। मर्करी वाले टूटने योग्य उपकरण से बच्चों को प्रयोग नहीं करना चाहिए। डिजिटल या सुरक्षित स्कूल उपकरण शिक्षक की निगरानी में इस्तेमाल करें। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "temperature",
             "main": "Laboratory thermometer",
-            "detail": "Use a suitable lab thermometer under teacher supervision."
+            "detail": "Use a suitable lab thermometer under teacher supervision.",
+            "picture": "temperature"
           },
           "pictures": [
             "scale",
@@ -16779,9 +16894,9 @@
           "narration": "अगर किसी चित्र में दस से बीस तक पांच बराबर हिस्से हैं, तो हर हिस्सा दो डिग्री सेल्सियस का है। रीडिंग लेते समय पहले निशानों का अंतर समझो। सही दिशा से निशान पढ़ो। डिजिटल स्क्रीन में संख्या और यूनिट दोनों देखो। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "temperature",
             "main": "Read a scale",
-            "detail": "Identify the interval and read the indicated mark."
+            "detail": "Identify the interval and read the indicated mark.",
+            "picture": "temperature"
           },
           "pictures": [
             "chart",
@@ -16798,9 +16913,9 @@
           "narration": "एक बड़े बर्तन और छोटे कप में पानी का तापमान समान हो सकता है। लेकिन पानी की मात्रा अलग है। तापमान अकेले कुल थर्मल एनर्जी नहीं बताता। इस उम्र में जरूरी फर्क समझो कि तापमान गर्मी या ठंडक की माप है और ऊर्जा की अवधारणा उससे संबंधित लेकिन अलग है। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "temperature",
             "main": "Temperature and heat",
-            "detail": "Temperature and thermal energy are related but not identical."
+            "detail": "Temperature and thermal energy are related but not identical.",
+            "picture": "temperature"
           },
           "pictures": [
             "temperature",
@@ -16817,9 +16932,9 @@
           "narration": "रीडिंग का नंबर, यूनिट और उपकरण का प्रकार नोट करो। अगर शिक्षक तापमान में बदलाव का डेमो दिखाते हैं तो पहले और बाद की रीडिंग अलग लिख सकते हो। बच्चों को उबलते पानी, आग या गर्म उपकरण से खुद प्रयोग नहीं करना चाहिए। सुरक्षा सबसे पहले है। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "temperature",
             "main": "Record safely",
-            "detail": "Use appropriate equipment and record the scale and value."
+            "detail": "Use appropriate equipment and record the scale and value.",
+            "picture": "temperature"
           },
           "pictures": [
             "scale",
@@ -16836,9 +16951,9 @@
           "narration": "एक काल्पनिक चार्ट में सुबह क्लासरूम की रीडिंग बाईस डिग्री सेल्सियस और दोपहर में छब्बीस डिग्री सेल्सियस है। तुलना में दोपहर की रीडिंग चार डिग्री अधिक है। यह मत लिखो कि सुबह दोपहर से चार गुना ठंडी थी। सेल्सियस में यह केवल तापमान का अंतर है। इसी चार्ट में रीडिंग के समय और जगह भी लिख सकते हैं ताकि तुलना स्पष्ट हो। असली तापमान बदलने के कई कारण हो सकते हैं। बिना जांच कोई कारण निश्चित मत मानो। इस तरह स्केल, तुलना और सही रिकॉर्ड का अभ्यास होता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "temperature",
             "main": "Read a temperature chart",
-            "detail": "Use numbers and units to compare fictional readings."
+            "detail": "Use numbers and units to compare fictional readings.",
+            "picture": "temperature"
           },
           "pictures": [
             "temperature",
@@ -16855,9 +16970,9 @@
           "narration": "महसूस करना अलग अलग हो सकता है और गर्म वस्तु को छूना खतरनाक हो सकता है। सही उपकरण संख्या और स्केल के साथ माप देता है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "temperature",
             "main": "Practice 1",
-            "detail": "Touch can be misleading and may be unsafe."
+            "detail": "Touch can be misleading and may be unsafe.",
+            "picture": "temperature"
           },
           "pictures": [
             "temperature",
@@ -16873,7 +16988,8 @@
           "quiz": {
             "question": "Why use a thermometer rather than touch?",
             "answer": "Touch can be misleading and may be unsafe."
-          }
+          },
+          "visualExample": "Touch can be misleading and may be unsafe."
         },
         {
           "title": "Practice 2",
@@ -16883,9 +16999,9 @@
           "narration": "डिग्री सेल्सियस। नंबर के साथ यूनिट लिखना जरूरी है ताकि रीडिंग का अर्थ स्पष्ट हो। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "temperature",
             "main": "Practice 2",
-            "detail": "Degree Celsius."
+            "detail": "Degree Celsius.",
+            "picture": "temperature"
           },
           "pictures": [
             "temperature",
@@ -16901,7 +17017,8 @@
           "quiz": {
             "question": "What unit is shown as °C?",
             "answer": "Degree Celsius."
-          }
+          },
+          "visualExample": "Degree Celsius."
         },
         {
           "title": "Practice 3",
@@ -16911,9 +17028,9 @@
           "narration": "क्लिनिकल थर्मामीटर। इसका इस्तेमाल निर्देश और जिम्मेदार बड़े की मदद से करना चाहिए। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "temperature",
             "main": "Practice 3",
-            "detail": "A clinical thermometer."
+            "detail": "A clinical thermometer.",
+            "picture": "temperature"
           },
           "pictures": [
             "temperature",
@@ -16929,7 +17046,8 @@
           "quiz": {
             "question": "Which thermometer is designed for body temperature?",
             "answer": "A clinical thermometer."
-          }
+          },
+          "visualExample": "A clinical thermometer."
         },
         {
           "title": "Practice 4",
@@ -16939,9 +17057,9 @@
           "narration": "बीस में से दस घटाने पर दस मिलता है। इसे पांच से भाग देने पर दो डिग्री सेल्सियस मिलता है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "temperature",
             "main": "Practice 4",
-            "detail": "2 °C."
+            "detail": "2 °C.",
+            "picture": "temperature"
           },
           "pictures": [
             "temperature",
@@ -16957,7 +17075,8 @@
           "quiz": {
             "question": "Five equal intervals from 10 to 20 °C; one interval?",
             "answer": "2 °C."
-          }
+          },
+          "visualExample": "2 °C."
         },
         {
           "title": "Recap and revision",
@@ -16967,9 +17086,9 @@
           "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "temperature",
             "main": "Revision checklist",
-            "detail": "Recall • Explain • Check"
+            "detail": "Recall • Explain • Check",
+            "picture": "temperature"
           },
           "pictures": [
             "temperature",
@@ -32528,12 +32647,12 @@
   },
   {
     "id": "class6-Mathematics-Prime Time",
-    "key": "g06-auto-math-05",
+    "key": "g06-ah-v2-math-05",
     "grade": 6,
     "subject": "Mathematics",
     "chapter": "Prime Time",
     "topic": "Prime Time",
-    "targetSeconds": 420,
+    "targetSeconds": 660,
     "story": {
       "title": "Prime Time",
       "scenes": [
@@ -32557,6 +32676,46 @@
           "visualExample": "Factors of 12: 1, 2, 3, 4, 6, 12"
         },
         {
+          "title": "Worked example 1A",
+          "points": [
+            "Factors of 18",
+            "1, 2, 3, 6, 9, 18"
+          ],
+          "narration": "फैक्टर वह संख्या है जिससे अठारह को भाग देने पर रिमेंडर शून्य आता है। एक से शुरू करके फैक्टर पेयर्स बनाओ। हर जोड़ी का गुणनफल अठारह होना चाहिए। जो नंबर बाकी छोड़ता है वह फैक्टर नहीं है। एक और खुद संख्या हमेशा फैक्टर होते हैं। सूची को छोटे से बड़े क्रम में रखो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "factor",
+            "main": "Factors of 18",
+            "detail": "1, 2, 3, 6, 9, 18"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Factors of 18 → 1, 2, 3, 6, 9, 18"
+        },
+        {
+          "title": "Worked example 1B",
+          "points": [
+            "Factors of 20",
+            "1, 2, 4, 5, 10, 20"
+          ],
+          "narration": "फैक्टर वह संख्या है जिससे बीस को भाग देने पर रिमेंडर शून्य आता है। एक से शुरू करके फैक्टर पेयर्स बनाओ। हर जोड़ी का गुणनफल बीस होना चाहिए। जो नंबर बाकी छोड़ता है वह फैक्टर नहीं है। एक और खुद संख्या हमेशा फैक्टर होते हैं। सूची को छोटे से बड़े क्रम में रखो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "factor",
+            "main": "Factors of 20",
+            "detail": "1, 2, 4, 5, 10, 20"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Factors of 20 → 1, 2, 4, 5, 10, 20"
+        },
+        {
           "title": "Multiples",
           "points": [
             "Multiples of 4: 4, 8, 12, 16"
@@ -32574,6 +32733,46 @@
             "pencil"
           ],
           "visualExample": "Multiples of 4: 4, 8, 12, 16"
+        },
+        {
+          "title": "Worked example 2A",
+          "points": [
+            "First 4 multiples of 5",
+            "5, 10, 15, 20"
+          ],
+          "narration": "मल्टिपल बनाने के लिए पाँच को एक, दो, तीन और चार से गुणा करो। हर अगला मल्टिपल पिछली संख्या से पाँच बढ़ता है। फैक्टर की सूची सीमित होती है, लेकिन मल्टिपल की लिस्ट आगे चल सकती है। दोनों शब्दों में अंतर समझना जरूरी है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "factor",
+            "main": "First 4 multiples of 5",
+            "detail": "5, 10, 15, 20"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "First 4 multiples of 5 → 5, 10, 15, 20"
+        },
+        {
+          "title": "Worked example 2B",
+          "points": [
+            "First 4 multiples of 6",
+            "6, 12, 18, 24"
+          ],
+          "narration": "मल्टिपल बनाने के लिए छह को एक, दो, तीन और चार से गुणा करो। हर अगला मल्टिपल पिछली संख्या से छह बढ़ता है। फैक्टर की सूची सीमित होती है, लेकिन मल्टिपल की लिस्ट आगे चल सकती है। दोनों शब्दों में अंतर समझना जरूरी है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "factor",
+            "main": "First 4 multiples of 6",
+            "detail": "6, 12, 18, 24"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "First 4 multiples of 6 → 6, 12, 18, 24"
         },
         {
           "title": "Prime and composite",
@@ -32595,6 +32794,46 @@
           "visualExample": "2, 3, 5, 7 are prime"
         },
         {
+          "title": "Worked example 3A",
+          "points": [
+            "19 prime?",
+            "Yes"
+          ],
+          "narration": "प्राइम नंबर के ठीक दो अलग पॉजिटिव फैक्टर होते हैं। एक और वही संख्या। उन्नीस को दो, तीन और पाँच से जांचो। किसी छोटे जरूरी फैक्टर से पूरा भाग नहीं जाता, इसलिए प्राइम है। एक को प्राइम मत समझना, उसका सिर्फ एक फैक्टर है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "factor",
+            "main": "19 prime?",
+            "detail": "Yes"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "19 prime? → Yes"
+        },
+        {
+          "title": "Worked example 3B",
+          "points": [
+            "21 prime?",
+            "No · 3 × 7"
+          ],
+          "narration": "प्राइम नंबर के ठीक दो अलग पॉजिटिव फैक्टर होते हैं। एक और वही संख्या। इक्कीस को दो, तीन और पाँच से जांचो। तीन से पूरा भाग जाता है, इसलिए कंपोजिट है। एक को प्राइम मत समझना, उसका सिर्फ एक फैक्टर है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "factor",
+            "main": "21 prime?",
+            "detail": "No · 3 × 7"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "21 prime? → No · 3 × 7"
+        },
+        {
           "title": "Divisibility tests",
           "points": [
             "126 divisible by 2 and 3"
@@ -32612,6 +32851,46 @@
             "pencil"
           ],
           "visualExample": "126 divisible by 2 and 3"
+        },
+        {
+          "title": "Worked example 4A",
+          "points": [
+            "234 divisible by 3?",
+            "Yes · digit sum 9"
+          ],
+          "narration": "तीन की डिविजिबिलिटी के लिए अंक जोड़ो। अंक योग नौ है। यह तीन का मल्टिपल है, इसलिए पूरी संख्या भी तीन से विभाजित होती है। असली भाग देकर भी जाँच कर सकते हो। आखिरी अंक देखकर सिर्फ दो या पाँच जैसे कुछ नियम तय किए जाते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "factor",
+            "main": "234 divisible by 3?",
+            "detail": "Yes · digit sum 9"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "234 divisible by 3? → Yes · digit sum 9"
+        },
+        {
+          "title": "Worked example 4B",
+          "points": [
+            "315 divisible by 3?",
+            "Yes · digit sum 9"
+          ],
+          "narration": "तीन की डिविजिबिलिटी के लिए अंक जोड़ो। अंक योग नौ है। यह तीन का मल्टिपल है, इसलिए पूरी संख्या भी तीन से विभाजित होती है। असली भाग देकर भी जाँच कर सकते हो। आखिरी अंक देखकर सिर्फ दो या पाँच जैसे कुछ नियम तय किए जाते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "factor",
+            "main": "315 divisible by 3?",
+            "detail": "Yes · digit sum 9"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "315 divisible by 3? → Yes · digit sum 9"
         },
         {
           "title": "Prime factorisation",
@@ -32633,6 +32912,46 @@
           "visualExample": "36 = 2 × 2 × 3 × 3"
         },
         {
+          "title": "Worked example 5A",
+          "points": [
+            "Prime factors of 48",
+            "2 × 2 × 2 × 2 × 3"
+          ],
+          "narration": "संख्या को सबसे छोटे प्राइम फैक्टर से बार बार विभाजित करो। यदि दो से भाग नहीं जाता तो अगला प्राइम चुनो। अंत में एक बचने पर रुकना है। सभी प्राइम फैक्टर्स का गुणनफल फिर अड़तालीस आना चाहिए। फैक्टर ट्री अलग दिख सकता है पर प्राइम फैक्टर्स वही होंगे।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "factor",
+            "main": "Prime factors of 48",
+            "detail": "2 × 2 × 2 × 2 × 3"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Prime factors of 48 → 2 × 2 × 2 × 2 × 3"
+        },
+        {
+          "title": "Worked example 5B",
+          "points": [
+            "Prime factors of 60",
+            "2 × 2 × 3 × 5"
+          ],
+          "narration": "संख्या को सबसे छोटे प्राइम फैक्टर से बार बार विभाजित करो। यदि दो से भाग नहीं जाता तो अगला प्राइम चुनो। अंत में एक बचने पर रुकना है। सभी प्राइम फैक्टर्स का गुणनफल फिर साठ आना चाहिए। फैक्टर ट्री अलग दिख सकता है पर प्राइम फैक्टर्स वही होंगे।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "factor",
+            "main": "Prime factors of 60",
+            "detail": "2 × 2 × 3 × 5"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Prime factors of 60 → 2 × 2 × 3 × 5"
+        },
+        {
           "title": "Common factors and multiples",
           "points": [
             "12 and 18: common factors 1, 2, 3, 6"
@@ -32650,6 +32969,46 @@
             "pencil"
           ],
           "visualExample": "12 and 18: common factors 1, 2, 3, 6"
+        },
+        {
+          "title": "Worked example 6A",
+          "points": [
+            "HCF of 12 & 18",
+            "6"
+          ],
+          "narration": "दोनों संख्याओं के फैक्टर अलग निकालो। जो दोनों में मिलते हैं वे कॉमन फैक्टर हैं। उनमें सबसे बड़ा छह है। यही हाईएस्ट कॉमन फैक्टर है। जाँचो कि दोनों संख्याएँ इससे पूरी विभाजित होती हैं। छोटे कॉमन फैक्टर भी सही हैं पर हमें सबसे बड़ा चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "factor",
+            "main": "HCF of 12 & 18",
+            "detail": "6"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "HCF of 12 & 18 → 6"
+        },
+        {
+          "title": "Worked example 6B",
+          "points": [
+            "HCF of 18 & 24",
+            "6"
+          ],
+          "narration": "दोनों संख्याओं के फैक्टर अलग निकालो। जो दोनों में मिलते हैं वे कॉमन फैक्टर हैं। उनमें सबसे बड़ा छह है। यही हाईएस्ट कॉमन फैक्टर है। जाँचो कि दोनों संख्याएँ इससे पूरी विभाजित होती हैं। छोटे कॉमन फैक्टर भी सही हैं पर हमें सबसे बड़ा चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "factor",
+            "main": "HCF of 18 & 24",
+            "detail": "6"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "HCF of 18 & 24 → 6"
         },
         {
           "title": "Practice 1",
@@ -32800,6 +33159,162 @@
             "answer": "4",
             "answerHindi": "दोनों में एक, दो और चार कॉमन फैक्टर हैं।"
           }
+        },
+        {
+          "title": "Challenge 1",
+          "points": [
+            "Factors of 24",
+            "1, 2, 3, 4, 6, 8, 12, 24"
+          ],
+          "narration": "फैक्टर वह संख्या है जिससे चौबीस को भाग देने पर रिमेंडर शून्य आता है। एक से शुरू करके फैक्टर पेयर्स बनाओ। हर जोड़ी का गुणनफल चौबीस होना चाहिए। जो नंबर बाकी छोड़ता है वह फैक्टर नहीं है। एक और खुद संख्या हमेशा फैक्टर होते हैं। सूची को छोटे से बड़े क्रम में रखो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "factor",
+            "main": "Factors of 24",
+            "detail": "1, 2, 3, 4, 6, 8, 12, 24"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Factors of 24 → 1, 2, 3, 4, 6, 8, 12, 24",
+          "exercise": {
+            "prompt": "Factors of 24",
+            "answer": "1, 2, 3, 4, 6, 8, 12, 24",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "फैक्टर वह संख्या है जिससे चौबीस को भाग देने पर रिमेंडर शून्य आता है। एक से शुरू करके फैक्टर पेयर्स बनाओ। हर जोड़ी का गुणनफल चौबीस होना चाहिए। जो नंबर बाकी छोड़ता है वह फैक्टर नहीं है। एक और खुद संख्या हमेशा फैक्टर होते हैं। सूची को छोटे से बड़े क्रम में रखो।"
+          }
+        },
+        {
+          "title": "Challenge 2",
+          "points": [
+            "First 4 multiples of 7",
+            "7, 14, 21, 28"
+          ],
+          "narration": "मल्टिपल बनाने के लिए सात को एक, दो, तीन और चार से गुणा करो। हर अगला मल्टिपल पिछली संख्या से सात बढ़ता है। फैक्टर की सूची सीमित होती है, लेकिन मल्टिपल की लिस्ट आगे चल सकती है। दोनों शब्दों में अंतर समझना जरूरी है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "factor",
+            "main": "First 4 multiples of 7",
+            "detail": "7, 14, 21, 28"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "First 4 multiples of 7 → 7, 14, 21, 28",
+          "exercise": {
+            "prompt": "First 4 multiples of 7",
+            "answer": "7, 14, 21, 28",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "मल्टिपल बनाने के लिए सात को एक, दो, तीन और चार से गुणा करो। हर अगला मल्टिपल पिछली संख्या से सात बढ़ता है। फैक्टर की सूची सीमित होती है, लेकिन मल्टिपल की लिस्ट आगे चल सकती है। दोनों शब्दों में अंतर समझना जरूरी है।"
+          }
+        },
+        {
+          "title": "Challenge 3",
+          "points": [
+            "23 prime?",
+            "Yes"
+          ],
+          "narration": "प्राइम नंबर के ठीक दो अलग पॉजिटिव फैक्टर होते हैं। एक और वही संख्या। तेईस को दो, तीन और पाँच से जांचो। किसी छोटे जरूरी फैक्टर से पूरा भाग नहीं जाता, इसलिए प्राइम है। एक को प्राइम मत समझना, उसका सिर्फ एक फैक्टर है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "factor",
+            "main": "23 prime?",
+            "detail": "Yes"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "23 prime? → Yes",
+          "exercise": {
+            "prompt": "23 prime?",
+            "answer": "Yes",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "प्राइम नंबर के ठीक दो अलग पॉजिटिव फैक्टर होते हैं। एक और वही संख्या। तेईस को दो, तीन और पाँच से जांचो। किसी छोटे जरूरी फैक्टर से पूरा भाग नहीं जाता, इसलिए प्राइम है। एक को प्राइम मत समझना, उसका सिर्फ एक फैक्टर है।"
+          }
+        },
+        {
+          "title": "Challenge 4",
+          "points": [
+            "426 divisible by 3?",
+            "Yes · digit sum 12"
+          ],
+          "narration": "तीन की डिविजिबिलिटी के लिए अंक जोड़ो। अंक योग बारह है। यह तीन का मल्टिपल है, इसलिए पूरी संख्या भी तीन से विभाजित होती है। असली भाग देकर भी जाँच कर सकते हो। आखिरी अंक देखकर सिर्फ दो या पाँच जैसे कुछ नियम तय किए जाते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "factor",
+            "main": "426 divisible by 3?",
+            "detail": "Yes · digit sum 12"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "426 divisible by 3? → Yes · digit sum 12",
+          "exercise": {
+            "prompt": "426 divisible by 3?",
+            "answer": "Yes · digit sum 12",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "तीन की डिविजिबिलिटी के लिए अंक जोड़ो। अंक योग बारह है। यह तीन का मल्टिपल है, इसलिए पूरी संख्या भी तीन से विभाजित होती है। असली भाग देकर भी जाँच कर सकते हो। आखिरी अंक देखकर सिर्फ दो या पाँच जैसे कुछ नियम तय किए जाते हैं।"
+          }
+        },
+        {
+          "title": "Challenge 5",
+          "points": [
+            "Prime factors of 72",
+            "2 × 2 × 2 × 3 × 3"
+          ],
+          "narration": "संख्या को सबसे छोटे प्राइम फैक्टर से बार बार विभाजित करो। यदि दो से भाग नहीं जाता तो अगला प्राइम चुनो। अंत में एक बचने पर रुकना है। सभी प्राइम फैक्टर्स का गुणनफल फिर बहत्तर आना चाहिए। फैक्टर ट्री अलग दिख सकता है पर प्राइम फैक्टर्स वही होंगे।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "factor",
+            "main": "Prime factors of 72",
+            "detail": "2 × 2 × 2 × 3 × 3"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Prime factors of 72 → 2 × 2 × 2 × 3 × 3",
+          "exercise": {
+            "prompt": "Prime factors of 72",
+            "answer": "2 × 2 × 2 × 3 × 3",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "संख्या को सबसे छोटे प्राइम फैक्टर से बार बार विभाजित करो। यदि दो से भाग नहीं जाता तो अगला प्राइम चुनो। अंत में एक बचने पर रुकना है। सभी प्राइम फैक्टर्स का गुणनफल फिर बहत्तर आना चाहिए। फैक्टर ट्री अलग दिख सकता है पर प्राइम फैक्टर्स वही होंगे।"
+          }
+        },
+        {
+          "title": "Challenge 6",
+          "points": [
+            "HCF of 24 & 30",
+            "6"
+          ],
+          "narration": "दोनों संख्याओं के फैक्टर अलग निकालो। जो दोनों में मिलते हैं वे कॉमन फैक्टर हैं। उनमें सबसे बड़ा छह है। यही हाईएस्ट कॉमन फैक्टर है। जाँचो कि दोनों संख्याएँ इससे पूरी विभाजित होती हैं। छोटे कॉमन फैक्टर भी सही हैं पर हमें सबसे बड़ा चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "factor",
+            "main": "HCF of 24 & 30",
+            "detail": "6"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "HCF of 24 & 30 → 6",
+          "exercise": {
+            "prompt": "HCF of 24 & 30",
+            "answer": "6",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "दोनों संख्याओं के फैक्टर अलग निकालो। जो दोनों में मिलते हैं वे कॉमन फैक्टर हैं। उनमें सबसे बड़ा छह है। यही हाईएस्ट कॉमन फैक्टर है। जाँचो कि दोनों संख्याएँ इससे पूरी विभाजित होती हैं। छोटे कॉमन फैक्टर भी सही हैं पर हमें सबसे बड़ा चाहिए।"
+          }
         }
       ],
       "study": {
@@ -32828,6 +33343,30 @@
           {
             "title": "Common factors and multiples",
             "body": "12 and 18: common factors 1, 2, 3, 6\nबारह और अठारह दोनों के फैक्टर लिखो। एक, दो, तीन और छह दोनों में हैं। सबसे बड़ा कॉमन फैक्टर छह है। उनके पॉजिटिव मल्टिपल लिखो तो छत्तीस पहला कॉमन मल्टिपल है।"
+          },
+          {
+            "title": "Worked example 1A",
+            "body": "Factors of 18 → 1, 2, 3, 6, 9, 18 का तरीका: फैक्टर वह संख्या है जिससे अठारह को भाग देने पर रिमेंडर शून्य आता है। एक से शुरू करके फैक्टर पेयर्स बनाओ। हर जोड़ी का गुणनफल अठारह होना चाहिए। जो नंबर बाकी छोड़ता है वह फैक्टर नहीं है। एक और खुद संख्या हमेशा फैक्टर होते हैं। सूची को छोटे से बड़े क्रम में रखो।"
+          },
+          {
+            "title": "Worked example 2A",
+            "body": "First 4 multiples of 5 → 5, 10, 15, 20 का तरीका: मल्टिपल बनाने के लिए पाँच को एक, दो, तीन और चार से गुणा करो। हर अगला मल्टिपल पिछली संख्या से पाँच बढ़ता है। फैक्टर की सूची सीमित होती है, लेकिन मल्टिपल की लिस्ट आगे चल सकती है। दोनों शब्दों में अंतर समझना जरूरी है।"
+          },
+          {
+            "title": "Worked example 3A",
+            "body": "19 prime? → Yes का तरीका: प्राइम नंबर के ठीक दो अलग पॉजिटिव फैक्टर होते हैं। एक और वही संख्या। उन्नीस को दो, तीन और पाँच से जांचो। किसी छोटे जरूरी फैक्टर से पूरा भाग नहीं जाता, इसलिए प्राइम है। एक को प्राइम मत समझना, उसका सिर्फ एक फैक्टर है।"
+          },
+          {
+            "title": "Worked example 4A",
+            "body": "234 divisible by 3? → Yes · digit sum 9 का तरीका: तीन की डिविजिबिलिटी के लिए अंक जोड़ो। अंक योग नौ है। यह तीन का मल्टिपल है, इसलिए पूरी संख्या भी तीन से विभाजित होती है। असली भाग देकर भी जाँच कर सकते हो। आखिरी अंक देखकर सिर्फ दो या पाँच जैसे कुछ नियम तय किए जाते हैं।"
+          },
+          {
+            "title": "Worked example 5A",
+            "body": "Prime factors of 48 → 2 × 2 × 2 × 2 × 3 का तरीका: संख्या को सबसे छोटे प्राइम फैक्टर से बार बार विभाजित करो। यदि दो से भाग नहीं जाता तो अगला प्राइम चुनो। अंत में एक बचने पर रुकना है। सभी प्राइम फैक्टर्स का गुणनफल फिर अड़तालीस आना चाहिए। फैक्टर ट्री अलग दिख सकता है पर प्राइम फैक्टर्स वही होंगे।"
+          },
+          {
+            "title": "Worked example 6A",
+            "body": "HCF of 12 & 18 → 6 का तरीका: दोनों संख्याओं के फैक्टर अलग निकालो। जो दोनों में मिलते हैं वे कॉमन फैक्टर हैं। उनमें सबसे बड़ा छह है। यही हाईएस्ट कॉमन फैक्टर है। जाँचो कि दोनों संख्याएँ इससे पूरी विभाजित होती हैं। छोटे कॉमन फैक्टर भी सही हैं पर हमें सबसे बड़ा चाहिए।"
           }
         ],
         "practice": [
@@ -32854,6 +33393,30 @@
           {
             "question": "HCF of 8 and 12?",
             "answer": "4 — दोनों में एक, दो और चार कॉमन फैक्टर हैं।"
+          },
+          {
+            "question": "Factors of 24",
+            "answer": "1, 2, 3, 4, 6, 8, 12, 24"
+          },
+          {
+            "question": "First 4 multiples of 7",
+            "answer": "7, 14, 21, 28"
+          },
+          {
+            "question": "23 prime?",
+            "answer": "Yes"
+          },
+          {
+            "question": "426 divisible by 3?",
+            "answer": "Yes · digit sum 12"
+          },
+          {
+            "question": "Prime factors of 72",
+            "answer": "2 × 2 × 2 × 3 × 3"
+          },
+          {
+            "question": "HCF of 24 & 30",
+            "answer": "6"
           }
         ]
       }
