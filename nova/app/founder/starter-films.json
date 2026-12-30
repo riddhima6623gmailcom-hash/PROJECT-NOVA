@@ -2594,5 +2594,152 @@
         "sha256": "38799133d4e80c9b317809d7a81479bd2eb76baa062ab2abfd9808072ccf6d49"
       }
     ]
+  },
+  "nova-6-Hindi-Malhar-पहली बूँद (कविता)": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 226.8,
+    "bytes": 1759380,
+    "sha256": "225a17600bfb318659e692027301fbc3614002b134c794f9e8ef53c8db15d506",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-003/film-00.part",
+        "bytes": 1572864,
+        "sha256": "5e10346eb26815db213ae752ee6529df0f935e6073d4225607b1f4cd5997e65e"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-003/film-01.part",
+        "bytes": 186516,
+        "sha256": "f778adef24fa3b3d2e3a0041b3f7fbdf3ef5f94f4c6afce199c58e2efb039fd1"
+      }
+    ]
+  },
+  "nova-6-Hindi-Malhar-पेड़ की बात (निबंध)": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 235.333333,
+    "bytes": 1849265,
+    "sha256": "ff7a3f739f83aa13ae41b5de56e46fb758341c62ee0202df5854774213010559",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-013/film-00.part",
+        "bytes": 1572864,
+        "sha256": "807ce372e8ea87c083cbc34c9c4b341692ae851e1f731ae1e9cf498f793fd5e2"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-013/film-01.part",
+        "bytes": 276401,
+        "sha256": "4a596e5541ca126180eadb652adad4633545b8f774efa910229a7b3572c79a14"
+      }
+    ]
+  },
+  "nova-6-Sanskrit-Deepakam-बुद्धिः सर्वार्थसाधिका": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 227.2,
+    "bytes": 1724438,
+    "sha256": "548d108bcf71719e779aed2233e0bbcb8d0bf0827fc2eda4f991fce014e781fd",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-023/film-00.part",
+        "bytes": 1572864,
+        "sha256": "c6181317c0ea85bca4d4fa84acdb93cd8f3141694a8cf9fffad0d3b1695128e8"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-023/film-01.part",
+        "bytes": 151574,
+        "sha256": "1a1fad0290654919ebc33a6bf7064ecafb494f22da30f8a3dca226ae56fc30af"
+      }
+    ]
+  },
+  "class6-Computer Science-Algorithms and flowcharts": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 273.8,
+    "bytes": 2307433,
+    "sha256": "31b1e6580bb4b7ca33edd464757b30a16996c18bbaf6ce5796113ac33a096a58",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-033/film-00.part",
+        "bytes": 1572864,
+        "sha256": "6df7d257297a87742556780d1a783d9e04d8d22b1ca89de48ebf9b70aa561c28"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-033/film-01.part",
+        "bytes": 734569,
+        "sha256": "fdfaa3109344a5f28a528d5e8c4ee9a6d6f888578225c57cdb9dcd2691171e91"
+      }
+    ]
+  },
+  "class6-Gujarati-વાર્તા સમજ": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 210.667,
+    "bytes": 1476915,
+    "sha256": "04679bc45326c0aa0665a0fccb7ec0b0c3a9123c2e7ae5a11835687eedc41c73",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-043/film-00.part",
+        "bytes": 1476915,
+        "sha256": "04679bc45326c0aa0665a0fccb7ec0b0c3a9123c2e7ae5a11835687eedc41c73"
+      }
+    ]
+  },
+  "grammar-sa-06-10": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 206.133333,
+    "bytes": 1384683,
+    "sha256": "203dbbdb9358899e456f5c77a3f80fd0e50e224fd71b31caed9172879bc8c136",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-053/film-00.part",
+        "bytes": 1384683,
+        "sha256": "203dbbdb9358899e456f5c77a3f80fd0e50e224fd71b31caed9172879bc8c136"
+      }
+    ]
+  },
+  "nova-6-Vocational Education-NOVA enrichment-Gardening and sustainability": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 266.2,
+    "bytes": 2266250,
+    "sha256": "0f149223e6deee9bcb04f2344af5ccf7636b147fecea27bbd4355af2eb2cb6ad",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-063/film-00.part",
+        "bytes": 1572864,
+        "sha256": "1dbcc82f02f3ddc24a8b742f6f0297913a6063787f48f8c817ca229f48a87443"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-063/film-01.part",
+        "bytes": 693386,
+        "sha256": "9bb0e8d5c6ca094aff4cb3ab3b486b1bfc3cdf798c9861df8b09e29bdeb2a147"
+      }
+    ]
+  },
+  "class6-Hindi-काल": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 274.933333,
+    "bytes": 2270921,
+    "sha256": "fe32c78d085b9be98915e123c58b3ca46c65623b7f6111dedbf4d7be7faf55ca",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-073/film-00.part",
+        "bytes": 1572864,
+        "sha256": "e52d3db5e96604477a88bc28f348dfffcd51802e20032586712e2402eb130b28"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-073/film-01.part",
+        "bytes": 698057,
+        "sha256": "91f6a02a8bfde0b551b2d20506f2672d4150b7013248a582cfd9479475a8e436"
+      }
+    ]
+  },
+  "class6-Sanskrit-धातु रूप": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 210.133333,
+    "bytes": 1449772,
+    "sha256": "0ab24eac7aa576349c29c2b46082486afe4fbf559c541efc091cd67ee0956800",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-083/film-00.part",
+        "bytes": 1449772,
+        "sha256": "0ab24eac7aa576349c29c2b46082486afe4fbf559c541efc091cd67ee0956800"
+      }
+    ]
   }
 }
