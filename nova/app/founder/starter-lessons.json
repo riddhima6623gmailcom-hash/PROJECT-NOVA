@@ -6511,7 +6511,7 @@
   },
   {
     "id": "nova-6-English-Poorvi-Hamara Bharat—Incredible India!",
-    "key": "g06-auto-eng-08",
+    "key": "g06-ah-v2-eng-09",
     "grade": 6,
     "subject": "English",
     "chapter": "Culture and Tradition",
@@ -6528,15 +6528,16 @@
           "narration": "भारत में अलग अलग जगहों पर भाषाएं, पहनावे, त्योहार और कलाएं देखने को मिलती हैं। इस पाठ में हमें विविधता की खूबसूरती समझनी है। हर परंपरा को सम्मान से पढ़ो। किसी एक उदाहरण को पूरे राज्य या पूरे समुदाय की पहचान मान लेना ठीक नहीं होगा। अपनी कक्षा में भी लोग अलग भाषाएं बोल सकते हैं और अलग घरों से आ सकते हैं। विविधता को समझने के लिए उनसे सम्मान से सीखना अच्छा है। एक व्यक्ति का अनुभव सबके जैसा होना जरूरी नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "culture",
             "main": "Many traditions",
-            "detail": "India has diverse regional traditions and creative practices."
+            "detail": "India has diverse regional traditions and creative practices.",
+            "picture": "culture"
           },
           "pictures": [
             "culture",
             "craft",
             "book"
-          ]
+          ],
+          "visualExample": "India has diverse regional traditions and creative practices."
         },
         {
           "title": "Craft and community",
@@ -6546,15 +6547,16 @@
           "narration": "क्राफ्ट यानी हाथ से बनाई गई कोई कलात्मक या उपयोगी चीज। मिट्टी के बर्तन, बुनाई और कढ़ाई अपने सामान्य उदाहरण हैं। कारीगर सामग्री को समझता है और अभ्यास से कौशल बढ़ाता है। कई परंपराएं परिवार और समुदाय के माध्यम से अगली पीढ़ी तक पहुंचती हैं। कारीगर के काम को देखकर केवल तैयार चीज मत देखो। सोचो कि सामग्री चुनने, डिजाइन बनाने और छोटी गलतियां सुधारने के लिए कितना कौशल लगता है। यही बात कला के मूल्य को समझाती है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "culture",
             "main": "Craft and community",
-            "detail": "Craft involves skills, materials and cultural transmission."
+            "detail": "Craft involves skills, materials and cultural transmission.",
+            "picture": "culture"
           },
           "pictures": [
             "craft",
             "book",
             "culture"
-          ]
+          ],
+          "visualExample": "Craft involves skills, materials and cultural transmission."
         },
         {
           "title": "Diversity and unity",
@@ -6564,15 +6566,16 @@
           "narration": "डाइवर्सिटी का अर्थ विविधता है। यूनिटी का अर्थ एकता है। एकता का मतलब सबका बिल्कुल एक जैसा होना नहीं है। स्कूल में अलग पसंद वाले बच्चे एक दूसरे के साथ पढ़ सकते हैं। उसी तरह अलग सांस्कृतिक परंपराओं का सम्मान करते हुए लोग साथ रह सकते हैं। एकता और समानता को एक ही शब्द मत समझो। अलग विचार वाले लोग भी सम्मान और सहयोग से एक काम कर सकते हैं। स्कूल का समूह कार्य इसका परिचित उदाहरण है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "culture",
             "main": "Diversity and unity",
-            "detail": "Different traditions can coexist with mutual respect."
+            "detail": "Different traditions can coexist with mutual respect.",
+            "picture": "culture"
           },
           "pictures": [
             "book",
             "culture",
             "craft"
-          ]
+          ],
+          "visualExample": "Different traditions can coexist with mutual respect."
         },
         {
           "title": "Compare without stereotypes",
@@ -6582,15 +6585,16 @@
           "narration": "मान लो दो जगहों की कला में अलग रंग या सामग्री इस्तेमाल होती है। तुलना में बताओ कि दोनों में क्या समान है और क्या अलग। एक को बेहतर और दूसरे को कमजोर कहने की जरूरत नहीं। किसी समुदाय के सभी लोगों के बारे में एक ही निष्कर्ष भी मत निकालो। तुलना की एक टेबल सोचो जिसमें पहली पंक्ति सामग्री हो और दूसरी डिजाइन। दोनों कलाओं की जानकारी लिखो। यह तरीका बिना मूल्य निर्णय के समानता और अंतर दिखाता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "culture",
             "main": "Compare without stereotypes",
-            "detail": "Compare specific practices without ranking cultures."
+            "detail": "Compare specific practices without ranking cultures.",
+            "picture": "culture"
           },
           "pictures": [
             "culture",
             "craft",
             "book"
-          ]
+          ],
+          "visualExample": "Compare specific practices without ranking cultures."
         },
         {
           "title": "Text features",
@@ -6600,15 +6604,16 @@
           "narration": "इस तरह के इन्फॉर्मेशनल पाठ में अलग अलग हिस्से हो सकते हैं। प्रत्येक हिस्से का विषय पहचानो। फिर उसके नीचे दो मुख्य बातें नोट करो। अगर कोई नाम या स्थान दिया है तो उसकी सही स्पेलिंग पाठ से जांचो। यही तरीका रिवीजन को आसान बनाता है। अगर पाठ में कई क्षेत्रों के उदाहरण हों तो उनके नाम और उदाहरण अलग लिखो। ध्यान रखो कि सही जानकारी उसी क्षेत्र से जोड़ी जाए जिसे पाठ में बताया गया है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "culture",
             "main": "Text features",
-            "detail": "Headings and examples help organise information."
+            "detail": "Headings and examples help organise information.",
+            "picture": "culture"
           },
           "pictures": [
             "craft",
             "book",
             "culture"
-          ]
+          ],
+          "visualExample": "Headings and examples help organise information."
         },
         {
           "title": "Vocabulary in context",
@@ -6618,15 +6623,16 @@
           "narration": "ट्रेडिशन वह परंपरा है जो समय के साथ चली आती है। हेरिटेज में विरासत के विचार शामिल हैं। आर्टिजन एक कुशल कारीगर होता है। अगर किसी वाक्य में कलाकार और उसके काम की बात है तो आसपास के शब्द अर्थ समझने में मदद करेंगे। वर्ड फैमिली के बारे में भी सोचो। ट्रेडिशन और ट्रेडिशनल जुड़े हुए शब्द हैं। आर्ट और आर्टिजन भी संबंधित हैं। हालांकि उनका इस्तेमाल अलग होता है, ये संबंध अर्थ सीखने में मदद करते हैं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "culture",
             "main": "Vocabulary in context",
-            "detail": "Tradition, heritage and artisan are useful terms."
+            "detail": "Tradition, heritage and artisan are useful terms.",
+            "picture": "culture"
           },
           "pictures": [
             "book",
             "culture",
             "craft"
-          ]
+          ],
+          "visualExample": "Tradition, heritage and artisan are useful terms."
         },
         {
           "title": "Respectful description",
@@ -6636,15 +6642,16 @@
           "narration": "जब किसी कला का विवरण लिखो तो रंग, आकार, सामग्री और प्रक्रिया के बारे में जो तथ्य पता हों वही लिखो। किसी अनजान परंपरा पर अनुमान मत लगाओ। सवाल पूछना सीखने का हिस्सा है। अपने शब्दों में साफ और सम्मानजनक वाक्य बनाना जरूरी है। किसी कला के बारे में नहीं जानते तो पहले सवाल पूछो। यह किस सामग्री से बनती है? कलाकार किस तरीके का उपयोग करता है? सटीक सवाल बेहतर विवरण तैयार करने में मदद करते हैं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "culture",
             "main": "Respectful description",
-            "detail": "Describe people and practices accurately."
+            "detail": "Describe people and practices accurately.",
+            "picture": "culture"
           },
           "pictures": [
             "culture",
             "craft",
             "book"
-          ]
+          ],
+          "visualExample": "Describe people and practices accurately."
         },
         {
           "title": "Your own paragraph",
@@ -6654,15 +6661,16 @@
           "narration": "इंडिया की डाइवर्सिटी पर पैराग्राफ लिखना हो तो शुरुआत में एक मुख्य विचार लिखो। फिर अपने अनुभव से दो छोटे उदाहरण जोड़ो। आखिर में बताओ कि विविधता का सम्मान क्यों जरूरी है। उदाहरण और मुख्य विचार एक दूसरे से जुड़े होने चाहिए। लिखने के बाद देखो कि दूसरे उदाहरण का संबंध पहले वाक्य से है या नहीं। यदि संबंध नहीं है तो उसे हटाओ या समझाने वाला वाक्य जोड़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "culture",
             "main": "Your own paragraph",
-            "detail": "Use a topic sentence, details and a conclusion."
+            "detail": "Use a topic sentence, details and a conclusion.",
+            "picture": "culture"
           },
           "pictures": [
             "craft",
             "book",
             "culture"
-          ]
+          ],
+          "visualExample": "Use a topic sentence, details and a conclusion."
         },
         {
           "title": "A classroom display",
@@ -6672,15 +6680,16 @@
           "narration": "मान लो तुम्हारे स्कूल में कला का प्रदर्शन लगा है। एक मेज पर मिट्टी की चीजें रखी हैं और दूसरी पर धागे से बने डिजाइन। दोनों में कलाकार का कौशल है। पहले काम में आकार और सामग्री पर ध्यान जाता है। दूसरे में रंग, टांके और पैटर्न दिखते हैं। एक बच्चा कहता है कि दोनों बहुत अलग हैं, इसलिए तुलना नहीं हो सकती। तुम उसे समझा सकते हो कि भिन्नता के साथ समानता भी देख सकते हैं। दोनों कला में मेहनत, योजना और अनुभव जरूरी हो सकते हैं। इस नए उदाहरण से समझो कि भारत की परंपराओं के बारे में भी हम सटीक और सम्मानजनक जानकारी लिख सकते हैं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "culture",
             "main": "A classroom display",
-            "detail": "Describe two crafts with curiosity and respect."
+            "detail": "Describe two crafts with curiosity and respect.",
+            "picture": "culture"
           },
           "pictures": [
             "culture",
             "craft",
             "book"
-          ]
+          ],
+          "visualExample": "Describe two crafts with curiosity and respect."
         },
         {
           "title": "Practice 1",
@@ -6690,9 +6699,9 @@
           "narration": "विभिन्न चीजों का साथ होना। यहां भाषा, कला और परंपराओं के अलग अलग रूपों की बात है। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "culture",
             "main": "Practice 1",
-            "detail": "The presence of varied traditions, languages or practices."
+            "detail": "The presence of varied traditions, languages or practices.",
+            "picture": "culture"
           },
           "pictures": [
             "culture",
@@ -6708,7 +6717,8 @@
           "quiz": {
             "question": "What is diversity?",
             "answer": "The presence of varied traditions, languages or practices."
-          }
+          },
+          "visualExample": "The presence of varied traditions, languages or practices."
         },
         {
           "title": "Practice 2",
@@ -6718,9 +6728,9 @@
           "narration": "किसी कला या हाथ के काम में कुशल व्यक्ति। उसके कौशल और काम का आदर करना चाहिए। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "culture",
             "main": "Practice 2",
-            "detail": "A skilled maker of crafted objects."
+            "detail": "A skilled maker of crafted objects.",
+            "picture": "culture"
           },
           "pictures": [
             "craft",
@@ -6736,7 +6746,8 @@
           "quiz": {
             "question": "Who is an artisan?",
             "answer": "A skilled maker of crafted objects."
-          }
+          },
+          "visualExample": "A skilled maker of crafted objects."
         },
         {
           "title": "Practice 3",
@@ -6746,9 +6757,9 @@
           "narration": "समानता और अंतर बताओ। लोगों के बारे में गलत सामान्य निष्कर्ष मत बनाओ और किसी परंपरा को कमतर मत समझो। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "culture",
             "main": "Practice 3",
-            "detail": "Describe specific similarities and differences without ranking communities."
+            "detail": "Describe specific similarities and differences without ranking communities.",
+            "picture": "culture"
           },
           "pictures": [
             "book",
@@ -6764,7 +6775,8 @@
           "quiz": {
             "question": "How can we compare traditions respectfully?",
             "answer": "Describe specific similarities and differences without ranking communities."
-          }
+          },
+          "visualExample": "Describe specific similarities and differences without ranking communities."
         },
         {
           "title": "Recap and revision",
@@ -6774,15 +6786,16 @@
           "narration": "आज हमने भारत की विविधता, कला और परंपराओं के बारे में पढ़ा। विविधता का सम्मान करना और लोगों को एक जैसे मानकर निष्कर्ष न निकालना महत्वपूर्ण है। कारीगर का कौशल, सामग्री और डिजाइन समझे। किसी संस्कृति की जानकारी सटीक और सम्मानजनक शब्दों में लिखना सीखो। अब स्क्रीन के मुख्य बिंदुओं को देखकर अपनी नोटबुक में तीन जरूरी शब्द और उनके अर्थ लिखो। फिर आज के पाठ से एक ऐसा विचार चुनो जिसे तुम किसी दोस्त को समझा सकते हो। बिना वीडियो देखे दो वाक्य बोलकर अपनी समझ जांचो। अगर किसी शब्द का अर्थ साफ नहीं है तो नोट्स खोलकर उसे फिर पढ़ो। पाठ के अभ्यास सवाल अपने शब्दों में हल करो। मूल पाठ को साथ में पढ़ना मत भूलना।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "culture",
             "main": "Recap and revision",
-            "detail": "Recall the key ideas and complete the practice."
+            "detail": "Recall the key ideas and complete the practice.",
+            "picture": "culture"
           },
           "pictures": [
             "culture",
             "craft",
             "book"
-          ]
+          ],
+          "visualExample": "Recall the key ideas and complete the practice."
         }
       ],
       "study": {
@@ -10731,7 +10744,7 @@
   },
   {
     "id": "class6-English-Sentence structure",
-    "key": "g06-auto-eng-17",
+    "key": "g06-ah-v2-eng-21",
     "grade": 6,
     "subject": "English",
     "chapter": "Sentence structure",
@@ -10748,9 +10761,9 @@
           "narration": "द बर्ड फ्लू एक पूरा वाक्य है। द बर्ड अकेला एक नाउन फ्रेज है, पूरा विचार नहीं। फ्लू एक्शन बताता है। इंग्लिश में एक सिंपल स्टेटमेंट में आम तौर पर किसी व्यक्ति या चीज के बारे में कुछ कहा जाता है। कमांड में सब्जेक्ट यू समझा जा सकता है। अब स्क्रीन पर दिए छोटे उदाहरण को ध्यान से पढ़ो। पहले अपना अनुमान बनाओ कि उसमें कौन सी बात समझाई जा रही है। फिर अभी बताए हुए नियम से उसे मिलाओ। इस तुलना से परिभाषा का वास्तविक उपयोग समझ आता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "A complete thought",
-            "detail": "A sentence usually has a subject and verb and expresses a complete thought."
+            "detail": "A sentence usually has a subject and verb and expresses a complete thought.",
+            "picture": "cards"
           },
           "pictures": [
             "grammar-cards",
@@ -10767,9 +10780,9 @@
           "narration": "द स्मॉल बर्ड फ्लू अक्रॉस द गार्डन। सब्जेक्ट द स्मॉल बर्ड है। प्रेडिकेट फ्लू अक्रॉस द गार्डन है। सब्जेक्ट हमेशा एक ही शब्द नहीं होता। उसमें आसपास के विशेषण और आर्टिकल भी हो सकते हैं। पहले पूरी चीज पहचानो फिर उसके बारे में कही बात। अपने नोटबुक में दो अलग उदाहरण लिखकर उनके बीच का फर्क बताओ। सिर्फ शब्द की पहचान नहीं, उसकी वजह भी लिखने की कोशिश करो। यदि उदाहरण बदल जाए तो जांचो कि वही नियम उस नए वाक्य में सही बैठता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Subject and predicate",
-            "detail": "The subject is what the sentence is about; the predicate tells something about it."
+            "detail": "The subject is what the sentence is about; the predicate tells something about it.",
+            "picture": "cards"
           },
           "pictures": [
             "dialogue",
@@ -10786,9 +10799,9 @@
           "narration": "रिया रीड्स अ बुक। रिया सब्जेक्ट है। रीड्स वर्ब है और अ बुक ऑब्जेक्ट है। द बर्ड फ्लाइज में कोई ऑब्जेक्ट नहीं है फिर भी वाक्य पूरा है। हर वर्ब को ऑब्जेक्ट की जरूरत नहीं होती। वाक्य का अर्थ देखकर पैटर्न पहचानो। एक मिनट के लिए सोचो कि तुम्हें यह बात किसी छोटे विद्यार्थी को समझानी है। लंबी परिभाषा की जगह सरल उदाहरण चुनो और बताओ कि कौन सी बात उसे सही बनाती है। अपने उदाहरण को स्क्रीन के उदाहरण से मिलाकर देखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Subject, verb, object",
-            "detail": "In a basic statement, the object may receive the action."
+            "detail": "In a basic statement, the object may receive the action.",
+            "picture": "cards"
           },
           "pictures": [
             "proofread",
@@ -10805,9 +10818,9 @@
           "narration": "यू आर रेडी एक स्टेटमेंट है। आर यू रेडी एक क्वेश्चन है। शी लाइक्स म्यूजिक में सवाल डज शी लाइक म्यूजिक बनेगा। डज आने पर लाइक्स की जगह लाइक होता है। हर सवाल सिर्फ अंत में प्रश्न चिन्ह लगाने से नहीं बनता। इस उदाहरण को पढ़ते हुए पहले पूरे वाक्य का अर्थ समझो। फिर जरूरी शब्दों या हिस्सों पर ध्यान दो। कोई छोटा बदलाव करने पर अर्थ या व्याकरण बदलता है या नहीं, यह जांचने से तुम्हारी समझ और मजबूत होगी।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Statements and questions",
-            "detail": "Questions often change word order or use a helping verb."
+            "detail": "Questions often change word order or use a helping verb.",
+            "picture": "cards"
           },
           "pictures": [
             "grammar-cards",
@@ -10824,9 +10837,9 @@
           "narration": "क्लोज द डोर एक कमांड है। प्लीज ऐड करने से रिक्वेस्ट नम्र हो सकती है। व्हाट अ ब्यूटिफुल डे एक एक्सक्लेमेशन है, जो भावना व्यक्त करता है। वाक्य का टाइप देखकर उपयुक्त विराम चिन्ह और टोन इस्तेमाल करो। अब अपने आसपास से मिलता हुआ एक नया वाक्य या स्थिति सोचो। उसे पहले बताए नियम से जांचो। किताब के उदाहरण को केवल याद कर लेने की बजाय अपने बनाए उदाहरण के साथ प्रयोग करना अधिक उपयोगी होता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Commands and exclamations",
-            "detail": "Commands ask someone to do something; exclamations express strong feeling."
+            "detail": "Commands ask someone to do something; exclamations express strong feeling.",
+            "picture": "cards"
           },
           "pictures": [
             "dialogue",
@@ -10843,9 +10856,9 @@
           "narration": "आई लाइक म्यूजिक एंड ड्रॉइंग में एंड जोड़ता है। आई वॉन्टेड टू प्ले बट इट रैन्ड में बट विरोध या अंतर दिखाता है। वी स्टेड इनसाइड बिकॉज इट रैन्ड कारण देता है। कंजंक्शन चुनते समय दो विचारों का रिश्ता समझो। इस अवधारणा का उपयोग करते समय अक्सर दो विकल्प सही जैसे लग सकते हैं। पहले वाक्य का उद्देश्य और संदर्भ समझो। फिर सबसे उपयुक्त विकल्प चुनकर उसकी वजह बताओ। सही उत्तर के साथ स्पष्ट कारण रखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Conjunctions",
-            "detail": "And, but and because connect ideas in different ways."
+            "detail": "And, but and because connect ideas in different ways.",
+            "picture": "cards"
           },
           "pictures": [
             "proofread",
@@ -10862,9 +10875,9 @@
           "narration": "बिकॉज इट रैन्ड अकेला लिखने पर कारण है लेकिन मुख्य बात नहीं। वी स्टेड इनसाइड बिकॉज इट रैन्ड पूरा है। दो पूर्ण वाक्यों को बिना विराम के जोड़ने से रीडिंग मुश्किल हो सकती है। सही पूर्ण विराम या उचित कंजंक्शन लगाओ। स्क्रीन के उदाहरण को नोटबुक में लिखने के बाद उसमें एक छोटा बदलाव करके नया उदाहरण बनाओ। ध्यान दो कि नया उदाहरण पहले जैसा नियम दिखाता है या अलग अवधारणा। यदि गलती आए तो मूल नियम दोबारा पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Fragments and run-ons",
-            "detail": "A fragment lacks a complete thought; run-ons need proper joining."
+            "detail": "A fragment lacks a complete thought; run-ons need proper joining.",
+            "picture": "cards"
           },
           "pictures": [
             "grammar-cards",
@@ -10881,9 +10894,9 @@
           "narration": "इंग्लिश वाक्य की शुरुआत कैपिटल से होती है। सामान्य स्टेटमेंट के अंत में फुल स्टॉप, सवाल में क्वेश्चन मार्क और मजबूत भावना में एक्सक्लेमेशन मार्क हो सकता है। प्रॉपर नाउन भी कैपिटल से शुरू होते हैं। एडिटिंग में अर्थ और विराम दोनों जांचो। अब आज की इस स्किल का एक छोटा चेक करो। बिना स्क्रीन देखे अपने शब्दों में नियम समझाने की कोशिश करो। फिर स्क्रीन पर वापस देखकर जांचो कि कोई जरूरी बात छूट गई है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Punctuation and capitals",
-            "detail": "Begin with a capital and use suitable end punctuation."
+            "detail": "Begin with a capital and use suitable end punctuation.",
+            "picture": "cards"
           },
           "pictures": [
             "dialogue",
@@ -10900,9 +10913,9 @@
           "narration": "कल्पना करो कि किसी छात्र ने लिखा द क्लास स्टार्टेड। बिकॉज वी वर लेट। वी मिस्ड द फर्स्ट क्वेश्चन। बीच का हिस्सा अकेला अधूरा है। हम लिख सकते हैं द क्लास स्टार्टेड। बिकॉज वी वर लेट, वी मिस्ड द फर्स्ट क्वेश्चन। अब कारण और मुख्य विचार साथ हैं। फिर एक सवाल बनाया जा सकता है डिड वी मिस द फर्स्ट क्वेश्चन। डिड आने पर मिस्ड की जगह मिस आता है। इस छोटे अभ्यास से सब्जेक्ट, वर्ब, कारण, सवाल और विराम चिन्ह एक साथ समझ आते हैं। अपनी नोटबुक में एक अधूरा विचार बनाकर उसे ठीक करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Edit a three-sentence draft",
-            "detail": "Correct fragments, word order and punctuation."
+            "detail": "Correct fragments, word order and punctuation.",
+            "picture": "cards"
           },
           "pictures": [
             "grammar-cards",
@@ -10919,9 +10932,9 @@
           "narration": "द फॉक्स वह किरदार है जिसके बारे में वाक्य बता रहा है। रैन क्विकली उसका प्रेडिकेट है। इसलिए पूरा सब्जेक्ट द फॉक्स है। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Practice 1",
-            "detail": "The fox."
+            "detail": "The fox.",
+            "picture": "cards"
           },
           "pictures": [
             "grammar-cards",
@@ -10937,7 +10950,8 @@
           "quiz": {
             "question": "Find the subject: The fox ran quickly.",
             "answer": "The fox."
-          }
+          },
+          "visualExample": "The fox."
         },
         {
           "title": "Practice 2",
@@ -10947,9 +10961,9 @@
           "narration": "हेल्पिंग वर्ब आर को शुरू में लाते हैं। आर यू रेडी और आखिर में क्वेश्चन मार्क। अर्थ स्टेटमेंट से सवाल में बदल गया है। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Practice 2",
-            "detail": "Are you ready?"
+            "detail": "Are you ready?",
+            "picture": "cards"
           },
           "pictures": [
             "grammar-cards",
@@ -10965,7 +10979,8 @@
           "quiz": {
             "question": "Turn into a question: You are ready.",
             "answer": "Are you ready?"
-          }
+          },
+          "visualExample": "Are you ready?"
         },
         {
           "title": "Practice 3",
@@ -10975,9 +10990,9 @@
           "narration": "एक मुख्य बात जोड़ो। आई मिस्ड द बस बिकॉज आई वॉज लेट। अब घटना और कारण दोनों साफ हैं। केवल बिकॉज वाला हिस्सा अधूरा विचार था। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Practice 3",
-            "detail": "I missed the bus because I was late."
+            "detail": "I missed the bus because I was late.",
+            "picture": "cards"
           },
           "pictures": [
             "grammar-cards",
@@ -10993,7 +11008,8 @@
           "quiz": {
             "question": "Fix: Because I was late.",
             "answer": "I missed the bus because I was late."
-          }
+          },
+          "visualExample": "I missed the bus because I was late."
         },
         {
           "title": "Practice 4",
@@ -11003,9 +11019,9 @@
           "narration": "दो विचारों में विरोध है। कोशिश हुई लेकिन जीत नहीं मिली। बट इस अंतर को स्पष्ट करता है। एंड सामान्य जोड़ बताता, यहां बट अधिक उपयुक्त है। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Practice 4",
-            "detail": "But."
+            "detail": "But.",
+            "picture": "cards"
           },
           "pictures": [
             "grammar-cards",
@@ -11021,7 +11037,8 @@
           "quiz": {
             "question": "Choose and / but: I tried, ___ I could not win.",
             "answer": "But."
-          }
+          },
+          "visualExample": "But."
         },
         {
           "title": "Recap and revision",
@@ -11031,9 +11048,9 @@
           "narration": "अब पूरे लेसन का छोटा रिवीजन करो। स्क्रीन पर दिख रहे मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के लिए एक अपना उदाहरण बनाओ और बताओ कि वह उस नियम से कैसे जुड़ा है। आज के नोट्स में मुश्किल शब्दों के अर्थ भी लिखो। प्रैक्टिस सवाल हल करके अपने मुकाबले में खुद की समझ बढ़ाओ। यदि कोई जवाब गलत हुआ है तो सिर्फ सही उत्तर मत रटो, उसका कारण समझो। फिर अपने स्कूल की निर्धारित किताब से संबंधित अभ्यास पढ़कर उन्हें हल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Revision checklist",
-            "detail": "Recall • Apply • Check"
+            "detail": "Recall • Apply • Check",
+            "picture": "cards"
           },
           "pictures": [
             "grammar-cards",
@@ -15167,7 +15184,7 @@
   },
   {
     "id": "class6-Science-Diversity in the Living World",
-    "key": "g06-auto-sci-01",
+    "key": "g06-ah-v2-sci-05",
     "grade": 6,
     "subject": "Science",
     "chapter": "Diversity in the Living World",
@@ -15184,9 +15201,9 @@
           "narration": "अपने आसपास देखो तो पेड़, घास, पक्षी, कीड़े और कई तरह के जीव दिखाई देते हैं। हर जीव एक जैसा नहीं है। बायो डाइवर्सिटी का मतलब जीवों की विविधता है। आकार, रंग, रहने की जगह और जीवन की जरूरतों में अंतर हो सकता है। इन्हें ध्यान से पहचानना सीखते हैं। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "habitat",
             "main": "Living diversity",
-            "detail": "Living organisms vary in form, habitat and ways of surviving."
+            "detail": "Living organisms vary in form, habitat and ways of surviving.",
+            "picture": "habitat"
           },
           "pictures": [
             "habitat",
@@ -15203,9 +15220,9 @@
           "narration": "किताबें अलग विषयों में रखने से ढूंढना आसान होता है। इसी तरह जीवों को कुछ समान फीचर्स के आधार पर ग्रुप कर सकते हैं। जैसे पौधों के तने, पत्तियों और बढ़ने के तरीके देख सकते हैं। एक फीचर से हर जीव की पूरी पहचान हमेशा संभव नहीं होती। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "habitat",
             "main": "Grouping organisms",
-            "detail": "Classification groups organisms using shared features."
+            "detail": "Classification groups organisms using shared features.",
+            "picture": "habitat"
           },
           "pictures": [
             "plants",
@@ -15222,9 +15239,9 @@
           "narration": "हर्ब्स में अक्सर मुलायम तने होते हैं, श्रब्स में जमीन के पास से कई लकड़ी जैसे तने निकल सकते हैं, और ट्री में आम तौर पर एक मजबूत मुख्य ट्रंक होता है। ये सरल ग्रुप फीचर्स हैं। पौधों की हर किस्म को एकदम साफ तरीके से बांटना हमेशा आसान नहीं होता। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "habitat",
             "main": "Herbs, shrubs and trees",
-            "detail": "Plant growth forms differ in stem and overall structure."
+            "detail": "Plant growth forms differ in stem and overall structure.",
+            "picture": "habitat"
           },
           "pictures": [
             "classification",
@@ -15241,9 +15258,9 @@
           "narration": "पत्तियों की वेन्स में पैरेलल या जाल जैसे पैटर्न देख सकते हैं। कुछ पौधों में मुख्य टैप रूट होती है तो कुछ में कई पतली फाइब्रस रूट्स होती हैं। उदाहरण में घास और कई अनाज में फाइब्रस रूट्स देख सकते हैं। पौधों को उखाड़कर नुकसान मत पहुंचाओ। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "habitat",
             "main": "Leaves and roots",
-            "detail": "Leaf patterns and root systems can be compared."
+            "detail": "Leaf patterns and root systems can be compared.",
+            "picture": "habitat"
           },
           "pictures": [
             "habitat",
@@ -15260,9 +15277,9 @@
           "narration": "मछली सामान्य रूप से पानी के हैबिटैट से जुड़ी है। रेगिस्तान में रहने वाले जीवों को वहां की स्थितियों के साथ जीवन बिताना होता है। हैबिटैट भोजन, पानी, रहने की जगह और अन्य जरूरी स्थितियां दे सकता है। जीव और उसका पर्यावरण आपस में जुड़े हैं। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "habitat",
             "main": "Animal habitats",
-            "detail": "A habitat is the place where an organism lives."
+            "detail": "A habitat is the place where an organism lives.",
+            "picture": "habitat"
           },
           "pictures": [
             "plants",
@@ -15279,9 +15296,9 @@
           "narration": "मछली के फिन पानी में गति करने में मदद करते हैं। कई कैक्टस में पत्तियां कांटों जैसी और तना पानी रखने में मदद कर सकता है। ये फीचर्स पर्यावरण से जुड़े हैं। किसी जीव के बारे में यह मत सोचो कि उसने सोचकर एक ही दिन में अपना शरीर बदल लिया। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "habitat",
             "main": "Adaptations",
-            "detail": "Adaptations help organisms survive in their environments."
+            "detail": "Adaptations help organisms survive in their environments.",
+            "picture": "habitat"
           },
           "pictures": [
             "classification",
@@ -15298,9 +15315,9 @@
           "narration": "फूल वाले पौधों और कुछ कीड़ों में पराग के ट्रांसफर से संबंध हो सकता है। पेड़ पक्षियों को रहने की जगह दे सकते हैं। किसी जगह के जीवों के बीच कई तरह के संबंध होते हैं। एक ही जीव से पूरी प्रकृति का काम तय नहीं होता। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "habitat",
             "main": "Dependence and interconnections",
-            "detail": "Organisms depend on their environment and one another."
+            "detail": "Organisms depend on their environment and one another.",
+            "picture": "habitat"
           },
           "pictures": [
             "habitat",
@@ -15317,9 +15334,9 @@
           "narration": "जीवों का निरीक्षण करने के लिए उन्हें पकड़ना या परेशान करना जरूरी नहीं है। दूर से नोट्स बनाना, फोटो देखना या शिक्षक से पूछना बेहतर हो सकता है। कचरा सही जगह रखना और स्थानीय प्रकृति का ध्यान रखना छोटे उपयोगी काम हैं। सभी जीवों की अपनी भूमिका हो सकती है। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "habitat",
             "main": "Protect biodiversity",
-            "detail": "Observe respectfully and protect habitats."
+            "detail": "Observe respectfully and protect habitats.",
+            "picture": "habitat"
           },
           "pictures": [
             "plants",
@@ -15336,9 +15353,9 @@
           "narration": "कल्पना करो एक स्कूल गार्डन और एक तालाब। गार्डन में घास, बड़े पौधे और कुछ कीड़े दिखाई दे सकते हैं। तालाब में पानी वाले पौधे और जलीय जीव हो सकते हैं। दोनों जगह जीवों की जरूरतें और शरीर के फीचर्स अलग हो सकते हैं। एक टेबल में जगह, देखा गया जीव और फीचर लिख सकते हो। ध्यान रहे कि यह एक काल्पनिक उदाहरण है, हर तालाब या गार्डन में वही जीव नहीं होंगे। वास्तविक निरीक्षण में जो दिखाई दे वही नोट करो। किसी जीव को उसके घर से हटाने की जरूरत नहीं है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "habitat",
             "main": "Compare two habitats",
-            "detail": "Observe features without assuming every species is the same."
+            "detail": "Observe features without assuming every species is the same.",
+            "picture": "habitat"
           },
           "pictures": [
             "habitat",
@@ -15355,9 +15372,9 @@
           "narration": "जीवों की विविधता। पौधों, जानवरों और अन्य जीवों के अलग रूप और विशेषताएं इसमें आती हैं। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "habitat",
             "main": "Practice 1",
-            "detail": "The variety of living organisms."
+            "detail": "The variety of living organisms.",
+            "picture": "habitat"
           },
           "pictures": [
             "habitat",
@@ -15373,7 +15390,8 @@
           "quiz": {
             "question": "What is biodiversity?",
             "answer": "The variety of living organisms."
-          }
+          },
+          "visualExample": "The variety of living organisms."
         },
         {
           "title": "Practice 2",
@@ -15383,9 +15401,9 @@
           "narration": "जीव के रहने की जगह और वहां की जरूरी स्थितियां। जैसे कई मछलियों के लिए पानी का पर्यावरण। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "habitat",
             "main": "Practice 2",
-            "detail": "The place and conditions where an organism lives."
+            "detail": "The place and conditions where an organism lives.",
+            "picture": "habitat"
           },
           "pictures": [
             "habitat",
@@ -15401,7 +15419,8 @@
           "quiz": {
             "question": "What is a habitat?",
             "answer": "The place and conditions where an organism lives."
-          }
+          },
+          "visualExample": "The place and conditions where an organism lives."
         },
         {
           "title": "Practice 3",
@@ -15411,9 +15430,9 @@
           "narration": "फिन्स गति और दिशा नियंत्रित करने में मदद करते हैं। यह शरीर की बनावट और हैबिटैट के संबंध का उदाहरण है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "habitat",
             "main": "Practice 3",
-            "detail": "Fins."
+            "detail": "Fins.",
+            "picture": "habitat"
           },
           "pictures": [
             "habitat",
@@ -15429,7 +15448,8 @@
           "quiz": {
             "question": "Which feature helps a fish move in water?",
             "answer": "Fins."
-          }
+          },
+          "visualExample": "Fins."
         },
         {
           "title": "Practice 4",
@@ -15439,9 +15459,9 @@
           "narration": "समान और अलग फीचर्स को पहचानकर व्यवस्थित अध्ययन आसान बनाने के लिए। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "habitat",
             "main": "Practice 4",
-            "detail": "To organise and compare shared characteristics."
+            "detail": "To organise and compare shared characteristics.",
+            "picture": "habitat"
           },
           "pictures": [
             "habitat",
@@ -15457,7 +15477,8 @@
           "quiz": {
             "question": "Why classify organisms?",
             "answer": "To organise and compare shared characteristics."
-          }
+          },
+          "visualExample": "To organise and compare shared characteristics."
         },
         {
           "title": "Recap and revision",
@@ -15467,9 +15488,9 @@
           "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "habitat",
             "main": "Revision checklist",
-            "detail": "Recall • Explain • Check"
+            "detail": "Recall • Explain • Check",
+            "picture": "habitat"
           },
           "pictures": [
             "habitat",
@@ -25868,12 +25889,12 @@
   },
   {
     "id": "class6-Mathematics-Patterns in Mathematics",
-    "key": "g06-auto-math-01",
+    "key": "g06-ah-v2-math-01",
     "grade": 6,
     "subject": "Mathematics",
     "chapter": "Patterns in Mathematics",
     "topic": "Patterns in Mathematics",
-    "targetSeconds": 420,
+    "targetSeconds": 660,
     "story": {
       "title": "Patterns in Mathematics",
       "scenes": [
@@ -25897,6 +25918,46 @@
           "visualExample": "2, 4, 6, 8, 10"
         },
         {
+          "title": "Worked example 1A",
+          "points": [
+            "2, 4, 6, 8, ?",
+            "10"
+          ],
+          "narration": "पहले लगातार दो नंबर का अंतर निकालो। चार में से दो घटाने पर दो आता है। अगले जोड़े में भी यही अंतर है। इसलिए अंतिम संख्या आठ में दो जोड़ो। जवाब दस है। इसी नियम से आगे की दो संख्याएँ भी निकाल सकते हो। सिर्फ क्रम याद नहीं करना, नियम पहचानना है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "2, 4, 6, 8, ?",
+            "detail": "10"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2, 4, 6, 8, ? → 10"
+        },
+        {
+          "title": "Worked example 1B",
+          "points": [
+            "3, 6, 9, 12, ?",
+            "15"
+          ],
+          "narration": "पहले लगातार दो नंबर का अंतर निकालो। छह में से तीन घटाने पर तीन आता है। अगले जोड़े में भी यही अंतर है। इसलिए अंतिम संख्या बारह में तीन जोड़ो। जवाब पंद्रह है। इसी नियम से आगे की दो संख्याएँ भी निकाल सकते हो। सिर्फ क्रम याद नहीं करना, नियम पहचानना है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "3, 6, 9, 12, ?",
+            "detail": "15"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3, 6, 9, 12, ? → 15"
+        },
+        {
           "title": "Odd numbers",
           "points": [
             "1, 3, 5, 7, 9"
@@ -25914,6 +25975,46 @@
             "pencil"
           ],
           "visualExample": "1, 3, 5, 7, 9"
+        },
+        {
+          "title": "Worked example 2A",
+          "points": [
+            "1, 3, 5, 7, ?",
+            "9"
+          ],
+          "narration": "पहले लगातार दो नंबर का अंतर निकालो। तीन में से एक घटाने पर दो आता है। अगले जोड़े में भी यही अंतर है। इसलिए अंतिम संख्या सात में दो जोड़ो। जवाब नौ है। इसी नियम से आगे की दो संख्याएँ भी निकाल सकते हो। सिर्फ क्रम याद नहीं करना, नियम पहचानना है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "1, 3, 5, 7, ?",
+            "detail": "9"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1, 3, 5, 7, ? → 9"
+        },
+        {
+          "title": "Worked example 2B",
+          "points": [
+            "3, 5, 7, 9, ?",
+            "11"
+          ],
+          "narration": "पहले लगातार दो नंबर का अंतर निकालो। पाँच में से तीन घटाने पर दो आता है। अगले जोड़े में भी यही अंतर है। इसलिए अंतिम संख्या नौ में दो जोड़ो। जवाब ग्यारह है। इसी नियम से आगे की दो संख्याएँ भी निकाल सकते हो। सिर्फ क्रम याद नहीं करना, नियम पहचानना है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "3, 5, 7, 9, ?",
+            "detail": "11"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3, 5, 7, 9, ? → 11"
         },
         {
           "title": "Triangular numbers",
@@ -25935,6 +26036,46 @@
           "visualExample": "1, 3, 6, 10, 15"
         },
         {
+          "title": "Worked example 3A",
+          "points": [
+            "Triangular number T4 = ?",
+            "10"
+          ],
+          "narration": "त्रिकोण में पहली पंक्ति में एक बिंदु बनाओ। फिर दो, फिर तीन, ऐसे चार पंक्तियाँ बनाओ। पंक्तियों को जोड़ने से दस बिंदु आते हैं। पिछली आकृति से नई आकृति में ठीक चार बिंदु बढ़े। कागज पर बनाकर गिनो। यही त्रिकोणीय संख्या है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "Triangular number T4 = ?",
+            "detail": "10"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Triangular number T4 = ? → 10"
+        },
+        {
+          "title": "Worked example 3B",
+          "points": [
+            "Triangular number T5 = ?",
+            "15"
+          ],
+          "narration": "त्रिकोण में पहली पंक्ति में एक बिंदु बनाओ। फिर दो, फिर तीन, ऐसे पाँच पंक्तियाँ बनाओ। पंक्तियों को जोड़ने से पंद्रह बिंदु आते हैं। पिछली आकृति से नई आकृति में ठीक पाँच बिंदु बढ़े। कागज पर बनाकर गिनो। यही त्रिकोणीय संख्या है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "Triangular number T5 = ?",
+            "detail": "15"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Triangular number T5 = ? → 15"
+        },
+        {
           "title": "Square numbers",
           "points": [
             "1, 4, 9, 16, 25"
@@ -25952,6 +26093,46 @@
             "pencil"
           ],
           "visualExample": "1, 4, 9, 16, 25"
+        },
+        {
+          "title": "Worked example 4A",
+          "points": [
+            "6 × 6",
+            "36"
+          ],
+          "narration": "एक स्क्वेयर में छह पंक्तियाँ बनाओ और हर पंक्ति में छह बिंदु। कुल बिंदुओं के लिए दोनों बराबर लंबाइयों को गुणा करते हैं। छह गुणा छह बराबर छत्तीस। याद रखो स्क्वेयर संख्या में वर्ग की हर पंक्ति और हर कॉलम बराबर होते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "6 × 6",
+            "detail": "36"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "6 × 6 → 36"
+        },
+        {
+          "title": "Worked example 4B",
+          "points": [
+            "7 × 7",
+            "49"
+          ],
+          "narration": "एक स्क्वेयर में सात पंक्तियाँ बनाओ और हर पंक्ति में सात बिंदु। कुल बिंदुओं के लिए दोनों बराबर लंबाइयों को गुणा करते हैं। सात गुणा सात बराबर उनचास। याद रखो स्क्वेयर संख्या में वर्ग की हर पंक्ति और हर कॉलम बराबर होते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "7 × 7",
+            "detail": "49"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "7 × 7 → 49"
         },
         {
           "title": "Growing patterns",
@@ -25973,6 +26154,46 @@
           "visualExample": "1, 2, 4, 8, 16"
         },
         {
+          "title": "Worked example 5A",
+          "points": [
+            "3, 6, 12, 24, ?",
+            "48"
+          ],
+          "narration": "यहाँ लगातार नंबरों का अंतर बराबर नहीं है। हर अगली संख्या पिछली संख्या का दुगुना है। चौबीस का दुगुना अड़तालीस है। ध्यान दो कि इसमें जोड़ने की जगह गुणा का नियम है। पैटर्न देखते समय दोनों तरीकों को जांचना उपयोगी होता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "3, 6, 12, 24, ?",
+            "detail": "48"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3, 6, 12, 24, ? → 48"
+        },
+        {
+          "title": "Worked example 5B",
+          "points": [
+            "4, 8, 16, 32, ?",
+            "64"
+          ],
+          "narration": "यहाँ लगातार नंबरों का अंतर बराबर नहीं है। हर अगली संख्या पिछली संख्या का दुगुना है। बत्तीस का दुगुना चौंसठ है। ध्यान दो कि इसमें जोड़ने की जगह गुणा का नियम है। पैटर्न देखते समय दोनों तरीकों को जांचना उपयोगी होता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "4, 8, 16, 32, ?",
+            "detail": "64"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4, 8, 16, 32, ? → 64"
+        },
+        {
           "title": "Connect shapes and numbers",
           "points": [
             "3, 6, 9, 12"
@@ -25990,6 +26211,46 @@
             "pencil"
           ],
           "visualExample": "3, 6, 9, 12"
+        },
+        {
+          "title": "Worked example 6A",
+          "points": [
+            "3, 6, 9, ?",
+            "12"
+          ],
+          "narration": "सोचो हर टाइल के समूह में तीन बिंदु हैं। चार समूह हों तो तीन को चार बार जोड़ना होगा। कुल बारह बिंदु मिलते हैं। इसे गुणा की मदद से भी लिख सकते हैं। आकृति और संख्या का संबंध समझने से बढ़ते पैटर्न आसान हो जाते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "3, 6, 9, ?",
+            "detail": "12"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3, 6, 9, ? → 12"
+        },
+        {
+          "title": "Worked example 6B",
+          "points": [
+            "4, 8, 12, ?",
+            "16"
+          ],
+          "narration": "सोचो हर टाइल के समूह में चार बिंदु हैं। चार समूह हों तो चार को चार बार जोड़ना होगा। कुल सोलह बिंदु मिलते हैं। इसे गुणा की मदद से भी लिख सकते हैं। आकृति और संख्या का संबंध समझने से बढ़ते पैटर्न आसान हो जाते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "4, 8, 12, ?",
+            "detail": "16"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4, 8, 12, ? → 16"
         },
         {
           "title": "Practice 1",
@@ -26140,6 +26401,162 @@
             "answer": "36",
             "answerHindi": "पाँच गुणा पाँच पच्चीस और छह गुणा छह छत्तीस होता है।"
           }
+        },
+        {
+          "title": "Challenge 1",
+          "points": [
+            "4, 8, 12, 16, ?",
+            "20"
+          ],
+          "narration": "पहले लगातार दो नंबर का अंतर निकालो। आठ में से चार घटाने पर चार आता है। अगले जोड़े में भी यही अंतर है। इसलिए अंतिम संख्या सोलह में चार जोड़ो। जवाब बीस है। इसी नियम से आगे की दो संख्याएँ भी निकाल सकते हो। सिर्फ क्रम याद नहीं करना, नियम पहचानना है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "4, 8, 12, 16, ?",
+            "detail": "20"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4, 8, 12, 16, ? → 20",
+          "exercise": {
+            "prompt": "4, 8, 12, 16, ?",
+            "answer": "20",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "पहले लगातार दो नंबर का अंतर निकालो। आठ में से चार घटाने पर चार आता है। अगले जोड़े में भी यही अंतर है। इसलिए अंतिम संख्या सोलह में चार जोड़ो। जवाब बीस है। इसी नियम से आगे की दो संख्याएँ भी निकाल सकते हो। सिर्फ क्रम याद नहीं करना, नियम पहचानना है।"
+          }
+        },
+        {
+          "title": "Challenge 2",
+          "points": [
+            "5, 7, 9, 11, ?",
+            "13"
+          ],
+          "narration": "पहले लगातार दो नंबर का अंतर निकालो। सात में से पाँच घटाने पर दो आता है। अगले जोड़े में भी यही अंतर है। इसलिए अंतिम संख्या ग्यारह में दो जोड़ो। जवाब तेरह है। इसी नियम से आगे की दो संख्याएँ भी निकाल सकते हो। सिर्फ क्रम याद नहीं करना, नियम पहचानना है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "5, 7, 9, 11, ?",
+            "detail": "13"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "5, 7, 9, 11, ? → 13",
+          "exercise": {
+            "prompt": "5, 7, 9, 11, ?",
+            "answer": "13",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "पहले लगातार दो नंबर का अंतर निकालो। सात में से पाँच घटाने पर दो आता है। अगले जोड़े में भी यही अंतर है। इसलिए अंतिम संख्या ग्यारह में दो जोड़ो। जवाब तेरह है। इसी नियम से आगे की दो संख्याएँ भी निकाल सकते हो। सिर्फ क्रम याद नहीं करना, नियम पहचानना है।"
+          }
+        },
+        {
+          "title": "Challenge 3",
+          "points": [
+            "Triangular number T6 = ?",
+            "21"
+          ],
+          "narration": "त्रिकोण में पहली पंक्ति में एक बिंदु बनाओ। फिर दो, फिर तीन, ऐसे छह पंक्तियाँ बनाओ। पंक्तियों को जोड़ने से इक्कीस बिंदु आते हैं। पिछली आकृति से नई आकृति में ठीक छह बिंदु बढ़े। कागज पर बनाकर गिनो। यही त्रिकोणीय संख्या है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "Triangular number T6 = ?",
+            "detail": "21"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Triangular number T6 = ? → 21",
+          "exercise": {
+            "prompt": "Triangular number T6 = ?",
+            "answer": "21",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "त्रिकोण में पहली पंक्ति में एक बिंदु बनाओ। फिर दो, फिर तीन, ऐसे छह पंक्तियाँ बनाओ। पंक्तियों को जोड़ने से इक्कीस बिंदु आते हैं। पिछली आकृति से नई आकृति में ठीक छह बिंदु बढ़े। कागज पर बनाकर गिनो। यही त्रिकोणीय संख्या है।"
+          }
+        },
+        {
+          "title": "Challenge 4",
+          "points": [
+            "8 × 8",
+            "64"
+          ],
+          "narration": "एक स्क्वेयर में आठ पंक्तियाँ बनाओ और हर पंक्ति में आठ बिंदु। कुल बिंदुओं के लिए दोनों बराबर लंबाइयों को गुणा करते हैं। आठ गुणा आठ बराबर चौंसठ। याद रखो स्क्वेयर संख्या में वर्ग की हर पंक्ति और हर कॉलम बराबर होते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "8 × 8",
+            "detail": "64"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "8 × 8 → 64",
+          "exercise": {
+            "prompt": "8 × 8",
+            "answer": "64",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "एक स्क्वेयर में आठ पंक्तियाँ बनाओ और हर पंक्ति में आठ बिंदु। कुल बिंदुओं के लिए दोनों बराबर लंबाइयों को गुणा करते हैं। आठ गुणा आठ बराबर चौंसठ। याद रखो स्क्वेयर संख्या में वर्ग की हर पंक्ति और हर कॉलम बराबर होते हैं।"
+          }
+        },
+        {
+          "title": "Challenge 5",
+          "points": [
+            "5, 10, 20, 40, ?",
+            "80"
+          ],
+          "narration": "यहाँ लगातार नंबरों का अंतर बराबर नहीं है। हर अगली संख्या पिछली संख्या का दुगुना है। चालीस का दुगुना अस्सी है। ध्यान दो कि इसमें जोड़ने की जगह गुणा का नियम है। पैटर्न देखते समय दोनों तरीकों को जांचना उपयोगी होता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "5, 10, 20, 40, ?",
+            "detail": "80"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "5, 10, 20, 40, ? → 80",
+          "exercise": {
+            "prompt": "5, 10, 20, 40, ?",
+            "answer": "80",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "यहाँ लगातार नंबरों का अंतर बराबर नहीं है। हर अगली संख्या पिछली संख्या का दुगुना है। चालीस का दुगुना अस्सी है। ध्यान दो कि इसमें जोड़ने की जगह गुणा का नियम है। पैटर्न देखते समय दोनों तरीकों को जांचना उपयोगी होता है।"
+          }
+        },
+        {
+          "title": "Challenge 6",
+          "points": [
+            "5, 10, 15, ?",
+            "20"
+          ],
+          "narration": "सोचो हर टाइल के समूह में पाँच बिंदु हैं। चार समूह हों तो पाँच को चार बार जोड़ना होगा। कुल बीस बिंदु मिलते हैं। इसे गुणा की मदद से भी लिख सकते हैं। आकृति और संख्या का संबंध समझने से बढ़ते पैटर्न आसान हो जाते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "5, 10, 15, ?",
+            "detail": "20"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "5, 10, 15, ? → 20",
+          "exercise": {
+            "prompt": "5, 10, 15, ?",
+            "answer": "20",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "सोचो हर टाइल के समूह में पाँच बिंदु हैं। चार समूह हों तो पाँच को चार बार जोड़ना होगा। कुल बीस बिंदु मिलते हैं। इसे गुणा की मदद से भी लिख सकते हैं। आकृति और संख्या का संबंध समझने से बढ़ते पैटर्न आसान हो जाते हैं।"
+          }
         }
       ],
       "study": {
@@ -26168,6 +26585,30 @@
           {
             "title": "Connect shapes and numbers",
             "body": "3, 6, 9, 12\nयदि हर त्रिकोण को अलग तीन स्टिक से बनाओ तो एक में तीन, दो में छह और तीन में नौ स्टिक लगेंगी। अगर त्रिकोण एक भुजा साझा करें तो नियम बदल सकता है। इसलिए पैटर्न के पीछे बनाई गई आकृति भी समझना जरूरी है।"
+          },
+          {
+            "title": "Worked example 1A",
+            "body": "2, 4, 6, 8, ? → 10 का तरीका: पहले लगातार दो नंबर का अंतर निकालो। चार में से दो घटाने पर दो आता है। अगले जोड़े में भी यही अंतर है। इसलिए अंतिम संख्या आठ में दो जोड़ो। जवाब दस है। इसी नियम से आगे की दो संख्याएँ भी निकाल सकते हो। सिर्फ क्रम याद नहीं करना, नियम पहचानना है।"
+          },
+          {
+            "title": "Worked example 2A",
+            "body": "1, 3, 5, 7, ? → 9 का तरीका: पहले लगातार दो नंबर का अंतर निकालो। तीन में से एक घटाने पर दो आता है। अगले जोड़े में भी यही अंतर है। इसलिए अंतिम संख्या सात में दो जोड़ो। जवाब नौ है। इसी नियम से आगे की दो संख्याएँ भी निकाल सकते हो। सिर्फ क्रम याद नहीं करना, नियम पहचानना है।"
+          },
+          {
+            "title": "Worked example 3A",
+            "body": "Triangular number T4 = ? → 10 का तरीका: त्रिकोण में पहली पंक्ति में एक बिंदु बनाओ। फिर दो, फिर तीन, ऐसे चार पंक्तियाँ बनाओ। पंक्तियों को जोड़ने से दस बिंदु आते हैं। पिछली आकृति से नई आकृति में ठीक चार बिंदु बढ़े। कागज पर बनाकर गिनो। यही त्रिकोणीय संख्या है।"
+          },
+          {
+            "title": "Worked example 4A",
+            "body": "6 × 6 → 36 का तरीका: एक स्क्वेयर में छह पंक्तियाँ बनाओ और हर पंक्ति में छह बिंदु। कुल बिंदुओं के लिए दोनों बराबर लंबाइयों को गुणा करते हैं। छह गुणा छह बराबर छत्तीस। याद रखो स्क्वेयर संख्या में वर्ग की हर पंक्ति और हर कॉलम बराबर होते हैं।"
+          },
+          {
+            "title": "Worked example 5A",
+            "body": "3, 6, 12, 24, ? → 48 का तरीका: यहाँ लगातार नंबरों का अंतर बराबर नहीं है। हर अगली संख्या पिछली संख्या का दुगुना है। चौबीस का दुगुना अड़तालीस है। ध्यान दो कि इसमें जोड़ने की जगह गुणा का नियम है। पैटर्न देखते समय दोनों तरीकों को जांचना उपयोगी होता है।"
+          },
+          {
+            "title": "Worked example 6A",
+            "body": "3, 6, 9, ? → 12 का तरीका: सोचो हर टाइल के समूह में तीन बिंदु हैं। चार समूह हों तो तीन को चार बार जोड़ना होगा। कुल बारह बिंदु मिलते हैं। इसे गुणा की मदद से भी लिख सकते हैं। आकृति और संख्या का संबंध समझने से बढ़ते पैटर्न आसान हो जाते हैं।"
           }
         ],
         "practice": [
@@ -26194,6 +26635,30 @@
           {
             "question": "Next square after 25?",
             "answer": "36 — पाँच गुणा पाँच पच्चीस और छह गुणा छह छत्तीस होता है।"
+          },
+          {
+            "question": "4, 8, 12, 16, ?",
+            "answer": "20"
+          },
+          {
+            "question": "5, 7, 9, 11, ?",
+            "answer": "13"
+          },
+          {
+            "question": "Triangular number T6 = ?",
+            "answer": "21"
+          },
+          {
+            "question": "8 × 8",
+            "answer": "64"
+          },
+          {
+            "question": "5, 10, 20, 40, ?",
+            "answer": "80"
+          },
+          {
+            "question": "5, 10, 15, ?",
+            "answer": "20"
           }
         ]
       }
@@ -26534,12 +26999,12 @@
   },
   {
     "id": "NCERT/CBSE::6::Mathematics::fractions::part7",
-    "key": "g06-auto-math-13",
+    "key": "g06-ah-v2-math-13",
     "grade": 6,
     "subject": "Mathematics",
     "chapter": "Fractions",
     "topic": "Fractions — Part 7: Mixed practice",
-    "targetSeconds": 420,
+    "targetSeconds": 660,
     "story": {
       "title": "Fractions — Part 7: Mixed practice",
       "scenes": [
@@ -26563,6 +27028,46 @@
           "visualExample": "Compare, add, subtract or simplify?"
         },
         {
+          "title": "Worked example 1A",
+          "points": [
+            "1/4 + 1/3",
+            "7/12"
+          ],
+          "narration": "यह जोड़ का सवाल है, क्योंकि दो मात्राएँ मिल रही हैं। दोनों के लिए कॉमन यूनिट बारह बनाओ। पहला न्यूमरेटर तीन और दूसरा चार है। जोड़ सात होता है। इसे सरल करने पर सात बटा बारह मिलता है। सही ऑपरेशन पहले पहचानना आधा हल है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1/4 + 1/3",
+            "detail": "7/12"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1/4 + 1/3 → 7/12"
+        },
+        {
+          "title": "Worked example 1B",
+          "points": [
+            "1/5 + 1/4",
+            "9/20"
+          ],
+          "narration": "यह जोड़ का सवाल है, क्योंकि दो मात्राएँ मिल रही हैं। दोनों के लिए कॉमन यूनिट बीस बनाओ। पहला न्यूमरेटर चार और दूसरा पाँच है। जोड़ नौ होता है। इसे सरल करने पर नौ बटा बीस मिलता है। सही ऑपरेशन पहले पहचानना आधा हल है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1/5 + 1/4",
+            "detail": "9/20"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1/5 + 1/4 → 9/20"
+        },
+        {
           "title": "Find common units",
           "points": [
             "1/3 + 1/4 = 4/12 + 3/12"
@@ -26580,6 +27085,46 @@
             "pencil"
           ],
           "visualExample": "1/3 + 1/4 = 4/12 + 3/12"
+        },
+        {
+          "title": "Worked example 2A",
+          "points": [
+            "1/4 + 1/3",
+            "7/12"
+          ],
+          "narration": "यह जोड़ का सवाल है, क्योंकि दो मात्राएँ मिल रही हैं। दोनों के लिए कॉमन यूनिट बारह बनाओ। पहला न्यूमरेटर तीन और दूसरा चार है। जोड़ सात होता है। इसे सरल करने पर सात बटा बारह मिलता है। सही ऑपरेशन पहले पहचानना आधा हल है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1/4 + 1/3",
+            "detail": "7/12"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1/4 + 1/3 → 7/12"
+        },
+        {
+          "title": "Worked example 2B",
+          "points": [
+            "1/5 + 1/4",
+            "9/20"
+          ],
+          "narration": "यह जोड़ का सवाल है, क्योंकि दो मात्राएँ मिल रही हैं। दोनों के लिए कॉमन यूनिट बीस बनाओ। पहला न्यूमरेटर चार और दूसरा पाँच है। जोड़ नौ होता है। इसे सरल करने पर नौ बटा बीस मिलता है। सही ऑपरेशन पहले पहचानना आधा हल है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1/5 + 1/4",
+            "detail": "9/20"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1/5 + 1/4 → 9/20"
         },
         {
           "title": "Story problem",
@@ -26601,6 +27146,46 @@
           "visualExample": "3/4 L − 1/3 L = 5/12 L"
         },
         {
+          "title": "Worked example 3A",
+          "points": [
+            "1 L − 3/5 L",
+            "2/5 L"
+          ],
+          "narration": "एक लीटर को पाँच बराबर हिस्सों की तरह लिखो। उसमें से तीन हिस्से इस्तेमाल हुए। बाकी दो हिस्से हैं। इसलिए बची मात्रा दो बटा पाँच लीटर है। यूनिट लीटर रखना जरूरी है। कुल इस्तेमाल और बची मात्रा जोड़ने पर एक लीटर होना चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1 L − 3/5 L",
+            "detail": "2/5 L"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1 L − 3/5 L → 2/5 L"
+        },
+        {
+          "title": "Worked example 3B",
+          "points": [
+            "1 L − 4/6 L",
+            "1/3 L"
+          ],
+          "narration": "एक लीटर को छह बराबर हिस्सों की तरह लिखो। उसमें से चार हिस्से इस्तेमाल हुए। बाकी दो हिस्से हैं। इसलिए बची मात्रा एक बटा तीन लीटर है। यूनिट लीटर रखना जरूरी है। कुल इस्तेमाल और बची मात्रा जोड़ने पर एक लीटर होना चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1 L − 4/6 L",
+            "detail": "1/3 L"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1 L − 4/6 L → 1/3 L"
+        },
+        {
           "title": "Mixed practice",
           "points": [
             "1 1/2 + 3/4 = 2 1/4"
@@ -26618,6 +27203,46 @@
             "pencil"
           ],
           "visualExample": "1 1/2 + 3/4 = 2 1/4"
+        },
+        {
+          "title": "Worked example 4A",
+          "points": [
+            "1 L − 3/5 L",
+            "2/5 L"
+          ],
+          "narration": "एक लीटर को पाँच बराबर हिस्सों की तरह लिखो। उसमें से तीन हिस्से इस्तेमाल हुए। बाकी दो हिस्से हैं। इसलिए बची मात्रा दो बटा पाँच लीटर है। यूनिट लीटर रखना जरूरी है। कुल इस्तेमाल और बची मात्रा जोड़ने पर एक लीटर होना चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1 L − 3/5 L",
+            "detail": "2/5 L"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1 L − 3/5 L → 2/5 L"
+        },
+        {
+          "title": "Worked example 4B",
+          "points": [
+            "1 L − 4/6 L",
+            "1/3 L"
+          ],
+          "narration": "एक लीटर को छह बराबर हिस्सों की तरह लिखो। उसमें से चार हिस्से इस्तेमाल हुए। बाकी दो हिस्से हैं। इसलिए बची मात्रा एक बटा तीन लीटर है। यूनिट लीटर रखना जरूरी है। कुल इस्तेमाल और बची मात्रा जोड़ने पर एक लीटर होना चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1 L − 4/6 L",
+            "detail": "1/3 L"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1 L − 4/6 L → 1/3 L"
         },
         {
           "title": "Common mistakes",
@@ -26639,6 +27264,46 @@
           "visualExample": "1/2 + 1/2 = 1, not 2/4"
         },
         {
+          "title": "Worked example 5A",
+          "points": [
+            "4/8 simplify",
+            "1/2"
+          ],
+          "narration": "सिंप्लिफिकेशन के लिए ऊपर और नीचे का कॉमन फैक्टर खोजो। दोनों को दो से भाग देकर दो बटा चार मिलता है। यदि और कॉमन फैक्टर हो तो फिर भाग दो। मात्रा वही रहती है। यह नियम जोड़ या घटाव से पहले भी गणना आसान बना सकता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "4/8 simplify",
+            "detail": "1/2"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4/8 simplify → 1/2"
+        },
+        {
+          "title": "Worked example 5B",
+          "points": [
+            "6/10 simplify",
+            "3/5"
+          ],
+          "narration": "सिंप्लिफिकेशन के लिए ऊपर और नीचे का कॉमन फैक्टर खोजो। दोनों को दो से भाग देकर तीन बटा पाँच मिलता है। यदि और कॉमन फैक्टर हो तो फिर भाग दो। मात्रा वही रहती है। यह नियम जोड़ या घटाव से पहले भी गणना आसान बना सकता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "6/10 simplify",
+            "detail": "3/5"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "6/10 simplify → 3/5"
+        },
+        {
           "title": "Estimate and verify",
           "points": [
             "3/5 + 1/5 = 4/5 < 1"
@@ -26656,6 +27321,46 @@
             "pencil"
           ],
           "visualExample": "3/5 + 1/5 = 4/5 < 1"
+        },
+        {
+          "title": "Worked example 6A",
+          "points": [
+            "2/5 + 3/5",
+            "1"
+          ],
+          "narration": "सोचो पूरे के पाँच बराबर हिस्से बनाए हैं। पहले दो और बाद में तीन हिस्से लिए। दोनों का योग पाँच हिस्से है, यानी पूरा एक। न्यूमरेटर और डिनॉमिनेटर बराबर हैं। अनुमान से भी देखो कि कोई हिस्सा बाकी नहीं रहा।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2/5 + 3/5",
+            "detail": "1"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2/5 + 3/5 → 1"
+        },
+        {
+          "title": "Worked example 6B",
+          "points": [
+            "3/6 + 3/6",
+            "1"
+          ],
+          "narration": "सोचो पूरे के छह बराबर हिस्से बनाए हैं। पहले तीन और बाद में तीन हिस्से लिए। दोनों का योग छह हिस्से है, यानी पूरा एक। न्यूमरेटर और डिनॉमिनेटर बराबर हैं। अनुमान से भी देखो कि कोई हिस्सा बाकी नहीं रहा।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/6 + 3/6",
+            "detail": "1"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/6 + 3/6 → 1"
         },
         {
           "title": "Practice 1",
@@ -26806,6 +27511,162 @@
             "answer": "1/2 m",
             "answerHindi": "दो छठे और एक छठा, तीन छठे।"
           }
+        },
+        {
+          "title": "Challenge 1",
+          "points": [
+            "1/6 + 1/5",
+            "11/30"
+          ],
+          "narration": "यह जोड़ का सवाल है, क्योंकि दो मात्राएँ मिल रही हैं। दोनों के लिए कॉमन यूनिट तीस बनाओ। पहला न्यूमरेटर पाँच और दूसरा छह है। जोड़ ग्यारह होता है। इसे सरल करने पर ग्यारह बटा तीस मिलता है। सही ऑपरेशन पहले पहचानना आधा हल है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1/6 + 1/5",
+            "detail": "11/30"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1/6 + 1/5 → 11/30",
+          "exercise": {
+            "prompt": "1/6 + 1/5",
+            "answer": "11/30",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "यह जोड़ का सवाल है, क्योंकि दो मात्राएँ मिल रही हैं। दोनों के लिए कॉमन यूनिट तीस बनाओ। पहला न्यूमरेटर पाँच और दूसरा छह है। जोड़ ग्यारह होता है। इसे सरल करने पर ग्यारह बटा तीस मिलता है। सही ऑपरेशन पहले पहचानना आधा हल है।"
+          }
+        },
+        {
+          "title": "Challenge 2",
+          "points": [
+            "1/6 + 1/5",
+            "11/30"
+          ],
+          "narration": "यह जोड़ का सवाल है, क्योंकि दो मात्राएँ मिल रही हैं। दोनों के लिए कॉमन यूनिट तीस बनाओ। पहला न्यूमरेटर पाँच और दूसरा छह है। जोड़ ग्यारह होता है। इसे सरल करने पर ग्यारह बटा तीस मिलता है। सही ऑपरेशन पहले पहचानना आधा हल है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1/6 + 1/5",
+            "detail": "11/30"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1/6 + 1/5 → 11/30",
+          "exercise": {
+            "prompt": "1/6 + 1/5",
+            "answer": "11/30",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "यह जोड़ का सवाल है, क्योंकि दो मात्राएँ मिल रही हैं। दोनों के लिए कॉमन यूनिट तीस बनाओ। पहला न्यूमरेटर पाँच और दूसरा छह है। जोड़ ग्यारह होता है। इसे सरल करने पर ग्यारह बटा तीस मिलता है। सही ऑपरेशन पहले पहचानना आधा हल है।"
+          }
+        },
+        {
+          "title": "Challenge 3",
+          "points": [
+            "1 L − 5/7 L",
+            "2/7 L"
+          ],
+          "narration": "एक लीटर को सात बराबर हिस्सों की तरह लिखो। उसमें से पाँच हिस्से इस्तेमाल हुए। बाकी दो हिस्से हैं। इसलिए बची मात्रा दो बटा सात लीटर है। यूनिट लीटर रखना जरूरी है। कुल इस्तेमाल और बची मात्रा जोड़ने पर एक लीटर होना चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1 L − 5/7 L",
+            "detail": "2/7 L"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1 L − 5/7 L → 2/7 L",
+          "exercise": {
+            "prompt": "1 L − 5/7 L",
+            "answer": "2/7 L",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "एक लीटर को सात बराबर हिस्सों की तरह लिखो। उसमें से पाँच हिस्से इस्तेमाल हुए। बाकी दो हिस्से हैं। इसलिए बची मात्रा दो बटा सात लीटर है। यूनिट लीटर रखना जरूरी है। कुल इस्तेमाल और बची मात्रा जोड़ने पर एक लीटर होना चाहिए।"
+          }
+        },
+        {
+          "title": "Challenge 4",
+          "points": [
+            "1 L − 5/7 L",
+            "2/7 L"
+          ],
+          "narration": "एक लीटर को सात बराबर हिस्सों की तरह लिखो। उसमें से पाँच हिस्से इस्तेमाल हुए। बाकी दो हिस्से हैं। इसलिए बची मात्रा दो बटा सात लीटर है। यूनिट लीटर रखना जरूरी है। कुल इस्तेमाल और बची मात्रा जोड़ने पर एक लीटर होना चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1 L − 5/7 L",
+            "detail": "2/7 L"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1 L − 5/7 L → 2/7 L",
+          "exercise": {
+            "prompt": "1 L − 5/7 L",
+            "answer": "2/7 L",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "एक लीटर को सात बराबर हिस्सों की तरह लिखो। उसमें से पाँच हिस्से इस्तेमाल हुए। बाकी दो हिस्से हैं। इसलिए बची मात्रा दो बटा सात लीटर है। यूनिट लीटर रखना जरूरी है। कुल इस्तेमाल और बची मात्रा जोड़ने पर एक लीटर होना चाहिए।"
+          }
+        },
+        {
+          "title": "Challenge 5",
+          "points": [
+            "8/12 simplify",
+            "2/3"
+          ],
+          "narration": "सिंप्लिफिकेशन के लिए ऊपर और नीचे का कॉमन फैक्टर खोजो। दोनों को दो से भाग देकर चार बटा छह मिलता है। यदि और कॉमन फैक्टर हो तो फिर भाग दो। मात्रा वही रहती है। यह नियम जोड़ या घटाव से पहले भी गणना आसान बना सकता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "8/12 simplify",
+            "detail": "2/3"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "8/12 simplify → 2/3",
+          "exercise": {
+            "prompt": "8/12 simplify",
+            "answer": "2/3",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "सिंप्लिफिकेशन के लिए ऊपर और नीचे का कॉमन फैक्टर खोजो। दोनों को दो से भाग देकर चार बटा छह मिलता है। यदि और कॉमन फैक्टर हो तो फिर भाग दो। मात्रा वही रहती है। यह नियम जोड़ या घटाव से पहले भी गणना आसान बना सकता है।"
+          }
+        },
+        {
+          "title": "Challenge 6",
+          "points": [
+            "4/7 + 3/7",
+            "1"
+          ],
+          "narration": "सोचो पूरे के सात बराबर हिस्से बनाए हैं। पहले चार और बाद में तीन हिस्से लिए। दोनों का योग सात हिस्से है, यानी पूरा एक। न्यूमरेटर और डिनॉमिनेटर बराबर हैं। अनुमान से भी देखो कि कोई हिस्सा बाकी नहीं रहा।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "4/7 + 3/7",
+            "detail": "1"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4/7 + 3/7 → 1",
+          "exercise": {
+            "prompt": "4/7 + 3/7",
+            "answer": "1",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "सोचो पूरे के सात बराबर हिस्से बनाए हैं। पहले चार और बाद में तीन हिस्से लिए। दोनों का योग सात हिस्से है, यानी पूरा एक। न्यूमरेटर और डिनॉमिनेटर बराबर हैं। अनुमान से भी देखो कि कोई हिस्सा बाकी नहीं रहा।"
+          }
         }
       ],
       "study": {
@@ -26834,6 +27695,30 @@
           {
             "title": "Estimate and verify",
             "body": "3/5 + 1/5 = 4/5 < 1\nतीन पाँचवें और एक पाँचवाँ कुल चार पाँचवें। कुल पाँच हिस्सों से कम है इसलिए एक से कम। उत्तर को चित्र, नंबर लाइन या उलटे ऑपरेशन से जाँचो।"
+          },
+          {
+            "title": "Worked example 1A",
+            "body": "1/4 + 1/3 → 7/12 का तरीका: यह जोड़ का सवाल है, क्योंकि दो मात्राएँ मिल रही हैं। दोनों के लिए कॉमन यूनिट बारह बनाओ। पहला न्यूमरेटर तीन और दूसरा चार है। जोड़ सात होता है। इसे सरल करने पर सात बटा बारह मिलता है। सही ऑपरेशन पहले पहचानना आधा हल है।"
+          },
+          {
+            "title": "Worked example 2A",
+            "body": "1/4 + 1/3 → 7/12 का तरीका: यह जोड़ का सवाल है, क्योंकि दो मात्राएँ मिल रही हैं। दोनों के लिए कॉमन यूनिट बारह बनाओ। पहला न्यूमरेटर तीन और दूसरा चार है। जोड़ सात होता है। इसे सरल करने पर सात बटा बारह मिलता है। सही ऑपरेशन पहले पहचानना आधा हल है।"
+          },
+          {
+            "title": "Worked example 3A",
+            "body": "1 L − 3/5 L → 2/5 L का तरीका: एक लीटर को पाँच बराबर हिस्सों की तरह लिखो। उसमें से तीन हिस्से इस्तेमाल हुए। बाकी दो हिस्से हैं। इसलिए बची मात्रा दो बटा पाँच लीटर है। यूनिट लीटर रखना जरूरी है। कुल इस्तेमाल और बची मात्रा जोड़ने पर एक लीटर होना चाहिए।"
+          },
+          {
+            "title": "Worked example 4A",
+            "body": "1 L − 3/5 L → 2/5 L का तरीका: एक लीटर को पाँच बराबर हिस्सों की तरह लिखो। उसमें से तीन हिस्से इस्तेमाल हुए। बाकी दो हिस्से हैं। इसलिए बची मात्रा दो बटा पाँच लीटर है। यूनिट लीटर रखना जरूरी है। कुल इस्तेमाल और बची मात्रा जोड़ने पर एक लीटर होना चाहिए।"
+          },
+          {
+            "title": "Worked example 5A",
+            "body": "4/8 simplify → 1/2 का तरीका: सिंप्लिफिकेशन के लिए ऊपर और नीचे का कॉमन फैक्टर खोजो। दोनों को दो से भाग देकर दो बटा चार मिलता है। यदि और कॉमन फैक्टर हो तो फिर भाग दो। मात्रा वही रहती है। यह नियम जोड़ या घटाव से पहले भी गणना आसान बना सकता है।"
+          },
+          {
+            "title": "Worked example 6A",
+            "body": "2/5 + 3/5 → 1 का तरीका: सोचो पूरे के पाँच बराबर हिस्से बनाए हैं। पहले दो और बाद में तीन हिस्से लिए। दोनों का योग पाँच हिस्से है, यानी पूरा एक। न्यूमरेटर और डिनॉमिनेटर बराबर हैं। अनुमान से भी देखो कि कोई हिस्सा बाकी नहीं रहा।"
           }
         ],
         "practice": [
@@ -26860,6 +27745,30 @@
           {
             "question": "A ribbon: 1/3 m + 1/6 m?",
             "answer": "1/2 m — दो छठे और एक छठा, तीन छठे।"
+          },
+          {
+            "question": "1/6 + 1/5",
+            "answer": "11/30"
+          },
+          {
+            "question": "1/6 + 1/5",
+            "answer": "11/30"
+          },
+          {
+            "question": "1 L − 5/7 L",
+            "answer": "2/7 L"
+          },
+          {
+            "question": "1 L − 5/7 L",
+            "answer": "2/7 L"
+          },
+          {
+            "question": "8/12 simplify",
+            "answer": "2/3"
+          },
+          {
+            "question": "4/7 + 3/7",
+            "answer": "1"
           }
         ]
       }
