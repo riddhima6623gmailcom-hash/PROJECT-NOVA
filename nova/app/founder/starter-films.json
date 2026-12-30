@@ -4111,5 +4111,169 @@
         "sha256": "de784688fb5866ca7daf487a42d037c489df98541b7febc25e1a11e70126a30f"
       }
     ]
+  },
+  "nova-3-Mathematics-Maths Mela-Fun with Shapes": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 733.6,
+    "bytes": 8331358,
+    "sha256": "11a00c78552dacfd28dfd8206f70dc65bd6ccc76c96fdf83eb186417f45c9cfa",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-035/film-00.part",
+        "bytes": 1572864,
+        "sha256": "90d86c5cd290871cb8500806ceee505b5310f1c9916867b657e9f798f9d9fd6b"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-035/film-01.part",
+        "bytes": 1572864,
+        "sha256": "d7fedbd0313e9f4ed2f6528021d4b1ea0de911e009f6857171d306c4f7a09cc6"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-035/film-02.part",
+        "bytes": 1572864,
+        "sha256": "a4d43658066c975c029113403846a669fd85172daf31b19c4994d5c037cee714"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-035/film-03.part",
+        "bytes": 1572864,
+        "sha256": "367894d5b753e7420bf6f8ab2f4b2d99b45208c0654837e256596f7334efc807"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-035/film-04.part",
+        "bytes": 1572864,
+        "sha256": "4326065fe3508ec6c619790262e2c3ff75e094d00060fbd404931609bd89828b"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-035/film-05.part",
+        "bytes": 467038,
+        "sha256": "3cf41e1e421967f4a473c004a26670206ed951c9049e7f8b4f0208f51057e2e4"
+      }
+    ]
+  },
+  "nova-3-English-Santoor-Talking Toys": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 319.533333,
+    "bytes": 2639380,
+    "sha256": "1bcdc88c4f5501153741c4b68b186a1201f07425e3959dbfe3193092397df938",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-005/film-00.part",
+        "bytes": 1572864,
+        "sha256": "392a1b63c02ad43a48661b2c9c1d6d77f2656184e0810b8aad22f1a018225897"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-005/film-01.part",
+        "bytes": 1066516,
+        "sha256": "2bd2e30de3fce2052e566753fba6ebdb5ba1acfcadb8a0ae6dcb0b5de9752d86"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-मित्र को पत्र": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 308.2,
+    "bytes": 2435545,
+    "sha256": "358b920dcaac525b5e577ea994657ce794f55aef59a323b9fda85b3c6a2b0f6a",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-019/film-00.part",
+        "bytes": 1572864,
+        "sha256": "bd05889ad924a615087db3fdd428fdae0f050fb890b17b8f39233c4e7dd71264"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-019/film-01.part",
+        "bytes": 862681,
+        "sha256": "c91064961deb470e16d8bba68bbe94cb5fd9609d424af88a4af4c552d2039d75"
+      }
+    ]
+  },
+  "nova-3-EVS-Our Wondrous World-Celebrating Festivals": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 325.8,
+    "bytes": 2794072,
+    "sha256": "7862aa2f3b975a19e43e2fe08b959cdf0289088d45644179f42e78ee0d02a6cb",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-047/film-00.part",
+        "bytes": 1572864,
+        "sha256": "d89490bfe4ecad50aa8e7d76efcb7c8967c2e68581a598f9a710e0dc1327d559"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-047/film-01.part",
+        "bytes": 1221208,
+        "sha256": "1df084003d2a0f72e6b17de1660a14d32610dd80eef5b2eebc9ff43810123295"
+      }
+    ]
+  },
+  "nova-3-English-Language skills-Vocabulary": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 306.667,
+    "bytes": 2438951,
+    "sha256": "424bfddb674073c5e7af0be6871ba719956dc439120c9c58a6224e4f566fd656",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-061/film-00.part",
+        "bytes": 1572864,
+        "sha256": "43540a869429a18feb00293b73da8c7b055ef05ce9c1d77a74ec17f104a57836"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-061/film-01.part",
+        "bytes": 866087,
+        "sha256": "182c2fed7598363f6fff2de82da3c072835907359a0350d94bb47ae843335b74"
+      }
+    ]
+  },
+  "nova-3-Gujarati-NOVA language enrichment-ગુજરાતી મૂળાક્ષર": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 323.133333,
+    "bytes": 2554458,
+    "sha256": "7cb64ef14405043a7ab8e27e9e3c40980676d514888585ae0d840fa742d2b7f8",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-075/film-00.part",
+        "bytes": 1572864,
+        "sha256": "2fbe3123c50919b251b9cb17aaf0d4118fc4d3f6255ed2c88c3ce142bf1c562a"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-075/film-01.part",
+        "bytes": 981594,
+        "sha256": "1c4e9b00cc0335d8699732f1a881bcd2745804e644d0ede5517f77a91dbabb96"
+      }
+    ]
+  },
+  "grammar-hi-03-06": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 302.533333,
+    "bytes": 2297394,
+    "sha256": "892f7b8fd4dbed04d073a45f0aaaae2067fcc03531841d555ddaf7565040721c",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-089/film-00.part",
+        "bytes": 1572864,
+        "sha256": "4e81c5b2c24aca3e3027d08b01046599fa0259bc8b178ea06a5be9aa15a85fba"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-089/film-01.part",
+        "bytes": 724530,
+        "sha256": "74230f2526a5e2e3804dc5c00b552caf991d1c28070421f88a3a29941eabcd98"
+      }
+    ]
+  },
+  "grammar-sa-03-06": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 322.2,
+    "bytes": 2536730,
+    "sha256": "c18ca4da2c9c0da5fa69df435bb9a2653a5ceb839195e548c95d72f4d95a3a05",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-103/film-00.part",
+        "bytes": 1572864,
+        "sha256": "57331c146c457226da6d72470634b0880e6a71cb95ed317828c2fc8f3a94c1e4"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-103/film-01.part",
+        "bytes": 963866,
+        "sha256": "31328f1b7a527cfda1b9c4089bf8e7c2d96de08693af3c26d89edc5f33bb90d4"
+      }
+    ]
   }
 }
