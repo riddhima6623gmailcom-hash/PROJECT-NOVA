@@ -73243,5 +73243,3115 @@
         ]
       }
     }
+  },
+  {
+    "id": "nova-3-Mathematics-Maths Mela-Double Century",
+    "grade": 3,
+    "subject": "Mathematics",
+    "book": "Maths Mela",
+    "chapter": "Double Century",
+    "topic": "Double Century",
+    "key": "g03-class3-033",
+    "targetSeconds": 660,
+    "story": {
+      "title": "Double Century",
+      "scenes": [
+        {
+          "title": "Method 1: Place value",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "Expand 100.",
+            "detail": "100 + 0 + 0"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Expand 100.",
+            "100 + 0 + 0"
+          ],
+          "visualExample": "100 + 0 + 0",
+          "narration": "दस इकाइयाँ एक दहाई और दस दहाइयाँ एक सैकड़ा बनाती हैं। आज इसे एक छोटे उदाहरण से समझते हैं। सैकड़े के स्थान पर १, दहाई पर ० और इकाई पर ० हैं। इसलिए कुल १०० और ० और ० जोड़कर १०० बनते हैं। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 1.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "Expand 100.",
+            "detail": "100 + 0 + 0"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Expand 100.",
+            "100 + 0 + 0"
+          ],
+          "visualExample": "100 + 0 + 0",
+          "narration": "सैकड़े के स्थान पर १, दहाई पर ० और इकाई पर ० हैं। इसलिए कुल १०० और ० और ० जोड़कर १०० बनते हैं। दस इकाइयाँ एक दहाई और दस दहाइयाँ एक सैकड़ा बनाती हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 1.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "Expand 107.",
+            "detail": "100 + 0 + 7"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Expand 107.",
+            "100 + 0 + 7"
+          ],
+          "visualExample": "100 + 0 + 7",
+          "narration": "सैकड़े के स्थान पर १, दहाई पर ० और इकाई पर ७ हैं। इसलिए कुल १०० और ० और ७ जोड़कर १०७ बनते हैं। दस इकाइयाँ एक दहाई और दस दहाइयाँ एक सैकड़ा बनाती हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 1.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "Expand 114.",
+            "detail": "100 + 10 + 4"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Expand 114.",
+            "100 + 10 + 4"
+          ],
+          "visualExample": "100 + 10 + 4",
+          "narration": "सैकड़े के स्थान पर १, दहाई पर १ और इकाई पर ४ हैं। इसलिए कुल १०० और १० और ४ जोड़कर ११४ बनते हैं। दस इकाइयाँ एक दहाई और दस दहाइयाँ एक सैकड़ा बनाती हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "Expand 114.",
+            "answer": "100 + 10 + 4",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "सैकड़े के स्थान पर १, दहाई पर १ और इकाई पर ४ हैं। इसलिए कुल १०० और १० और ४ जोड़कर ११४ बनते हैं। दस इकाइयाँ एक दहाई और दस दहाइयाँ एक सैकड़ा बनाती हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 1.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "Expand 121.",
+            "detail": "100 + 20 + 1"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Expand 121.",
+            "100 + 20 + 1"
+          ],
+          "visualExample": "100 + 20 + 1",
+          "narration": "सैकड़े के स्थान पर १, दहाई पर २ और इकाई पर १ हैं। इसलिए कुल १०० और २० और १ जोड़कर १२१ बनते हैं। दस इकाइयाँ एक दहाई और दस दहाइयाँ एक सैकड़ा बनाती हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "Expand 121.",
+            "answer": "100 + 20 + 1",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "सैकड़े के स्थान पर १, दहाई पर २ और इकाई पर १ हैं। इसलिए कुल १०० और २० और १ जोड़कर १२१ बनते हैं। दस इकाइयाँ एक दहाई और दस दहाइयाँ एक सैकड़ा बनाती हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 2: Compare numbers",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "Which is greater: 111 or 112?",
+            "detail": "112"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which is greater: 111 or 112?",
+            "112"
+          ],
+          "visualExample": "112",
+          "narration": "स्थान मूल्य से बड़ी और छोटी संख्या पहचानते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। दोनों संख्याओं के सैकड़े देखो। समान हों तो दहाई और फिर इकाई देखो। ११२ संख्या १११ से १ अधिक है। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 2.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "Which is greater: 111 or 112?",
+            "detail": "112"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which is greater: 111 or 112?",
+            "112"
+          ],
+          "visualExample": "112",
+          "narration": "दोनों संख्याओं के सैकड़े देखो। समान हों तो दहाई और फिर इकाई देखो। ११२ संख्या १११ से १ अधिक है। स्थान मूल्य से बड़ी और छोटी संख्या पहचानते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 2.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "Which is greater: 118 or 120?",
+            "detail": "120"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which is greater: 118 or 120?",
+            "120"
+          ],
+          "visualExample": "120",
+          "narration": "दोनों संख्याओं के सैकड़े देखो। समान हों तो दहाई और फिर इकाई देखो। १२० संख्या ११८ से २ अधिक है। स्थान मूल्य से बड़ी और छोटी संख्या पहचानते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 2.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "Which is greater: 125 or 128?",
+            "detail": "128"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which is greater: 125 or 128?",
+            "128"
+          ],
+          "visualExample": "128",
+          "narration": "दोनों संख्याओं के सैकड़े देखो। समान हों तो दहाई और फिर इकाई देखो। १२८ संख्या १२५ से ३ अधिक है। स्थान मूल्य से बड़ी और छोटी संख्या पहचानते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "Which is greater: 125 or 128?",
+            "answer": "128",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "दोनों संख्याओं के सैकड़े देखो। समान हों तो दहाई और फिर इकाई देखो। १२८ संख्या १२५ से ३ अधिक है। स्थान मूल्य से बड़ी और छोटी संख्या पहचानते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 2.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "Which is greater: 132 or 136?",
+            "detail": "136"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which is greater: 132 or 136?",
+            "136"
+          ],
+          "visualExample": "136",
+          "narration": "दोनों संख्याओं के सैकड़े देखो। समान हों तो दहाई और फिर इकाई देखो। १३६ संख्या १३२ से ४ अधिक है। स्थान मूल्य से बड़ी और छोटी संख्या पहचानते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "Which is greater: 132 or 136?",
+            "answer": "136",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "दोनों संख्याओं के सैकड़े देखो। समान हों तो दहाई और फिर इकाई देखो। १३६ संख्या १३२ से ४ अधिक है। स्थान मूल्य से बड़ी और छोटी संख्या पहचानते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 3: Build a number",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "1 hundreds, 2 tens, 2 ones = ?",
+            "detail": "122"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "1 hundreds, 2 tens, 2 ones = ?",
+            "122"
+          ],
+          "visualExample": "122",
+          "narration": "संख्या बनाने के लिए सैकड़ा, दहाई और इकाई का मूल्य जोड़ते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। १ सैकड़े का मूल्य १०० है। २ दहाई का मूल्य २० और २ इकाइयों का मूल्य २ है। इनको मिलाकर १२२ मिलते हैं। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 3.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "1 hundreds, 2 tens, 2 ones = ?",
+            "detail": "122"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "1 hundreds, 2 tens, 2 ones = ?",
+            "122"
+          ],
+          "visualExample": "122",
+          "narration": "१ सैकड़े का मूल्य १०० है। २ दहाई का मूल्य २० और २ इकाइयों का मूल्य २ है। इनको मिलाकर १२२ मिलते हैं। संख्या बनाने के लिए सैकड़ा, दहाई और इकाई का मूल्य जोड़ते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 3.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "1 hundreds, 2 tens, 9 ones = ?",
+            "detail": "129"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "1 hundreds, 2 tens, 9 ones = ?",
+            "129"
+          ],
+          "visualExample": "129",
+          "narration": "१ सैकड़े का मूल्य १०० है। २ दहाई का मूल्य २० और ९ इकाइयों का मूल्य ९ है। इनको मिलाकर १२९ मिलते हैं। संख्या बनाने के लिए सैकड़ा, दहाई और इकाई का मूल्य जोड़ते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 3.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "1 hundreds, 3 tens, 6 ones = ?",
+            "detail": "136"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "1 hundreds, 3 tens, 6 ones = ?",
+            "136"
+          ],
+          "visualExample": "136",
+          "narration": "१ सैकड़े का मूल्य १०० है। ३ दहाई का मूल्य ३० और ६ इकाइयों का मूल्य ६ है। इनको मिलाकर १३६ मिलते हैं। संख्या बनाने के लिए सैकड़ा, दहाई और इकाई का मूल्य जोड़ते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "1 hundreds, 3 tens, 6 ones = ?",
+            "answer": "136",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "१ सैकड़े का मूल्य १०० है। ३ दहाई का मूल्य ३० और ६ इकाइयों का मूल्य ६ है। इनको मिलाकर १३६ मिलते हैं। संख्या बनाने के लिए सैकड़ा, दहाई और इकाई का मूल्य जोड़ते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 3.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "1 hundreds, 4 tens, 3 ones = ?",
+            "detail": "143"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "1 hundreds, 4 tens, 3 ones = ?",
+            "143"
+          ],
+          "visualExample": "143",
+          "narration": "१ सैकड़े का मूल्य १०० है। ४ दहाई का मूल्य ४० और ३ इकाइयों का मूल्य ३ है। इनको मिलाकर १४३ मिलते हैं। संख्या बनाने के लिए सैकड़ा, दहाई और इकाई का मूल्य जोड़ते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "1 hundreds, 4 tens, 3 ones = ?",
+            "answer": "143",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "१ सैकड़े का मूल्य १०० है। ४ दहाई का मूल्य ४० और ३ इकाइयों का मूल्य ३ है। इनको मिलाकर १४३ मिलते हैं। संख्या बनाने के लिए सैकड़ा, दहाई और इकाई का मूल्य जोड़ते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 4: Place value",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "Expand 133.",
+            "detail": "100 + 30 + 3"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Expand 133.",
+            "100 + 30 + 3"
+          ],
+          "visualExample": "100 + 30 + 3",
+          "narration": "दस इकाइयाँ एक दहाई और दस दहाइयाँ एक सैकड़ा बनाती हैं। आज इसे एक छोटे उदाहरण से समझते हैं। सैकड़े के स्थान पर १, दहाई पर ३ और इकाई पर ३ हैं। इसलिए कुल १०० और ३० और ३ जोड़कर १३३ बनते हैं। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 4.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "Expand 133.",
+            "detail": "100 + 30 + 3"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Expand 133.",
+            "100 + 30 + 3"
+          ],
+          "visualExample": "100 + 30 + 3",
+          "narration": "सैकड़े के स्थान पर १, दहाई पर ३ और इकाई पर ३ हैं। इसलिए कुल १०० और ३० और ३ जोड़कर १३३ बनते हैं। दस इकाइयाँ एक दहाई और दस दहाइयाँ एक सैकड़ा बनाती हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 4.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "Expand 140.",
+            "detail": "100 + 40 + 0"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Expand 140.",
+            "100 + 40 + 0"
+          ],
+          "visualExample": "100 + 40 + 0",
+          "narration": "सैकड़े के स्थान पर १, दहाई पर ४ और इकाई पर ० हैं। इसलिए कुल १०० और ४० और ० जोड़कर १४० बनते हैं। दस इकाइयाँ एक दहाई और दस दहाइयाँ एक सैकड़ा बनाती हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 4.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "Expand 147.",
+            "detail": "100 + 40 + 7"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Expand 147.",
+            "100 + 40 + 7"
+          ],
+          "visualExample": "100 + 40 + 7",
+          "narration": "सैकड़े के स्थान पर १, दहाई पर ४ और इकाई पर ७ हैं। इसलिए कुल १०० और ४० और ७ जोड़कर १४७ बनते हैं। दस इकाइयाँ एक दहाई और दस दहाइयाँ एक सैकड़ा बनाती हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "Expand 147.",
+            "answer": "100 + 40 + 7",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "सैकड़े के स्थान पर १, दहाई पर ४ और इकाई पर ७ हैं। इसलिए कुल १०० और ४० और ७ जोड़कर १४७ बनते हैं। दस इकाइयाँ एक दहाई और दस दहाइयाँ एक सैकड़ा बनाती हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 4.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "Expand 154.",
+            "detail": "100 + 50 + 4"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Expand 154.",
+            "100 + 50 + 4"
+          ],
+          "visualExample": "100 + 50 + 4",
+          "narration": "सैकड़े के स्थान पर १, दहाई पर ५ और इकाई पर ४ हैं। इसलिए कुल १०० और ५० और ४ जोड़कर १५४ बनते हैं। दस इकाइयाँ एक दहाई और दस दहाइयाँ एक सैकड़ा बनाती हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "Expand 154.",
+            "answer": "100 + 50 + 4",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "सैकड़े के स्थान पर १, दहाई पर ५ और इकाई पर ४ हैं। इसलिए कुल १०० और ५० और ४ जोड़कर १५४ बनते हैं। दस इकाइयाँ एक दहाई और दस दहाइयाँ एक सैकड़ा बनाती हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 5: Compare numbers",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "Which is greater: 144 or 145?",
+            "detail": "145"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which is greater: 144 or 145?",
+            "145"
+          ],
+          "visualExample": "145",
+          "narration": "स्थान मूल्य से बड़ी और छोटी संख्या पहचानते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। दोनों संख्याओं के सैकड़े देखो। समान हों तो दहाई और फिर इकाई देखो। १४५ संख्या १४४ से १ अधिक है। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 5.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "Which is greater: 144 or 145?",
+            "detail": "145"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which is greater: 144 or 145?",
+            "145"
+          ],
+          "visualExample": "145",
+          "narration": "दोनों संख्याओं के सैकड़े देखो। समान हों तो दहाई और फिर इकाई देखो। १४५ संख्या १४४ से १ अधिक है। स्थान मूल्य से बड़ी और छोटी संख्या पहचानते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 5.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "Which is greater: 151 or 153?",
+            "detail": "153"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which is greater: 151 or 153?",
+            "153"
+          ],
+          "visualExample": "153",
+          "narration": "दोनों संख्याओं के सैकड़े देखो। समान हों तो दहाई और फिर इकाई देखो। १५३ संख्या १५१ से २ अधिक है। स्थान मूल्य से बड़ी और छोटी संख्या पहचानते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 5.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "Which is greater: 158 or 161?",
+            "detail": "161"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which is greater: 158 or 161?",
+            "161"
+          ],
+          "visualExample": "161",
+          "narration": "दोनों संख्याओं के सैकड़े देखो। समान हों तो दहाई और फिर इकाई देखो। १६१ संख्या १५८ से ३ अधिक है। स्थान मूल्य से बड़ी और छोटी संख्या पहचानते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "Which is greater: 158 or 161?",
+            "answer": "161",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "दोनों संख्याओं के सैकड़े देखो। समान हों तो दहाई और फिर इकाई देखो। १६१ संख्या १५८ से ३ अधिक है। स्थान मूल्य से बड़ी और छोटी संख्या पहचानते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 5.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "Which is greater: 165 or 169?",
+            "detail": "169"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which is greater: 165 or 169?",
+            "169"
+          ],
+          "visualExample": "169",
+          "narration": "दोनों संख्याओं के सैकड़े देखो। समान हों तो दहाई और फिर इकाई देखो। १६९ संख्या १६५ से ४ अधिक है। स्थान मूल्य से बड़ी और छोटी संख्या पहचानते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "Which is greater: 165 or 169?",
+            "answer": "169",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "दोनों संख्याओं के सैकड़े देखो। समान हों तो दहाई और फिर इकाई देखो। १६९ संख्या १६५ से ४ अधिक है। स्थान मूल्य से बड़ी और छोटी संख्या पहचानते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 6: Build a number",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "1 hundreds, 5 tens, 5 ones = ?",
+            "detail": "155"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "1 hundreds, 5 tens, 5 ones = ?",
+            "155"
+          ],
+          "visualExample": "155",
+          "narration": "संख्या बनाने के लिए सैकड़ा, दहाई और इकाई का मूल्य जोड़ते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। १ सैकड़े का मूल्य १०० है। ५ दहाई का मूल्य ५० और ५ इकाइयों का मूल्य ५ है। इनको मिलाकर १५५ मिलते हैं। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 6.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "1 hundreds, 5 tens, 5 ones = ?",
+            "detail": "155"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "1 hundreds, 5 tens, 5 ones = ?",
+            "155"
+          ],
+          "visualExample": "155",
+          "narration": "१ सैकड़े का मूल्य १०० है। ५ दहाई का मूल्य ५० और ५ इकाइयों का मूल्य ५ है। इनको मिलाकर १५५ मिलते हैं। संख्या बनाने के लिए सैकड़ा, दहाई और इकाई का मूल्य जोड़ते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 6.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "1 hundreds, 6 tens, 2 ones = ?",
+            "detail": "162"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "1 hundreds, 6 tens, 2 ones = ?",
+            "162"
+          ],
+          "visualExample": "162",
+          "narration": "१ सैकड़े का मूल्य १०० है। ६ दहाई का मूल्य ६० और २ इकाइयों का मूल्य २ है। इनको मिलाकर १६२ मिलते हैं। संख्या बनाने के लिए सैकड़ा, दहाई और इकाई का मूल्य जोड़ते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 6.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "1 hundreds, 6 tens, 9 ones = ?",
+            "detail": "169"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "1 hundreds, 6 tens, 9 ones = ?",
+            "169"
+          ],
+          "visualExample": "169",
+          "narration": "१ सैकड़े का मूल्य १०० है। ६ दहाई का मूल्य ६० और ९ इकाइयों का मूल्य ९ है। इनको मिलाकर १६९ मिलते हैं। संख्या बनाने के लिए सैकड़ा, दहाई और इकाई का मूल्य जोड़ते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "1 hundreds, 6 tens, 9 ones = ?",
+            "answer": "169",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "१ सैकड़े का मूल्य १०० है। ६ दहाई का मूल्य ६० और ९ इकाइयों का मूल्य ९ है। इनको मिलाकर १६९ मिलते हैं। संख्या बनाने के लिए सैकड़ा, दहाई और इकाई का मूल्य जोड़ते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 6.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "place",
+            "main": "1 hundreds, 7 tens, 6 ones = ?",
+            "detail": "176"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "1 hundreds, 7 tens, 6 ones = ?",
+            "176"
+          ],
+          "visualExample": "176",
+          "narration": "१ सैकड़े का मूल्य १०० है। ७ दहाई का मूल्य ७० और ६ इकाइयों का मूल्य ६ है। इनको मिलाकर १७६ मिलते हैं। संख्या बनाने के लिए सैकड़ा, दहाई और इकाई का मूल्य जोड़ते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "1 hundreds, 7 tens, 6 ones = ?",
+            "answer": "176",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "१ सैकड़े का मूल्य १०० है। ७ दहाई का मूल्य ७० और ६ इकाइयों का मूल्य ६ है। इनको मिलाकर १७६ मिलते हैं। संख्या बनाने के लिए सैकड़ा, दहाई और इकाई का मूल्य जोड़ते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "दस इकाइयाँ एक दहाई और दस दहाइयाँ एक सैकड़ा बनाती हैं। स्थान मूल्य से बड़ी और छोटी संख्या पहचानते हैं। संख्या बनाने के लिए सैकड़ा, दहाई और इकाई का मूल्य जोड़ते हैं। दस इकाइयाँ एक दहाई और दस दहाइयाँ एक सैकड़ा बनाती हैं। स्थान मूल्य से बड़ी और छोटी संख्या पहचानते हैं। संख्या बनाने के लिए सैकड़ा, दहाई और इकाई का मूल्य जोड़ते हैं।",
+        "sections": [
+          {
+            "title": "1. Place value",
+            "body": "दस इकाइयाँ एक दहाई और दस दहाइयाँ एक सैकड़ा बनाती हैं।"
+          },
+          {
+            "title": "2. Compare numbers",
+            "body": "स्थान मूल्य से बड़ी और छोटी संख्या पहचानते हैं।"
+          },
+          {
+            "title": "3. Build a number",
+            "body": "संख्या बनाने के लिए सैकड़ा, दहाई और इकाई का मूल्य जोड़ते हैं।"
+          },
+          {
+            "title": "4. Place value",
+            "body": "दस इकाइयाँ एक दहाई और दस दहाइयाँ एक सैकड़ा बनाती हैं।"
+          },
+          {
+            "title": "5. Compare numbers",
+            "body": "स्थान मूल्य से बड़ी और छोटी संख्या पहचानते हैं।"
+          },
+          {
+            "title": "6. Build a number",
+            "body": "संख्या बनाने के लिए सैकड़ा, दहाई और इकाई का मूल्य जोड़ते हैं।"
+          }
+        ],
+        "practice": [
+          {
+            "question": "Expand 114.",
+            "answer": "100 + 10 + 4"
+          },
+          {
+            "question": "Expand 121.",
+            "answer": "100 + 20 + 1"
+          },
+          {
+            "question": "Which is greater: 125 or 128?",
+            "answer": "128"
+          },
+          {
+            "question": "Which is greater: 132 or 136?",
+            "answer": "136"
+          },
+          {
+            "question": "1 hundreds, 3 tens, 6 ones = ?",
+            "answer": "136"
+          },
+          {
+            "question": "1 hundreds, 4 tens, 3 ones = ?",
+            "answer": "143"
+          },
+          {
+            "question": "Expand 147.",
+            "answer": "100 + 40 + 7"
+          },
+          {
+            "question": "Expand 154.",
+            "answer": "100 + 50 + 4"
+          },
+          {
+            "question": "Which is greater: 158 or 161?",
+            "answer": "161"
+          },
+          {
+            "question": "Which is greater: 165 or 169?",
+            "answer": "169"
+          },
+          {
+            "question": "1 hundreds, 6 tens, 9 ones = ?",
+            "answer": "169"
+          },
+          {
+            "question": "1 hundreds, 7 tens, 6 ones = ?",
+            "answer": "176"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-English-Santoor-Best Friends",
+    "grade": 3,
+    "subject": "English",
+    "book": "Santoor",
+    "chapter": "Best Friends",
+    "topic": "Best Friends",
+    "key": "g03-class3-003",
+    "targetSeconds": 330,
+    "story": {
+      "title": "Best Friends",
+      "scenes": [
+        {
+          "title": "Four shape friends",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "Four shape friends",
+            "detail": "Which shape has three sides?"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Four shape friends",
+            "Which shape has three sides?"
+          ],
+          "visualExample": "Which shape has three sides?",
+          "narration": "सर्कल गोल है, स्क्वेयर की चार बराबर भुजाएँ हैं, ट्रायंगल की तीन और रेक्टैंगल की चार भुजाएँ हैं। कहानी में हर आकृति अपनी खूबी बताती है।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "Which shape has three sides?",
+            "detail": "Triangle"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which shape has three sides?",
+            "Triangle"
+          ],
+          "visualExample": "Triangle",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। सर्कल गोल है, स्क्वेयर की चार बराबर भुजाएँ हैं, ट्रायंगल की तीन और रेक्टैंगल की चार भुजाएँ हैं। कहानी में हर आकृति अपनी खूबी बताती है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Working together",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Working together",
+            "detail": "What helps the friends?"
+          },
+          "pictures": [
+            "friendship",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Working together",
+            "What helps the friends?"
+          ],
+          "visualExample": "What helps the friends?",
+          "narration": "आकृतियों का झगड़ा बताता है कि हर किसी में अलग खूबी होती है। जब वे मिलकर काम करते हैं तो अच्छी डिजाइन बनती है।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "What helps the friends?",
+            "detail": "Teamwork"
+          },
+          "pictures": [
+            "friendship",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "What helps the friends?",
+            "Teamwork"
+          ],
+          "visualExample": "Teamwork",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। आकृतियों का झगड़ा बताता है कि हर किसी में अलग खूबी होती है। जब वे मिलकर काम करते हैं तो अच्छी डिजाइन बनती है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Words for friendship",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "Words for friendship",
+            "detail": "Opposite of same?"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Words for friendship",
+            "Opposite of same?"
+          ],
+          "visualExample": "Opposite of same?",
+          "narration": "फ्रेंड दोस्त, टुगेदर साथ में और डिफरेंट अलग मतलब होता है। किसी दोस्त की खूबी बताने वाला एक वाक्य बोलो।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "Opposite of same?",
+            "detail": "Different"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Opposite of same?",
+            "Different"
+          ],
+          "visualExample": "Different",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। फ्रेंड दोस्त, टुगेदर साथ में और डिफरेंट अलग मतलब होता है। किसी दोस्त की खूबी बताने वाला एक वाक्य बोलो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "Four shape friends",
+            "detail": "Triangle"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Four shape friends",
+            "Triangle"
+          ],
+          "visualExample": "Triangle",
+          "narration": "सर्कल गोल है, स्क्वेयर की चार बराबर भुजाएँ हैं, ट्रायंगल की तीन और रेक्टैंगल की चार भुजाएँ हैं। कहानी में हर आकृति अपनी खूबी बताती है।",
+          "exercise": {
+            "prompt": "Which shape has three sides?",
+            "answer": "Triangle",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। सर्कल गोल है, स्क्वेयर की चार बराबर भुजाएँ हैं, ट्रायंगल की तीन और रेक्टैंगल की चार भुजाएँ हैं। कहानी में हर आकृति अपनी खूबी बताती है।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "Four shape friends",
+            "detail": "Triangle"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Four shape friends",
+            "Triangle"
+          ],
+          "visualExample": "Triangle",
+          "narration": "सर्कल गोल है, स्क्वेयर की चार बराबर भुजाएँ हैं, ट्रायंगल की तीन और रेक्टैंगल की चार भुजाएँ हैं। कहानी में हर आकृति अपनी खूबी बताती है।",
+          "exercise": {
+            "prompt": "Which shape has three sides? Choose: Triangle / Teamwork",
+            "answer": "Triangle",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। सर्कल गोल है, स्क्वेयर की चार बराबर भुजाएँ हैं, ट्रायंगल की तीन और रेक्टैंगल की चार भुजाएँ हैं। कहानी में हर आकृति अपनी खूबी बताती है।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Working together",
+            "detail": "Teamwork"
+          },
+          "pictures": [
+            "friendship",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Working together",
+            "Teamwork"
+          ],
+          "visualExample": "Teamwork",
+          "narration": "आकृतियों का झगड़ा बताता है कि हर किसी में अलग खूबी होती है। जब वे मिलकर काम करते हैं तो अच्छी डिजाइन बनती है।",
+          "exercise": {
+            "prompt": "What helps the friends?",
+            "answer": "Teamwork",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। आकृतियों का झगड़ा बताता है कि हर किसी में अलग खूबी होती है। जब वे मिलकर काम करते हैं तो अच्छी डिजाइन बनती है।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Working together",
+            "detail": "Teamwork"
+          },
+          "pictures": [
+            "friendship",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Working together",
+            "Teamwork"
+          ],
+          "visualExample": "Teamwork",
+          "narration": "आकृतियों का झगड़ा बताता है कि हर किसी में अलग खूबी होती है। जब वे मिलकर काम करते हैं तो अच्छी डिजाइन बनती है।",
+          "exercise": {
+            "prompt": "What helps the friends? Choose: Teamwork / Different",
+            "answer": "Teamwork",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। आकृतियों का झगड़ा बताता है कि हर किसी में अलग खूबी होती है। जब वे मिलकर काम करते हैं तो अच्छी डिजाइन बनती है।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "Words for friendship",
+            "detail": "Different"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Words for friendship",
+            "Different"
+          ],
+          "visualExample": "Different",
+          "narration": "फ्रेंड दोस्त, टुगेदर साथ में और डिफरेंट अलग मतलब होता है। किसी दोस्त की खूबी बताने वाला एक वाक्य बोलो।",
+          "exercise": {
+            "prompt": "Opposite of same?",
+            "answer": "Different",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। फ्रेंड दोस्त, टुगेदर साथ में और डिफरेंट अलग मतलब होता है। किसी दोस्त की खूबी बताने वाला एक वाक्य बोलो।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "Words for friendship",
+            "detail": "Different"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Words for friendship",
+            "Different"
+          ],
+          "visualExample": "Different",
+          "narration": "फ्रेंड दोस्त, टुगेदर साथ में और डिफरेंट अलग मतलब होता है। किसी दोस्त की खूबी बताने वाला एक वाक्य बोलो।",
+          "exercise": {
+            "prompt": "Opposite of same? Choose: Different / Triangle",
+            "answer": "Different",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। फ्रेंड दोस्त, टुगेदर साथ में और डिफरेंट अलग मतलब होता है। किसी दोस्त की खूबी बताने वाला एक वाक्य बोलो।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "सर्कल गोल है, स्क्वेयर की चार बराबर भुजाएँ हैं, ट्रायंगल की तीन और रेक्टैंगल की चार भुजाएँ हैं। कहानी में हर आकृति अपनी खूबी बताती है। Which shape has three sides? Triangle आकृतियों का झगड़ा बताता है कि हर किसी में अलग खूबी होती है। जब वे मिलकर काम करते हैं तो अच्छी डिजाइन बनती है। What helps the friends? Teamwork फ्रेंड दोस्त, टुगेदर साथ में और डिफरेंट अलग मतलब होता है। किसी दोस्त की खूबी बताने वाला एक वाक्य बोलो। Opposite of same? Different",
+        "sections": [
+          {
+            "title": "Four shape friends",
+            "body": "सर्कल गोल है, स्क्वेयर की चार बराबर भुजाएँ हैं, ट्रायंगल की तीन और रेक्टैंगल की चार भुजाएँ हैं। कहानी में हर आकृति अपनी खूबी बताती है। Which shape has three sides? Triangle"
+          },
+          {
+            "title": "Working together",
+            "body": "आकृतियों का झगड़ा बताता है कि हर किसी में अलग खूबी होती है। जब वे मिलकर काम करते हैं तो अच्छी डिजाइन बनती है। What helps the friends? Teamwork"
+          },
+          {
+            "title": "Words for friendship",
+            "body": "फ्रेंड दोस्त, टुगेदर साथ में और डिफरेंट अलग मतलब होता है। किसी दोस्त की खूबी बताने वाला एक वाक्य बोलो। Opposite of same? Different"
+          }
+        ],
+        "practice": [
+          {
+            "question": "Which shape has three sides?",
+            "answer": "Triangle"
+          },
+          {
+            "question": "Which shape has three sides? Choose: Triangle / Teamwork",
+            "answer": "Triangle"
+          },
+          {
+            "question": "What helps the friends?",
+            "answer": "Teamwork"
+          },
+          {
+            "question": "What helps the friends? Choose: Teamwork / Different",
+            "answer": "Teamwork"
+          },
+          {
+            "question": "Opposite of same?",
+            "answer": "Different"
+          },
+          {
+            "question": "Opposite of same? Choose: Different / Triangle",
+            "answer": "Different"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-Hindi-Veena-आम का पेड़",
+    "grade": 3,
+    "subject": "Hindi",
+    "book": "Veena",
+    "chapter": "आम का पेड़",
+    "topic": "आम का पेड़",
+    "key": "g03-class3-017",
+    "targetSeconds": 330,
+    "story": {
+      "title": "आम का पेड़",
+      "scenes": [
+        {
+          "title": "आम का पेड़",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "tree",
+            "main": "आम का पेड़",
+            "detail": "आम किस पर उगता है?"
+          },
+          "pictures": [
+            "tree",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "आम का पेड़",
+            "आम किस पर उगता है?"
+          ],
+          "visualExample": "आम किस पर उगता है?",
+          "narration": "आम का पेड़ छाया और फल देता है। जड़ पानी लेती है, तना सहारा देता है और पत्तियाँ भोजन बनाने में मदद करती हैं।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "tree",
+            "main": "आम किस पर उगता है?",
+            "detail": "पेड़ पर"
+          },
+          "pictures": [
+            "tree",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "आम किस पर उगता है?",
+            "पेड़ पर"
+          ],
+          "visualExample": "पेड़ पर",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। आम का पेड़ छाया और फल देता है। जड़ पानी लेती है, तना सहारा देता है और पत्तियाँ भोजन बनाने में मदद करती हैं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "पेड़ की देखभाल",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "plants",
+            "main": "पेड़ की देखभाल",
+            "detail": "पौधे को क्या चाहिए?"
+          },
+          "pictures": [
+            "plants",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "पेड़ की देखभाल",
+            "पौधे को क्या चाहिए?"
+          ],
+          "visualExample": "पौधे को क्या चाहिए?",
+          "narration": "छोटे पौधे को सही जगह, पानी और देखभाल चाहिए। फल तोड़ने के लिए ऊँचे पेड़ पर अकेले नहीं चढ़ना चाहिए।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "plants",
+            "main": "पौधे को क्या चाहिए?",
+            "detail": "पानी, हवा और रोशनी"
+          },
+          "pictures": [
+            "plants",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "पौधे को क्या चाहिए?",
+            "पानी, हवा और रोशनी"
+          ],
+          "visualExample": "पानी, हवा और रोशनी",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। छोटे पौधे को सही जगह, पानी और देखभाल चाहिए। फल तोड़ने के लिए ऊँचे पेड़ पर अकेले नहीं चढ़ना चाहिए। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "शब्द भंडार",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "शब्द भंडार",
+            "detail": "मीठा कौन सा गुण बताता है?"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "शब्द भंडार",
+            "मीठा कौन सा गुण बताता है?"
+          ],
+          "visualExample": "मीठा कौन सा गुण बताता है?",
+          "narration": "आम, पेड़ और पत्ता नाम वाले शब्द हैं। हरा, मीठा और ऊँचा गुण बताने वाले शब्द हैं।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "मीठा कौन सा गुण बताता है?",
+            "detail": "स्वाद"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "मीठा कौन सा गुण बताता है?",
+            "स्वाद"
+          ],
+          "visualExample": "स्वाद",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। आम, पेड़ और पत्ता नाम वाले शब्द हैं। हरा, मीठा और ऊँचा गुण बताने वाले शब्द हैं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "tree",
+            "main": "आम का पेड़",
+            "detail": "पेड़ पर"
+          },
+          "pictures": [
+            "tree",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "आम का पेड़",
+            "पेड़ पर"
+          ],
+          "visualExample": "पेड़ पर",
+          "narration": "आम का पेड़ छाया और फल देता है। जड़ पानी लेती है, तना सहारा देता है और पत्तियाँ भोजन बनाने में मदद करती हैं।",
+          "exercise": {
+            "prompt": "आम किस पर उगता है?",
+            "answer": "पेड़ पर",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। आम का पेड़ छाया और फल देता है। जड़ पानी लेती है, तना सहारा देता है और पत्तियाँ भोजन बनाने में मदद करती हैं।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "tree",
+            "main": "आम का पेड़",
+            "detail": "पेड़ पर"
+          },
+          "pictures": [
+            "tree",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "आम का पेड़",
+            "पेड़ पर"
+          ],
+          "visualExample": "पेड़ पर",
+          "narration": "आम का पेड़ छाया और फल देता है। जड़ पानी लेती है, तना सहारा देता है और पत्तियाँ भोजन बनाने में मदद करती हैं।",
+          "exercise": {
+            "prompt": "आम किस पर उगता है? Choose: पेड़ पर / पानी, हवा और रोशनी",
+            "answer": "पेड़ पर",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। आम का पेड़ छाया और फल देता है। जड़ पानी लेती है, तना सहारा देता है और पत्तियाँ भोजन बनाने में मदद करती हैं।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "plants",
+            "main": "पेड़ की देखभाल",
+            "detail": "पानी, हवा और रोशनी"
+          },
+          "pictures": [
+            "plants",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "पेड़ की देखभाल",
+            "पानी, हवा और रोशनी"
+          ],
+          "visualExample": "पानी, हवा और रोशनी",
+          "narration": "छोटे पौधे को सही जगह, पानी और देखभाल चाहिए। फल तोड़ने के लिए ऊँचे पेड़ पर अकेले नहीं चढ़ना चाहिए।",
+          "exercise": {
+            "prompt": "पौधे को क्या चाहिए?",
+            "answer": "पानी, हवा और रोशनी",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। छोटे पौधे को सही जगह, पानी और देखभाल चाहिए। फल तोड़ने के लिए ऊँचे पेड़ पर अकेले नहीं चढ़ना चाहिए।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "plants",
+            "main": "पेड़ की देखभाल",
+            "detail": "पानी, हवा और रोशनी"
+          },
+          "pictures": [
+            "plants",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "पेड़ की देखभाल",
+            "पानी, हवा और रोशनी"
+          ],
+          "visualExample": "पानी, हवा और रोशनी",
+          "narration": "छोटे पौधे को सही जगह, पानी और देखभाल चाहिए। फल तोड़ने के लिए ऊँचे पेड़ पर अकेले नहीं चढ़ना चाहिए।",
+          "exercise": {
+            "prompt": "पौधे को क्या चाहिए? Choose: पानी, हवा और रोशनी / स्वाद",
+            "answer": "पानी, हवा और रोशनी",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। छोटे पौधे को सही जगह, पानी और देखभाल चाहिए। फल तोड़ने के लिए ऊँचे पेड़ पर अकेले नहीं चढ़ना चाहिए।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "शब्द भंडार",
+            "detail": "स्वाद"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "शब्द भंडार",
+            "स्वाद"
+          ],
+          "visualExample": "स्वाद",
+          "narration": "आम, पेड़ और पत्ता नाम वाले शब्द हैं। हरा, मीठा और ऊँचा गुण बताने वाले शब्द हैं।",
+          "exercise": {
+            "prompt": "मीठा कौन सा गुण बताता है?",
+            "answer": "स्वाद",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। आम, पेड़ और पत्ता नाम वाले शब्द हैं। हरा, मीठा और ऊँचा गुण बताने वाले शब्द हैं।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "शब्द भंडार",
+            "detail": "स्वाद"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "शब्द भंडार",
+            "स्वाद"
+          ],
+          "visualExample": "स्वाद",
+          "narration": "आम, पेड़ और पत्ता नाम वाले शब्द हैं। हरा, मीठा और ऊँचा गुण बताने वाले शब्द हैं।",
+          "exercise": {
+            "prompt": "मीठा कौन सा गुण बताता है? Choose: स्वाद / पेड़ पर",
+            "answer": "स्वाद",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। आम, पेड़ और पत्ता नाम वाले शब्द हैं। हरा, मीठा और ऊँचा गुण बताने वाले शब्द हैं।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "आम का पेड़ छाया और फल देता है। जड़ पानी लेती है, तना सहारा देता है और पत्तियाँ भोजन बनाने में मदद करती हैं। आम किस पर उगता है? पेड़ पर छोटे पौधे को सही जगह, पानी और देखभाल चाहिए। फल तोड़ने के लिए ऊँचे पेड़ पर अकेले नहीं चढ़ना चाहिए। पौधे को क्या चाहिए? पानी, हवा और रोशनी आम, पेड़ और पत्ता नाम वाले शब्द हैं। हरा, मीठा और ऊँचा गुण बताने वाले शब्द हैं। मीठा कौन सा गुण बताता है? स्वाद",
+        "sections": [
+          {
+            "title": "आम का पेड़",
+            "body": "आम का पेड़ छाया और फल देता है। जड़ पानी लेती है, तना सहारा देता है और पत्तियाँ भोजन बनाने में मदद करती हैं। आम किस पर उगता है? पेड़ पर"
+          },
+          {
+            "title": "पेड़ की देखभाल",
+            "body": "छोटे पौधे को सही जगह, पानी और देखभाल चाहिए। फल तोड़ने के लिए ऊँचे पेड़ पर अकेले नहीं चढ़ना चाहिए। पौधे को क्या चाहिए? पानी, हवा और रोशनी"
+          },
+          {
+            "title": "शब्द भंडार",
+            "body": "आम, पेड़ और पत्ता नाम वाले शब्द हैं। हरा, मीठा और ऊँचा गुण बताने वाले शब्द हैं। मीठा कौन सा गुण बताता है? स्वाद"
+          }
+        ],
+        "practice": [
+          {
+            "question": "आम किस पर उगता है?",
+            "answer": "पेड़ पर"
+          },
+          {
+            "question": "आम किस पर उगता है? Choose: पेड़ पर / पानी, हवा और रोशनी",
+            "answer": "पेड़ पर"
+          },
+          {
+            "question": "पौधे को क्या चाहिए?",
+            "answer": "पानी, हवा और रोशनी"
+          },
+          {
+            "question": "पौधे को क्या चाहिए? Choose: पानी, हवा और रोशनी / स्वाद",
+            "answer": "पानी, हवा और रोशनी"
+          },
+          {
+            "question": "मीठा कौन सा गुण बताता है?",
+            "answer": "स्वाद"
+          },
+          {
+            "question": "मीठा कौन सा गुण बताता है? Choose: स्वाद / पेड़ पर",
+            "answer": "स्वाद"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-EVS-Our Wondrous World-Family and Friends",
+    "grade": 3,
+    "subject": "EVS",
+    "book": "Our Wondrous World",
+    "chapter": "Family and Friends",
+    "topic": "Family and Friends",
+    "key": "g03-class3-045",
+    "targetSeconds": 330,
+    "story": {
+      "title": "Family and Friends",
+      "scenes": [
+        {
+          "title": "Family is care",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "community",
+            "main": "Family is care",
+            "detail": "What makes a caring family?"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Family is care",
+            "What makes a caring family?"
+          ],
+          "visualExample": "What makes a caring family?",
+          "narration": "परिवार कई तरह के होते हैं। घर के लोग देखभाल, मदद और जिम्मेदारी बाँट सकते हैं। परिवार के सदस्य अलग काम कर सकते हैं।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "community",
+            "main": "What makes a caring family?",
+            "detail": "Help and respect"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "What makes a caring family?",
+            "Help and respect"
+          ],
+          "visualExample": "Help and respect",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। परिवार कई तरह के होते हैं। घर के लोग देखभाल, मदद और जिम्मेदारी बाँट सकते हैं। परिवार के सदस्य अलग काम कर सकते हैं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Friends and neighbours",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Friends and neighbours",
+            "detail": "How can we help a friend?"
+          },
+          "pictures": [
+            "friendship",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Friends and neighbours",
+            "How can we help a friend?"
+          ],
+          "visualExample": "How can we help a friend?",
+          "narration": "दोस्त और पड़ोसी जरूरत के समय सहायता कर सकते हैं। किसी पर भरोसा करने से पहले सुरक्षित तरीके से अपने बड़े से बात करो।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "How can we help a friend?",
+            "detail": "Listen or offer help"
+          },
+          "pictures": [
+            "friendship",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "How can we help a friend?",
+            "Listen or offer help"
+          ],
+          "visualExample": "Listen or offer help",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। दोस्त और पड़ोसी जरूरत के समय सहायता कर सकते हैं। किसी पर भरोसा करने से पहले सुरक्षित तरीके से अपने बड़े से बात करो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Share responsibilities",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "work",
+            "main": "Share responsibilities",
+            "detail": "Name one home responsibility."
+          },
+          "pictures": [
+            "work",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Share responsibilities",
+            "Name one home responsibility."
+          ],
+          "visualExample": "Name one home responsibility.",
+          "narration": "किताबें व्यवस्थित करना और सामान वापस रखना छोटे जिम्मेदार काम हैं। हर व्यक्ति की क्षमता और जरूरत का ध्यान रखें।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "work",
+            "main": "Name one home responsibility.",
+            "detail": "Keep things organised"
+          },
+          "pictures": [
+            "work",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Name one home responsibility.",
+            "Keep things organised"
+          ],
+          "visualExample": "Keep things organised",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। किताबें व्यवस्थित करना और सामान वापस रखना छोटे जिम्मेदार काम हैं। हर व्यक्ति की क्षमता और जरूरत का ध्यान रखें। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "community",
+            "main": "Family is care",
+            "detail": "Help and respect"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Family is care",
+            "Help and respect"
+          ],
+          "visualExample": "Help and respect",
+          "narration": "परिवार कई तरह के होते हैं। घर के लोग देखभाल, मदद और जिम्मेदारी बाँट सकते हैं। परिवार के सदस्य अलग काम कर सकते हैं।",
+          "exercise": {
+            "prompt": "What makes a caring family?",
+            "answer": "Help and respect",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। परिवार कई तरह के होते हैं। घर के लोग देखभाल, मदद और जिम्मेदारी बाँट सकते हैं। परिवार के सदस्य अलग काम कर सकते हैं।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "community",
+            "main": "Family is care",
+            "detail": "Help and respect"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Family is care",
+            "Help and respect"
+          ],
+          "visualExample": "Help and respect",
+          "narration": "परिवार कई तरह के होते हैं। घर के लोग देखभाल, मदद और जिम्मेदारी बाँट सकते हैं। परिवार के सदस्य अलग काम कर सकते हैं।",
+          "exercise": {
+            "prompt": "What makes a caring family? Choose: Help and respect / Listen or offer help",
+            "answer": "Help and respect",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। परिवार कई तरह के होते हैं। घर के लोग देखभाल, मदद और जिम्मेदारी बाँट सकते हैं। परिवार के सदस्य अलग काम कर सकते हैं।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Friends and neighbours",
+            "detail": "Listen or offer help"
+          },
+          "pictures": [
+            "friendship",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Friends and neighbours",
+            "Listen or offer help"
+          ],
+          "visualExample": "Listen or offer help",
+          "narration": "दोस्त और पड़ोसी जरूरत के समय सहायता कर सकते हैं। किसी पर भरोसा करने से पहले सुरक्षित तरीके से अपने बड़े से बात करो।",
+          "exercise": {
+            "prompt": "How can we help a friend?",
+            "answer": "Listen or offer help",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। दोस्त और पड़ोसी जरूरत के समय सहायता कर सकते हैं। किसी पर भरोसा करने से पहले सुरक्षित तरीके से अपने बड़े से बात करो।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Friends and neighbours",
+            "detail": "Listen or offer help"
+          },
+          "pictures": [
+            "friendship",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Friends and neighbours",
+            "Listen or offer help"
+          ],
+          "visualExample": "Listen or offer help",
+          "narration": "दोस्त और पड़ोसी जरूरत के समय सहायता कर सकते हैं। किसी पर भरोसा करने से पहले सुरक्षित तरीके से अपने बड़े से बात करो।",
+          "exercise": {
+            "prompt": "How can we help a friend? Choose: Listen or offer help / Keep things organised",
+            "answer": "Listen or offer help",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। दोस्त और पड़ोसी जरूरत के समय सहायता कर सकते हैं। किसी पर भरोसा करने से पहले सुरक्षित तरीके से अपने बड़े से बात करो।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "work",
+            "main": "Share responsibilities",
+            "detail": "Keep things organised"
+          },
+          "pictures": [
+            "work",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Share responsibilities",
+            "Keep things organised"
+          ],
+          "visualExample": "Keep things organised",
+          "narration": "किताबें व्यवस्थित करना और सामान वापस रखना छोटे जिम्मेदार काम हैं। हर व्यक्ति की क्षमता और जरूरत का ध्यान रखें।",
+          "exercise": {
+            "prompt": "Name one home responsibility.",
+            "answer": "Keep things organised",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। किताबें व्यवस्थित करना और सामान वापस रखना छोटे जिम्मेदार काम हैं। हर व्यक्ति की क्षमता और जरूरत का ध्यान रखें।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "work",
+            "main": "Share responsibilities",
+            "detail": "Keep things organised"
+          },
+          "pictures": [
+            "work",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Share responsibilities",
+            "Keep things organised"
+          ],
+          "visualExample": "Keep things organised",
+          "narration": "किताबें व्यवस्थित करना और सामान वापस रखना छोटे जिम्मेदार काम हैं। हर व्यक्ति की क्षमता और जरूरत का ध्यान रखें।",
+          "exercise": {
+            "prompt": "Name one home responsibility. Choose: Keep things organised / Help and respect",
+            "answer": "Keep things organised",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। किताबें व्यवस्थित करना और सामान वापस रखना छोटे जिम्मेदार काम हैं। हर व्यक्ति की क्षमता और जरूरत का ध्यान रखें।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "परिवार कई तरह के होते हैं। घर के लोग देखभाल, मदद और जिम्मेदारी बाँट सकते हैं। परिवार के सदस्य अलग काम कर सकते हैं। What makes a caring family? Help and respect दोस्त और पड़ोसी जरूरत के समय सहायता कर सकते हैं। किसी पर भरोसा करने से पहले सुरक्षित तरीके से अपने बड़े से बात करो। How can we help a friend? Listen or offer help किताबें व्यवस्थित करना और सामान वापस रखना छोटे जिम्मेदार काम हैं। हर व्यक्ति की क्षमता और जरूरत का ध्यान रखें। Name one home responsibility. Keep things organised",
+        "sections": [
+          {
+            "title": "Family is care",
+            "body": "परिवार कई तरह के होते हैं। घर के लोग देखभाल, मदद और जिम्मेदारी बाँट सकते हैं। परिवार के सदस्य अलग काम कर सकते हैं। What makes a caring family? Help and respect"
+          },
+          {
+            "title": "Friends and neighbours",
+            "body": "दोस्त और पड़ोसी जरूरत के समय सहायता कर सकते हैं। किसी पर भरोसा करने से पहले सुरक्षित तरीके से अपने बड़े से बात करो। How can we help a friend? Listen or offer help"
+          },
+          {
+            "title": "Share responsibilities",
+            "body": "किताबें व्यवस्थित करना और सामान वापस रखना छोटे जिम्मेदार काम हैं। हर व्यक्ति की क्षमता और जरूरत का ध्यान रखें। Name one home responsibility. Keep things organised"
+          }
+        ],
+        "practice": [
+          {
+            "question": "What makes a caring family?",
+            "answer": "Help and respect"
+          },
+          {
+            "question": "What makes a caring family? Choose: Help and respect / Listen or offer help",
+            "answer": "Help and respect"
+          },
+          {
+            "question": "How can we help a friend?",
+            "answer": "Listen or offer help"
+          },
+          {
+            "question": "How can we help a friend? Choose: Listen or offer help / Keep things organised",
+            "answer": "Listen or offer help"
+          },
+          {
+            "question": "Name one home responsibility.",
+            "answer": "Keep things organised"
+          },
+          {
+            "question": "Name one home responsibility. Choose: Keep things organised / Help and respect",
+            "answer": "Keep things organised"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-English-Language skills-Verbs and tenses",
+    "grade": 3,
+    "subject": "English",
+    "book": "Language skills",
+    "chapter": "Verbs and tenses",
+    "topic": "Verbs and tenses",
+    "key": "g03-class3-059",
+    "targetSeconds": 330,
+    "story": {
+      "title": "Verbs and tenses",
+      "scenes": [
+        {
+          "title": "Action verbs",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "Action verbs",
+            "detail": "Verb in Sam reads a book?"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Action verbs",
+            "Verb in Sam reads a book?"
+          ],
+          "visualExample": "Verb in Sam reads a book?",
+          "narration": "रन, ईट, रीड और प्ले काम बताने वाले शब्द हैं। सैम रीड्स अ बुक में रीड्स क्रिया है।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "Verb in Sam reads a book?",
+            "detail": "Reads"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Verb in Sam reads a book?",
+            "Reads"
+          ],
+          "visualExample": "Reads",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। रन, ईट, रीड और प्ले काम बताने वाले शब्द हैं। सैम रीड्स अ बुक में रीड्स क्रिया है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Time in sentences",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "timeline",
+            "main": "Time in sentences",
+            "detail": "Which is past: played or will play?"
+          },
+          "pictures": [
+            "timeline",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Time in sentences",
+            "Which is past: played or will play?"
+          ],
+          "visualExample": "Which is past: played or will play?",
+          "narration": "येस्टर्डे बीता दिन, टुडे आज और टुमॉरो आने वाला दिन है। आई प्लेड, आई प्ले और आई विल प्ले समय बदलने के उदाहरण हैं।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "timeline",
+            "main": "Which is past: played or will play?",
+            "detail": "Played"
+          },
+          "pictures": [
+            "timeline",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which is past: played or will play?",
+            "Played"
+          ],
+          "visualExample": "Played",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। येस्टर्डे बीता दिन, टुडे आज और टुमॉरो आने वाला दिन है। आई प्लेड, आई प्ले और आई विल प्ले समय बदलने के उदाहरण हैं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Subject and verb",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "Subject and verb",
+            "detail": "Complete: They __ football."
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Subject and verb",
+            "Complete: They __ football."
+          ],
+          "visualExample": "Complete: They __ football.",
+          "narration": "ही प्लेज और दे प्ले में क्रिया का रूप अलग है। वाक्य में कौन काम कर रहा है और काम कब हो रहा है, समझो।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "Complete: They __ football.",
+            "detail": "Play"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Complete: They __ football.",
+            "Play"
+          ],
+          "visualExample": "Play",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। ही प्लेज और दे प्ले में क्रिया का रूप अलग है। वाक्य में कौन काम कर रहा है और काम कब हो रहा है, समझो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "Action verbs",
+            "detail": "Reads"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Action verbs",
+            "Reads"
+          ],
+          "visualExample": "Reads",
+          "narration": "रन, ईट, रीड और प्ले काम बताने वाले शब्द हैं। सैम रीड्स अ बुक में रीड्स क्रिया है।",
+          "exercise": {
+            "prompt": "Verb in Sam reads a book?",
+            "answer": "Reads",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। रन, ईट, रीड और प्ले काम बताने वाले शब्द हैं। सैम रीड्स अ बुक में रीड्स क्रिया है।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "Action verbs",
+            "detail": "Reads"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Action verbs",
+            "Reads"
+          ],
+          "visualExample": "Reads",
+          "narration": "रन, ईट, रीड और प्ले काम बताने वाले शब्द हैं। सैम रीड्स अ बुक में रीड्स क्रिया है।",
+          "exercise": {
+            "prompt": "Verb in Sam reads a book? Choose: Reads / Played",
+            "answer": "Reads",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। रन, ईट, रीड और प्ले काम बताने वाले शब्द हैं। सैम रीड्स अ बुक में रीड्स क्रिया है।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "timeline",
+            "main": "Time in sentences",
+            "detail": "Played"
+          },
+          "pictures": [
+            "timeline",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Time in sentences",
+            "Played"
+          ],
+          "visualExample": "Played",
+          "narration": "येस्टर्डे बीता दिन, टुडे आज और टुमॉरो आने वाला दिन है। आई प्लेड, आई प्ले और आई विल प्ले समय बदलने के उदाहरण हैं।",
+          "exercise": {
+            "prompt": "Which is past: played or will play?",
+            "answer": "Played",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। येस्टर्डे बीता दिन, टुडे आज और टुमॉरो आने वाला दिन है। आई प्लेड, आई प्ले और आई विल प्ले समय बदलने के उदाहरण हैं।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "timeline",
+            "main": "Time in sentences",
+            "detail": "Played"
+          },
+          "pictures": [
+            "timeline",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Time in sentences",
+            "Played"
+          ],
+          "visualExample": "Played",
+          "narration": "येस्टर्डे बीता दिन, टुडे आज और टुमॉरो आने वाला दिन है। आई प्लेड, आई प्ले और आई विल प्ले समय बदलने के उदाहरण हैं।",
+          "exercise": {
+            "prompt": "Which is past: played or will play? Choose: Played / Play",
+            "answer": "Played",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। येस्टर्डे बीता दिन, टुडे आज और टुमॉरो आने वाला दिन है। आई प्लेड, आई प्ले और आई विल प्ले समय बदलने के उदाहरण हैं।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "Subject and verb",
+            "detail": "Play"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Subject and verb",
+            "Play"
+          ],
+          "visualExample": "Play",
+          "narration": "ही प्लेज और दे प्ले में क्रिया का रूप अलग है। वाक्य में कौन काम कर रहा है और काम कब हो रहा है, समझो।",
+          "exercise": {
+            "prompt": "Complete: They __ football.",
+            "answer": "Play",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। ही प्लेज और दे प्ले में क्रिया का रूप अलग है। वाक्य में कौन काम कर रहा है और काम कब हो रहा है, समझो।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "Subject and verb",
+            "detail": "Play"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Subject and verb",
+            "Play"
+          ],
+          "visualExample": "Play",
+          "narration": "ही प्लेज और दे प्ले में क्रिया का रूप अलग है। वाक्य में कौन काम कर रहा है और काम कब हो रहा है, समझो।",
+          "exercise": {
+            "prompt": "Complete: They __ football. Choose: Play / Reads",
+            "answer": "Play",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। ही प्लेज और दे प्ले में क्रिया का रूप अलग है। वाक्य में कौन काम कर रहा है और काम कब हो रहा है, समझो।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "रन, ईट, रीड और प्ले काम बताने वाले शब्द हैं। सैम रीड्स अ बुक में रीड्स क्रिया है। Verb in Sam reads a book? Reads येस्टर्डे बीता दिन, टुडे आज और टुमॉरो आने वाला दिन है। आई प्लेड, आई प्ले और आई विल प्ले समय बदलने के उदाहरण हैं। Which is past: played or will play? Played ही प्लेज और दे प्ले में क्रिया का रूप अलग है। वाक्य में कौन काम कर रहा है और काम कब हो रहा है, समझो। Complete: They __ football. Play",
+        "sections": [
+          {
+            "title": "Action verbs",
+            "body": "रन, ईट, रीड और प्ले काम बताने वाले शब्द हैं। सैम रीड्स अ बुक में रीड्स क्रिया है। Verb in Sam reads a book? Reads"
+          },
+          {
+            "title": "Time in sentences",
+            "body": "येस्टर्डे बीता दिन, टुडे आज और टुमॉरो आने वाला दिन है। आई प्लेड, आई प्ले और आई विल प्ले समय बदलने के उदाहरण हैं। Which is past: played or will play? Played"
+          },
+          {
+            "title": "Subject and verb",
+            "body": "ही प्लेज और दे प्ले में क्रिया का रूप अलग है। वाक्य में कौन काम कर रहा है और काम कब हो रहा है, समझो। Complete: They __ football. Play"
+          }
+        ],
+        "practice": [
+          {
+            "question": "Verb in Sam reads a book?",
+            "answer": "Reads"
+          },
+          {
+            "question": "Verb in Sam reads a book? Choose: Reads / Played",
+            "answer": "Reads"
+          },
+          {
+            "question": "Which is past: played or will play?",
+            "answer": "Played"
+          },
+          {
+            "question": "Which is past: played or will play? Choose: Played / Play",
+            "answer": "Played"
+          },
+          {
+            "question": "Complete: They __ football.",
+            "answer": "Play"
+          },
+          {
+            "question": "Complete: They __ football. Choose: Play / Reads",
+            "answer": "Play"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-Computer Science-NOVA enrichment-Digital safety",
+    "grade": 3,
+    "subject": "Computer Science",
+    "book": "NOVA enrichment",
+    "chapter": "Digital safety",
+    "topic": "Digital safety",
+    "key": "g03-class3-073",
+    "targetSeconds": 330,
+    "story": {
+      "title": "Digital safety",
+      "scenes": [
+        {
+          "title": "Private information",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Private information",
+            "detail": "Should you share your password?"
+          },
+          "pictures": [
+            "book",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Private information",
+            "Should you share your password?"
+          ],
+          "visualExample": "Should you share your password?",
+          "narration": "अपना पता, पासवर्ड और निजी फोटो अनजान व्यक्ति या वेबसाइट को साझा नहीं करना चाहिए। यदि कुछ पूछे तो भरोसेमंद बड़े से पूछो।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Should you share your password?",
+            "detail": "No"
+          },
+          "pictures": [
+            "book",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Should you share your password?",
+            "No"
+          ],
+          "visualExample": "No",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। अपना पता, पासवर्ड और निजी फोटो अनजान व्यक्ति या वेबसाइट को साझा नहीं करना चाहिए। यदि कुछ पूछे तो भरोसेमंद बड़े से पूछो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Unknown links",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnify",
+            "main": "Unknown links",
+            "detail": "What should you do with an unknown link?"
+          },
+          "pictures": [
+            "magnify",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Unknown links",
+            "What should you do with an unknown link?"
+          ],
+          "visualExample": "What should you do with an unknown link?",
+          "narration": "अजीब लिंक, पुरस्कार या संदेश पर क्लिक मत करो। किसी चीज का सच जानने के लिए बड़े की मदद लो।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnify",
+            "main": "What should you do with an unknown link?",
+            "detail": "Ask an adult"
+          },
+          "pictures": [
+            "magnify",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "What should you do with an unknown link?",
+            "Ask an adult"
+          ],
+          "visualExample": "Ask an adult",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। अजीब लिंक, पुरस्कार या संदेश पर क्लिक मत करो। किसी चीज का सच जानने के लिए बड़े की मदद लो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Kind online",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Kind online",
+            "detail": "Who can help if someone is unkind online?"
+          },
+          "pictures": [
+            "friendship",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Kind online",
+            "Who can help if someone is unkind online?"
+          ],
+          "visualExample": "Who can help if someone is unkind online?",
+          "narration": "ऑनलाइन भी दूसरे लोगों से सम्मान से बात करो। कोई परेशान करे तो जवाब देने की मजबूरी नहीं, भरोसेमंद बड़े को बताओ।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Who can help if someone is unkind online?",
+            "detail": "A trusted adult"
+          },
+          "pictures": [
+            "friendship",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Who can help if someone is unkind online?",
+            "A trusted adult"
+          ],
+          "visualExample": "A trusted adult",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। ऑनलाइन भी दूसरे लोगों से सम्मान से बात करो। कोई परेशान करे तो जवाब देने की मजबूरी नहीं, भरोसेमंद बड़े को बताओ। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Private information",
+            "detail": "No"
+          },
+          "pictures": [
+            "book",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Private information",
+            "No"
+          ],
+          "visualExample": "No",
+          "narration": "अपना पता, पासवर्ड और निजी फोटो अनजान व्यक्ति या वेबसाइट को साझा नहीं करना चाहिए। यदि कुछ पूछे तो भरोसेमंद बड़े से पूछो।",
+          "exercise": {
+            "prompt": "Should you share your password?",
+            "answer": "No",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। अपना पता, पासवर्ड और निजी फोटो अनजान व्यक्ति या वेबसाइट को साझा नहीं करना चाहिए। यदि कुछ पूछे तो भरोसेमंद बड़े से पूछो।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Private information",
+            "detail": "No"
+          },
+          "pictures": [
+            "book",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Private information",
+            "No"
+          ],
+          "visualExample": "No",
+          "narration": "अपना पता, पासवर्ड और निजी फोटो अनजान व्यक्ति या वेबसाइट को साझा नहीं करना चाहिए। यदि कुछ पूछे तो भरोसेमंद बड़े से पूछो।",
+          "exercise": {
+            "prompt": "Should you share your password? Choose: No / Ask an adult",
+            "answer": "No",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। अपना पता, पासवर्ड और निजी फोटो अनजान व्यक्ति या वेबसाइट को साझा नहीं करना चाहिए। यदि कुछ पूछे तो भरोसेमंद बड़े से पूछो।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnify",
+            "main": "Unknown links",
+            "detail": "Ask an adult"
+          },
+          "pictures": [
+            "magnify",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Unknown links",
+            "Ask an adult"
+          ],
+          "visualExample": "Ask an adult",
+          "narration": "अजीब लिंक, पुरस्कार या संदेश पर क्लिक मत करो। किसी चीज का सच जानने के लिए बड़े की मदद लो।",
+          "exercise": {
+            "prompt": "What should you do with an unknown link?",
+            "answer": "Ask an adult",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। अजीब लिंक, पुरस्कार या संदेश पर क्लिक मत करो। किसी चीज का सच जानने के लिए बड़े की मदद लो।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnify",
+            "main": "Unknown links",
+            "detail": "Ask an adult"
+          },
+          "pictures": [
+            "magnify",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Unknown links",
+            "Ask an adult"
+          ],
+          "visualExample": "Ask an adult",
+          "narration": "अजीब लिंक, पुरस्कार या संदेश पर क्लिक मत करो। किसी चीज का सच जानने के लिए बड़े की मदद लो।",
+          "exercise": {
+            "prompt": "What should you do with an unknown link? Choose: Ask an adult / A trusted adult",
+            "answer": "Ask an adult",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। अजीब लिंक, पुरस्कार या संदेश पर क्लिक मत करो। किसी चीज का सच जानने के लिए बड़े की मदद लो।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Kind online",
+            "detail": "A trusted adult"
+          },
+          "pictures": [
+            "friendship",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Kind online",
+            "A trusted adult"
+          ],
+          "visualExample": "A trusted adult",
+          "narration": "ऑनलाइन भी दूसरे लोगों से सम्मान से बात करो। कोई परेशान करे तो जवाब देने की मजबूरी नहीं, भरोसेमंद बड़े को बताओ।",
+          "exercise": {
+            "prompt": "Who can help if someone is unkind online?",
+            "answer": "A trusted adult",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। ऑनलाइन भी दूसरे लोगों से सम्मान से बात करो। कोई परेशान करे तो जवाब देने की मजबूरी नहीं, भरोसेमंद बड़े को बताओ।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Kind online",
+            "detail": "A trusted adult"
+          },
+          "pictures": [
+            "friendship",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Kind online",
+            "A trusted adult"
+          ],
+          "visualExample": "A trusted adult",
+          "narration": "ऑनलाइन भी दूसरे लोगों से सम्मान से बात करो। कोई परेशान करे तो जवाब देने की मजबूरी नहीं, भरोसेमंद बड़े को बताओ।",
+          "exercise": {
+            "prompt": "Who can help if someone is unkind online? Choose: A trusted adult / No",
+            "answer": "A trusted adult",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। ऑनलाइन भी दूसरे लोगों से सम्मान से बात करो। कोई परेशान करे तो जवाब देने की मजबूरी नहीं, भरोसेमंद बड़े को बताओ।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "अपना पता, पासवर्ड और निजी फोटो अनजान व्यक्ति या वेबसाइट को साझा नहीं करना चाहिए। यदि कुछ पूछे तो भरोसेमंद बड़े से पूछो। Should you share your password? No अजीब लिंक, पुरस्कार या संदेश पर क्लिक मत करो। किसी चीज का सच जानने के लिए बड़े की मदद लो। What should you do with an unknown link? Ask an adult ऑनलाइन भी दूसरे लोगों से सम्मान से बात करो। कोई परेशान करे तो जवाब देने की मजबूरी नहीं, भरोसेमंद बड़े को बताओ। Who can help if someone is unkind online? A trusted adult",
+        "sections": [
+          {
+            "title": "Private information",
+            "body": "अपना पता, पासवर्ड और निजी फोटो अनजान व्यक्ति या वेबसाइट को साझा नहीं करना चाहिए। यदि कुछ पूछे तो भरोसेमंद बड़े से पूछो। Should you share your password? No"
+          },
+          {
+            "title": "Unknown links",
+            "body": "अजीब लिंक, पुरस्कार या संदेश पर क्लिक मत करो। किसी चीज का सच जानने के लिए बड़े की मदद लो। What should you do with an unknown link? Ask an adult"
+          },
+          {
+            "title": "Kind online",
+            "body": "ऑनलाइन भी दूसरे लोगों से सम्मान से बात करो। कोई परेशान करे तो जवाब देने की मजबूरी नहीं, भरोसेमंद बड़े को बताओ। Who can help if someone is unkind online? A trusted adult"
+          }
+        ],
+        "practice": [
+          {
+            "question": "Should you share your password?",
+            "answer": "No"
+          },
+          {
+            "question": "Should you share your password? Choose: No / Ask an adult",
+            "answer": "No"
+          },
+          {
+            "question": "What should you do with an unknown link?",
+            "answer": "Ask an adult"
+          },
+          {
+            "question": "What should you do with an unknown link? Choose: Ask an adult / A trusted adult",
+            "answer": "Ask an adult"
+          },
+          {
+            "question": "Who can help if someone is unkind online?",
+            "answer": "A trusted adult"
+          },
+          {
+            "question": "Who can help if someone is unkind online? Choose: A trusted adult / No",
+            "answer": "A trusted adult"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "grammar-hi-03-04",
+    "grade": 3,
+    "subject": "Hindi",
+    "chapter": "क्रिया",
+    "topic": "क्रिया",
+    "book": "हिंदी व्याकरण · Vyakaran / Grammar",
+    "board": "NOVA grammar progression (verify prescribed syllabus)",
+    "order": 4,
+    "source": "Original NOVA grammar lesson for Class 3: क्रिया. Explain the Hindi grammar with original examples in the target language, conversational explanation, guided practice, and answers. Verify board and book before claiming prescribed coverage.",
+    "key": "g03-class3-087",
+    "targetSeconds": 330,
+    "story": {
+      "title": "क्रिया",
+      "scenes": [
+        {
+          "title": "काम वाले शब्द",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "काम वाले शब्द",
+            "detail": "चलना किस प्रकार का शब्द है?"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "काम वाले शब्द",
+            "चलना किस प्रकार का शब्द है?"
+          ],
+          "visualExample": "चलना किस प्रकार का शब्द है?",
+          "narration": "पढ़ना, चलना और खेलना काम बताने वाले शब्द हैं। इन्हें क्रिया कहते हैं।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "चलना किस प्रकार का शब्द है?",
+            "detail": "क्रिया"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "चलना किस प्रकार का शब्द है?",
+            "क्रिया"
+          ],
+          "visualExample": "क्रिया",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। पढ़ना, चलना और खेलना काम बताने वाले शब्द हैं। इन्हें क्रिया कहते हैं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "वाक्य में काम",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "वाक्य में काम",
+            "detail": "चिड़िया उड़ती है में क्रिया?"
+          },
+          "pictures": [
+            "sport",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "वाक्य में काम",
+            "चिड़िया उड़ती है में क्रिया?"
+          ],
+          "visualExample": "चिड़िया उड़ती है में क्रिया?",
+          "narration": "बच्चा दौड़ता है में बच्चा काम करने वाला और दौड़ता है क्रिया है। चित्र देखकर कौन क्या कर रहा है बोलो।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "चिड़िया उड़ती है में क्रिया?",
+            "detail": "उड़ती है"
+          },
+          "pictures": [
+            "sport",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "चिड़िया उड़ती है में क्रिया?",
+            "उड़ती है"
+          ],
+          "visualExample": "उड़ती है",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। बच्चा दौड़ता है में बच्चा काम करने वाला और दौड़ता है क्रिया है। चित्र देखकर कौन क्या कर रहा है बोलो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "समय और क्रिया",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "timeline",
+            "main": "समय और क्रिया",
+            "detail": "मैंने खेला में काम कब हुआ?"
+          },
+          "pictures": [
+            "timeline",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "समय और क्रिया",
+            "मैंने खेला में काम कब हुआ?"
+          ],
+          "visualExample": "मैंने खेला में काम कब हुआ?",
+          "narration": "मैं खेलता हूँ, मैंने खेला और मैं खेलूँगा में काम का समय बदलता है। अभी पहले और बाद के उदाहरण बनाओ।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "timeline",
+            "main": "मैंने खेला में काम कब हुआ?",
+            "detail": "पहले"
+          },
+          "pictures": [
+            "timeline",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "मैंने खेला में काम कब हुआ?",
+            "पहले"
+          ],
+          "visualExample": "पहले",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। मैं खेलता हूँ, मैंने खेला और मैं खेलूँगा में काम का समय बदलता है। अभी पहले और बाद के उदाहरण बनाओ। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "काम वाले शब्द",
+            "detail": "क्रिया"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "काम वाले शब्द",
+            "क्रिया"
+          ],
+          "visualExample": "क्रिया",
+          "narration": "पढ़ना, चलना और खेलना काम बताने वाले शब्द हैं। इन्हें क्रिया कहते हैं।",
+          "exercise": {
+            "prompt": "चलना किस प्रकार का शब्द है?",
+            "answer": "क्रिया",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। पढ़ना, चलना और खेलना काम बताने वाले शब्द हैं। इन्हें क्रिया कहते हैं।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "काम वाले शब्द",
+            "detail": "क्रिया"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "काम वाले शब्द",
+            "क्रिया"
+          ],
+          "visualExample": "क्रिया",
+          "narration": "पढ़ना, चलना और खेलना काम बताने वाले शब्द हैं। इन्हें क्रिया कहते हैं।",
+          "exercise": {
+            "prompt": "चलना किस प्रकार का शब्द है? Choose: क्रिया / उड़ती है",
+            "answer": "क्रिया",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। पढ़ना, चलना और खेलना काम बताने वाले शब्द हैं। इन्हें क्रिया कहते हैं।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "वाक्य में काम",
+            "detail": "उड़ती है"
+          },
+          "pictures": [
+            "sport",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "वाक्य में काम",
+            "उड़ती है"
+          ],
+          "visualExample": "उड़ती है",
+          "narration": "बच्चा दौड़ता है में बच्चा काम करने वाला और दौड़ता है क्रिया है। चित्र देखकर कौन क्या कर रहा है बोलो।",
+          "exercise": {
+            "prompt": "चिड़िया उड़ती है में क्रिया?",
+            "answer": "उड़ती है",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। बच्चा दौड़ता है में बच्चा काम करने वाला और दौड़ता है क्रिया है। चित्र देखकर कौन क्या कर रहा है बोलो।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "वाक्य में काम",
+            "detail": "उड़ती है"
+          },
+          "pictures": [
+            "sport",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "वाक्य में काम",
+            "उड़ती है"
+          ],
+          "visualExample": "उड़ती है",
+          "narration": "बच्चा दौड़ता है में बच्चा काम करने वाला और दौड़ता है क्रिया है। चित्र देखकर कौन क्या कर रहा है बोलो।",
+          "exercise": {
+            "prompt": "चिड़िया उड़ती है में क्रिया? Choose: उड़ती है / पहले",
+            "answer": "उड़ती है",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। बच्चा दौड़ता है में बच्चा काम करने वाला और दौड़ता है क्रिया है। चित्र देखकर कौन क्या कर रहा है बोलो।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "timeline",
+            "main": "समय और क्रिया",
+            "detail": "पहले"
+          },
+          "pictures": [
+            "timeline",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "समय और क्रिया",
+            "पहले"
+          ],
+          "visualExample": "पहले",
+          "narration": "मैं खेलता हूँ, मैंने खेला और मैं खेलूँगा में काम का समय बदलता है। अभी पहले और बाद के उदाहरण बनाओ।",
+          "exercise": {
+            "prompt": "मैंने खेला में काम कब हुआ?",
+            "answer": "पहले",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। मैं खेलता हूँ, मैंने खेला और मैं खेलूँगा में काम का समय बदलता है। अभी पहले और बाद के उदाहरण बनाओ।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "timeline",
+            "main": "समय और क्रिया",
+            "detail": "पहले"
+          },
+          "pictures": [
+            "timeline",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "समय और क्रिया",
+            "पहले"
+          ],
+          "visualExample": "पहले",
+          "narration": "मैं खेलता हूँ, मैंने खेला और मैं खेलूँगा में काम का समय बदलता है। अभी पहले और बाद के उदाहरण बनाओ।",
+          "exercise": {
+            "prompt": "मैंने खेला में काम कब हुआ? Choose: पहले / क्रिया",
+            "answer": "पहले",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। मैं खेलता हूँ, मैंने खेला और मैं खेलूँगा में काम का समय बदलता है। अभी पहले और बाद के उदाहरण बनाओ।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "पढ़ना, चलना और खेलना काम बताने वाले शब्द हैं। इन्हें क्रिया कहते हैं। चलना किस प्रकार का शब्द है? क्रिया बच्चा दौड़ता है में बच्चा काम करने वाला और दौड़ता है क्रिया है। चित्र देखकर कौन क्या कर रहा है बोलो। चिड़िया उड़ती है में क्रिया? उड़ती है मैं खेलता हूँ, मैंने खेला और मैं खेलूँगा में काम का समय बदलता है। अभी पहले और बाद के उदाहरण बनाओ। मैंने खेला में काम कब हुआ? पहले",
+        "sections": [
+          {
+            "title": "काम वाले शब्द",
+            "body": "पढ़ना, चलना और खेलना काम बताने वाले शब्द हैं। इन्हें क्रिया कहते हैं। चलना किस प्रकार का शब्द है? क्रिया"
+          },
+          {
+            "title": "वाक्य में काम",
+            "body": "बच्चा दौड़ता है में बच्चा काम करने वाला और दौड़ता है क्रिया है। चित्र देखकर कौन क्या कर रहा है बोलो। चिड़िया उड़ती है में क्रिया? उड़ती है"
+          },
+          {
+            "title": "समय और क्रिया",
+            "body": "मैं खेलता हूँ, मैंने खेला और मैं खेलूँगा में काम का समय बदलता है। अभी पहले और बाद के उदाहरण बनाओ। मैंने खेला में काम कब हुआ? पहले"
+          }
+        ],
+        "practice": [
+          {
+            "question": "चलना किस प्रकार का शब्द है?",
+            "answer": "क्रिया"
+          },
+          {
+            "question": "चलना किस प्रकार का शब्द है? Choose: क्रिया / उड़ती है",
+            "answer": "क्रिया"
+          },
+          {
+            "question": "चिड़िया उड़ती है में क्रिया?",
+            "answer": "उड़ती है"
+          },
+          {
+            "question": "चिड़िया उड़ती है में क्रिया? Choose: उड़ती है / पहले",
+            "answer": "उड़ती है"
+          },
+          {
+            "question": "मैंने खेला में काम कब हुआ?",
+            "answer": "पहले"
+          },
+          {
+            "question": "मैंने खेला में काम कब हुआ? Choose: पहले / क्रिया",
+            "answer": "पहले"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "grammar-sa-03-04",
+    "grade": 3,
+    "subject": "Sanskrit",
+    "chapter": "अहम् त्वम्",
+    "topic": "अहम् त्वम्",
+    "book": "संस्कृत व्याकरण · Vyakaran / Grammar",
+    "board": "NOVA grammar progression (verify prescribed syllabus)",
+    "order": 4,
+    "source": "Original NOVA grammar lesson for Class 3: अहम् त्वम्. Explain the Sanskrit grammar with original examples in the target language, conversational explanation, guided practice, and answers. Verify board and book before claiming prescribed coverage.",
+    "key": "g03-class3-101",
+    "targetSeconds": 330,
+    "story": {
+      "title": "अहम् त्वम्",
+      "scenes": [
+        {
+          "title": "अहम्",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "अहम्",
+            "detail": "मैं को संस्कृत में क्या कहते हैं?"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "अहम्",
+            "मैं को संस्कृत में क्या कहते हैं?"
+          ],
+          "visualExample": "मैं को संस्कृत में क्या कहते हैं?",
+          "narration": "अहम् का अर्थ मैं है। अहम् पठामि का अर्थ मैं पढ़ता या पढ़ती हूँ। पहले मैं के लिए संस्कृत रूप याद करो।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "मैं को संस्कृत में क्या कहते हैं?",
+            "detail": "अहम्"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "मैं को संस्कृत में क्या कहते हैं?",
+            "अहम्"
+          ],
+          "visualExample": "अहम्",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। अहम् का अर्थ मैं है। अहम् पठामि का अर्थ मैं पढ़ता या पढ़ती हूँ। पहले मैं के लिए संस्कृत रूप याद करो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "त्वम्",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "dialogue",
+            "main": "त्वम्",
+            "detail": "तुम का संस्कृत रूप?"
+          },
+          "pictures": [
+            "dialogue",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "त्वम्",
+            "तुम का संस्कृत रूप?"
+          ],
+          "visualExample": "तुम का संस्कृत रूप?",
+          "narration": "त्वम् का अर्थ तुम है। त्वम् पठसि का अर्थ तुम पढ़ते या पढ़ती हो। क्रिया व्यक्ति के साथ बदलती है।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "dialogue",
+            "main": "तुम का संस्कृत रूप?",
+            "detail": "त्वम्"
+          },
+          "pictures": [
+            "dialogue",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "तुम का संस्कृत रूप?",
+            "त्वम्"
+          ],
+          "visualExample": "त्वम्",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। त्वम् का अर्थ तुम है। त्वम् पठसि का अर्थ तुम पढ़ते या पढ़ती हो। क्रिया व्यक्ति के साथ बदलती है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "दो वाक्य",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "दो वाक्य",
+            "detail": "अहम् के साथ गच्छामि या गच्छसि?"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "दो वाक्य",
+            "अहम् के साथ गच्छामि या गच्छसि?"
+          ],
+          "visualExample": "अहम् के साथ गच्छामि या गच्छसि?",
+          "narration": "अहम् गच्छामि अर्थात मैं जाता या जाती हूँ और त्वम् गच्छसि अर्थात तुम जाते या जाती हो। दोनों में क्रिया के रूप का फर्क सुनो।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "अहम् के साथ गच्छामि या गच्छसि?",
+            "detail": "गच्छामि"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "अहम् के साथ गच्छामि या गच्छसि?",
+            "गच्छामि"
+          ],
+          "visualExample": "गच्छामि",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। अहम् गच्छामि अर्थात मैं जाता या जाती हूँ और त्वम् गच्छसि अर्थात तुम जाते या जाती हो। दोनों में क्रिया के रूप का फर्क सुनो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "अहम्",
+            "detail": "अहम्"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "अहम्",
+            "अहम्"
+          ],
+          "visualExample": "अहम्",
+          "narration": "अहम् का अर्थ मैं है। अहम् पठामि का अर्थ मैं पढ़ता या पढ़ती हूँ। पहले मैं के लिए संस्कृत रूप याद करो।",
+          "exercise": {
+            "prompt": "मैं को संस्कृत में क्या कहते हैं?",
+            "answer": "अहम्",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। अहम् का अर्थ मैं है। अहम् पठामि का अर्थ मैं पढ़ता या पढ़ती हूँ। पहले मैं के लिए संस्कृत रूप याद करो।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "अहम्",
+            "detail": "अहम्"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "अहम्",
+            "अहम्"
+          ],
+          "visualExample": "अहम्",
+          "narration": "अहम् का अर्थ मैं है। अहम् पठामि का अर्थ मैं पढ़ता या पढ़ती हूँ। पहले मैं के लिए संस्कृत रूप याद करो।",
+          "exercise": {
+            "prompt": "मैं को संस्कृत में क्या कहते हैं? Choose: अहम् / त्वम्",
+            "answer": "अहम्",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। अहम् का अर्थ मैं है। अहम् पठामि का अर्थ मैं पढ़ता या पढ़ती हूँ। पहले मैं के लिए संस्कृत रूप याद करो।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "dialogue",
+            "main": "त्वम्",
+            "detail": "त्वम्"
+          },
+          "pictures": [
+            "dialogue",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "त्वम्",
+            "त्वम्"
+          ],
+          "visualExample": "त्वम्",
+          "narration": "त्वम् का अर्थ तुम है। त्वम् पठसि का अर्थ तुम पढ़ते या पढ़ती हो। क्रिया व्यक्ति के साथ बदलती है।",
+          "exercise": {
+            "prompt": "तुम का संस्कृत रूप?",
+            "answer": "त्वम्",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। त्वम् का अर्थ तुम है। त्वम् पठसि का अर्थ तुम पढ़ते या पढ़ती हो। क्रिया व्यक्ति के साथ बदलती है।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "dialogue",
+            "main": "त्वम्",
+            "detail": "त्वम्"
+          },
+          "pictures": [
+            "dialogue",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "त्वम्",
+            "त्वम्"
+          ],
+          "visualExample": "त्वम्",
+          "narration": "त्वम् का अर्थ तुम है। त्वम् पठसि का अर्थ तुम पढ़ते या पढ़ती हो। क्रिया व्यक्ति के साथ बदलती है।",
+          "exercise": {
+            "prompt": "तुम का संस्कृत रूप? Choose: त्वम् / गच्छामि",
+            "answer": "त्वम्",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। त्वम् का अर्थ तुम है। त्वम् पठसि का अर्थ तुम पढ़ते या पढ़ती हो। क्रिया व्यक्ति के साथ बदलती है।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "दो वाक्य",
+            "detail": "गच्छामि"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "दो वाक्य",
+            "गच्छामि"
+          ],
+          "visualExample": "गच्छामि",
+          "narration": "अहम् गच्छामि अर्थात मैं जाता या जाती हूँ और त्वम् गच्छसि अर्थात तुम जाते या जाती हो। दोनों में क्रिया के रूप का फर्क सुनो।",
+          "exercise": {
+            "prompt": "अहम् के साथ गच्छामि या गच्छसि?",
+            "answer": "गच्छामि",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। अहम् गच्छामि अर्थात मैं जाता या जाती हूँ और त्वम् गच्छसि अर्थात तुम जाते या जाती हो। दोनों में क्रिया के रूप का फर्क सुनो।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "दो वाक्य",
+            "detail": "गच्छामि"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "दो वाक्य",
+            "गच्छामि"
+          ],
+          "visualExample": "गच्छामि",
+          "narration": "अहम् गच्छामि अर्थात मैं जाता या जाती हूँ और त्वम् गच्छसि अर्थात तुम जाते या जाती हो। दोनों में क्रिया के रूप का फर्क सुनो।",
+          "exercise": {
+            "prompt": "अहम् के साथ गच्छामि या गच्छसि? Choose: गच्छामि / अहम्",
+            "answer": "गच्छामि",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। अहम् गच्छामि अर्थात मैं जाता या जाती हूँ और त्वम् गच्छसि अर्थात तुम जाते या जाती हो। दोनों में क्रिया के रूप का फर्क सुनो।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "अहम् का अर्थ मैं है। अहम् पठामि का अर्थ मैं पढ़ता या पढ़ती हूँ। पहले मैं के लिए संस्कृत रूप याद करो। मैं को संस्कृत में क्या कहते हैं? अहम् त्वम् का अर्थ तुम है। त्वम् पठसि का अर्थ तुम पढ़ते या पढ़ती हो। क्रिया व्यक्ति के साथ बदलती है। तुम का संस्कृत रूप? त्वम् अहम् गच्छामि अर्थात मैं जाता या जाती हूँ और त्वम् गच्छसि अर्थात तुम जाते या जाती हो। दोनों में क्रिया के रूप का फर्क सुनो। अहम् के साथ गच्छामि या गच्छसि? गच्छामि",
+        "sections": [
+          {
+            "title": "अहम्",
+            "body": "अहम् का अर्थ मैं है। अहम् पठामि का अर्थ मैं पढ़ता या पढ़ती हूँ। पहले मैं के लिए संस्कृत रूप याद करो। मैं को संस्कृत में क्या कहते हैं? अहम्"
+          },
+          {
+            "title": "त्वम्",
+            "body": "त्वम् का अर्थ तुम है। त्वम् पठसि का अर्थ तुम पढ़ते या पढ़ती हो। क्रिया व्यक्ति के साथ बदलती है। तुम का संस्कृत रूप? त्वम्"
+          },
+          {
+            "title": "दो वाक्य",
+            "body": "अहम् गच्छामि अर्थात मैं जाता या जाती हूँ और त्वम् गच्छसि अर्थात तुम जाते या जाती हो। दोनों में क्रिया के रूप का फर्क सुनो। अहम् के साथ गच्छामि या गच्छसि? गच्छामि"
+          }
+        ],
+        "practice": [
+          {
+            "question": "मैं को संस्कृत में क्या कहते हैं?",
+            "answer": "अहम्"
+          },
+          {
+            "question": "मैं को संस्कृत में क्या कहते हैं? Choose: अहम् / त्वम्",
+            "answer": "अहम्"
+          },
+          {
+            "question": "तुम का संस्कृत रूप?",
+            "answer": "त्वम्"
+          },
+          {
+            "question": "तुम का संस्कृत रूप? Choose: त्वम् / गच्छामि",
+            "answer": "त्वम्"
+          },
+          {
+            "question": "अहम् के साथ गच्छामि या गच्छसि?",
+            "answer": "गच्छामि"
+          },
+          {
+            "question": "अहम् के साथ गच्छामि या गच्छसि? Choose: गच्छामि / अहम्",
+            "answer": "गच्छामि"
+          }
+        ]
+      }
+    }
   }
 ]
