@@ -73243,5 +73243,2797 @@
         ]
       }
     }
+  },
+  {
+    "id": "nova-3-Mathematics-Maths Mela-The Surajkund Fair",
+    "grade": 3,
+    "subject": "Mathematics",
+    "book": "Maths Mela",
+    "chapter": "The Surajkund Fair",
+    "topic": "The Surajkund Fair",
+    "key": "g03-class3-044",
+    "targetSeconds": 660,
+    "story": {
+      "title": "The Surajkund Fair",
+      "scenes": [
+        {
+          "title": "Method 1: Repeat a pattern",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "red, blue, red, blue, red, ?",
+            "detail": "blue"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "red, blue, red, blue, red, ?",
+            "blue"
+          ],
+          "visualExample": "blue",
+          "narration": "पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। पहला रंग लाल है और दूसरा नीला। यही दो रंग बार बार आते हैं। अंतिम दिया रंग लाल है, इसलिए अगला रंग नीला होगा। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 1.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "red, blue, red, blue, red, ?",
+            "detail": "blue"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "red, blue, red, blue, red, ?",
+            "blue"
+          ],
+          "visualExample": "blue",
+          "narration": "पहला रंग लाल है और दूसरा नीला। यही दो रंग बार बार आते हैं। अंतिम दिया रंग लाल है, इसलिए अगला रंग नीला होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 1.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "blue, green, blue, green, blue, ?",
+            "detail": "green"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "blue, green, blue, green, blue, ?",
+            "green"
+          ],
+          "visualExample": "green",
+          "narration": "पहला रंग नीला है और दूसरा हरा। यही दो रंग बार बार आते हैं। अंतिम दिया रंग नीला है, इसलिए अगला रंग हरा होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 1.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "green, yellow, green, yellow, green, ?",
+            "detail": "yellow"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "green, yellow, green, yellow, green, ?",
+            "yellow"
+          ],
+          "visualExample": "yellow",
+          "narration": "पहला रंग हरा है और दूसरा पीला। यही दो रंग बार बार आते हैं। अंतिम दिया रंग हरा है, इसलिए अगला रंग पीला होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "green, yellow, green, yellow, green, ?",
+            "answer": "yellow",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "पहला रंग हरा है और दूसरा पीला। यही दो रंग बार बार आते हैं। अंतिम दिया रंग हरा है, इसलिए अगला रंग पीला होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 1.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "yellow, red, yellow, red, yellow, ?",
+            "detail": "red"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "yellow, red, yellow, red, yellow, ?",
+            "red"
+          ],
+          "visualExample": "red",
+          "narration": "पहला रंग पीला है और दूसरा लाल। यही दो रंग बार बार आते हैं। अंतिम दिया रंग पीला है, इसलिए अगला रंग लाल होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "yellow, red, yellow, red, yellow, ?",
+            "answer": "red",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "पहला रंग पीला है और दूसरा लाल। यही दो रंग बार बार आते हैं। अंतिम दिया रंग पीला है, इसलिए अगला रंग लाल होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 2: Repeat a pattern",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "blue, green, blue, green, blue, ?",
+            "detail": "green"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "blue, green, blue, green, blue, ?",
+            "green"
+          ],
+          "visualExample": "green",
+          "narration": "पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। पहला रंग नीला है और दूसरा हरा। यही दो रंग बार बार आते हैं। अंतिम दिया रंग नीला है, इसलिए अगला रंग हरा होगा। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 2.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "blue, green, blue, green, blue, ?",
+            "detail": "green"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "blue, green, blue, green, blue, ?",
+            "green"
+          ],
+          "visualExample": "green",
+          "narration": "पहला रंग नीला है और दूसरा हरा। यही दो रंग बार बार आते हैं। अंतिम दिया रंग नीला है, इसलिए अगला रंग हरा होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 2.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "green, yellow, green, yellow, green, ?",
+            "detail": "yellow"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "green, yellow, green, yellow, green, ?",
+            "yellow"
+          ],
+          "visualExample": "yellow",
+          "narration": "पहला रंग हरा है और दूसरा पीला। यही दो रंग बार बार आते हैं। अंतिम दिया रंग हरा है, इसलिए अगला रंग पीला होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 2.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "yellow, red, yellow, red, yellow, ?",
+            "detail": "red"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "yellow, red, yellow, red, yellow, ?",
+            "red"
+          ],
+          "visualExample": "red",
+          "narration": "पहला रंग पीला है और दूसरा लाल। यही दो रंग बार बार आते हैं। अंतिम दिया रंग पीला है, इसलिए अगला रंग लाल होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "yellow, red, yellow, red, yellow, ?",
+            "answer": "red",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "पहला रंग पीला है और दूसरा लाल। यही दो रंग बार बार आते हैं। अंतिम दिया रंग पीला है, इसलिए अगला रंग लाल होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 2.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "red, blue, red, blue, red, ?",
+            "detail": "blue"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "red, blue, red, blue, red, ?",
+            "blue"
+          ],
+          "visualExample": "blue",
+          "narration": "पहला रंग लाल है और दूसरा नीला। यही दो रंग बार बार आते हैं। अंतिम दिया रंग लाल है, इसलिए अगला रंग नीला होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "red, blue, red, blue, red, ?",
+            "answer": "blue",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "पहला रंग लाल है और दूसरा नीला। यही दो रंग बार बार आते हैं। अंतिम दिया रंग लाल है, इसलिए अगला रंग नीला होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 3: Repeat a pattern",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "green, yellow, green, yellow, green, ?",
+            "detail": "yellow"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "green, yellow, green, yellow, green, ?",
+            "yellow"
+          ],
+          "visualExample": "yellow",
+          "narration": "पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। पहला रंग हरा है और दूसरा पीला। यही दो रंग बार बार आते हैं। अंतिम दिया रंग हरा है, इसलिए अगला रंग पीला होगा। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 3.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "green, yellow, green, yellow, green, ?",
+            "detail": "yellow"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "green, yellow, green, yellow, green, ?",
+            "yellow"
+          ],
+          "visualExample": "yellow",
+          "narration": "पहला रंग हरा है और दूसरा पीला। यही दो रंग बार बार आते हैं। अंतिम दिया रंग हरा है, इसलिए अगला रंग पीला होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 3.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "yellow, red, yellow, red, yellow, ?",
+            "detail": "red"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "yellow, red, yellow, red, yellow, ?",
+            "red"
+          ],
+          "visualExample": "red",
+          "narration": "पहला रंग पीला है और दूसरा लाल। यही दो रंग बार बार आते हैं। अंतिम दिया रंग पीला है, इसलिए अगला रंग लाल होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 3.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "red, blue, red, blue, red, ?",
+            "detail": "blue"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "red, blue, red, blue, red, ?",
+            "blue"
+          ],
+          "visualExample": "blue",
+          "narration": "पहला रंग लाल है और दूसरा नीला। यही दो रंग बार बार आते हैं। अंतिम दिया रंग लाल है, इसलिए अगला रंग नीला होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "red, blue, red, blue, red, ?",
+            "answer": "blue",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "पहला रंग लाल है और दूसरा नीला। यही दो रंग बार बार आते हैं। अंतिम दिया रंग लाल है, इसलिए अगला रंग नीला होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 3.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "blue, green, blue, green, blue, ?",
+            "detail": "green"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "blue, green, blue, green, blue, ?",
+            "green"
+          ],
+          "visualExample": "green",
+          "narration": "पहला रंग नीला है और दूसरा हरा। यही दो रंग बार बार आते हैं। अंतिम दिया रंग नीला है, इसलिए अगला रंग हरा होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "blue, green, blue, green, blue, ?",
+            "answer": "green",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "पहला रंग नीला है और दूसरा हरा। यही दो रंग बार बार आते हैं। अंतिम दिया रंग नीला है, इसलिए अगला रंग हरा होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 4: Repeat a pattern",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "yellow, red, yellow, red, yellow, ?",
+            "detail": "red"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "yellow, red, yellow, red, yellow, ?",
+            "red"
+          ],
+          "visualExample": "red",
+          "narration": "पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। पहला रंग पीला है और दूसरा लाल। यही दो रंग बार बार आते हैं। अंतिम दिया रंग पीला है, इसलिए अगला रंग लाल होगा। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 4.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "yellow, red, yellow, red, yellow, ?",
+            "detail": "red"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "yellow, red, yellow, red, yellow, ?",
+            "red"
+          ],
+          "visualExample": "red",
+          "narration": "पहला रंग पीला है और दूसरा लाल। यही दो रंग बार बार आते हैं। अंतिम दिया रंग पीला है, इसलिए अगला रंग लाल होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 4.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "red, blue, red, blue, red, ?",
+            "detail": "blue"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "red, blue, red, blue, red, ?",
+            "blue"
+          ],
+          "visualExample": "blue",
+          "narration": "पहला रंग लाल है और दूसरा नीला। यही दो रंग बार बार आते हैं। अंतिम दिया रंग लाल है, इसलिए अगला रंग नीला होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 4.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "blue, green, blue, green, blue, ?",
+            "detail": "green"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "blue, green, blue, green, blue, ?",
+            "green"
+          ],
+          "visualExample": "green",
+          "narration": "पहला रंग नीला है और दूसरा हरा। यही दो रंग बार बार आते हैं। अंतिम दिया रंग नीला है, इसलिए अगला रंग हरा होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "blue, green, blue, green, blue, ?",
+            "answer": "green",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "पहला रंग नीला है और दूसरा हरा। यही दो रंग बार बार आते हैं। अंतिम दिया रंग नीला है, इसलिए अगला रंग हरा होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 4.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "green, yellow, green, yellow, green, ?",
+            "detail": "yellow"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "green, yellow, green, yellow, green, ?",
+            "yellow"
+          ],
+          "visualExample": "yellow",
+          "narration": "पहला रंग हरा है और दूसरा पीला। यही दो रंग बार बार आते हैं। अंतिम दिया रंग हरा है, इसलिए अगला रंग पीला होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "green, yellow, green, yellow, green, ?",
+            "answer": "yellow",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "पहला रंग हरा है और दूसरा पीला। यही दो रंग बार बार आते हैं। अंतिम दिया रंग हरा है, इसलिए अगला रंग पीला होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 5: Repeat a pattern",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "red, blue, red, blue, red, ?",
+            "detail": "blue"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "red, blue, red, blue, red, ?",
+            "blue"
+          ],
+          "visualExample": "blue",
+          "narration": "पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। पहला रंग लाल है और दूसरा नीला। यही दो रंग बार बार आते हैं। अंतिम दिया रंग लाल है, इसलिए अगला रंग नीला होगा। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 5.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "red, blue, red, blue, red, ?",
+            "detail": "blue"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "red, blue, red, blue, red, ?",
+            "blue"
+          ],
+          "visualExample": "blue",
+          "narration": "पहला रंग लाल है और दूसरा नीला। यही दो रंग बार बार आते हैं। अंतिम दिया रंग लाल है, इसलिए अगला रंग नीला होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 5.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "blue, green, blue, green, blue, ?",
+            "detail": "green"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "blue, green, blue, green, blue, ?",
+            "green"
+          ],
+          "visualExample": "green",
+          "narration": "पहला रंग नीला है और दूसरा हरा। यही दो रंग बार बार आते हैं। अंतिम दिया रंग नीला है, इसलिए अगला रंग हरा होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 5.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "green, yellow, green, yellow, green, ?",
+            "detail": "yellow"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "green, yellow, green, yellow, green, ?",
+            "yellow"
+          ],
+          "visualExample": "yellow",
+          "narration": "पहला रंग हरा है और दूसरा पीला। यही दो रंग बार बार आते हैं। अंतिम दिया रंग हरा है, इसलिए अगला रंग पीला होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "green, yellow, green, yellow, green, ?",
+            "answer": "yellow",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "पहला रंग हरा है और दूसरा पीला। यही दो रंग बार बार आते हैं। अंतिम दिया रंग हरा है, इसलिए अगला रंग पीला होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 5.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "yellow, red, yellow, red, yellow, ?",
+            "detail": "red"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "yellow, red, yellow, red, yellow, ?",
+            "red"
+          ],
+          "visualExample": "red",
+          "narration": "पहला रंग पीला है और दूसरा लाल। यही दो रंग बार बार आते हैं। अंतिम दिया रंग पीला है, इसलिए अगला रंग लाल होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "yellow, red, yellow, red, yellow, ?",
+            "answer": "red",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "पहला रंग पीला है और दूसरा लाल। यही दो रंग बार बार आते हैं। अंतिम दिया रंग पीला है, इसलिए अगला रंग लाल होगा। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 6: Repeat a pattern",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "blue, green, blue, green, blue, ?",
+            "detail": "green"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "blue, green, blue, green, blue, ?",
+            "green"
+          ],
+          "visualExample": "green",
+          "narration": "पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। पहला रंग नीला है और दूसरा हरा। यही दो रंग बार बार आते हैं। अंतिम दिया रंग नीला है, इसलिए अगला रंग हरा होगा। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Line symmetry",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "symmetry",
+            "main": "How many lines of symmetry does a square have?",
+            "detail": "4"
+          },
+          "pictures": [
+            "symmetry",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "How many lines of symmetry does a square have?",
+            "4"
+          ],
+          "visualExample": "4",
+          "narration": "वर्ग को बीच से ऊपर नीचे या बाएँ दाएँ मोड़ सकते हैं। दोनों तिरछी रेखाओं पर भी बराबर हिस्से बनते हैं। कुल चार सममिति रेखाएँ हैं। अब कॉपी पर अपना चित्र बनाकर उत्तर की जाँच करो।"
+        },
+        {
+          "title": "Number pattern",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "5, 10, 15, 20, ?",
+            "detail": "25"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "5, 10, 15, 20, ?",
+            "25"
+          ],
+          "visualExample": "25",
+          "narration": "हर बार पाँच जोड़ने पर अगली संख्या आती है। बीस में पाँच जोड़कर पच्चीस मिलता है। अब कॉपी पर अपना चित्र बनाकर उत्तर की जाँच करो।"
+        },
+        {
+          "title": "Bead combinations",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pattern",
+            "main": "2 bead colours and 3 string colours. How many pairs?",
+            "detail": "6 pairs"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "2 bead colours and 3 string colours. How many pairs?",
+            "6 pairs"
+          ],
+          "visualExample": "6 pairs",
+          "narration": "हर मोती के रंग के साथ धागे के तीन रंग चुन सकते हैं। दो रंग के लिए तीन और तीन, कुल छह जोड़ियाँ हैं। अब कॉपी पर अपना चित्र बनाकर उत्तर की जाँच करो।",
+          "exercise": {
+            "prompt": "2 bead colours and 3 string colours. How many pairs?",
+            "answer": "6 pairs",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "हर मोती के रंग के साथ धागे के तीन रंग चुन सकते हैं। दो रंग के लिए तीन और तीन, कुल छह जोड़ियाँ हैं। अब कॉपी पर अपना चित्र बनाकर उत्तर की जाँच करो।"
+          }
+        },
+        {
+          "title": "Tiling",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "construction",
+            "main": "Can equal squares cover a flat floor without gaps?",
+            "detail": "Yes"
+          },
+          "pictures": [
+            "construction",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Can equal squares cover a flat floor without gaps?",
+            "Yes"
+          ],
+          "visualExample": "Yes",
+          "narration": "बराबर वर्गों की भुजाएँ एक दूसरे से मिल सकती हैं। उन्हें पंक्ति और स्तंभ में लगाओ, तो बीच में खाली जगह नहीं रहती। अब कॉपी पर अपना चित्र बनाकर उत्तर की जाँच करो।",
+          "exercise": {
+            "prompt": "Can equal squares cover a flat floor without gaps?",
+            "answer": "Yes",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "बराबर वर्गों की भुजाएँ एक दूसरे से मिल सकती हैं। उन्हें पंक्ति और स्तंभ में लगाओ, तो बीच में खाली जगह नहीं रहती। अब कॉपी पर अपना चित्र बनाकर उत्तर की जाँच करो।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं। पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं।",
+        "sections": [
+          {
+            "title": "1. Repeat a pattern",
+            "body": "पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं।"
+          },
+          {
+            "title": "2. Repeat a pattern",
+            "body": "पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं।"
+          },
+          {
+            "title": "3. Repeat a pattern",
+            "body": "पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं।"
+          },
+          {
+            "title": "4. Repeat a pattern",
+            "body": "पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं।"
+          },
+          {
+            "title": "5. Repeat a pattern",
+            "body": "पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं।"
+          },
+          {
+            "title": "6. Repeat a pattern",
+            "body": "पैटर्न में दोहराने वाला छोटा समूह पहचानकर अगली जगह भरते हैं।"
+          },
+          {
+            "title": "Line symmetry",
+            "body": "वर्ग को बीच से ऊपर नीचे या बाएँ दाएँ मोड़ सकते हैं। दोनों तिरछी रेखाओं पर भी बराबर हिस्से बनते हैं। कुल चार सममिति रेखाएँ हैं।"
+          },
+          {
+            "title": "Number pattern",
+            "body": "हर बार पाँच जोड़ने पर अगली संख्या आती है। बीस में पाँच जोड़कर पच्चीस मिलता है।"
+          },
+          {
+            "title": "Bead combinations",
+            "body": "हर मोती के रंग के साथ धागे के तीन रंग चुन सकते हैं। दो रंग के लिए तीन और तीन, कुल छह जोड़ियाँ हैं।"
+          },
+          {
+            "title": "Tiling",
+            "body": "बराबर वर्गों की भुजाएँ एक दूसरे से मिल सकती हैं। उन्हें पंक्ति और स्तंभ में लगाओ, तो बीच में खाली जगह नहीं रहती।"
+          }
+        ],
+        "practice": [
+          {
+            "question": "green, yellow, green, yellow, green, ?",
+            "answer": "yellow"
+          },
+          {
+            "question": "2 bead colours and 3 string colours. How many pairs?",
+            "answer": "6 pairs"
+          },
+          {
+            "question": "yellow, red, yellow, red, yellow, ?",
+            "answer": "red"
+          },
+          {
+            "question": "Can equal squares cover a flat floor without gaps?",
+            "answer": "Yes"
+          },
+          {
+            "question": "red, blue, red, blue, red, ?",
+            "answer": "blue"
+          },
+          {
+            "question": "blue, green, blue, green, blue, ?",
+            "answer": "green"
+          },
+          {
+            "question": "blue, green, blue, green, blue, ?",
+            "answer": "green"
+          },
+          {
+            "question": "green, yellow, green, yellow, green, ?",
+            "answer": "yellow"
+          },
+          {
+            "question": "green, yellow, green, yellow, green, ?",
+            "answer": "yellow"
+          },
+          {
+            "question": "yellow, red, yellow, red, yellow, ?",
+            "answer": "red"
+          },
+          {
+            "question": "yellow, red, yellow, red, yellow, ?",
+            "answer": "red"
+          },
+          {
+            "question": "red, blue, red, blue, red, ?",
+            "answer": "blue"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-Hindi-Veena-चींटी",
+    "grade": 3,
+    "subject": "Hindi",
+    "book": "Veena",
+    "chapter": "चींटी",
+    "topic": "चींटी",
+    "key": "g03-class3-014",
+    "targetSeconds": 330,
+    "story": {
+      "title": "चींटी",
+      "scenes": [
+        {
+          "title": "चींटी का परिचय",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "चींटी का परिचय",
+            "detail": "चींटी के कितने पैर हैं?"
+          },
+          "pictures": [
+            "habitat",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "चींटी का परिचय",
+            "चींटी के कितने पैर हैं?"
+          ],
+          "visualExample": "चींटी के कितने पैर हैं?",
+          "narration": "चींटी एक कीट है जिसके छह पैर होते हैं। बहुत सी चींटियाँ समूह में रहती हैं और मिलकर अपने घोंसले के लिए काम करती हैं।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "चींटी के कितने पैर हैं?",
+            "detail": "छह"
+          },
+          "pictures": [
+            "habitat",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "चींटी के कितने पैर हैं?",
+            "छह"
+          ],
+          "visualExample": "छह",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। चींटी एक कीट है जिसके छह पैर होते हैं। बहुत सी चींटियाँ समूह में रहती हैं और मिलकर अपने घोंसले के लिए काम करती हैं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "सहयोग",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "community",
+            "main": "सहयोग",
+            "detail": "मिलकर काम को क्या कहते हैं?"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "सहयोग",
+            "मिलकर काम को क्या कहते हैं?"
+          ],
+          "visualExample": "मिलकर काम को क्या कहते हैं?",
+          "narration": "जब छोटे काम मिलकर किए जाते हैं तो बड़ा काम आसान लगता है। चींटियों को दूर से देखो, उनके रहने की जगह को नुकसान मत पहुँचाओ।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "community",
+            "main": "मिलकर काम को क्या कहते हैं?",
+            "detail": "सहयोग"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "मिलकर काम को क्या कहते हैं?",
+            "सहयोग"
+          ],
+          "visualExample": "सहयोग",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। जब छोटे काम मिलकर किए जाते हैं तो बड़ा काम आसान लगता है। चींटियों को दूर से देखो, उनके रहने की जगह को नुकसान मत पहुँचाओ। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "शब्द और वाक्य",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "शब्द और वाक्य",
+            "detail": "चींटी का बहुवचन?"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "शब्द और वाक्य",
+            "चींटी का बहुवचन?"
+          ],
+          "visualExample": "चींटी का बहुवचन?",
+          "narration": "चींटी एकवचन है और चींटियाँ बहुवचन। मेहनती शब्द किसी के गुण को बताता है। दो शब्दों से छोटा वाक्य बनाओ।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "चींटी का बहुवचन?",
+            "detail": "चींटियाँ"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "चींटी का बहुवचन?",
+            "चींटियाँ"
+          ],
+          "visualExample": "चींटियाँ",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। चींटी एकवचन है और चींटियाँ बहुवचन। मेहनती शब्द किसी के गुण को बताता है। दो शब्दों से छोटा वाक्य बनाओ। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "चींटी का परिचय",
+            "detail": "छह"
+          },
+          "pictures": [
+            "habitat",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "चींटी का परिचय",
+            "छह"
+          ],
+          "visualExample": "छह",
+          "narration": "चींटी एक कीट है जिसके छह पैर होते हैं। बहुत सी चींटियाँ समूह में रहती हैं और मिलकर अपने घोंसले के लिए काम करती हैं।",
+          "exercise": {
+            "prompt": "चींटी के कितने पैर हैं?",
+            "answer": "छह",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। चींटी एक कीट है जिसके छह पैर होते हैं। बहुत सी चींटियाँ समूह में रहती हैं और मिलकर अपने घोंसले के लिए काम करती हैं।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "habitat",
+            "main": "चींटी का परिचय",
+            "detail": "छह"
+          },
+          "pictures": [
+            "habitat",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "चींटी का परिचय",
+            "छह"
+          ],
+          "visualExample": "छह",
+          "narration": "चींटी एक कीट है जिसके छह पैर होते हैं। बहुत सी चींटियाँ समूह में रहती हैं और मिलकर अपने घोंसले के लिए काम करती हैं।",
+          "exercise": {
+            "prompt": "चींटी के कितने पैर हैं? Choose: छह / सहयोग",
+            "answer": "छह",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। चींटी एक कीट है जिसके छह पैर होते हैं। बहुत सी चींटियाँ समूह में रहती हैं और मिलकर अपने घोंसले के लिए काम करती हैं।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "community",
+            "main": "सहयोग",
+            "detail": "सहयोग"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "सहयोग",
+            "सहयोग"
+          ],
+          "visualExample": "सहयोग",
+          "narration": "जब छोटे काम मिलकर किए जाते हैं तो बड़ा काम आसान लगता है। चींटियों को दूर से देखो, उनके रहने की जगह को नुकसान मत पहुँचाओ।",
+          "exercise": {
+            "prompt": "मिलकर काम को क्या कहते हैं?",
+            "answer": "सहयोग",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। जब छोटे काम मिलकर किए जाते हैं तो बड़ा काम आसान लगता है। चींटियों को दूर से देखो, उनके रहने की जगह को नुकसान मत पहुँचाओ।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "community",
+            "main": "सहयोग",
+            "detail": "सहयोग"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "सहयोग",
+            "सहयोग"
+          ],
+          "visualExample": "सहयोग",
+          "narration": "जब छोटे काम मिलकर किए जाते हैं तो बड़ा काम आसान लगता है। चींटियों को दूर से देखो, उनके रहने की जगह को नुकसान मत पहुँचाओ।",
+          "exercise": {
+            "prompt": "मिलकर काम को क्या कहते हैं? Choose: सहयोग / चींटियाँ",
+            "answer": "सहयोग",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। जब छोटे काम मिलकर किए जाते हैं तो बड़ा काम आसान लगता है। चींटियों को दूर से देखो, उनके रहने की जगह को नुकसान मत पहुँचाओ।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "शब्द और वाक्य",
+            "detail": "चींटियाँ"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "शब्द और वाक्य",
+            "चींटियाँ"
+          ],
+          "visualExample": "चींटियाँ",
+          "narration": "चींटी एकवचन है और चींटियाँ बहुवचन। मेहनती शब्द किसी के गुण को बताता है। दो शब्दों से छोटा वाक्य बनाओ।",
+          "exercise": {
+            "prompt": "चींटी का बहुवचन?",
+            "answer": "चींटियाँ",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। चींटी एकवचन है और चींटियाँ बहुवचन। मेहनती शब्द किसी के गुण को बताता है। दो शब्दों से छोटा वाक्य बनाओ।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "शब्द और वाक्य",
+            "detail": "चींटियाँ"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "शब्द और वाक्य",
+            "चींटियाँ"
+          ],
+          "visualExample": "चींटियाँ",
+          "narration": "चींटी एकवचन है और चींटियाँ बहुवचन। मेहनती शब्द किसी के गुण को बताता है। दो शब्दों से छोटा वाक्य बनाओ।",
+          "exercise": {
+            "prompt": "चींटी का बहुवचन? Choose: चींटियाँ / छह",
+            "answer": "चींटियाँ",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। चींटी एकवचन है और चींटियाँ बहुवचन। मेहनती शब्द किसी के गुण को बताता है। दो शब्दों से छोटा वाक्य बनाओ।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "चींटी एक कीट है जिसके छह पैर होते हैं। बहुत सी चींटियाँ समूह में रहती हैं और मिलकर अपने घोंसले के लिए काम करती हैं। चींटी के कितने पैर हैं? छह जब छोटे काम मिलकर किए जाते हैं तो बड़ा काम आसान लगता है। चींटियों को दूर से देखो, उनके रहने की जगह को नुकसान मत पहुँचाओ। मिलकर काम को क्या कहते हैं? सहयोग चींटी एकवचन है और चींटियाँ बहुवचन। मेहनती शब्द किसी के गुण को बताता है। दो शब्दों से छोटा वाक्य बनाओ। चींटी का बहुवचन? चींटियाँ",
+        "sections": [
+          {
+            "title": "चींटी का परिचय",
+            "body": "चींटी एक कीट है जिसके छह पैर होते हैं। बहुत सी चींटियाँ समूह में रहती हैं और मिलकर अपने घोंसले के लिए काम करती हैं। चींटी के कितने पैर हैं? छह"
+          },
+          {
+            "title": "सहयोग",
+            "body": "जब छोटे काम मिलकर किए जाते हैं तो बड़ा काम आसान लगता है। चींटियों को दूर से देखो, उनके रहने की जगह को नुकसान मत पहुँचाओ। मिलकर काम को क्या कहते हैं? सहयोग"
+          },
+          {
+            "title": "शब्द और वाक्य",
+            "body": "चींटी एकवचन है और चींटियाँ बहुवचन। मेहनती शब्द किसी के गुण को बताता है। दो शब्दों से छोटा वाक्य बनाओ। चींटी का बहुवचन? चींटियाँ"
+          }
+        ],
+        "practice": [
+          {
+            "question": "चींटी के कितने पैर हैं?",
+            "answer": "छह"
+          },
+          {
+            "question": "चींटी के कितने पैर हैं? Choose: छह / सहयोग",
+            "answer": "छह"
+          },
+          {
+            "question": "मिलकर काम को क्या कहते हैं?",
+            "answer": "सहयोग"
+          },
+          {
+            "question": "मिलकर काम को क्या कहते हैं? Choose: सहयोग / चींटियाँ",
+            "answer": "सहयोग"
+          },
+          {
+            "question": "चींटी का बहुवचन?",
+            "answer": "चींटियाँ"
+          },
+          {
+            "question": "चींटी का बहुवचन? Choose: चींटियाँ / छह",
+            "answer": "चींटियाँ"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-Hindi-Veena-चंद्रयान",
+    "grade": 3,
+    "subject": "Hindi",
+    "book": "Veena",
+    "chapter": "चंद्रयान",
+    "topic": "चंद्रयान",
+    "key": "g03-class3-028",
+    "targetSeconds": 330,
+    "story": {
+      "title": "चंद्रयान",
+      "scenes": [
+        {
+          "title": "चंद्रयान",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "space-moon",
+            "main": "चंद्रयान",
+            "detail": "चंद्रयान किसका अध्ययन करता है?"
+          },
+          "pictures": [
+            "space-moon",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "चंद्रयान",
+            "चंद्रयान किसका अध्ययन करता है?"
+          ],
+          "visualExample": "चंद्रयान किसका अध्ययन करता है?",
+          "narration": "चंद्रयान भारत के चंद्रमा से जुड़े वैज्ञानिक मिशन हैं। वैज्ञानिक चंद्रमा की सतह और अन्य विशेषताओं के बारे में जानकारी प्राप्त करते हैं।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "space-moon",
+            "main": "चंद्रयान किसका अध्ययन करता है?",
+            "detail": "चंद्रमा का"
+          },
+          "pictures": [
+            "space-moon",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "चंद्रयान किसका अध्ययन करता है?",
+            "चंद्रमा का"
+          ],
+          "visualExample": "चंद्रमा का",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। चंद्रयान भारत के चंद्रमा से जुड़े वैज्ञानिक मिशन हैं। वैज्ञानिक चंद्रमा की सतह और अन्य विशेषताओं के बारे में जानकारी प्राप्त करते हैं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "विज्ञान का काम",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "space-comet",
+            "main": "विज्ञान का काम",
+            "detail": "मिशन में कौन मिलकर काम करते हैं?"
+          },
+          "pictures": [
+            "space-comet",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "विज्ञान का काम",
+            "मिशन में कौन मिलकर काम करते हैं?"
+          ],
+          "visualExample": "मिशन में कौन मिलकर काम करते हैं?",
+          "narration": "अंतरिक्ष यान बनाने में टीम के कई लोग काम करते हैं। किसी मिशन के लिए जांच, तैयारी और धैर्य जरूरी है।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "space-comet",
+            "main": "मिशन में कौन मिलकर काम करते हैं?",
+            "detail": "वैज्ञानिक और अभियंता"
+          },
+          "pictures": [
+            "space-comet",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "मिशन में कौन मिलकर काम करते हैं?",
+            "वैज्ञानिक और अभियंता"
+          ],
+          "visualExample": "वैज्ञानिक और अभियंता",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। अंतरिक्ष यान बनाने में टीम के कई लोग काम करते हैं। किसी मिशन के लिए जांच, तैयारी और धैर्य जरूरी है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "संवाद पढ़ना",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "dialogue",
+            "main": "संवाद पढ़ना",
+            "detail": "प्रश्न के अंत का चिह्न?"
+          },
+          "pictures": [
+            "dialogue",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "संवाद पढ़ना",
+            "प्रश्न के अंत का चिह्न?"
+          ],
+          "visualExample": "प्रश्न के अंत का चिह्न?",
+          "narration": "संवाद में अलग लोग बारी-बारी से बोलते हैं। प्रश्न के अंत में प्रश्नचिह्न आता है। चंद्रमा पर दो प्रश्न बनाओ।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "dialogue",
+            "main": "प्रश्न के अंत का चिह्न?",
+            "detail": "प्रश्नचिह्न"
+          },
+          "pictures": [
+            "dialogue",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "प्रश्न के अंत का चिह्न?",
+            "प्रश्नचिह्न"
+          ],
+          "visualExample": "प्रश्नचिह्न",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। संवाद में अलग लोग बारी-बारी से बोलते हैं। प्रश्न के अंत में प्रश्नचिह्न आता है। चंद्रमा पर दो प्रश्न बनाओ। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "space-moon",
+            "main": "चंद्रयान",
+            "detail": "चंद्रमा का"
+          },
+          "pictures": [
+            "space-moon",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "चंद्रयान",
+            "चंद्रमा का"
+          ],
+          "visualExample": "चंद्रमा का",
+          "narration": "चंद्रयान भारत के चंद्रमा से जुड़े वैज्ञानिक मिशन हैं। वैज्ञानिक चंद्रमा की सतह और अन्य विशेषताओं के बारे में जानकारी प्राप्त करते हैं।",
+          "exercise": {
+            "prompt": "चंद्रयान किसका अध्ययन करता है?",
+            "answer": "चंद्रमा का",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। चंद्रयान भारत के चंद्रमा से जुड़े वैज्ञानिक मिशन हैं। वैज्ञानिक चंद्रमा की सतह और अन्य विशेषताओं के बारे में जानकारी प्राप्त करते हैं।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "space-moon",
+            "main": "चंद्रयान",
+            "detail": "चंद्रमा का"
+          },
+          "pictures": [
+            "space-moon",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "चंद्रयान",
+            "चंद्रमा का"
+          ],
+          "visualExample": "चंद्रमा का",
+          "narration": "चंद्रयान भारत के चंद्रमा से जुड़े वैज्ञानिक मिशन हैं। वैज्ञानिक चंद्रमा की सतह और अन्य विशेषताओं के बारे में जानकारी प्राप्त करते हैं।",
+          "exercise": {
+            "prompt": "चंद्रयान किसका अध्ययन करता है? Choose: चंद्रमा का / वैज्ञानिक और अभियंता",
+            "answer": "चंद्रमा का",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। चंद्रयान भारत के चंद्रमा से जुड़े वैज्ञानिक मिशन हैं। वैज्ञानिक चंद्रमा की सतह और अन्य विशेषताओं के बारे में जानकारी प्राप्त करते हैं।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "space-comet",
+            "main": "विज्ञान का काम",
+            "detail": "वैज्ञानिक और अभियंता"
+          },
+          "pictures": [
+            "space-comet",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "विज्ञान का काम",
+            "वैज्ञानिक और अभियंता"
+          ],
+          "visualExample": "वैज्ञानिक और अभियंता",
+          "narration": "अंतरिक्ष यान बनाने में टीम के कई लोग काम करते हैं। किसी मिशन के लिए जांच, तैयारी और धैर्य जरूरी है।",
+          "exercise": {
+            "prompt": "मिशन में कौन मिलकर काम करते हैं?",
+            "answer": "वैज्ञानिक और अभियंता",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। अंतरिक्ष यान बनाने में टीम के कई लोग काम करते हैं। किसी मिशन के लिए जांच, तैयारी और धैर्य जरूरी है।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "space-comet",
+            "main": "विज्ञान का काम",
+            "detail": "वैज्ञानिक और अभियंता"
+          },
+          "pictures": [
+            "space-comet",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "विज्ञान का काम",
+            "वैज्ञानिक और अभियंता"
+          ],
+          "visualExample": "वैज्ञानिक और अभियंता",
+          "narration": "अंतरिक्ष यान बनाने में टीम के कई लोग काम करते हैं। किसी मिशन के लिए जांच, तैयारी और धैर्य जरूरी है।",
+          "exercise": {
+            "prompt": "मिशन में कौन मिलकर काम करते हैं? Choose: वैज्ञानिक और अभियंता / प्रश्नचिह्न",
+            "answer": "वैज्ञानिक और अभियंता",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। अंतरिक्ष यान बनाने में टीम के कई लोग काम करते हैं। किसी मिशन के लिए जांच, तैयारी और धैर्य जरूरी है।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "dialogue",
+            "main": "संवाद पढ़ना",
+            "detail": "प्रश्नचिह्न"
+          },
+          "pictures": [
+            "dialogue",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "संवाद पढ़ना",
+            "प्रश्नचिह्न"
+          ],
+          "visualExample": "प्रश्नचिह्न",
+          "narration": "संवाद में अलग लोग बारी-बारी से बोलते हैं। प्रश्न के अंत में प्रश्नचिह्न आता है। चंद्रमा पर दो प्रश्न बनाओ।",
+          "exercise": {
+            "prompt": "प्रश्न के अंत का चिह्न?",
+            "answer": "प्रश्नचिह्न",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। संवाद में अलग लोग बारी-बारी से बोलते हैं। प्रश्न के अंत में प्रश्नचिह्न आता है। चंद्रमा पर दो प्रश्न बनाओ।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "dialogue",
+            "main": "संवाद पढ़ना",
+            "detail": "प्रश्नचिह्न"
+          },
+          "pictures": [
+            "dialogue",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "संवाद पढ़ना",
+            "प्रश्नचिह्न"
+          ],
+          "visualExample": "प्रश्नचिह्न",
+          "narration": "संवाद में अलग लोग बारी-बारी से बोलते हैं। प्रश्न के अंत में प्रश्नचिह्न आता है। चंद्रमा पर दो प्रश्न बनाओ।",
+          "exercise": {
+            "prompt": "प्रश्न के अंत का चिह्न? Choose: प्रश्नचिह्न / चंद्रमा का",
+            "answer": "प्रश्नचिह्न",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। संवाद में अलग लोग बारी-बारी से बोलते हैं। प्रश्न के अंत में प्रश्नचिह्न आता है। चंद्रमा पर दो प्रश्न बनाओ।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "चंद्रयान भारत के चंद्रमा से जुड़े वैज्ञानिक मिशन हैं। वैज्ञानिक चंद्रमा की सतह और अन्य विशेषताओं के बारे में जानकारी प्राप्त करते हैं। चंद्रयान किसका अध्ययन करता है? चंद्रमा का अंतरिक्ष यान बनाने में टीम के कई लोग काम करते हैं। किसी मिशन के लिए जांच, तैयारी और धैर्य जरूरी है। मिशन में कौन मिलकर काम करते हैं? वैज्ञानिक और अभियंता संवाद में अलग लोग बारी-बारी से बोलते हैं। प्रश्न के अंत में प्रश्नचिह्न आता है। चंद्रमा पर दो प्रश्न बनाओ। प्रश्न के अंत का चिह्न? प्रश्नचिह्न",
+        "sections": [
+          {
+            "title": "चंद्रयान",
+            "body": "चंद्रयान भारत के चंद्रमा से जुड़े वैज्ञानिक मिशन हैं। वैज्ञानिक चंद्रमा की सतह और अन्य विशेषताओं के बारे में जानकारी प्राप्त करते हैं। चंद्रयान किसका अध्ययन करता है? चंद्रमा का"
+          },
+          {
+            "title": "विज्ञान का काम",
+            "body": "अंतरिक्ष यान बनाने में टीम के कई लोग काम करते हैं। किसी मिशन के लिए जांच, तैयारी और धैर्य जरूरी है। मिशन में कौन मिलकर काम करते हैं? वैज्ञानिक और अभियंता"
+          },
+          {
+            "title": "संवाद पढ़ना",
+            "body": "संवाद में अलग लोग बारी-बारी से बोलते हैं। प्रश्न के अंत में प्रश्नचिह्न आता है। चंद्रमा पर दो प्रश्न बनाओ। प्रश्न के अंत का चिह्न? प्रश्नचिह्न"
+          }
+        ],
+        "practice": [
+          {
+            "question": "चंद्रयान किसका अध्ययन करता है?",
+            "answer": "चंद्रमा का"
+          },
+          {
+            "question": "चंद्रयान किसका अध्ययन करता है? Choose: चंद्रमा का / वैज्ञानिक और अभियंता",
+            "answer": "चंद्रमा का"
+          },
+          {
+            "question": "मिशन में कौन मिलकर काम करते हैं?",
+            "answer": "वैज्ञानिक और अभियंता"
+          },
+          {
+            "question": "मिशन में कौन मिलकर काम करते हैं? Choose: वैज्ञानिक और अभियंता / प्रश्नचिह्न",
+            "answer": "वैज्ञानिक और अभियंता"
+          },
+          {
+            "question": "प्रश्न के अंत का चिह्न?",
+            "answer": "प्रश्नचिह्न"
+          },
+          {
+            "question": "प्रश्न के अंत का चिह्न? Choose: प्रश्नचिह्न / चंद्रमा का",
+            "answer": "प्रश्नचिह्न"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-EVS-Our Wondrous World-Taking Charge of Waste",
+    "grade": 3,
+    "subject": "EVS",
+    "book": "Our Wondrous World",
+    "chapter": "Taking Charge of Waste",
+    "topic": "Taking Charge of Waste",
+    "key": "g03-class3-056",
+    "targetSeconds": 330,
+    "story": {
+      "title": "Taking Charge of Waste",
+      "scenes": [
+        {
+          "title": "Kinds of waste",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "resources",
+            "main": "Kinds of waste",
+            "detail": "Which can be organic waste?"
+          },
+          "pictures": [
+            "resources",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Kinds of waste",
+            "Which can be organic waste?"
+          ],
+          "visualExample": "Which can be organic waste?",
+          "narration": "सूखे कागज और प्लास्टिक अलग रख सकते हैं। फल सब्जी के छिलके जैविक कचरा हैं। स्थानीय कचरा नियमों का पालन करो।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "resources",
+            "main": "Which can be organic waste?",
+            "detail": "Fruit peels"
+          },
+          "pictures": [
+            "resources",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which can be organic waste?",
+            "Fruit peels"
+          ],
+          "visualExample": "Fruit peels",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। सूखे कागज और प्लास्टिक अलग रख सकते हैं। फल सब्जी के छिलके जैविक कचरा हैं। स्थानीय कचरा नियमों का पालन करो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Reduce and reuse",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "Reduce and reuse",
+            "detail": "What means use again?"
+          },
+          "pictures": [
+            "nature",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Reduce and reuse",
+            "What means use again?"
+          ],
+          "visualExample": "What means use again?",
+          "narration": "जरूरत से ज्यादा चीजें लेने के बजाय जो है उसका सही प्रयोग करो। साफ कागज का खाली हिस्सा दोबारा लिखने के काम आ सकता है।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "What means use again?",
+            "detail": "Reuse"
+          },
+          "pictures": [
+            "nature",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "What means use again?",
+            "Reuse"
+          ],
+          "visualExample": "Reuse",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। जरूरत से ज्यादा चीजें लेने के बजाय जो है उसका सही प्रयोग करो। साफ कागज का खाली हिस्सा दोबारा लिखने के काम आ सकता है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Safe disposal",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "classification",
+            "main": "Safe disposal",
+            "detail": "Who handles sharp waste?"
+          },
+          "pictures": [
+            "classification",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Safe disposal",
+            "Who handles sharp waste?"
+          ],
+          "visualExample": "Who handles sharp waste?",
+          "narration": "काँच, बैटरी और धारदार कचरा बच्चों को हाथ से नहीं संभालना चाहिए। किसी बड़े को बताकर सही जगह भेजो।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "classification",
+            "main": "Who handles sharp waste?",
+            "detail": "A responsible adult"
+          },
+          "pictures": [
+            "classification",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Who handles sharp waste?",
+            "A responsible adult"
+          ],
+          "visualExample": "A responsible adult",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। काँच, बैटरी और धारदार कचरा बच्चों को हाथ से नहीं संभालना चाहिए। किसी बड़े को बताकर सही जगह भेजो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "resources",
+            "main": "Kinds of waste",
+            "detail": "Fruit peels"
+          },
+          "pictures": [
+            "resources",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Kinds of waste",
+            "Fruit peels"
+          ],
+          "visualExample": "Fruit peels",
+          "narration": "सूखे कागज और प्लास्टिक अलग रख सकते हैं। फल सब्जी के छिलके जैविक कचरा हैं। स्थानीय कचरा नियमों का पालन करो।",
+          "exercise": {
+            "prompt": "Which can be organic waste?",
+            "answer": "Fruit peels",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। सूखे कागज और प्लास्टिक अलग रख सकते हैं। फल सब्जी के छिलके जैविक कचरा हैं। स्थानीय कचरा नियमों का पालन करो।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "resources",
+            "main": "Kinds of waste",
+            "detail": "Fruit peels"
+          },
+          "pictures": [
+            "resources",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Kinds of waste",
+            "Fruit peels"
+          ],
+          "visualExample": "Fruit peels",
+          "narration": "सूखे कागज और प्लास्टिक अलग रख सकते हैं। फल सब्जी के छिलके जैविक कचरा हैं। स्थानीय कचरा नियमों का पालन करो।",
+          "exercise": {
+            "prompt": "Which can be organic waste? Choose: Fruit peels / Reuse",
+            "answer": "Fruit peels",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। सूखे कागज और प्लास्टिक अलग रख सकते हैं। फल सब्जी के छिलके जैविक कचरा हैं। स्थानीय कचरा नियमों का पालन करो।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "Reduce and reuse",
+            "detail": "Reuse"
+          },
+          "pictures": [
+            "nature",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Reduce and reuse",
+            "Reuse"
+          ],
+          "visualExample": "Reuse",
+          "narration": "जरूरत से ज्यादा चीजें लेने के बजाय जो है उसका सही प्रयोग करो। साफ कागज का खाली हिस्सा दोबारा लिखने के काम आ सकता है।",
+          "exercise": {
+            "prompt": "What means use again?",
+            "answer": "Reuse",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। जरूरत से ज्यादा चीजें लेने के बजाय जो है उसका सही प्रयोग करो। साफ कागज का खाली हिस्सा दोबारा लिखने के काम आ सकता है।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "Reduce and reuse",
+            "detail": "Reuse"
+          },
+          "pictures": [
+            "nature",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Reduce and reuse",
+            "Reuse"
+          ],
+          "visualExample": "Reuse",
+          "narration": "जरूरत से ज्यादा चीजें लेने के बजाय जो है उसका सही प्रयोग करो। साफ कागज का खाली हिस्सा दोबारा लिखने के काम आ सकता है।",
+          "exercise": {
+            "prompt": "What means use again? Choose: Reuse / A responsible adult",
+            "answer": "Reuse",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। जरूरत से ज्यादा चीजें लेने के बजाय जो है उसका सही प्रयोग करो। साफ कागज का खाली हिस्सा दोबारा लिखने के काम आ सकता है।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "classification",
+            "main": "Safe disposal",
+            "detail": "A responsible adult"
+          },
+          "pictures": [
+            "classification",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Safe disposal",
+            "A responsible adult"
+          ],
+          "visualExample": "A responsible adult",
+          "narration": "काँच, बैटरी और धारदार कचरा बच्चों को हाथ से नहीं संभालना चाहिए। किसी बड़े को बताकर सही जगह भेजो।",
+          "exercise": {
+            "prompt": "Who handles sharp waste?",
+            "answer": "A responsible adult",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। काँच, बैटरी और धारदार कचरा बच्चों को हाथ से नहीं संभालना चाहिए। किसी बड़े को बताकर सही जगह भेजो।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "classification",
+            "main": "Safe disposal",
+            "detail": "A responsible adult"
+          },
+          "pictures": [
+            "classification",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Safe disposal",
+            "A responsible adult"
+          ],
+          "visualExample": "A responsible adult",
+          "narration": "काँच, बैटरी और धारदार कचरा बच्चों को हाथ से नहीं संभालना चाहिए। किसी बड़े को बताकर सही जगह भेजो।",
+          "exercise": {
+            "prompt": "Who handles sharp waste? Choose: A responsible adult / Fruit peels",
+            "answer": "A responsible adult",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। काँच, बैटरी और धारदार कचरा बच्चों को हाथ से नहीं संभालना चाहिए। किसी बड़े को बताकर सही जगह भेजो।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "सूखे कागज और प्लास्टिक अलग रख सकते हैं। फल सब्जी के छिलके जैविक कचरा हैं। स्थानीय कचरा नियमों का पालन करो। Which can be organic waste? Fruit peels जरूरत से ज्यादा चीजें लेने के बजाय जो है उसका सही प्रयोग करो। साफ कागज का खाली हिस्सा दोबारा लिखने के काम आ सकता है। What means use again? Reuse काँच, बैटरी और धारदार कचरा बच्चों को हाथ से नहीं संभालना चाहिए। किसी बड़े को बताकर सही जगह भेजो। Who handles sharp waste? A responsible adult",
+        "sections": [
+          {
+            "title": "Kinds of waste",
+            "body": "सूखे कागज और प्लास्टिक अलग रख सकते हैं। फल सब्जी के छिलके जैविक कचरा हैं। स्थानीय कचरा नियमों का पालन करो। Which can be organic waste? Fruit peels"
+          },
+          {
+            "title": "Reduce and reuse",
+            "body": "जरूरत से ज्यादा चीजें लेने के बजाय जो है उसका सही प्रयोग करो। साफ कागज का खाली हिस्सा दोबारा लिखने के काम आ सकता है। What means use again? Reuse"
+          },
+          {
+            "title": "Safe disposal",
+            "body": "काँच, बैटरी और धारदार कचरा बच्चों को हाथ से नहीं संभालना चाहिए। किसी बड़े को बताकर सही जगह भेजो। Who handles sharp waste? A responsible adult"
+          }
+        ],
+        "practice": [
+          {
+            "question": "Which can be organic waste?",
+            "answer": "Fruit peels"
+          },
+          {
+            "question": "Which can be organic waste? Choose: Fruit peels / Reuse",
+            "answer": "Fruit peels"
+          },
+          {
+            "question": "What means use again?",
+            "answer": "Reuse"
+          },
+          {
+            "question": "What means use again? Choose: Reuse / A responsible adult",
+            "answer": "Reuse"
+          },
+          {
+            "question": "Who handles sharp waste?",
+            "answer": "A responsible adult"
+          },
+          {
+            "question": "Who handles sharp waste? Choose: A responsible adult / Fruit peels",
+            "answer": "A responsible adult"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-Hindi-भाषा कौशल-पत्र लेखन",
+    "grade": 3,
+    "subject": "Hindi",
+    "book": "भाषा कौशल",
+    "chapter": "पत्र लेखन",
+    "topic": "पत्र लेखन",
+    "key": "g03-class3-070",
+    "targetSeconds": 330,
+    "story": {
+      "title": "पत्र लेखन",
+      "scenes": [
+        {
+          "title": "पत्र के हिस्से",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "पत्र के हिस्से",
+            "detail": "पत्र की शुरुआत में तारीख क्यों?"
+          },
+          "pictures": [
+            "letter",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "पत्र के हिस्से",
+            "पत्र की शुरुआत में तारीख क्यों?"
+          ],
+          "visualExample": "पत्र की शुरुआत में तारीख क्यों?",
+          "narration": "स्थान, तारीख, संबोधन, मुख्य बात और अंत में अपना नाम लिखकर मित्र को पत्र भेज सकते हैं।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "पत्र की शुरुआत में तारीख क्यों?",
+            "detail": "समय बताने के लिए"
+          },
+          "pictures": [
+            "letter",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "पत्र की शुरुआत में तारीख क्यों?",
+            "समय बताने के लिए"
+          ],
+          "visualExample": "समय बताने के लिए",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। स्थान, तारीख, संबोधन, मुख्य बात और अंत में अपना नाम लिखकर मित्र को पत्र भेज सकते हैं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "सरल भाषा",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "paragraph",
+            "main": "सरल भाषा",
+            "detail": "मुख्य बात कहाँ लिखें?"
+          },
+          "pictures": [
+            "paragraph",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "सरल भाषा",
+            "मुख्य बात कहाँ लिखें?"
+          ],
+          "visualExample": "मुख्य बात कहाँ लिखें?",
+          "narration": "मित्र को छुट्टी, जन्मदिन या स्कूल का अनुभव बताओ। हाल पूछो और अपनी बात तीन छोटे वाक्यों में बताओ।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "paragraph",
+            "main": "मुख्य बात कहाँ लिखें?",
+            "detail": "पत्र के बीच में"
+          },
+          "pictures": [
+            "paragraph",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "मुख्य बात कहाँ लिखें?",
+            "पत्र के बीच में"
+          ],
+          "visualExample": "पत्र के बीच में",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। मित्र को छुट्टी, जन्मदिन या स्कूल का अनुभव बताओ। हाल पूछो और अपनी बात तीन छोटे वाक्यों में बताओ। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "अंत और जाँच",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "proofread",
+            "main": "अंत और जाँच",
+            "detail": "अंत में किसका नाम?"
+          },
+          "pictures": [
+            "proofread",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "अंत और जाँच",
+            "अंत में किसका नाम?"
+          ],
+          "visualExample": "अंत में किसका नाम?",
+          "narration": "अंत में शुभकामनाएँ और नाम लिखो। पत्र पढ़कर देखो कि संबोधन सही है और कोई बात छूटी तो नहीं।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "proofread",
+            "main": "अंत में किसका नाम?",
+            "detail": "अपना"
+          },
+          "pictures": [
+            "proofread",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "अंत में किसका नाम?",
+            "अपना"
+          ],
+          "visualExample": "अपना",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। अंत में शुभकामनाएँ और नाम लिखो। पत्र पढ़कर देखो कि संबोधन सही है और कोई बात छूटी तो नहीं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "पत्र के हिस्से",
+            "detail": "समय बताने के लिए"
+          },
+          "pictures": [
+            "letter",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "पत्र के हिस्से",
+            "समय बताने के लिए"
+          ],
+          "visualExample": "समय बताने के लिए",
+          "narration": "स्थान, तारीख, संबोधन, मुख्य बात और अंत में अपना नाम लिखकर मित्र को पत्र भेज सकते हैं।",
+          "exercise": {
+            "prompt": "पत्र की शुरुआत में तारीख क्यों?",
+            "answer": "समय बताने के लिए",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। स्थान, तारीख, संबोधन, मुख्य बात और अंत में अपना नाम लिखकर मित्र को पत्र भेज सकते हैं।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "letter",
+            "main": "पत्र के हिस्से",
+            "detail": "समय बताने के लिए"
+          },
+          "pictures": [
+            "letter",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "पत्र के हिस्से",
+            "समय बताने के लिए"
+          ],
+          "visualExample": "समय बताने के लिए",
+          "narration": "स्थान, तारीख, संबोधन, मुख्य बात और अंत में अपना नाम लिखकर मित्र को पत्र भेज सकते हैं।",
+          "exercise": {
+            "prompt": "पत्र की शुरुआत में तारीख क्यों? Choose: समय बताने के लिए / पत्र के बीच में",
+            "answer": "समय बताने के लिए",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। स्थान, तारीख, संबोधन, मुख्य बात और अंत में अपना नाम लिखकर मित्र को पत्र भेज सकते हैं।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "paragraph",
+            "main": "सरल भाषा",
+            "detail": "पत्र के बीच में"
+          },
+          "pictures": [
+            "paragraph",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "सरल भाषा",
+            "पत्र के बीच में"
+          ],
+          "visualExample": "पत्र के बीच में",
+          "narration": "मित्र को छुट्टी, जन्मदिन या स्कूल का अनुभव बताओ। हाल पूछो और अपनी बात तीन छोटे वाक्यों में बताओ।",
+          "exercise": {
+            "prompt": "मुख्य बात कहाँ लिखें?",
+            "answer": "पत्र के बीच में",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। मित्र को छुट्टी, जन्मदिन या स्कूल का अनुभव बताओ। हाल पूछो और अपनी बात तीन छोटे वाक्यों में बताओ।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "paragraph",
+            "main": "सरल भाषा",
+            "detail": "पत्र के बीच में"
+          },
+          "pictures": [
+            "paragraph",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "सरल भाषा",
+            "पत्र के बीच में"
+          ],
+          "visualExample": "पत्र के बीच में",
+          "narration": "मित्र को छुट्टी, जन्मदिन या स्कूल का अनुभव बताओ। हाल पूछो और अपनी बात तीन छोटे वाक्यों में बताओ।",
+          "exercise": {
+            "prompt": "मुख्य बात कहाँ लिखें? Choose: पत्र के बीच में / अपना",
+            "answer": "पत्र के बीच में",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। मित्र को छुट्टी, जन्मदिन या स्कूल का अनुभव बताओ। हाल पूछो और अपनी बात तीन छोटे वाक्यों में बताओ।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "proofread",
+            "main": "अंत और जाँच",
+            "detail": "अपना"
+          },
+          "pictures": [
+            "proofread",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "अंत और जाँच",
+            "अपना"
+          ],
+          "visualExample": "अपना",
+          "narration": "अंत में शुभकामनाएँ और नाम लिखो। पत्र पढ़कर देखो कि संबोधन सही है और कोई बात छूटी तो नहीं।",
+          "exercise": {
+            "prompt": "अंत में किसका नाम?",
+            "answer": "अपना",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। अंत में शुभकामनाएँ और नाम लिखो। पत्र पढ़कर देखो कि संबोधन सही है और कोई बात छूटी तो नहीं।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "proofread",
+            "main": "अंत और जाँच",
+            "detail": "अपना"
+          },
+          "pictures": [
+            "proofread",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "अंत और जाँच",
+            "अपना"
+          ],
+          "visualExample": "अपना",
+          "narration": "अंत में शुभकामनाएँ और नाम लिखो। पत्र पढ़कर देखो कि संबोधन सही है और कोई बात छूटी तो नहीं।",
+          "exercise": {
+            "prompt": "अंत में किसका नाम? Choose: अपना / समय बताने के लिए",
+            "answer": "अपना",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। अंत में शुभकामनाएँ और नाम लिखो। पत्र पढ़कर देखो कि संबोधन सही है और कोई बात छूटी तो नहीं।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "स्थान, तारीख, संबोधन, मुख्य बात और अंत में अपना नाम लिखकर मित्र को पत्र भेज सकते हैं। पत्र की शुरुआत में तारीख क्यों? समय बताने के लिए मित्र को छुट्टी, जन्मदिन या स्कूल का अनुभव बताओ। हाल पूछो और अपनी बात तीन छोटे वाक्यों में बताओ। मुख्य बात कहाँ लिखें? पत्र के बीच में अंत में शुभकामनाएँ और नाम लिखो। पत्र पढ़कर देखो कि संबोधन सही है और कोई बात छूटी तो नहीं। अंत में किसका नाम? अपना",
+        "sections": [
+          {
+            "title": "पत्र के हिस्से",
+            "body": "स्थान, तारीख, संबोधन, मुख्य बात और अंत में अपना नाम लिखकर मित्र को पत्र भेज सकते हैं। पत्र की शुरुआत में तारीख क्यों? समय बताने के लिए"
+          },
+          {
+            "title": "सरल भाषा",
+            "body": "मित्र को छुट्टी, जन्मदिन या स्कूल का अनुभव बताओ। हाल पूछो और अपनी बात तीन छोटे वाक्यों में बताओ। मुख्य बात कहाँ लिखें? पत्र के बीच में"
+          },
+          {
+            "title": "अंत और जाँच",
+            "body": "अंत में शुभकामनाएँ और नाम लिखो। पत्र पढ़कर देखो कि संबोधन सही है और कोई बात छूटी तो नहीं। अंत में किसका नाम? अपना"
+          }
+        ],
+        "practice": [
+          {
+            "question": "पत्र की शुरुआत में तारीख क्यों?",
+            "answer": "समय बताने के लिए"
+          },
+          {
+            "question": "पत्र की शुरुआत में तारीख क्यों? Choose: समय बताने के लिए / पत्र के बीच में",
+            "answer": "समय बताने के लिए"
+          },
+          {
+            "question": "मुख्य बात कहाँ लिखें?",
+            "answer": "पत्र के बीच में"
+          },
+          {
+            "question": "मुख्य बात कहाँ लिखें? Choose: पत्र के बीच में / अपना",
+            "answer": "पत्र के बीच में"
+          },
+          {
+            "question": "अंत में किसका नाम?",
+            "answer": "अपना"
+          },
+          {
+            "question": "अंत में किसका नाम? Choose: अपना / समय बताने के लिए",
+            "answer": "अपना"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "grammar-hi-03-01",
+    "grade": 3,
+    "subject": "Hindi",
+    "chapter": "संज्ञा",
+    "topic": "संज्ञा",
+    "book": "हिंदी व्याकरण · Vyakaran / Grammar",
+    "board": "NOVA grammar progression (verify prescribed syllabus)",
+    "order": 1,
+    "source": "Original NOVA grammar lesson for Class 3: संज्ञा. Explain the Hindi grammar with original examples in the target language, conversational explanation, guided practice, and answers. Verify board and book before claiming prescribed coverage.",
+    "key": "g03-class3-084",
+    "targetSeconds": 330,
+    "story": {
+      "title": "संज्ञा",
+      "scenes": [
+        {
+          "title": "व्यक्ति का नाम",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "व्यक्ति का नाम",
+            "detail": "मीना किस प्रकार का शब्द है?"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "व्यक्ति का नाम",
+            "मीना किस प्रकार का शब्द है?"
+          ],
+          "visualExample": "मीना किस प्रकार का शब्द है?",
+          "narration": "व्यक्ति का नाम बताने वाले शब्द संज्ञा हैं जैसे रवि, मीना और शिक्षक। कुछ खास नाम हैं, कुछ सामान्य नाम।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "मीना किस प्रकार का शब्द है?",
+            "detail": "संज्ञा"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "मीना किस प्रकार का शब्द है?",
+            "संज्ञा"
+          ],
+          "visualExample": "संज्ञा",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। व्यक्ति का नाम बताने वाले शब्द संज्ञा हैं जैसे रवि, मीना और शिक्षक। कुछ खास नाम हैं, कुछ सामान्य नाम। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "स्थान और वस्तु",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "स्थान और वस्तु",
+            "detail": "कलम क्या है?"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "स्थान और वस्तु",
+            "कलम क्या है?"
+          ],
+          "visualExample": "कलम क्या है?",
+          "narration": "दिल्ली और स्कूल स्थान के नाम हैं। कलम और किताब वस्तु के नाम हैं। वस्तु का नाम और उसका गुण अलग पहचानो।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "कलम क्या है?",
+            "detail": "संज्ञा"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "कलम क्या है?",
+            "संज्ञा"
+          ],
+          "visualExample": "संज्ञा",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। दिल्ली और स्कूल स्थान के नाम हैं। कलम और किताब वस्तु के नाम हैं। वस्तु का नाम और उसका गुण अलग पहचानो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "भाव का नाम",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "भाव का नाम",
+            "detail": "खुशी कौन सा शब्द है?"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "भाव का नाम",
+            "खुशी कौन सा शब्द है?"
+          ],
+          "visualExample": "खुशी कौन सा शब्द है?",
+          "narration": "खुशी और दया भी संज्ञा हैं क्योंकि वे भाव या गुण का नाम बताते हैं। अपना एक वाक्य बनाओ और नाम वाले शब्द खोजो।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "खुशी कौन सा शब्द है?",
+            "detail": "संज्ञा"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "खुशी कौन सा शब्द है?",
+            "संज्ञा"
+          ],
+          "visualExample": "संज्ञा",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। खुशी और दया भी संज्ञा हैं क्योंकि वे भाव या गुण का नाम बताते हैं। अपना एक वाक्य बनाओ और नाम वाले शब्द खोजो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "व्यक्ति का नाम",
+            "detail": "संज्ञा"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "व्यक्ति का नाम",
+            "संज्ञा"
+          ],
+          "visualExample": "संज्ञा",
+          "narration": "व्यक्ति का नाम बताने वाले शब्द संज्ञा हैं जैसे रवि, मीना और शिक्षक। कुछ खास नाम हैं, कुछ सामान्य नाम।",
+          "exercise": {
+            "prompt": "मीना किस प्रकार का शब्द है?",
+            "answer": "संज्ञा",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। व्यक्ति का नाम बताने वाले शब्द संज्ञा हैं जैसे रवि, मीना और शिक्षक। कुछ खास नाम हैं, कुछ सामान्य नाम।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "व्यक्ति का नाम",
+            "detail": "संज्ञा"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "व्यक्ति का नाम",
+            "संज्ञा"
+          ],
+          "visualExample": "संज्ञा",
+          "narration": "व्यक्ति का नाम बताने वाले शब्द संज्ञा हैं जैसे रवि, मीना और शिक्षक। कुछ खास नाम हैं, कुछ सामान्य नाम।",
+          "exercise": {
+            "prompt": "Explain: मीना किस प्रकार का शब्द है?",
+            "answer": "संज्ञा",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। व्यक्ति का नाम बताने वाले शब्द संज्ञा हैं जैसे रवि, मीना और शिक्षक। कुछ खास नाम हैं, कुछ सामान्य नाम।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "स्थान और वस्तु",
+            "detail": "संज्ञा"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "स्थान और वस्तु",
+            "संज्ञा"
+          ],
+          "visualExample": "संज्ञा",
+          "narration": "दिल्ली और स्कूल स्थान के नाम हैं। कलम और किताब वस्तु के नाम हैं। वस्तु का नाम और उसका गुण अलग पहचानो।",
+          "exercise": {
+            "prompt": "कलम क्या है?",
+            "answer": "संज्ञा",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। दिल्ली और स्कूल स्थान के नाम हैं। कलम और किताब वस्तु के नाम हैं। वस्तु का नाम और उसका गुण अलग पहचानो।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "स्थान और वस्तु",
+            "detail": "संज्ञा"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "स्थान और वस्तु",
+            "संज्ञा"
+          ],
+          "visualExample": "संज्ञा",
+          "narration": "दिल्ली और स्कूल स्थान के नाम हैं। कलम और किताब वस्तु के नाम हैं। वस्तु का नाम और उसका गुण अलग पहचानो।",
+          "exercise": {
+            "prompt": "Explain: कलम क्या है?",
+            "answer": "संज्ञा",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। दिल्ली और स्कूल स्थान के नाम हैं। कलम और किताब वस्तु के नाम हैं। वस्तु का नाम और उसका गुण अलग पहचानो।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "भाव का नाम",
+            "detail": "संज्ञा"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "भाव का नाम",
+            "संज्ञा"
+          ],
+          "visualExample": "संज्ञा",
+          "narration": "खुशी और दया भी संज्ञा हैं क्योंकि वे भाव या गुण का नाम बताते हैं। अपना एक वाक्य बनाओ और नाम वाले शब्द खोजो।",
+          "exercise": {
+            "prompt": "खुशी कौन सा शब्द है?",
+            "answer": "संज्ञा",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। खुशी और दया भी संज्ञा हैं क्योंकि वे भाव या गुण का नाम बताते हैं। अपना एक वाक्य बनाओ और नाम वाले शब्द खोजो।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "भाव का नाम",
+            "detail": "संज्ञा"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "भाव का नाम",
+            "संज्ञा"
+          ],
+          "visualExample": "संज्ञा",
+          "narration": "खुशी और दया भी संज्ञा हैं क्योंकि वे भाव या गुण का नाम बताते हैं। अपना एक वाक्य बनाओ और नाम वाले शब्द खोजो।",
+          "exercise": {
+            "prompt": "Explain: खुशी कौन सा शब्द है?",
+            "answer": "संज्ञा",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। खुशी और दया भी संज्ञा हैं क्योंकि वे भाव या गुण का नाम बताते हैं। अपना एक वाक्य बनाओ और नाम वाले शब्द खोजो।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "व्यक्ति का नाम बताने वाले शब्द संज्ञा हैं जैसे रवि, मीना और शिक्षक। कुछ खास नाम हैं, कुछ सामान्य नाम। मीना किस प्रकार का शब्द है? संज्ञा दिल्ली और स्कूल स्थान के नाम हैं। कलम और किताब वस्तु के नाम हैं। वस्तु का नाम और उसका गुण अलग पहचानो। कलम क्या है? संज्ञा खुशी और दया भी संज्ञा हैं क्योंकि वे भाव या गुण का नाम बताते हैं। अपना एक वाक्य बनाओ और नाम वाले शब्द खोजो। खुशी कौन सा शब्द है? संज्ञा",
+        "sections": [
+          {
+            "title": "व्यक्ति का नाम",
+            "body": "व्यक्ति का नाम बताने वाले शब्द संज्ञा हैं जैसे रवि, मीना और शिक्षक। कुछ खास नाम हैं, कुछ सामान्य नाम। मीना किस प्रकार का शब्द है? संज्ञा"
+          },
+          {
+            "title": "स्थान और वस्तु",
+            "body": "दिल्ली और स्कूल स्थान के नाम हैं। कलम और किताब वस्तु के नाम हैं। वस्तु का नाम और उसका गुण अलग पहचानो। कलम क्या है? संज्ञा"
+          },
+          {
+            "title": "भाव का नाम",
+            "body": "खुशी और दया भी संज्ञा हैं क्योंकि वे भाव या गुण का नाम बताते हैं। अपना एक वाक्य बनाओ और नाम वाले शब्द खोजो। खुशी कौन सा शब्द है? संज्ञा"
+          }
+        ],
+        "practice": [
+          {
+            "question": "मीना किस प्रकार का शब्द है?",
+            "answer": "संज्ञा"
+          },
+          {
+            "question": "Explain: मीना किस प्रकार का शब्द है?",
+            "answer": "संज्ञा"
+          },
+          {
+            "question": "कलम क्या है?",
+            "answer": "संज्ञा"
+          },
+          {
+            "question": "Explain: कलम क्या है?",
+            "answer": "संज्ञा"
+          },
+          {
+            "question": "खुशी कौन सा शब्द है?",
+            "answer": "संज्ञा"
+          },
+          {
+            "question": "Explain: खुशी कौन सा शब्द है?",
+            "answer": "संज्ञा"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "grammar-sa-03-01",
+    "grade": 3,
+    "subject": "Sanskrit",
+    "chapter": "पुल्लिङ्गम् स्त्रीलिङ्गम् नपुंसकलिङ्गम्",
+    "topic": "पुल्लिङ्गम् स्त्रीलिङ्गम् नपुंसकलिङ्गम्",
+    "book": "संस्कृत व्याकरण · Vyakaran / Grammar",
+    "board": "NOVA grammar progression (verify prescribed syllabus)",
+    "order": 1,
+    "source": "Original NOVA grammar lesson for Class 3: पुल्लिङ्गम् स्त्रीलिङ्गम् नपुंसकलिङ्गम्. Explain the Sanskrit grammar with original examples in the target language, conversational explanation, guided practice, and answers. Verify board and book before claiming prescribed coverage.",
+    "key": "g03-class3-098",
+    "targetSeconds": 330,
+    "story": {
+      "title": "पुल्लिङ्गम् स्त्रीलिङ्गम् नपुंसकलिङ्गम्",
+      "scenes": [
+        {
+          "title": "पुल्लिङ्गम्",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "पुल्लिङ्गम्",
+            "detail": "बालकः किस लिंग का है?"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "पुल्लिङ्गम्",
+            "बालकः किस लिंग का है?"
+          ],
+          "visualExample": "बालकः किस लिंग का है?",
+          "narration": "संस्कृत में बालकः और वृक्षः पुल्लिंग के उदाहरण हैं। शब्द के रूप को देखकर और शब्दकोश से उसका लिंग सीखते हैं।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "बालकः किस लिंग का है?",
+            "detail": "पुल्लिङ्गम्"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "बालकः किस लिंग का है?",
+            "पुल्लिङ्गम्"
+          ],
+          "visualExample": "पुल्लिङ्गम्",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। संस्कृत में बालकः और वृक्षः पुल्लिंग के उदाहरण हैं। शब्द के रूप को देखकर और शब्दकोश से उसका लिंग सीखते हैं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "स्त्रीलिङ्गम्",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "स्त्रीलिङ्गम्",
+            "detail": "बालिका किस लिंग का शब्द है?"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "स्त्रीलिङ्गम्",
+            "बालिका किस लिंग का शब्द है?"
+          ],
+          "visualExample": "बालिका किस लिंग का शब्द है?",
+          "narration": "बालिका और लता स्त्रीलिंग के उदाहरण हैं। शब्द का लिंग हमेशा वस्तु के प्राकृतिक लिंग के समान नहीं होता।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "बालिका किस लिंग का शब्द है?",
+            "detail": "स्त्रीलिङ्गम्"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "बालिका किस लिंग का शब्द है?",
+            "स्त्रीलिङ्गम्"
+          ],
+          "visualExample": "स्त्रीलिङ्गम्",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। बालिका और लता स्त्रीलिंग के उदाहरण हैं। शब्द का लिंग हमेशा वस्तु के प्राकृतिक लिंग के समान नहीं होता। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "नपुंसकलिङ्गम्",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "नपुंसकलिङ्गम्",
+            "detail": "फलम् किस लिंग का है?"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "नपुंसकलिङ्गम्",
+            "फलम् किस लिंग का है?"
+          ],
+          "visualExample": "फलम् किस लिंग का है?",
+          "narration": "फलम् और पुस्तकम् नपुंसकलिंग के उदाहरण हैं। तीनों लिंग के शब्द अलग समूह में लिखकर अभ्यास करो।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "फलम् किस लिंग का है?",
+            "detail": "नपुंसकलिङ्गम्"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "फलम् किस लिंग का है?",
+            "नपुंसकलिङ्गम्"
+          ],
+          "visualExample": "नपुंसकलिङ्गम्",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। फलम् और पुस्तकम् नपुंसकलिंग के उदाहरण हैं। तीनों लिंग के शब्द अलग समूह में लिखकर अभ्यास करो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "पुल्लिङ्गम्",
+            "detail": "पुल्लिङ्गम्"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "पुल्लिङ्गम्",
+            "पुल्लिङ्गम्"
+          ],
+          "visualExample": "पुल्लिङ्गम्",
+          "narration": "संस्कृत में बालकः और वृक्षः पुल्लिंग के उदाहरण हैं। शब्द के रूप को देखकर और शब्दकोश से उसका लिंग सीखते हैं।",
+          "exercise": {
+            "prompt": "बालकः किस लिंग का है?",
+            "answer": "पुल्लिङ्गम्",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। संस्कृत में बालकः और वृक्षः पुल्लिंग के उदाहरण हैं। शब्द के रूप को देखकर और शब्दकोश से उसका लिंग सीखते हैं।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "पुल्लिङ्गम्",
+            "detail": "पुल्लिङ्गम्"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "पुल्लिङ्गम्",
+            "पुल्लिङ्गम्"
+          ],
+          "visualExample": "पुल्लिङ्गम्",
+          "narration": "संस्कृत में बालकः और वृक्षः पुल्लिंग के उदाहरण हैं। शब्द के रूप को देखकर और शब्दकोश से उसका लिंग सीखते हैं।",
+          "exercise": {
+            "prompt": "बालकः किस लिंग का है? Choose: पुल्लिङ्गम् / स्त्रीलिङ्गम्",
+            "answer": "पुल्लिङ्गम्",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। संस्कृत में बालकः और वृक्षः पुल्लिंग के उदाहरण हैं। शब्द के रूप को देखकर और शब्दकोश से उसका लिंग सीखते हैं।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "स्त्रीलिङ्गम्",
+            "detail": "स्त्रीलिङ्गम्"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "स्त्रीलिङ्गम्",
+            "स्त्रीलिङ्गम्"
+          ],
+          "visualExample": "स्त्रीलिङ्गम्",
+          "narration": "बालिका और लता स्त्रीलिंग के उदाहरण हैं। शब्द का लिंग हमेशा वस्तु के प्राकृतिक लिंग के समान नहीं होता।",
+          "exercise": {
+            "prompt": "बालिका किस लिंग का शब्द है?",
+            "answer": "स्त्रीलिङ्गम्",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। बालिका और लता स्त्रीलिंग के उदाहरण हैं। शब्द का लिंग हमेशा वस्तु के प्राकृतिक लिंग के समान नहीं होता।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "स्त्रीलिङ्गम्",
+            "detail": "स्त्रीलिङ्गम्"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "स्त्रीलिङ्गम्",
+            "स्त्रीलिङ्गम्"
+          ],
+          "visualExample": "स्त्रीलिङ्गम्",
+          "narration": "बालिका और लता स्त्रीलिंग के उदाहरण हैं। शब्द का लिंग हमेशा वस्तु के प्राकृतिक लिंग के समान नहीं होता।",
+          "exercise": {
+            "prompt": "बालिका किस लिंग का शब्द है? Choose: स्त्रीलिङ्गम् / नपुंसकलिङ्गम्",
+            "answer": "स्त्रीलिङ्गम्",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। बालिका और लता स्त्रीलिंग के उदाहरण हैं। शब्द का लिंग हमेशा वस्तु के प्राकृतिक लिंग के समान नहीं होता।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "नपुंसकलिङ्गम्",
+            "detail": "नपुंसकलिङ्गम्"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "नपुंसकलिङ्गम्",
+            "नपुंसकलिङ्गम्"
+          ],
+          "visualExample": "नपुंसकलिङ्गम्",
+          "narration": "फलम् और पुस्तकम् नपुंसकलिंग के उदाहरण हैं। तीनों लिंग के शब्द अलग समूह में लिखकर अभ्यास करो।",
+          "exercise": {
+            "prompt": "फलम् किस लिंग का है?",
+            "answer": "नपुंसकलिङ्गम्",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। फलम् और पुस्तकम् नपुंसकलिंग के उदाहरण हैं। तीनों लिंग के शब्द अलग समूह में लिखकर अभ्यास करो।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "नपुंसकलिङ्गम्",
+            "detail": "नपुंसकलिङ्गम्"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "नपुंसकलिङ्गम्",
+            "नपुंसकलिङ्गम्"
+          ],
+          "visualExample": "नपुंसकलिङ्गम्",
+          "narration": "फलम् और पुस्तकम् नपुंसकलिंग के उदाहरण हैं। तीनों लिंग के शब्द अलग समूह में लिखकर अभ्यास करो।",
+          "exercise": {
+            "prompt": "फलम् किस लिंग का है? Choose: नपुंसकलिङ्गम् / पुल्लिङ्गम्",
+            "answer": "नपुंसकलिङ्गम्",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। फलम् और पुस्तकम् नपुंसकलिंग के उदाहरण हैं। तीनों लिंग के शब्द अलग समूह में लिखकर अभ्यास करो।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "संस्कृत में बालकः और वृक्षः पुल्लिंग के उदाहरण हैं। शब्द के रूप को देखकर और शब्दकोश से उसका लिंग सीखते हैं। बालकः किस लिंग का है? पुल्लिङ्गम् बालिका और लता स्त्रीलिंग के उदाहरण हैं। शब्द का लिंग हमेशा वस्तु के प्राकृतिक लिंग के समान नहीं होता। बालिका किस लिंग का शब्द है? स्त्रीलिङ्गम् फलम् और पुस्तकम् नपुंसकलिंग के उदाहरण हैं। तीनों लिंग के शब्द अलग समूह में लिखकर अभ्यास करो। फलम् किस लिंग का है? नपुंसकलिङ्गम्",
+        "sections": [
+          {
+            "title": "पुल्लिङ्गम्",
+            "body": "संस्कृत में बालकः और वृक्षः पुल्लिंग के उदाहरण हैं। शब्द के रूप को देखकर और शब्दकोश से उसका लिंग सीखते हैं। बालकः किस लिंग का है? पुल्लिङ्गम्"
+          },
+          {
+            "title": "स्त्रीलिङ्गम्",
+            "body": "बालिका और लता स्त्रीलिंग के उदाहरण हैं। शब्द का लिंग हमेशा वस्तु के प्राकृतिक लिंग के समान नहीं होता। बालिका किस लिंग का शब्द है? स्त्रीलिङ्गम्"
+          },
+          {
+            "title": "नपुंसकलिङ्गम्",
+            "body": "फलम् और पुस्तकम् नपुंसकलिंग के उदाहरण हैं। तीनों लिंग के शब्द अलग समूह में लिखकर अभ्यास करो। फलम् किस लिंग का है? नपुंसकलिङ्गम्"
+          }
+        ],
+        "practice": [
+          {
+            "question": "बालकः किस लिंग का है?",
+            "answer": "पुल्लिङ्गम्"
+          },
+          {
+            "question": "बालकः किस लिंग का है? Choose: पुल्लिङ्गम् / स्त्रीलिङ्गम्",
+            "answer": "पुल्लिङ्गम्"
+          },
+          {
+            "question": "बालिका किस लिंग का शब्द है?",
+            "answer": "स्त्रीलिङ्गम्"
+          },
+          {
+            "question": "बालिका किस लिंग का शब्द है? Choose: स्त्रीलिङ्गम् / नपुंसकलिङ्गम्",
+            "answer": "स्त्रीलिङ्गम्"
+          },
+          {
+            "question": "फलम् किस लिंग का है?",
+            "answer": "नपुंसकलिङ्गम्"
+          },
+          {
+            "question": "फलम् किस लिंग का है? Choose: नपुंसकलिङ्गम् / पुल्लिङ्गम्",
+            "answer": "नपुंसकलिङ्गम्"
+          }
+        ]
+      }
+    }
   }
 ]
