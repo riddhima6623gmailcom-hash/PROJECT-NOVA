@@ -25865,5 +25865,1670 @@
         ]
       }
     }
+  },
+  {
+    "id": "class6-Mathematics-Perimeter and Area",
+    "key": "g06-auto-math-06",
+    "grade": 6,
+    "subject": "Mathematics",
+    "chapter": "Perimeter and Area",
+    "topic": "Perimeter and Area",
+    "targetSeconds": 420,
+    "story": {
+      "title": "Perimeter and Area",
+      "scenes": [
+        {
+          "title": "Perimeter",
+          "points": [
+            "Perimeter = total boundary length"
+          ],
+          "narration": "अगर बगीचे के चारों ओर फेंस लगानी है तो हमें किनारों की कुल लंबाई चाहिए। इसी को पेरिमीटर कहते हैं। लंबाई की सभी साइड जोड़ो। पेरिमीटर की यूनिट सेंटीमीटर या मीटर होती है, स्क्वेयर यूनिट नहीं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Perimeter",
+            "detail": "Perimeter = total boundary length"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Perimeter = total boundary length"
+        },
+        {
+          "title": "Rectangle perimeter",
+          "points": [
+            "2 × (6 + 4) = 20 cm"
+          ],
+          "narration": "रेक्टेंगल की लंबाई छह और चौड़ाई चार सेंटीमीटर है। विपरीत साइड बराबर हैं। छह और चार और छह और चार जोड़ने से बीस। दो गुणा लंबाई और चौड़ाई का जोड़ भी बीस देता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Rectangle perimeter",
+            "detail": "2 × (6 + 4) = 20 cm"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2 × (6 + 4) = 20 cm"
+        },
+        {
+          "title": "Area",
+          "points": [
+            "Area = amount of surface covered"
+          ],
+          "narration": "एरिया सतह के अंदर की जगह बताता है। स्क्वेयर ग्रिड में एक एक वर्ग गिनो। रेक्टेंगल में छह कॉलम और चार रो हों तो चौबीस यूनिट स्क्वेयर हैं। एरिया की यूनिट स्क्वेयर सेंटीमीटर या स्क्वेयर मीटर है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Area",
+            "detail": "Area = amount of surface covered"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Area = amount of surface covered"
+        },
+        {
+          "title": "Rectangle and square",
+          "points": [
+            "6 × 4 = 24 cm²; 5 × 5 = 25 cm²"
+          ],
+          "narration": "रेक्टेंगल का क्षेत्रफल लंबाई गुणा चौड़ाई है। स्क्वेयर में दोनों साइड बराबर हैं, इसलिए साइड गुणा साइड। पाँच सेंटीमीटर की साइड वाले स्क्वेयर का एरिया पच्चीस स्क्वेयर सेंटीमीटर है, पेरिमीटर बीस सेंटीमीटर है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Rectangle and square",
+            "detail": "6 × 4 = 24 cm²; 5 × 5 = 25 cm²"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "6 × 4 = 24 cm²; 5 × 5 = 25 cm²"
+        },
+        {
+          "title": "Composite shapes",
+          "points": [
+            "Split into two rectangles"
+          ],
+          "narration": "किसी एल आकार के कमरे को दो रेक्टेंगल में बाँट सकते हो। दोनों का एरिया अलग गुणा से निकालो और जोड़ो। ध्यान रहे हिस्से ओवरलैप ना हों। पेरिमीटर में अंदर की विभाजन लाइन नहीं, सिर्फ बाहरी सीमा गिनते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Composite shapes",
+            "detail": "Split into two rectangles"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Split into two rectangles"
+        },
+        {
+          "title": "Same area, different perimeter",
+          "points": [
+            "2 × 6 and 3 × 4 both area 12"
+          ],
+          "narration": "दो गुणा छह और तीन गुणा चार दोनों का एरिया बारह है। पहले का पेरिमीटर सोलह और दूसरे का चौदह। इसलिए समान एरिया होने से पेरिमीटर समान होना जरूरी नहीं। स्क्वेयर पेपर पर दोनों आकृतियाँ बनाकर देखो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Same area, different perimeter",
+            "detail": "2 × 6 and 3 × 4 both area 12"
+          },
+          "pictures": [
+            "grid",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2 × 6 and 3 × 4 both area 12"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "16 cm"
+          ],
+          "narration": "चार साइड, हर एक चार सेंटीमीटर।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "16 cm",
+            "detail": "Square side 4 cm: perimeter?"
+          },
+          "pictures": [
+            "grid",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "16 cm",
+          "exercise": {
+            "prompt": "Square side 4 cm: perimeter?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "16 cm",
+            "answerHindi": "चार साइड, हर एक चार सेंटीमीटर।"
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "24 cm²"
+          ],
+          "narration": "आठ गुणा तीन चौबीस स्क्वेयर सेंटीमीटर।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "24 cm²",
+            "detail": "Rectangle 8 × 3 cm: area?"
+          },
+          "pictures": [
+            "grid",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "24 cm²",
+          "exercise": {
+            "prompt": "Rectangle 8 × 3 cm: area?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "24 cm²",
+            "answerHindi": "आठ गुणा तीन चौबीस स्क्वेयर सेंटीमीटर।"
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "22 cm"
+          ],
+          "narration": "दो गुणा आठ और तीन का जोड़।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "22 cm",
+            "detail": "Rectangle 8 × 3 cm: perimeter?"
+          },
+          "pictures": [
+            "grid",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "22 cm",
+          "exercise": {
+            "prompt": "Rectangle 8 × 3 cm: perimeter?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "22 cm",
+            "answerHindi": "दो गुणा आठ और तीन का जोड़।"
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "49 cm²"
+          ],
+          "narration": "सात गुणा सात उनचास।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "49 cm²",
+            "detail": "Area of square side 7 cm?"
+          },
+          "pictures": [
+            "grid",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "49 cm²",
+          "exercise": {
+            "prompt": "Area of square side 7 cm?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "49 cm²",
+            "answerHindi": "सात गुणा सात उनचास।"
+          }
+        },
+        {
+          "title": "Practice 5",
+          "points": [
+            "20 square units"
+          ],
+          "narration": "दोनों सतहों का एरिया जोड़ो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "20 square units",
+            "detail": "Two non-overlapping areas 12 and 8?"
+          },
+          "pictures": [
+            "grid",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "20 square units",
+          "exercise": {
+            "prompt": "Two non-overlapping areas 12 and 8?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "20 square units",
+            "answerHindi": "दोनों सतहों का एरिया जोड़ो।"
+          }
+        },
+        {
+          "title": "Practice 6",
+          "points": [
+            "Fence"
+          ],
+          "narration": "फेंस सीमा के लिए, टाइल्स सतह के एरिया के लिए चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "grid",
+            "main": "Fence",
+            "detail": "Fence or floor tiles: perimeter for which?"
+          },
+          "pictures": [
+            "grid",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Fence",
+          "exercise": {
+            "prompt": "Fence or floor tiles: perimeter for which?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "Fence",
+            "answerHindi": "फेंस सीमा के लिए, टाइल्स सतह के एरिया के लिए चाहिए।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "Original NOVA Class 6 Mathematics lesson with concepts, examples and guided practice.",
+        "sections": [
+          {
+            "title": "Perimeter",
+            "body": "Perimeter = total boundary length\nअगर बगीचे के चारों ओर फेंस लगानी है तो हमें किनारों की कुल लंबाई चाहिए। इसी को पेरिमीटर कहते हैं। लंबाई की सभी साइड जोड़ो। पेरिमीटर की यूनिट सेंटीमीटर या मीटर होती है, स्क्वेयर यूनिट नहीं।"
+          },
+          {
+            "title": "Rectangle perimeter",
+            "body": "2 × (6 + 4) = 20 cm\nरेक्टेंगल की लंबाई छह और चौड़ाई चार सेंटीमीटर है। विपरीत साइड बराबर हैं। छह और चार और छह और चार जोड़ने से बीस। दो गुणा लंबाई और चौड़ाई का जोड़ भी बीस देता है।"
+          },
+          {
+            "title": "Area",
+            "body": "Area = amount of surface covered\nएरिया सतह के अंदर की जगह बताता है। स्क्वेयर ग्रिड में एक एक वर्ग गिनो। रेक्टेंगल में छह कॉलम और चार रो हों तो चौबीस यूनिट स्क्वेयर हैं। एरिया की यूनिट स्क्वेयर सेंटीमीटर या स्क्वेयर मीटर है।"
+          },
+          {
+            "title": "Rectangle and square",
+            "body": "6 × 4 = 24 cm²; 5 × 5 = 25 cm²\nरेक्टेंगल का क्षेत्रफल लंबाई गुणा चौड़ाई है। स्क्वेयर में दोनों साइड बराबर हैं, इसलिए साइड गुणा साइड। पाँच सेंटीमीटर की साइड वाले स्क्वेयर का एरिया पच्चीस स्क्वेयर सेंटीमीटर है, पेरिमीटर बीस सेंटीमीटर है।"
+          },
+          {
+            "title": "Composite shapes",
+            "body": "Split into two rectangles\nकिसी एल आकार के कमरे को दो रेक्टेंगल में बाँट सकते हो। दोनों का एरिया अलग गुणा से निकालो और जोड़ो। ध्यान रहे हिस्से ओवरलैप ना हों। पेरिमीटर में अंदर की विभाजन लाइन नहीं, सिर्फ बाहरी सीमा गिनते हैं।"
+          },
+          {
+            "title": "Same area, different perimeter",
+            "body": "2 × 6 and 3 × 4 both area 12\nदो गुणा छह और तीन गुणा चार दोनों का एरिया बारह है। पहले का पेरिमीटर सोलह और दूसरे का चौदह। इसलिए समान एरिया होने से पेरिमीटर समान होना जरूरी नहीं। स्क्वेयर पेपर पर दोनों आकृतियाँ बनाकर देखो।"
+          }
+        ],
+        "practice": [
+          {
+            "question": "Square side 4 cm: perimeter?",
+            "answer": "16 cm — चार साइड, हर एक चार सेंटीमीटर।"
+          },
+          {
+            "question": "Rectangle 8 × 3 cm: area?",
+            "answer": "24 cm² — आठ गुणा तीन चौबीस स्क्वेयर सेंटीमीटर।"
+          },
+          {
+            "question": "Rectangle 8 × 3 cm: perimeter?",
+            "answer": "22 cm — दो गुणा आठ और तीन का जोड़।"
+          },
+          {
+            "question": "Area of square side 7 cm?",
+            "answer": "49 cm² — सात गुणा सात उनचास।"
+          },
+          {
+            "question": "Two non-overlapping areas 12 and 8?",
+            "answer": "20 square units — दोनों सतहों का एरिया जोड़ो।"
+          },
+          {
+            "question": "Fence or floor tiles: perimeter for which?",
+            "answer": "Fence — फेंस सीमा के लिए, टाइल्स सतह के एरिया के लिए चाहिए।"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "NCERT/CBSE::6::Mathematics::fractions::part6",
+    "key": "g06-auto-math-12",
+    "grade": 6,
+    "subject": "Mathematics",
+    "chapter": "Fractions",
+    "topic": "Fractions — Part 6: Subtracting fractions",
+    "targetSeconds": 420,
+    "story": {
+      "title": "Fractions — Part 6: Subtracting fractions",
+      "scenes": [
+        {
+          "title": "Same denominator",
+          "points": [
+            "5/8 − 2/8 = 3/8"
+          ],
+          "narration": "आठ बराबर भागों में पाँच रंगे हैं। उनमें से दो हटा दो। तीन रंगे हिस्से रहेंगे। न्यूमरेटर घटता है लेकिन हर हिस्से का आकार आठवाँ ही है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Same denominator",
+            "detail": "5/8 − 2/8 = 3/8"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "5/8 − 2/8 = 3/8"
+        },
+        {
+          "title": "Unlike denominators",
+          "points": [
+            "3/4 − 1/2 = 3/4 − 2/4"
+          ],
+          "narration": "एक आधा दो चौथाई है। तीन चौथाई से दो चौथाई निकालो तो एक चौथाई बचता है। अलग आकार वाले हिस्सों को सीधे घटाना सही नहीं। पहले समान डिनॉमिनेटर बनाओ।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Unlike denominators",
+            "detail": "3/4 − 1/2 = 3/4 − 2/4"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/4 − 1/2 = 3/4 − 2/4"
+        },
+        {
+          "title": "Worked example",
+          "points": [
+            "5/6 − 1/4 = 10/12 − 3/12 = 7/12"
+          ],
+          "narration": "छह और चार का कॉमन मल्टिपल बारह है। पाँच बटा छह को दस बटा बारह और एक चौथाई को तीन बटा बारह बनाओ। दस से तीन सात। उत्तर सात बटा बारह है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Worked example",
+            "detail": "5/6 − 1/4 = 10/12 − 3/12 = 7/12"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "5/6 − 1/4 = 10/12 − 3/12 = 7/12"
+        },
+        {
+          "title": "Subtract from a whole",
+          "points": [
+            "1 − 3/5 = 5/5 − 3/5 = 2/5"
+          ],
+          "narration": "एक पूरे को पाँच बटा पाँच लिख सकते हैं। तीन पाँचवें हिस्से हटा दो तो दो हिस्से बाकी। एक पूरा और फ्रैक्शन को पहले समान यूनिट में समझो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Subtract from a whole",
+            "detail": "1 − 3/5 = 5/5 − 3/5 = 2/5"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1 − 3/5 = 5/5 − 3/5 = 2/5"
+        },
+        {
+          "title": "Mixed numbers",
+          "points": [
+            "2 1/4 − 3/4 = 1 1/2"
+          ],
+          "narration": "दो पूरे और एक चौथाई से तीन चौथाई हटाना है। नौ चौथाई से तीन चौथाई घटाओ। छह चौथाई यानी एक और आधा। पूरे नंबर को फ्रैक्शन में बदलना उपयोगी है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Mixed numbers",
+            "detail": "2 1/4 − 3/4 = 1 1/2"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2 1/4 − 3/4 = 1 1/2"
+        },
+        {
+          "title": "Check by adding",
+          "points": [
+            "7/12 + 3/12 = 10/12"
+          ],
+          "narration": "घटाव के जवाब में घटाई हुई मात्रा जोड़कर शुरुआती मात्रा मिलनी चाहिए। सात बटा बारह और तीन बटा बारह दस बटा बारह हैं। दस बटा बारह पाँच बटा छह है। इससे हमारा उत्तर चेक हो गया।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Check by adding",
+            "detail": "7/12 + 3/12 = 10/12"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "7/12 + 3/12 = 10/12"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "4/7"
+          ],
+          "narration": "छह में से दो हिस्से हटाओ।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "4/7",
+            "detail": "6/7 − 2/7?"
+          },
+          "pictures": [
+            "fraction",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "4/7",
+          "exercise": {
+            "prompt": "6/7 − 2/7?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "4/7",
+            "answerHindi": "छह में से दो हिस्से हटाओ।"
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "1/2"
+          ],
+          "narration": "दो चौथाई आधा।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1/2",
+            "detail": "3/4 − 1/4?"
+          },
+          "pictures": [
+            "fraction",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "1/2",
+          "exercise": {
+            "prompt": "3/4 − 1/4?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "1/2",
+            "answerHindi": "दो चौथाई आधा।"
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "2/3"
+          ],
+          "narration": "तीन तिहाई में से एक तिहाई घटाओ।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2/3",
+            "detail": "1 − 1/3?"
+          },
+          "pictures": [
+            "fraction",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "2/3",
+          "exercise": {
+            "prompt": "1 − 1/3?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "2/3",
+            "answerHindi": "तीन तिहाई में से एक तिहाई घटाओ।"
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "1/2"
+          ],
+          "narration": "पाँच छठे में से दो छठे निकालो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1/2",
+            "detail": "5/6 − 1/3?"
+          },
+          "pictures": [
+            "fraction",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "1/2",
+          "exercise": {
+            "prompt": "5/6 − 1/3?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "1/2",
+            "answerHindi": "पाँच छठे में से दो छठे निकालो।"
+          }
+        },
+        {
+          "title": "Practice 5",
+          "points": [
+            "3/8"
+          ],
+          "narration": "चार आठवें हटाने पर तीन आठवें।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/8",
+            "detail": "7/8 − 1/2?"
+          },
+          "pictures": [
+            "fraction",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "3/8",
+          "exercise": {
+            "prompt": "7/8 − 1/2?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "3/8",
+            "answerHindi": "चार आठवें हटाने पर तीन आठवें।"
+          }
+        },
+        {
+          "title": "Practice 6",
+          "points": [
+            "1 1/4"
+          ],
+          "narration": "आठ चौथाई में से तीन चौथाई पाँच चौथाई।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1 1/4",
+            "detail": "2 − 3/4?"
+          },
+          "pictures": [
+            "fraction",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "1 1/4",
+          "exercise": {
+            "prompt": "2 − 3/4?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "1 1/4",
+            "answerHindi": "आठ चौथाई में से तीन चौथाई पाँच चौथाई।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "Original NOVA Class 6 Mathematics lesson with concepts, examples and guided practice.",
+        "sections": [
+          {
+            "title": "Same denominator",
+            "body": "5/8 − 2/8 = 3/8\nआठ बराबर भागों में पाँच रंगे हैं। उनमें से दो हटा दो। तीन रंगे हिस्से रहेंगे। न्यूमरेटर घटता है लेकिन हर हिस्से का आकार आठवाँ ही है।"
+          },
+          {
+            "title": "Unlike denominators",
+            "body": "3/4 − 1/2 = 3/4 − 2/4\nएक आधा दो चौथाई है। तीन चौथाई से दो चौथाई निकालो तो एक चौथाई बचता है। अलग आकार वाले हिस्सों को सीधे घटाना सही नहीं। पहले समान डिनॉमिनेटर बनाओ।"
+          },
+          {
+            "title": "Worked example",
+            "body": "5/6 − 1/4 = 10/12 − 3/12 = 7/12\nछह और चार का कॉमन मल्टिपल बारह है। पाँच बटा छह को दस बटा बारह और एक चौथाई को तीन बटा बारह बनाओ। दस से तीन सात। उत्तर सात बटा बारह है।"
+          },
+          {
+            "title": "Subtract from a whole",
+            "body": "1 − 3/5 = 5/5 − 3/5 = 2/5\nएक पूरे को पाँच बटा पाँच लिख सकते हैं। तीन पाँचवें हिस्से हटा दो तो दो हिस्से बाकी। एक पूरा और फ्रैक्शन को पहले समान यूनिट में समझो।"
+          },
+          {
+            "title": "Mixed numbers",
+            "body": "2 1/4 − 3/4 = 1 1/2\nदो पूरे और एक चौथाई से तीन चौथाई हटाना है। नौ चौथाई से तीन चौथाई घटाओ। छह चौथाई यानी एक और आधा। पूरे नंबर को फ्रैक्शन में बदलना उपयोगी है।"
+          },
+          {
+            "title": "Check by adding",
+            "body": "7/12 + 3/12 = 10/12\nघटाव के जवाब में घटाई हुई मात्रा जोड़कर शुरुआती मात्रा मिलनी चाहिए। सात बटा बारह और तीन बटा बारह दस बटा बारह हैं। दस बटा बारह पाँच बटा छह है। इससे हमारा उत्तर चेक हो गया।"
+          }
+        ],
+        "practice": [
+          {
+            "question": "6/7 − 2/7?",
+            "answer": "4/7 — छह में से दो हिस्से हटाओ।"
+          },
+          {
+            "question": "3/4 − 1/4?",
+            "answer": "1/2 — दो चौथाई आधा।"
+          },
+          {
+            "question": "1 − 1/3?",
+            "answer": "2/3 — तीन तिहाई में से एक तिहाई घटाओ।"
+          },
+          {
+            "question": "5/6 − 1/3?",
+            "answer": "1/2 — पाँच छठे में से दो छठे निकालो।"
+          },
+          {
+            "question": "7/8 − 1/2?",
+            "answer": "3/8 — चार आठवें हटाने पर तीन आठवें।"
+          },
+          {
+            "question": "2 − 3/4?",
+            "answer": "1 1/4 — आठ चौथाई में से तीन चौथाई पाँच चौथाई।"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "class6-Social Science-Oceans and Continents",
+    "key": "g06-auto-ss-02",
+    "grade": 6,
+    "subject": "Social Science",
+    "chapter": "Oceans and Continents",
+    "topic": "Oceans and Continents",
+    "targetSeconds": 420,
+    "story": {
+      "title": "Oceans and Continents",
+      "scenes": [
+        {
+          "title": "Land and water",
+          "points": [
+            "Most of Earth's surface is covered by water"
+          ],
+          "narration": "धरती का ज्यादातर हिस्सा पानी से ढका है। बड़े लगातार जमीन के हिस्सों को कॉन्टिनेंट कहते हैं। बड़े खारे पानी के क्षेत्र ओशन कहलाते हैं। ओशन्स आपस में जुड़े हुए हैं। ग्लोब पर नीला और जमीन का रंग देखकर तुलना करो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "globe",
+            "main": "Land and water",
+            "detail": "Most of Earth's surface is covered by water"
+          },
+          "pictures": [
+            "globe",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Most of Earth's surface is covered by water"
+        },
+        {
+          "title": "Continents",
+          "points": [
+            "Asia, Africa, North America, South America, Antarctica, Europe, Australia"
+          ],
+          "narration": "आम सात कॉन्टिनेंट वाले मॉडल में एशिया, अफ्रीका, नॉर्थ अमेरिका, साउथ अमेरिका, अंटार्कटिका, यूरोप और ऑस्ट्रेलिया हैं। एशिया बहुत बड़ा स्थल भाग है और भारत एशिया में है। अलग शैक्षिक परंपराओं में महाद्वीप गिनने के तरीके बदल सकते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "globe",
+            "main": "Continents",
+            "detail": "Asia, Africa, North America, South America, Antarctica, Europe, Australia"
+          },
+          "pictures": [
+            "globe",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Asia, Africa, North America, South America, Antarctica, Europe, Australia"
+        },
+        {
+          "title": "Five oceans",
+          "points": [
+            "Pacific, Atlantic, Indian, Southern, Arctic"
+          ],
+          "narration": "ओशन्स को आम तौर पर पाँच नामों में पढ़ते हैं। पैसिफिक, अटलांटिक, इंडियन, सदर्न और आर्कटिक। भारत के दक्षिण में इंडियन ओशन का बड़ा क्षेत्र है। ये पाँच नाम पूरी तरह अलग बंद पानी के तालाब नहीं, आपस में जुड़े समुद्री क्षेत्र हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "globe",
+            "main": "Five oceans",
+            "detail": "Pacific, Atlantic, Indian, Southern, Arctic"
+          },
+          "pictures": [
+            "globe",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Pacific, Atlantic, Indian, Southern, Arctic"
+        },
+        {
+          "title": "Ocean life",
+          "points": [
+            "Habitat, food webs, currents"
+          ],
+          "narration": "समुद्र में छोटे जीव, मछलियाँ और बड़े समुद्री स्तनधारी रहते हैं। समुद्री पानी की धाराएँ गर्मी और अन्य पदार्थ ले जाती हैं। समुद्र मौसम और जीवन के लिए महत्वपूर्ण है। अलग गहराई पर प्रकाश और परिस्थितियाँ बदलती हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "globe",
+            "main": "Ocean life",
+            "detail": "Habitat, food webs, currents"
+          },
+          "pictures": [
+            "globe",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Habitat, food webs, currents"
+        },
+        {
+          "title": "Ocean and society",
+          "points": [
+            "Fishing, shipping, ports"
+          ],
+          "narration": "कई समुदाय समुद्र से मछली, रोजगार और व्यापार का संबंध रखते हैं। बंदरगाह सामान और यात्रियों की आवाजाही में मदद करते हैं। समुद्र में काम करने के लिए मौसम की जानकारी और सुरक्षा नियम महत्वपूर्ण हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "globe",
+            "main": "Ocean and society",
+            "detail": "Fishing, shipping, ports"
+          },
+          "pictures": [
+            "globe",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Fishing, shipping, ports"
+        },
+        {
+          "title": "Care for oceans",
+          "points": [
+            "Reduce waste; protect habitats"
+          ],
+          "narration": "प्लास्टिक कचरा और प्रदूषण समुद्री जीवों को नुकसान पहुंचा सकते हैं। कचरा सही जगह डालना, पानी को साफ रखना और जिम्मेदार मछली पकड़ना मददगार कदम हैं। समुद्र की रक्षा स्थानीय और वैश्विक सहयोग से होती है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "globe",
+            "main": "Care for oceans",
+            "detail": "Reduce waste; protect habitats"
+          },
+          "pictures": [
+            "globe",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Reduce waste; protect habitats"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "Asia"
+          ],
+          "narration": "भारत एशिया में स्थित है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "globe",
+            "main": "Asia",
+            "detail": "India is in which continent?"
+          },
+          "pictures": [
+            "globe",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Asia",
+          "exercise": {
+            "prompt": "India is in which continent?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Asia",
+            "answerHindi": "भारत एशिया में स्थित है।"
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "Pacific Ocean"
+          ],
+          "narration": "पैसिफिक सबसे बड़ा ओशन है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "globe",
+            "main": "Pacific Ocean",
+            "detail": "Largest ocean?"
+          },
+          "pictures": [
+            "globe",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Pacific Ocean",
+          "exercise": {
+            "prompt": "Largest ocean?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Pacific Ocean",
+            "answerHindi": "पैसिफिक सबसे बड़ा ओशन है।"
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "Indian Ocean"
+          ],
+          "narration": "भारत के दक्षिण में इंडियन ओशन है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "globe",
+            "main": "Indian Ocean",
+            "detail": "Ocean south of India?"
+          },
+          "pictures": [
+            "globe",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Indian Ocean",
+          "exercise": {
+            "prompt": "Ocean south of India?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Indian Ocean",
+            "answerHindi": "भारत के दक्षिण में इंडियन ओशन है।"
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "Yes"
+          ],
+          "narration": "समुद्री क्षेत्र आपस में जुड़े हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "globe",
+            "main": "Yes",
+            "detail": "Do oceans connect?"
+          },
+          "pictures": [
+            "globe",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Yes",
+          "exercise": {
+            "prompt": "Do oceans connect?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Yes",
+            "answerHindi": "समुद्री क्षेत्र आपस में जुड़े हैं।"
+          }
+        },
+        {
+          "title": "Practice 5",
+          "points": [
+            "Transport and trade"
+          ],
+          "narration": "जहाजों और माल की आवाजाही होती है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "globe",
+            "main": "Transport and trade",
+            "detail": "Ports used for?"
+          },
+          "pictures": [
+            "globe",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Transport and trade",
+          "exercise": {
+            "prompt": "Ports used for?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Transport and trade",
+            "answerHindi": "जहाजों और माल की आवाजाही होती है।"
+          }
+        },
+        {
+          "title": "Practice 6",
+          "points": [
+            "Prevent plastic pollution"
+          ],
+          "narration": "कचरे को समुद्र तक पहुंचने से रोकें।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "globe",
+            "main": "Prevent plastic pollution",
+            "detail": "One way to protect oceans?"
+          },
+          "pictures": [
+            "globe",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Prevent plastic pollution",
+          "exercise": {
+            "prompt": "One way to protect oceans?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Prevent plastic pollution",
+            "answerHindi": "कचरे को समुद्र तक पहुंचने से रोकें।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "Original NOVA Class 6 Social Science lesson with concepts, examples and guided practice.",
+        "sections": [
+          {
+            "title": "Land and water",
+            "body": "Most of Earth's surface is covered by water\nधरती का ज्यादातर हिस्सा पानी से ढका है। बड़े लगातार जमीन के हिस्सों को कॉन्टिनेंट कहते हैं। बड़े खारे पानी के क्षेत्र ओशन कहलाते हैं। ओशन्स आपस में जुड़े हुए हैं। ग्लोब पर नीला और जमीन का रंग देखकर तुलना करो।"
+          },
+          {
+            "title": "Continents",
+            "body": "Asia, Africa, North America, South America, Antarctica, Europe, Australia\nआम सात कॉन्टिनेंट वाले मॉडल में एशिया, अफ्रीका, नॉर्थ अमेरिका, साउथ अमेरिका, अंटार्कटिका, यूरोप और ऑस्ट्रेलिया हैं। एशिया बहुत बड़ा स्थल भाग है और भारत एशिया में है। अलग शैक्षिक परंपराओं में महाद्वीप गिनने के तरीके बदल सकते हैं।"
+          },
+          {
+            "title": "Five oceans",
+            "body": "Pacific, Atlantic, Indian, Southern, Arctic\nओशन्स को आम तौर पर पाँच नामों में पढ़ते हैं। पैसिफिक, अटलांटिक, इंडियन, सदर्न और आर्कटिक। भारत के दक्षिण में इंडियन ओशन का बड़ा क्षेत्र है। ये पाँच नाम पूरी तरह अलग बंद पानी के तालाब नहीं, आपस में जुड़े समुद्री क्षेत्र हैं।"
+          },
+          {
+            "title": "Ocean life",
+            "body": "Habitat, food webs, currents\nसमुद्र में छोटे जीव, मछलियाँ और बड़े समुद्री स्तनधारी रहते हैं। समुद्री पानी की धाराएँ गर्मी और अन्य पदार्थ ले जाती हैं। समुद्र मौसम और जीवन के लिए महत्वपूर्ण है। अलग गहराई पर प्रकाश और परिस्थितियाँ बदलती हैं।"
+          },
+          {
+            "title": "Ocean and society",
+            "body": "Fishing, shipping, ports\nकई समुदाय समुद्र से मछली, रोजगार और व्यापार का संबंध रखते हैं। बंदरगाह सामान और यात्रियों की आवाजाही में मदद करते हैं। समुद्र में काम करने के लिए मौसम की जानकारी और सुरक्षा नियम महत्वपूर्ण हैं।"
+          },
+          {
+            "title": "Care for oceans",
+            "body": "Reduce waste; protect habitats\nप्लास्टिक कचरा और प्रदूषण समुद्री जीवों को नुकसान पहुंचा सकते हैं। कचरा सही जगह डालना, पानी को साफ रखना और जिम्मेदार मछली पकड़ना मददगार कदम हैं। समुद्र की रक्षा स्थानीय और वैश्विक सहयोग से होती है।"
+          }
+        ],
+        "practice": [
+          {
+            "question": "India is in which continent?",
+            "answer": "Asia — भारत एशिया में स्थित है।"
+          },
+          {
+            "question": "Largest ocean?",
+            "answer": "Pacific Ocean — पैसिफिक सबसे बड़ा ओशन है।"
+          },
+          {
+            "question": "Ocean south of India?",
+            "answer": "Indian Ocean — भारत के दक्षिण में इंडियन ओशन है।"
+          },
+          {
+            "question": "Do oceans connect?",
+            "answer": "Yes — समुद्री क्षेत्र आपस में जुड़े हैं।"
+          },
+          {
+            "question": "Ports used for?",
+            "answer": "Transport and trade — जहाजों और माल की आवाजाही होती है।"
+          },
+          {
+            "question": "One way to protect oceans?",
+            "answer": "Prevent plastic pollution — कचरे को समुद्र तक पहुंचने से रोकें।"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-6-Social Science-Exploring Society: India and Beyond-Unity in Diversity, or ‘Many in the One’",
+    "key": "g06-auto-ss-08",
+    "grade": 6,
+    "subject": "Social Science",
+    "chapter": "Unity in Diversity, or ‘Many in the One’",
+    "topic": "Unity in Diversity, or ‘Many in the One’",
+    "targetSeconds": 420,
+    "story": {
+      "title": "Unity in Diversity, or ‘Many in the One’",
+      "scenes": [
+        {
+          "title": "What is diversity?",
+          "points": [
+            "Languages, food, clothes, faiths, landscapes"
+          ],
+          "narration": "डाइवर्सिटी का मतलब लोगों और जीवन के तरीकों में विविधता है। भारत में लोग कई भाषाएँ बोलते हैं, अलग भोजन खाते हैं और अलग परंपराएँ मानते हैं। विविधता हमें एक दूसरे से सीखने के मौके देती है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "culture",
+            "main": "What is diversity?",
+            "detail": "Languages, food, clothes, faiths, landscapes"
+          },
+          "pictures": [
+            "culture",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Languages, food, clothes, faiths, landscapes"
+        },
+        {
+          "title": "Unity without uniformity",
+          "points": [
+            "Different does not mean divided"
+          ],
+          "narration": "यूनिटी का मतलब सभी का एक जैसा होना नहीं है। एक क्लास में अलग अलग रुचि वाले बच्चे एक प्रोजेक्ट साथ कर सकते हैं। इसी तरह अलग समुदाय साझा नियमों और नागरिक मूल्यों के साथ जुड़े रहते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "culture",
+            "main": "Unity without uniformity",
+            "detail": "Different does not mean divided"
+          },
+          "pictures": [
+            "culture",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Different does not mean divided"
+        },
+        {
+          "title": "Food and clothing",
+          "points": [
+            "Local climate and cultural exchange"
+          ],
+          "narration": "किसी क्षेत्र का खाना स्थानीय फसल, मौसम और इतिहास से जुड़ा हो सकता है। कपड़ों में भी स्थानीय मौसम और कला का असर है। व्यापार और यात्रा से भोजन और कला के तरीके दूसरे क्षेत्रों तक पहुंचते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "culture",
+            "main": "Food and clothing",
+            "detail": "Local climate and cultural exchange"
+          },
+          "pictures": [
+            "culture",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Local climate and cultural exchange"
+        },
+        {
+          "title": "Languages and stories",
+          "points": [
+            "Many languages, shared and different traditions"
+          ],
+          "narration": "एक ही विचार अलग भाषाओं में बताया जा सकता है। कई कथाएँ अलग अलग रूपों में सुनाई जाती हैं। भाषा के अंतर के बावजूद संवाद संभव है। हर भाषा के बोलने वाले का सम्मान समान होना चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "culture",
+            "main": "Languages and stories",
+            "detail": "Many languages, shared and different traditions"
+          },
+          "pictures": [
+            "culture",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Many languages, shared and different traditions"
+        },
+        {
+          "title": "Shared values",
+          "points": [
+            "Cooperation, dignity, equality"
+          ],
+          "narration": "सम्मान, सहयोग और समानता जैसे मूल्य साथ रहने में मदद करते हैं। किसी बच्चे के खाने, भाषा या विश्वास पर मजाक करना सही नहीं है। अलग अनुभव वाले लोगों को सुनना और शामिल करना जरूरी है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "culture",
+            "main": "Shared values",
+            "detail": "Cooperation, dignity, equality"
+          },
+          "pictures": [
+            "culture",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Cooperation, dignity, equality"
+        },
+        {
+          "title": "Classroom activity",
+          "points": [
+            "Create a diversity map"
+          ],
+          "narration": "अपने सहपाठियों की अनुमति से उनकी पसंदीदा भाषा, खाना या उत्सव के बारे में पूछो। फिर मिलते और अलग अनुभवों की सूची बनाओ। किसी एक बच्चे को पूरे समुदाय का प्रतिनिधि मत मानो। सोचो कि अलग रुचियाँ प्रोजेक्ट को कैसे अच्छा बना सकती हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "culture",
+            "main": "Classroom activity",
+            "detail": "Create a diversity map"
+          },
+          "pictures": [
+            "culture",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Create a diversity map"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "No"
+          ],
+          "narration": "अलग रहते हुए सहयोग कर सकते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "culture",
+            "main": "No",
+            "detail": "Does unity require everyone to be the same?"
+          },
+          "pictures": [
+            "culture",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "No",
+          "exercise": {
+            "prompt": "Does unity require everyone to be the same?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "No",
+            "answerHindi": "अलग रहते हुए सहयोग कर सकते हैं।"
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "Languages"
+          ],
+          "narration": "भारत में कई भाषाएँ बोली जाती हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "culture",
+            "main": "Languages",
+            "detail": "Give one example of diversity."
+          },
+          "pictures": [
+            "culture",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Languages",
+          "exercise": {
+            "prompt": "Give one example of diversity.",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Languages",
+            "answerHindi": "भारत में कई भाषाएँ बोली जाती हैं।"
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "Yes"
+          ],
+          "narration": "लोग विचार और सामान साझा करते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "culture",
+            "main": "Yes",
+            "detail": "Can culture change through travel?"
+          },
+          "pictures": [
+            "culture",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Yes",
+          "exercise": {
+            "prompt": "Can culture change through travel?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Yes",
+            "answerHindi": "लोग विचार और सामान साझा करते हैं।"
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "Respect them"
+          ],
+          "narration": "अलग विश्वास की वजह से किसी को कम न समझें।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "culture",
+            "main": "Respect them",
+            "detail": "What should we do with different beliefs?"
+          },
+          "pictures": [
+            "culture",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Respect them",
+          "exercise": {
+            "prompt": "What should we do with different beliefs?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Respect them",
+            "answerHindi": "अलग विश्वास की वजह से किसी को कम न समझें।"
+          }
+        },
+        {
+          "title": "Practice 5",
+          "points": [
+            "People within groups differ"
+          ],
+          "narration": "हर व्यक्ति अलग अनुभव रखता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "culture",
+            "main": "People within groups differ",
+            "detail": "Why avoid stereotypes?"
+          },
+          "pictures": [
+            "culture",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "People within groups differ",
+          "exercise": {
+            "prompt": "Why avoid stereotypes?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "People within groups differ",
+            "answerHindi": "हर व्यक्ति अलग अनुभव रखता है।"
+          }
+        },
+        {
+          "title": "Practice 6",
+          "points": [
+            "Cooperation"
+          ],
+          "narration": "मिलकर काम करना विविधता के साथ संभव है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "culture",
+            "main": "Cooperation",
+            "detail": "One shared classroom value?"
+          },
+          "pictures": [
+            "culture",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Cooperation",
+          "exercise": {
+            "prompt": "One shared classroom value?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Cooperation",
+            "answerHindi": "मिलकर काम करना विविधता के साथ संभव है।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "Original NOVA Class 6 Social Science lesson with concepts, examples and guided practice.",
+        "sections": [
+          {
+            "title": "What is diversity?",
+            "body": "Languages, food, clothes, faiths, landscapes\nडाइवर्सिटी का मतलब लोगों और जीवन के तरीकों में विविधता है। भारत में लोग कई भाषाएँ बोलते हैं, अलग भोजन खाते हैं और अलग परंपराएँ मानते हैं। विविधता हमें एक दूसरे से सीखने के मौके देती है।"
+          },
+          {
+            "title": "Unity without uniformity",
+            "body": "Different does not mean divided\nयूनिटी का मतलब सभी का एक जैसा होना नहीं है। एक क्लास में अलग अलग रुचि वाले बच्चे एक प्रोजेक्ट साथ कर सकते हैं। इसी तरह अलग समुदाय साझा नियमों और नागरिक मूल्यों के साथ जुड़े रहते हैं।"
+          },
+          {
+            "title": "Food and clothing",
+            "body": "Local climate and cultural exchange\nकिसी क्षेत्र का खाना स्थानीय फसल, मौसम और इतिहास से जुड़ा हो सकता है। कपड़ों में भी स्थानीय मौसम और कला का असर है। व्यापार और यात्रा से भोजन और कला के तरीके दूसरे क्षेत्रों तक पहुंचते हैं।"
+          },
+          {
+            "title": "Languages and stories",
+            "body": "Many languages, shared and different traditions\nएक ही विचार अलग भाषाओं में बताया जा सकता है। कई कथाएँ अलग अलग रूपों में सुनाई जाती हैं। भाषा के अंतर के बावजूद संवाद संभव है। हर भाषा के बोलने वाले का सम्मान समान होना चाहिए।"
+          },
+          {
+            "title": "Shared values",
+            "body": "Cooperation, dignity, equality\nसम्मान, सहयोग और समानता जैसे मूल्य साथ रहने में मदद करते हैं। किसी बच्चे के खाने, भाषा या विश्वास पर मजाक करना सही नहीं है। अलग अनुभव वाले लोगों को सुनना और शामिल करना जरूरी है।"
+          },
+          {
+            "title": "Classroom activity",
+            "body": "Create a diversity map\nअपने सहपाठियों की अनुमति से उनकी पसंदीदा भाषा, खाना या उत्सव के बारे में पूछो। फिर मिलते और अलग अनुभवों की सूची बनाओ। किसी एक बच्चे को पूरे समुदाय का प्रतिनिधि मत मानो। सोचो कि अलग रुचियाँ प्रोजेक्ट को कैसे अच्छा बना सकती हैं।"
+          }
+        ],
+        "practice": [
+          {
+            "question": "Does unity require everyone to be the same?",
+            "answer": "No — अलग रहते हुए सहयोग कर सकते हैं।"
+          },
+          {
+            "question": "Give one example of diversity.",
+            "answer": "Languages — भारत में कई भाषाएँ बोली जाती हैं।"
+          },
+          {
+            "question": "Can culture change through travel?",
+            "answer": "Yes — लोग विचार और सामान साझा करते हैं।"
+          },
+          {
+            "question": "What should we do with different beliefs?",
+            "answer": "Respect them — अलग विश्वास की वजह से किसी को कम न समझें।"
+          },
+          {
+            "question": "Why avoid stereotypes?",
+            "answer": "People within groups differ — हर व्यक्ति अलग अनुभव रखता है।"
+          },
+          {
+            "question": "One shared classroom value?",
+            "answer": "Cooperation — मिलकर काम करना विविधता के साथ संभव है।"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-6-Social Science-Exploring Society: India and Beyond-Economic Activities Around Us",
+    "key": "g06-auto-ss-14",
+    "grade": 6,
+    "subject": "Social Science",
+    "chapter": "Economic Activities Around Us",
+    "topic": "Economic Activities Around Us",
+    "targetSeconds": 420,
+    "story": {
+      "title": "Economic Activities Around Us",
+      "scenes": [
+        {
+          "title": "Economic activity",
+          "points": [
+            "Producing, distributing and exchanging goods or services"
+          ],
+          "narration": "आर्थिक गतिविधियों में आय या लेनदेन से जुड़ा सामान बनाना, सेवा देना और वितरण करना शामिल है। किसान फसल उगाता है, दुकान उसे बेच सकती है और ट्रांसपोर्ट सामान पहुंचाता है। ये गतिविधियाँ जुड़ी होती हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "economy",
+            "main": "Economic activity",
+            "detail": "Producing, distributing and exchanging goods or services"
+          },
+          "pictures": [
+            "economy",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Producing, distributing and exchanging goods or services"
+        },
+        {
+          "title": "Primary activities",
+          "points": [
+            "Farming, fishing, forestry, mining"
+          ],
+          "narration": "प्राइमरी सेक्टर में प्राकृतिक संसाधनों से सीधे चीजें मिलने या उत्पादन का काम होता है। खेती, मत्स्य पालन और खनन उदाहरण हैं। संसाधनों का जिम्मेदारी से उपयोग करना पर्यावरण के लिए जरूरी है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "economy",
+            "main": "Primary activities",
+            "detail": "Farming, fishing, forestry, mining"
+          },
+          "pictures": [
+            "economy",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Farming, fishing, forestry, mining"
+        },
+        {
+          "title": "Secondary activities",
+          "points": [
+            "Manufacturing and construction"
+          ],
+          "narration": "सेकेंडरी सेक्टर में कच्चे माल को बदलकर नया सामान बनाते हैं। कपास से कपड़ा या लकड़ी से फर्नीचर बनाना उदाहरण है। निर्माण का काम भी इसमें हो सकता है। इसमें औजार, श्रम और ऊर्जा की जरूरत होती है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "economy",
+            "main": "Secondary activities",
+            "detail": "Manufacturing and construction"
+          },
+          "pictures": [
+            "economy",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Manufacturing and construction"
+        },
+        {
+          "title": "Tertiary activities",
+          "points": [
+            "Transport, education, health, trade"
+          ],
+          "narration": "टर्शरी सेक्टर में सेवाएँ दी जाती हैं। शिक्षक पढ़ाता है, ड्राइवर सामान या यात्री पहुंचाता है और दुकान बिक्री की सुविधा देती है। सेवाएँ जरूरी नहीं कि वस्तु बनाएं, लेकिन आर्थिक गतिविधि में बड़ी भूमिका रखती हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "economy",
+            "main": "Tertiary activities",
+            "detail": "Transport, education, health, trade"
+          },
+          "pictures": [
+            "economy",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Transport, education, health, trade"
+        },
+        {
+          "title": "A product's journey",
+          "points": [
+            "Cotton → cloth → shop"
+          ],
+          "narration": "कपास खेत में उगती है। फैक्ट्री उसे धागे और कपड़े में बदल सकती है। ट्रांसपोर्ट कपड़ा दुकान तक ले जाता है। किसान, फैक्ट्री और सेवा देने वाले अलग सेक्टर से जुड़े हैं। एक उत्पाद कई लोगों के काम का परिणाम है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "economy",
+            "main": "A product's journey",
+            "detail": "Cotton → cloth → shop"
+          },
+          "pictures": [
+            "economy",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Cotton → cloth → shop"
+        },
+        {
+          "title": "Interdependence",
+          "points": [
+            "All three sectors depend on each other"
+          ],
+          "narration": "अगर परिवहन रुक जाए तो फैक्ट्री को कच्चा माल और दुकान को तैयार सामान मिलने में समस्या हो सकती है। अगर फसल खराब हो तो निर्माण और व्यापार पर असर पड़ सकता है। इसलिए तीनों सेक्टर एक दूसरे से जुड़े हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "economy",
+            "main": "Interdependence",
+            "detail": "All three sectors depend on each other"
+          },
+          "pictures": [
+            "economy",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "All three sectors depend on each other"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "Primary"
+          ],
+          "narration": "प्राकृतिक संसाधन से सीधे उत्पादन।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "economy",
+            "main": "Primary",
+            "detail": "Growing crops: sector?"
+          },
+          "pictures": [
+            "economy",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Primary",
+          "exercise": {
+            "prompt": "Growing crops: sector?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Primary",
+            "answerHindi": "प्राकृतिक संसाधन से सीधे उत्पादन।"
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "Secondary"
+          ],
+          "narration": "कच्चे माल को तैयार वस्तु में बदलना।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "economy",
+            "main": "Secondary",
+            "detail": "Making furniture: sector?"
+          },
+          "pictures": [
+            "economy",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Secondary",
+          "exercise": {
+            "prompt": "Making furniture: sector?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Secondary",
+            "answerHindi": "कच्चे माल को तैयार वस्तु में बदलना।"
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "Tertiary"
+          ],
+          "narration": "यह परिवहन सेवा है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "economy",
+            "main": "Tertiary",
+            "detail": "Bus transport: sector?"
+          },
+          "pictures": [
+            "economy",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Tertiary",
+          "exercise": {
+            "prompt": "Bus transport: sector?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Tertiary",
+            "answerHindi": "यह परिवहन सेवा है।"
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "Manufacturing"
+          ],
+          "narration": "कपास बदलकर कपड़ा बनता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "economy",
+            "main": "Manufacturing",
+            "detail": "Cotton to cloth: activity?"
+          },
+          "pictures": [
+            "economy",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Manufacturing",
+          "exercise": {
+            "prompt": "Cotton to cloth: activity?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Manufacturing",
+            "answerHindi": "कपास बदलकर कपड़ा बनता है।"
+          }
+        },
+        {
+          "title": "Practice 5",
+          "points": [
+            "Tertiary"
+          ],
+          "narration": "वितरण और व्यापार सेवा।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "economy",
+            "main": "Tertiary",
+            "detail": "Shop selling goods: sector?"
+          },
+          "pictures": [
+            "economy",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Tertiary",
+          "exercise": {
+            "prompt": "Shop selling goods: sector?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Tertiary",
+            "answerHindi": "वितरण और व्यापार सेवा।"
+          }
+        },
+        {
+          "title": "Practice 6",
+          "points": [
+            "They exchange materials and services"
+          ],
+          "narration": "अलग काम एक दूसरे पर निर्भर हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "economy",
+            "main": "They exchange materials and services",
+            "detail": "Why are sectors interdependent?"
+          },
+          "pictures": [
+            "economy",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "They exchange materials and services",
+          "exercise": {
+            "prompt": "Why are sectors interdependent?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "They exchange materials and services",
+            "answerHindi": "अलग काम एक दूसरे पर निर्भर हैं।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "Original NOVA Class 6 Social Science lesson with concepts, examples and guided practice.",
+        "sections": [
+          {
+            "title": "Economic activity",
+            "body": "Producing, distributing and exchanging goods or services\nआर्थिक गतिविधियों में आय या लेनदेन से जुड़ा सामान बनाना, सेवा देना और वितरण करना शामिल है। किसान फसल उगाता है, दुकान उसे बेच सकती है और ट्रांसपोर्ट सामान पहुंचाता है। ये गतिविधियाँ जुड़ी होती हैं।"
+          },
+          {
+            "title": "Primary activities",
+            "body": "Farming, fishing, forestry, mining\nप्राइमरी सेक्टर में प्राकृतिक संसाधनों से सीधे चीजें मिलने या उत्पादन का काम होता है। खेती, मत्स्य पालन और खनन उदाहरण हैं। संसाधनों का जिम्मेदारी से उपयोग करना पर्यावरण के लिए जरूरी है।"
+          },
+          {
+            "title": "Secondary activities",
+            "body": "Manufacturing and construction\nसेकेंडरी सेक्टर में कच्चे माल को बदलकर नया सामान बनाते हैं। कपास से कपड़ा या लकड़ी से फर्नीचर बनाना उदाहरण है। निर्माण का काम भी इसमें हो सकता है। इसमें औजार, श्रम और ऊर्जा की जरूरत होती है।"
+          },
+          {
+            "title": "Tertiary activities",
+            "body": "Transport, education, health, trade\nटर्शरी सेक्टर में सेवाएँ दी जाती हैं। शिक्षक पढ़ाता है, ड्राइवर सामान या यात्री पहुंचाता है और दुकान बिक्री की सुविधा देती है। सेवाएँ जरूरी नहीं कि वस्तु बनाएं, लेकिन आर्थिक गतिविधि में बड़ी भूमिका रखती हैं।"
+          },
+          {
+            "title": "A product's journey",
+            "body": "Cotton → cloth → shop\nकपास खेत में उगती है। फैक्ट्री उसे धागे और कपड़े में बदल सकती है। ट्रांसपोर्ट कपड़ा दुकान तक ले जाता है। किसान, फैक्ट्री और सेवा देने वाले अलग सेक्टर से जुड़े हैं। एक उत्पाद कई लोगों के काम का परिणाम है।"
+          },
+          {
+            "title": "Interdependence",
+            "body": "All three sectors depend on each other\nअगर परिवहन रुक जाए तो फैक्ट्री को कच्चा माल और दुकान को तैयार सामान मिलने में समस्या हो सकती है। अगर फसल खराब हो तो निर्माण और व्यापार पर असर पड़ सकता है। इसलिए तीनों सेक्टर एक दूसरे से जुड़े हैं।"
+          }
+        ],
+        "practice": [
+          {
+            "question": "Growing crops: sector?",
+            "answer": "Primary — प्राकृतिक संसाधन से सीधे उत्पादन।"
+          },
+          {
+            "question": "Making furniture: sector?",
+            "answer": "Secondary — कच्चे माल को तैयार वस्तु में बदलना।"
+          },
+          {
+            "question": "Bus transport: sector?",
+            "answer": "Tertiary — यह परिवहन सेवा है।"
+          },
+          {
+            "question": "Cotton to cloth: activity?",
+            "answer": "Manufacturing — कपास बदलकर कपड़ा बनता है।"
+          },
+          {
+            "question": "Shop selling goods: sector?",
+            "answer": "Tertiary — वितरण और व्यापार सेवा।"
+          },
+          {
+            "question": "Why are sectors interdependent?",
+            "answer": "They exchange materials and services — अलग काम एक दूसरे पर निर्भर हैं।"
+          }
+        ]
+      }
+    }
   }
 ]

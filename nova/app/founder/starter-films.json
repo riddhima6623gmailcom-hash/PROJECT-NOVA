@@ -2054,5 +2054,95 @@
         "sha256": "e5e976759d199e3d5cf8784853fcafd4c16fa4e34196388c2d007a7e54d856ef"
       }
     ]
+  },
+  "class6-Mathematics-Perimeter and Area": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 269.0,
+    "bytes": 2281590,
+    "sha256": "5f98b3b4bd56bc7696219a8755b0b908deeb2b4037c431f6d812152699dd5b6c",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-06/film-00.part",
+        "bytes": 1572864,
+        "sha256": "9c892f8a24bba5db292e9e439a0f70358bff0ae3c7a26c0969f389b39a8e2faa"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-06/film-01.part",
+        "bytes": 708726,
+        "sha256": "bba6129ddbaf64f3ec24b381f39b989de79c3c0f60d81c28658dba9235744976"
+      }
+    ]
+  },
+  "NCERT/CBSE::6::Mathematics::fractions::part6": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 250.867,
+    "bytes": 2011530,
+    "sha256": "71255cdb0ff148c1b82a0647a1cd54ee7760370d0ef457a7d08bade02f2b2f44",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-12/film-00.part",
+        "bytes": 1572864,
+        "sha256": "368291f2eea5a20970e7acbdafe4508f0239fa9dbcf6ac2c8de5d23486b143ff"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-12/film-01.part",
+        "bytes": 438666,
+        "sha256": "496dd9e4a98fcc6f11d280d100992e2b36e42a71a407e4f0aa47504beab081b2"
+      }
+    ]
+  },
+  "class6-Social Science-Oceans and Continents": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 272.6,
+    "bytes": 2593554,
+    "sha256": "ef4b8cf42f9b35182f3d83019b80ae906d669bfabd5b19f3924fc5147d2291bd",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-02/film-00.part",
+        "bytes": 1572864,
+        "sha256": "0476469ed4d9e2e0d17b3e62dade69754f27c1347a19482bc7c87401a663d858"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-02/film-01.part",
+        "bytes": 1020690,
+        "sha256": "cb0d6a5fb8221addc3dc78d2e962aa60130fda790765fca7d21d37f0c505dcd2"
+      }
+    ]
+  },
+  "nova-6-Social Science-Exploring Society: India and Beyond-Unity in Diversity, or ‘Many in the One’": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 264.0,
+    "bytes": 2352080,
+    "sha256": "b7e803e091610660aff5b49c8b41d5b73afe2d7e1a143c0e5b02a641d9c64635",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-08/film-00.part",
+        "bytes": 1572864,
+        "sha256": "2792871ae743b5a85a3537f41b6a8fe54e1f2705da8a2d069e41f25116296df8"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-08/film-01.part",
+        "bytes": 779216,
+        "sha256": "dde9b7339aeefee007bd8521fb7725964bb10c2b187026e44c65388cc73d892f"
+      }
+    ]
+  },
+  "nova-6-Social Science-Exploring Society: India and Beyond-Economic Activities Around Us": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 261.733333,
+    "bytes": 2320303,
+    "sha256": "f73af004074e7fafb4bf1b95ebb60f8d3aa982f01866b1c52384ba2ad8779a0f",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-14/film-00.part",
+        "bytes": 1572864,
+        "sha256": "620beb0d6aff71272e2d9f57457303a4c3718086b0e7948a0d1242fcfbbb78c8"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-14/film-01.part",
+        "bytes": 747439,
+        "sha256": "38799133d4e80c9b317809d7a81479bd2eb76baa062ab2abfd9808072ccf6d49"
+      }
+    ]
   }
 }
