@@ -4111,5 +4111,146 @@
         "sha256": "de784688fb5866ca7daf487a42d037c489df98541b7febc25e1a11e70126a30f"
       }
     ]
+  },
+  "nova-3-Mathematics-Maths Mela-Time Goes On": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 661.733333,
+    "bytes": 7490105,
+    "sha256": "329c6a875821791a12be6c771e13b79281b3e2c612d1fe0b55220dc2bf17b2ae",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-043/film-00.part",
+        "bytes": 1572864,
+        "sha256": "ab4071352db63cab4b0e358e45b0ddc43c65d2337ec07cdbec4897d14bef6784"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-043/film-01.part",
+        "bytes": 1572864,
+        "sha256": "5405449fbe670b310c1aeceee86e48b48d1f87cf6e10611117db9e1db60385fa"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-043/film-02.part",
+        "bytes": 1572864,
+        "sha256": "fcd11cdb9dd1b6c14681633f06280107093f32654056f9f0b6b20531af1f4e09"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-043/film-03.part",
+        "bytes": 1572864,
+        "sha256": "b4b69b9ea6f3c0ce00ab3e0ca8167b7ce02d2b41a6e6f30ea28b890d53cedc27"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-043/film-04.part",
+        "bytes": 1198649,
+        "sha256": "8141fb2f21bd3ae293dd4bdebb1592f593b27f811520d949cc5fc789ee12e968"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-सीखो": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 316.267,
+    "bytes": 2509911,
+    "sha256": "34ef420507d425c63f751e9b4b35ce94e9dfc11a2775b5e19a0af89525718e2d",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-013/film-00.part",
+        "bytes": 1572864,
+        "sha256": "fd80e068672dc526ccdc082e98fe01ce2d65cd29bed81103351d8bcfe02a07b0"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-013/film-01.part",
+        "bytes": 937047,
+        "sha256": "335eac4bc77360adbc8b5e28019b67423c01c9bd8c09f7c18c47b37d53658fed"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-भारत": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 309.8,
+    "bytes": 2420020,
+    "sha256": "9e35dc0213fa3ca192332e1170567507fb866f11c3dd13f2dab037a0c0219f8c",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-027/film-00.part",
+        "bytes": 1572864,
+        "sha256": "1dbdf4f82b18edc5a9b3c69a87b9baf16e11d711a19ad199bd3a96036bcdd28e"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-027/film-01.part",
+        "bytes": 847156,
+        "sha256": "cf36ca8c082822cd8e598c821f0236aba3a1e800b8bfbabeccd5fe0f5cc324d0"
+      }
+    ]
+  },
+  "nova-3-EVS-Our Wondrous World-Making Things": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 315.067,
+    "bytes": 2536162,
+    "sha256": "40d53637f2e0cde35b7206d9141c95fa9d64b1b7797895762a8f2870cf4d930e",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-055/film-00.part",
+        "bytes": 1572864,
+        "sha256": "08df6a048ca39bfa9bf308b72992b1d1d42d777ae88310f885ac609d48fbfd95"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-055/film-01.part",
+        "bytes": 963298,
+        "sha256": "4228823c6a5b3618e3c34e554752e9880ade76e2ea5cdd0a03a4b1d1b8f6844a"
+      }
+    ]
+  },
+  "nova-3-Hindi-भाषा कौशल-अनुच्छेद लेखन": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 320.333333,
+    "bytes": 2552994,
+    "sha256": "c2a589a2bbb3785e33cb44c5da59e416a6a12c57b07b590f80ae0563771188a9",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-069/film-00.part",
+        "bytes": 1572864,
+        "sha256": "b7e2d747c0b0f392d5ab99c0981eac74ec3ea9a4ed84fdf7ac44269d5e9fcfb5"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-069/film-01.part",
+        "bytes": 980130,
+        "sha256": "71e21fadfb9475f229c96ef1b840ea3195b36c56216957225210572db2a17f5d"
+      }
+    ]
+  },
+  "nova-3-Physical Education-NOVA enrichment-Fitness and wellbeing": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 327.667,
+    "bytes": 2889139,
+    "sha256": "3975414559a2e02d04248c40187ffe39670ab12b28ccd360bc436f78af5bc856",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-083/film-00.part",
+        "bytes": 1572864,
+        "sha256": "6807a067da95352ec66658882c2bde2c9f88b870c1ab65053ac2bd344e3b5a56"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-083/film-01.part",
+        "bytes": 1316275,
+        "sha256": "e72a0553e90620f26293180b7576f61add21405c60fef4fee28a1695f44f3ac7"
+      }
+    ]
+  },
+  "grammar-gu-03-07": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 308.2,
+    "bytes": 2427754,
+    "sha256": "af1a722891f4cfa861c404e3d04366218af8f2caf318d6d3534a06678ab713da",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-097/film-00.part",
+        "bytes": 1572864,
+        "sha256": "5a7cf19f4a7f98d8e99329e5d857d6aa5a8c293251e16d8561819f5f4b914645"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-097/film-01.part",
+        "bytes": 854890,
+        "sha256": "329d31a96c39fc0a2ec7ef4171d4ba5068fe20a6aa35df4fafaea952f69bea07"
+      }
+    ]
   }
 }
