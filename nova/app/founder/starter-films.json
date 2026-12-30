@@ -2594,5 +2594,129 @@
         "sha256": "38799133d4e80c9b317809d7a81479bd2eb76baa062ab2abfd9808072ccf6d49"
       }
     ]
+  },
+  "nova-6-Hindi-Malhar-जलाते चलो (कविता)": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 226.067,
+    "bytes": 1653841,
+    "sha256": "c5b3af8eefc0de65ee4c13529dda26d683ce9a46e018a399881752f34fca1197",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-007/film-00.part",
+        "bytes": 1572864,
+        "sha256": "826135e45f1b6d1cbac28fbf9668263fbd8f00f07c9900eb45053f93319c050b"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-007/film-01.part",
+        "bytes": 80977,
+        "sha256": "cabf18bb10b74c282bcc8d087fa5de146063381c556085ec47af6e0af65f5b5e"
+      }
+    ]
+  },
+  "nova-6-Sanskrit-Deepakam-अहं च त्वं च": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 209.867,
+    "bytes": 1409009,
+    "sha256": "439e3e7ae3c45e218b024d8612c6608157154607a5fc4b4c462fa219394216af",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-017/film-00.part",
+        "bytes": 1409009,
+        "sha256": "439e3e7ae3c45e218b024d8612c6608157154607a5fc4b4c462fa219394216af"
+      }
+    ]
+  },
+  "nova-6-Sanskrit-Deepakam-आलस्यं हि मनुष्याणां शरीरस्थः महान् रिपुः": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 220.467,
+    "bytes": 1594840,
+    "sha256": "5bcdfcf47a88642ac6fe13366785a18f1efe1faf262d22035fd806aac1a1ecae",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-027/film-00.part",
+        "bytes": 1572864,
+        "sha256": "1467df72a03772d9f738e4af9b2a46efd93d6696ad074ef5611bf01a7573e493"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-027/film-01.part",
+        "bytes": 21976,
+        "sha256": "46e26e56e8e0298b995d4ab8498586c69ed330515f0a50cdbdffae44609c3ca5"
+      }
+    ]
+  },
+  "class6-Gujarati-વાંચન અને સમજ": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 208.933333,
+    "bytes": 1427760,
+    "sha256": "270f018ff794fd07e21fc13bcbfddba6b9d80382da6b87713bb7c86c0d86cd7e",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-037/film-00.part",
+        "bytes": 1427760,
+        "sha256": "270f018ff794fd07e21fc13bcbfddba6b9d80382da6b87713bb7c86c0d86cd7e"
+      }
+    ]
+  },
+  "grammar-sa-06-04": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 211.667,
+    "bytes": 1430587,
+    "sha256": "4899100fa4c60bddf60e5ac1158dd457c8c0c5013294960446b7084c12e9fd1b",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-047/film-00.part",
+        "bytes": 1430587,
+        "sha256": "4899100fa4c60bddf60e5ac1158dd457c8c0c5013294960446b7084c12e9fd1b"
+      }
+    ]
+  },
+  "nova-6-Art Education-NOVA enrichment-Patterns and design": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 264.4,
+    "bytes": 2136323,
+    "sha256": "90e4ef73f54531285c8469d313917d5b31251cd70d55a69afa7fc491802b30a1",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-057/film-00.part",
+        "bytes": 1572864,
+        "sha256": "eb0d02965290e2bbc78f9ca9fb8bb4067277b9afde6aac526ba27a0d19473e78"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-057/film-01.part",
+        "bytes": 563459,
+        "sha256": "dcec022f0a975b7a4a47c592bc88c9b9dba8b0240939f6d4c3bb34a36ff60dab"
+      }
+    ]
+  },
+  "class6-Hindi-अनुच्छेद लेखन": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 207.867,
+    "bytes": 1400038,
+    "sha256": "43ea38df99769424e7ce3d7e33da8f500afb50a25c0e258599c03da6ba863dc4",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-067/film-00.part",
+        "bytes": 1400038,
+        "sha256": "43ea38df99769424e7ce3d7e33da8f500afb50a25c0e258599c03da6ba863dc4"
+      }
+    ]
+  },
+  "class6-Social Science-Local Government": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 268.733333,
+    "bytes": 2430298,
+    "sha256": "e224380bed241f39b67e5a24850201349817884c99fb05660aeb004efecc9705",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-087/film-00.part",
+        "bytes": 1572864,
+        "sha256": "a181b8307e949f18a42149c610ba7bc800378e536fc3b71637ee09ef88e98cdd"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-087/film-01.part",
+        "bytes": 857434,
+        "sha256": "5bbc284f4ea77612ffcfbc7d69ab52c94afe8e719899e9c97d786777cc9db3ef"
+      }
+    ]
   }
 }
