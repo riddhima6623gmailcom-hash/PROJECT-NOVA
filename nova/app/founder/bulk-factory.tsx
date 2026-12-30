@@ -12,10 +12,12 @@ import { type Row,type Story,type Draft,type VoiceMode,type RenderMode,voiceByte
 import { notesFor,notesHtml,englishRevisionNotes } from './study-notes';
 import SubjectNotes from './subject-notes';
 import {generateVideoDraft,openVideoDraftSession,openProviderVideoSession,checkScriptProvider,pronounceableStory,videoPrompt,type VideoDraftSession} from './video-prompt';
-import {pendingSubjectVideos,subjectVideoRows,videoAlreadySaved,runSubjectVideoQueue,QueueBlocked,type QueueItem} from './subject-video-queue';
+import {subjectVideoRows,videoAlreadySaved,runSubjectVideoQueue,QueueBlocked,type QueueItem} from './subject-video-queue';
 import {subjectIndex,subjectLabel} from '../components/syllabus-index';
 import SyllabusBrowser from '../components/syllabus-browser';
 const SPACE_ID='class6-Science-Beyond Earth';
+const AH_REV='mithi-v2-ahana-class6-expanded-v2';
+function newerPrepared(row:Row,d?:Draft){const film=readyFilms[row.id];return !!(d?.video&&!d.published&&film?.revision===AH_REV&&d.filmSha256!==film.sha256);}
 const field='w-full p-3 rounded-xl bg-[#211638] border border-violet-400/40 text-white';
 const btn='bg-violet-700 rounded-xl px-4 py-3 font-bold disabled:opacity-40';
 const seeds=catalog.storyboards as Record<string,{story:Story}>;
@@ -27,6 +29,7 @@ function download(name:string,blob:Blob){const u=URL.createObjectURL(blob);const
 function auth(token:string){if(!api||!key)throw Error('Existing Supabase configuration missing.');return {apikey:key,Authorization:'Bearer '+token};}
 export default function BulkFactory({token}:{token:string}){
   const [rows,setRows]=useState<Row[]>(initial),[grade,G]=useState(6),[subject,S]=useState('All subjects'),[chosen,C]=useState<string[]>([]),[drafts,D]=useState<Record<string,Draft>>({}),[busy,B]=useState(false),[ready,R]=useState(false),[status,N]=useState(''),[current,U]=useState<Row|null>(null),[preview,P]=useState(''),[free,F]=useState(false),[voiceMode,VM]=useState<VoiceMode>('indic'),[voicePreview,VP]=useState(''),[topic,T]=useState(''),[newSubject,NS]=useState('Mathematics'),[stream,ST]=useState('All streams'),[query,Q]=useState(''),[readyOnly,RO]=useState(false),[renderMode,RM]=useState<RenderMode>('fast'),[length,L]=useState<LessonLength>('full');
+  const [unpublishResult,UnpublishResult]=useState('');
   const [librarySubject,LS]=useState(''),[importNotes,IN]=useState(''),[importId,II]=useState('');
   const [subjectRunning,SubjectRunning]=useState(false),[queueItems,QueueItems]=useState<Record<string,QueueItem>>({}),[queueSummary,QueueSummary]=useState('');
   const queueCanvas=useRef<HTMLCanvasElement>(null);
@@ -41,7 +44,7 @@ export default function BulkFactory({token}:{token:string}){
   const finished=rows.filter(r=>r.grade===grade&&!!drafts[r.id]?.video).length;
   const subjectOptions=subjectIndex(rows,grade);
   const subjectRows=subjectVideoRows(rows,grade,librarySubject);
-  const subjectPending=pendingSubjectVideos(subjectRows,drafts);
+  const subjectPending=subjectRows.filter(row=>!videoAlreadySaved(drafts[row.id])||newerPrepared(row,drafts[row.id]));
   const savedInSubject=subjectRows.length-subjectPending.length;
   const queueTotal=Object.keys(queueItems).length;
   const queueCompleted=Object.values(queueItems).filter(item=>['saved','skipped','failed'].includes(item.stage)).length;
@@ -65,7 +68,7 @@ export default function BulkFactory({token}:{token:string}){
     const film=readyFilms[row.id],story=originalScripts[row.id]||readyPack(row);
     if(!film||!story||running.current||busy)return;
     const existing=drafts[row.id];
-    if(existing?.video&&(existing.filmSha256===film.sha256||row.id===SPACE_ID&&existing.voiceRevision==='hinglish-v3')&&existing.voiceMode==='indic'){view(row);return;}
+    if(existing?.video&&(existing.filmSha256===film.sha256||row.id===SPACE_ID&&film.revision!==AH_REV&&existing.voiceRevision==='hinglish-v3')&&existing.voiceMode==='indic'){view(row);return;}
     if(existing?.published){view(row);N('Published lesson preserved. Unpublish in production catalog before replacing. You can still download the completed MP4.');return;}
     if(existing?.video&&!window.confirm('Open new full-length version? Previous local video will be retained as a backup.'))return;
     U(row);running.current=true;stop.current=false;B(true);P('');
@@ -151,7 +154,7 @@ export default function BulkFactory({token}:{token:string}){
   async function startSubjectVideos(preparedOnly=false){
     if(busy||running.current||!ready||!librarySubject)return;
     // Save existing complete films before initializing the device model for missing scripts.
-    const work=pendingSubjectVideos(subjectVideoRows(rows,grade,librarySubject),drafts).filter(row=>!preparedOnly||!!readyFilms[row.id]).sort((a,b)=>Number(!!readyFilms[b.id])-Number(!!readyFilms[a.id]));
+    const work=subjectVideoRows(rows,grade,librarySubject).filter(row=>!videoAlreadySaved(drafts[row.id])||newerPrepared(row,drafts[row.id])).filter(row=>!preparedOnly||!!readyFilms[row.id]).sort((a,b)=>Number(!!readyFilms[b.id])-Number(!!readyFilms[a.id]));
     if(!work.length){QueueSummary(preparedOnly?'No more prepared videos are available yet. Saved videos are ready for review.':'All videos for this subject are already saved. Review and publish them below.');return;}
     const board=queueCanvas.current;
     if(!board){QueueSummary('Video renderer is not ready. Reload the page and try again.');return;}
@@ -169,13 +172,14 @@ export default function BulkFactory({token}:{token:string}){
           note('Checking saved content…');
           U(row);P('');
           const latest=await getLocal<Draft>(rowKey(row))||drafts[row.id];
-          if(videoAlreadySaved(latest)){if(latest)D(old=>({...old,[row.id]:latest}));return 'skipped';}
+          if(videoAlreadySaved(latest)&&!newerPrepared(row,latest)){if(latest)D(old=>({...old,[row.id]:latest}));return 'skipped';}
           const film=readyFilms[row.id],prepared=originalScripts[row.id]||readyPack(row);
           if(film&&prepared){
             try{const video=await loadFilm(film,note,stopped);
               if(stopped())throw Error('Queue paused.');
+              if(latest?.video)await putLocal('backup:'+row.id+':'+Date.now(),latest);
               await save(row,{story:prepared,video,voiceMode:'indic',durationSeconds:film.durationSeconds,filmSha256:film.sha256});P(URL.createObjectURL(video));return 'saved';
-            }catch(e){if(stopped()||preparedOnly)throw e;note('Prepared film unavailable; generating from its lesson instead.');}
+            }catch(e){if(stopped()||preparedOnly||newerPrepared(row,latest))throw e;note('Prepared film unavailable; generating from its lesson instead.');}
           }
           if(stopped())throw Error('Queue paused.');
           if(preparedOnly)throw Error('Prepared video could not be loaded. No AI requests were sent.');
@@ -246,6 +250,7 @@ export default function BulkFactory({token}:{token:string}){
   }
   async function publish(row:Row,draft:Draft){
     if(!draft.approved||!draft.video||busy)return;
+    if(newerPrepared(row,draft)){N('A new voice or longer version is ready. Watch & review it before publishing.');return;}
     B(true);N('Publishing approved video…');
     const path=encodeURIComponent(row.id).replace(/%/g,'_').slice(0,150)+'-'+crypto.randomUUID()+ (draft.video.type.includes('mp4')?'.mp4':'.webm');
     try{
@@ -276,8 +281,40 @@ export default function BulkFactory({token}:{token:string}){
       await save(row,{...draft,published:false});N(cleaned?'Unpublished. Local lesson retained.':'Student listing removed. Storage cleanup needs review.');
     }catch(e){N(String(e));}finally{B(false);}
   }
+  async function unpublishClass6EnglishScience(){
+    if(busy||!ready||!window.confirm('Unpublish ALL currently published Class 6 English and Science lessons? The listings will be removed from the student page. Video files and a local backup of listing metadata will be retained. Other classes and subjects will not be touched.'))return;
+    B(true);UnpublishResult('Checking the published library…');
+    try{
+      const headers=auth(token);
+      const endpoint=api+'/rest/v1/nova_published_videos?grade=eq.6&subject=in.(English,Science)';
+      const lookup=await fetch(endpoint+'&select=*',{headers});
+      if(!lookup.ok)throw Error('Could not read the published library. Sign in again with your authorized founder account.');
+      const records=await lookup.json() as {lesson_id:string;object_path:string}[];
+      if(!Array.isArray(records))throw Error('Invalid library response.');
+      // Retain the full listing metadata and every existing media object; no storage delete.
+      if(records.length)await putLocal('unpublished-library:class6-en-sci:'+Date.now(),records);
+      if(records.length){
+        const result=await fetch(endpoint,{method:'DELETE',headers:{...headers,Prefer:'return=representation'}});
+        if(!result.ok)throw Error('Unpublish request denied. No video files were deleted.');
+        const removed=await result.json() as {lesson_id:string}[];
+        if(!Array.isArray(removed)||removed.length!==records.length)throw Error('Some listings may remain. Refresh and retry; backups are preserved.');
+      }
+      const verify=await fetch(endpoint+'&select=lesson_id',{headers});
+      if(!verify.ok||((await verify.json()) as unknown[]).length!==0)throw Error('Could not confirm all target listings were removed.');
+      for(const row of rows.filter(r=>r.grade===6&&['English','Science'].includes(r.subject))){
+        const local=await getLocal<Draft>(rowKey(row))||drafts[row.id];
+        if(local?.published||local?.approved){
+          await putLocal('backup:'+row.id+':'+Date.now(),local);
+          await save(row,{...local,published:false,approved:false});
+        }
+      }
+      UnpublishResult(records.length+' Class 6 English/Science listings unpublished. Old video files retained; new versions can be reviewed and published.');
+      N('Student library updated. Other subjects and grades unchanged.');
+    }catch(e){UnpublishResult(String(e));N(String(e));}finally{B(false);}
+  }
   return <section className="rounded-2xl border border-cyan-400/40 bg-[#171a32] p-4 space-y-4">
     <h2 className="text-2xl font-bold text-cyan-200">NOVA Founder Video Studio</h2>
+    <div className="rounded-xl border border-violet-400/40 bg-[#211638] p-4 space-y-2"><h3 className="font-bold">Class 6 · Improved voice & full Maths</h3><p className="text-sm text-slate-300">{rows.filter(r=>r.grade===6&&readyFilms[r.id]?.revision===AH_REV).length} / 58 upgraded videos ready. Use Save ready videos or Watch &amp; review; previous drafts are retained as backups.</p><button type="button" className={btn} disabled={busy||!ready} onClick={()=>void unpublishClass6EnglishScience()}>Unpublish Class 6 English &amp; Science</button>{unpublishResult&&<p role="status" className="text-sm text-cyan-200">{unpublishResult}</p>}</div>
     <p>Classes 1–12 · {rows.length} catalog entries · {Object.keys(drafts).length} ready scripts on this device.</p>
     <p className="text-sm text-slate-300">NCERT/CBSE 2026–27 core books and common senior electives, plus NOVA enrichment. Check prescribed books/electives before approval. Start creates an original narrated video on this device. Aim for about 10 minutes; actual runtime is shown after rendering. Verify the chapter against the textbook before publishing. The first local-model download may require 1–2 GB and a compatible desktop browser.</p>
     <section aria-label="Subject video generator" className="rounded-3xl border border-violet-300/40 bg-gradient-to-br from-[#30215e] via-[#221c45] to-[#173549] p-5 sm:p-6 space-y-4 shadow-xl">
@@ -294,7 +331,7 @@ export default function BulkFactory({token}:{token:string}){
       {subjectRunning&&<div className="space-y-2"><p className="text-sm text-emerald-100" role="status" aria-live="polite">{status}</p><progress className="w-full h-2 accent-violet-300" max={queueTotal||1} value={queueCompleted} aria-label="Subject video queue progress"/><p className="text-sm text-violet-200">{queueCompleted} of {queueTotal} queue items processed</p><button className="rounded-xl border border-violet-300/50 px-4 py-2 font-bold" onClick={()=>{stop.current=true;N('Pausing after current operation…');}}>Pause queue</button></div>}
       <canvas ref={queueCanvas} width={1280} height={720} className={subjectRunning?'block w-full rounded-xl bg-[#101827]':'hidden'} aria-label="Generating video overview preview"/>
       {queueSummary&&<p className="rounded-xl bg-[#110e29]/60 p-3 text-sm text-violet-100" role="status">{queueSummary}</p>}
-      {librarySubject&&<details open={subjectRunning||!!queueSummary}><summary className="cursor-pointer font-semibold">Chapter videos &amp; progress</summary><div className="mt-2 max-h-80 overflow-auto space-y-2">{subjectRows.map(row=>{const d=drafts[row.id],item=queueItems[row.id];const label=d?.published?'Published':d?.video?'Saved · review':item?.stage==='generating'?'Generating…':item?.stage==='failed'?'Needs retry':readyFilms[row.id]?'Prepared film · ready to save':'Pending';return <article key={row.id} className="rounded-xl bg-[#110e29]/60 px-3 py-3"><div className="flex flex-wrap items-center justify-between gap-2"><div className="min-w-0"><p className="font-bold break-words">{row.topic}</p><p className="text-xs text-violet-200">{label}{d?.durationSeconds!==undefined?' · '+durationLabel(d.durationSeconds):''}</p></div>{d?.video&&<button className="rounded-lg bg-violet-700 px-3 py-2 text-sm font-bold disabled:opacity-40" disabled={busy} onClick={()=>reviewSubjectVideo(row)}>Review video</button>}</div>{item?.detail&&<p className="mt-1 text-xs text-amber-200 break-words">{item.detail}</p>}</article>;})}</div></details>}
+      {librarySubject&&<details open={subjectRunning||!!queueSummary}><summary className="cursor-pointer font-semibold">Chapter videos &amp; progress</summary><div className="mt-2 max-h-80 overflow-auto space-y-2">{subjectRows.map(row=>{const d=drafts[row.id],item=queueItems[row.id];const label=d?.published?'Published':newerPrepared(row,d)?'New version ready · review':d?.video?'Saved · review':item?.stage==='generating'?'Generating…':item?.stage==='failed'?'Needs retry':readyFilms[row.id]?'Prepared film · ready to save':'Pending';return <article key={row.id} className="rounded-xl bg-[#110e29]/60 px-3 py-3"><div className="flex flex-wrap items-center justify-between gap-2"><div className="min-w-0"><p className="font-bold break-words">{row.topic}</p><p className="text-xs text-violet-200">{label}{d?.durationSeconds!==undefined?' · '+durationLabel(d.durationSeconds):''}</p></div>{d?.video&&<button className="rounded-lg bg-violet-700 px-3 py-2 text-sm font-bold disabled:opacity-40" disabled={busy} onClick={()=>reviewSubjectVideo(row)}>Review video</button>}</div>{item?.detail&&<p className="mt-1 text-xs text-amber-200 break-words">{item.detail}</p>}</article>;})}</div></details>}
     </section>
     <section className="rounded-2xl border border-emerald-300/40 bg-[#142c36] p-4 space-y-3">
       <h3 className="text-xl font-bold text-emerald-200">Class-wise syllabus &amp; videos</h3>
