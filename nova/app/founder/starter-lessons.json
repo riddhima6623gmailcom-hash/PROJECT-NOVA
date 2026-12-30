@@ -73243,5 +73243,2778 @@
         ]
       }
     }
+  },
+  {
+    "id": "nova-3-Mathematics-Maths Mela-Fun at Class Party!",
+    "grade": 3,
+    "subject": "Mathematics",
+    "book": "Maths Mela",
+    "chapter": "Fun at Class Party!",
+    "topic": "Fun at Class Party!",
+    "key": "g03-class3-040",
+    "targetSeconds": 660,
+    "story": {
+      "title": "Fun at Class Party!",
+      "scenes": [
+        {
+          "title": "Method 1: Equal groups",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "2 groups of 3 objects. How many?",
+            "detail": "6"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "2 groups of 3 objects. How many?",
+            "6"
+          ],
+          "visualExample": "6",
+          "narration": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। २ बराबर समूह हैं। हर समूह में ३ वस्तुएँ हैं। ३ को २ बार जोड़ना गुणा है। कुल ६ है। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 1.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "2 groups of 3 objects. How many?",
+            "detail": "6"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "2 groups of 3 objects. How many?",
+            "6"
+          ],
+          "visualExample": "6",
+          "narration": "२ बराबर समूह हैं। हर समूह में ३ वस्तुएँ हैं। ३ को २ बार जोड़ना गुणा है। कुल ६ है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 1.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "3 groups of 4 objects. How many?",
+            "detail": "12"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "3 groups of 4 objects. How many?",
+            "12"
+          ],
+          "visualExample": "12",
+          "narration": "३ बराबर समूह हैं। हर समूह में ४ वस्तुएँ हैं। ४ को ३ बार जोड़ना गुणा है। कुल १२ है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 1.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "4 groups of 5 objects. How many?",
+            "detail": "20"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "4 groups of 5 objects. How many?",
+            "20"
+          ],
+          "visualExample": "20",
+          "narration": "४ बराबर समूह हैं। हर समूह में ५ वस्तुएँ हैं। ५ को ४ बार जोड़ना गुणा है। कुल २० है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "4 groups of 5 objects. How many?",
+            "answer": "20",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "४ बराबर समूह हैं। हर समूह में ५ वस्तुएँ हैं। ५ को ४ बार जोड़ना गुणा है। कुल २० है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 1.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "5 groups of 6 objects. How many?",
+            "detail": "30"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "5 groups of 6 objects. How many?",
+            "30"
+          ],
+          "visualExample": "30",
+          "narration": "५ बराबर समूह हैं। हर समूह में ६ वस्तुएँ हैं। ६ को ५ बार जोड़ना गुणा है। कुल ३० है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "5 groups of 6 objects. How many?",
+            "answer": "30",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "५ बराबर समूह हैं। हर समूह में ६ वस्तुएँ हैं। ६ को ५ बार जोड़ना गुणा है। कुल ३० है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 2: Fair sharing",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "12 objects shared equally among 3 children. Each?",
+            "detail": "4"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "12 objects shared equally among 3 children. Each?",
+            "4"
+          ],
+          "visualExample": "4",
+          "narration": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। कुल १२ वस्तुएँ हैं और ३ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ४ वस्तुएँ और कुछ भी बचा नहीं है। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 2.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "12 objects shared equally among 3 children. Each?",
+            "detail": "4"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "12 objects shared equally among 3 children. Each?",
+            "4"
+          ],
+          "visualExample": "4",
+          "narration": "कुल १२ वस्तुएँ हैं और ३ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ४ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 2.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "20 objects shared equally among 4 children. Each?",
+            "detail": "5"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "20 objects shared equally among 4 children. Each?",
+            "5"
+          ],
+          "visualExample": "5",
+          "narration": "कुल २० वस्तुएँ हैं और ४ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ५ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 2.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "30 objects shared equally among 5 children. Each?",
+            "detail": "6"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "30 objects shared equally among 5 children. Each?",
+            "6"
+          ],
+          "visualExample": "6",
+          "narration": "कुल ३० वस्तुएँ हैं और ५ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ६ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "30 objects shared equally among 5 children. Each?",
+            "answer": "6",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "कुल ३० वस्तुएँ हैं और ५ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ६ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 2.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "42 objects shared equally among 6 children. Each?",
+            "detail": "7"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "42 objects shared equally among 6 children. Each?",
+            "7"
+          ],
+          "visualExample": "7",
+          "narration": "कुल ४२ वस्तुएँ हैं और ६ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ७ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "42 objects shared equally among 6 children. Each?",
+            "answer": "7",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "कुल ४२ वस्तुएँ हैं और ६ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ७ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 3: Equal groups",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "4 groups of 5 objects. How many?",
+            "detail": "20"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "4 groups of 5 objects. How many?",
+            "20"
+          ],
+          "visualExample": "20",
+          "narration": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। ४ बराबर समूह हैं। हर समूह में ५ वस्तुएँ हैं। ५ को ४ बार जोड़ना गुणा है। कुल २० है। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 3.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "4 groups of 5 objects. How many?",
+            "detail": "20"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "4 groups of 5 objects. How many?",
+            "20"
+          ],
+          "visualExample": "20",
+          "narration": "४ बराबर समूह हैं। हर समूह में ५ वस्तुएँ हैं। ५ को ४ बार जोड़ना गुणा है। कुल २० है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 3.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "5 groups of 6 objects. How many?",
+            "detail": "30"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "5 groups of 6 objects. How many?",
+            "30"
+          ],
+          "visualExample": "30",
+          "narration": "५ बराबर समूह हैं। हर समूह में ६ वस्तुएँ हैं। ६ को ५ बार जोड़ना गुणा है। कुल ३० है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 3.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "6 groups of 7 objects. How many?",
+            "detail": "42"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "6 groups of 7 objects. How many?",
+            "42"
+          ],
+          "visualExample": "42",
+          "narration": "६ बराबर समूह हैं। हर समूह में ७ वस्तुएँ हैं। ७ को ६ बार जोड़ना गुणा है। कुल ४२ है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "6 groups of 7 objects. How many?",
+            "answer": "42",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "६ बराबर समूह हैं। हर समूह में ७ वस्तुएँ हैं। ७ को ६ बार जोड़ना गुणा है। कुल ४२ है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 3.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "7 groups of 8 objects. How many?",
+            "detail": "56"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "7 groups of 8 objects. How many?",
+            "56"
+          ],
+          "visualExample": "56",
+          "narration": "७ बराबर समूह हैं। हर समूह में ८ वस्तुएँ हैं। ८ को ७ बार जोड़ना गुणा है। कुल ५६ है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "7 groups of 8 objects. How many?",
+            "answer": "56",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "७ बराबर समूह हैं। हर समूह में ८ वस्तुएँ हैं। ८ को ७ बार जोड़ना गुणा है। कुल ५६ है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 4: Fair sharing",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "12 objects shared equally among 2 children. Each?",
+            "detail": "6"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "12 objects shared equally among 2 children. Each?",
+            "6"
+          ],
+          "visualExample": "6",
+          "narration": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। कुल १२ वस्तुएँ हैं और २ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ६ वस्तुएँ और कुछ भी बचा नहीं है। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 4.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "12 objects shared equally among 2 children. Each?",
+            "detail": "6"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "12 objects shared equally among 2 children. Each?",
+            "6"
+          ],
+          "visualExample": "6",
+          "narration": "कुल १२ वस्तुएँ हैं और २ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ६ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 4.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "21 objects shared equally among 3 children. Each?",
+            "detail": "7"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "21 objects shared equally among 3 children. Each?",
+            "7"
+          ],
+          "visualExample": "7",
+          "narration": "कुल २१ वस्तुएँ हैं और ३ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ७ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 4.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "32 objects shared equally among 4 children. Each?",
+            "detail": "8"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "32 objects shared equally among 4 children. Each?",
+            "8"
+          ],
+          "visualExample": "8",
+          "narration": "कुल ३२ वस्तुएँ हैं और ४ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ८ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "32 objects shared equally among 4 children. Each?",
+            "answer": "8",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "कुल ३२ वस्तुएँ हैं और ४ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ८ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 4.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "45 objects shared equally among 5 children. Each?",
+            "detail": "9"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "45 objects shared equally among 5 children. Each?",
+            "9"
+          ],
+          "visualExample": "9",
+          "narration": "कुल ४५ वस्तुएँ हैं और ५ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ९ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "45 objects shared equally among 5 children. Each?",
+            "answer": "9",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "कुल ४५ वस्तुएँ हैं और ५ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ९ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 5: Equal groups",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "3 groups of 3 objects. How many?",
+            "detail": "9"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "3 groups of 3 objects. How many?",
+            "9"
+          ],
+          "visualExample": "9",
+          "narration": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। ३ बराबर समूह हैं। हर समूह में ३ वस्तुएँ हैं। ३ को ३ बार जोड़ना गुणा है। कुल ९ है। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 5.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "3 groups of 3 objects. How many?",
+            "detail": "9"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "3 groups of 3 objects. How many?",
+            "9"
+          ],
+          "visualExample": "9",
+          "narration": "३ बराबर समूह हैं। हर समूह में ३ वस्तुएँ हैं। ३ को ३ बार जोड़ना गुणा है। कुल ९ है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 5.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "4 groups of 4 objects. How many?",
+            "detail": "16"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "4 groups of 4 objects. How many?",
+            "16"
+          ],
+          "visualExample": "16",
+          "narration": "४ बराबर समूह हैं। हर समूह में ४ वस्तुएँ हैं। ४ को ४ बार जोड़ना गुणा है। कुल १६ है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 5.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "5 groups of 5 objects. How many?",
+            "detail": "25"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "5 groups of 5 objects. How many?",
+            "25"
+          ],
+          "visualExample": "25",
+          "narration": "५ बराबर समूह हैं। हर समूह में ५ वस्तुएँ हैं। ५ को ५ बार जोड़ना गुणा है। कुल २५ है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "5 groups of 5 objects. How many?",
+            "answer": "25",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "५ बराबर समूह हैं। हर समूह में ५ वस्तुएँ हैं। ५ को ५ बार जोड़ना गुणा है। कुल २५ है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 5.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "6 groups of 6 objects. How many?",
+            "detail": "36"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "6 groups of 6 objects. How many?",
+            "36"
+          ],
+          "visualExample": "36",
+          "narration": "६ बराबर समूह हैं। हर समूह में ६ वस्तुएँ हैं। ६ को ६ बार जोड़ना गुणा है। कुल ३६ है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "6 groups of 6 objects. How many?",
+            "answer": "36",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "६ बराबर समूह हैं। हर समूह में ६ वस्तुएँ हैं। ६ को ६ बार जोड़ना गुणा है। कुल ३६ है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 6: Fair sharing",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "16 objects shared equally among 4 children. Each?",
+            "detail": "4"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "16 objects shared equally among 4 children. Each?",
+            "4"
+          ],
+          "visualExample": "4",
+          "narration": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। कुल १६ वस्तुएँ हैं और ४ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ४ वस्तुएँ और कुछ भी बचा नहीं है। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 6.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "16 objects shared equally among 4 children. Each?",
+            "detail": "4"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "16 objects shared equally among 4 children. Each?",
+            "4"
+          ],
+          "visualExample": "4",
+          "narration": "कुल १६ वस्तुएँ हैं और ४ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ४ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 6.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "25 objects shared equally among 5 children. Each?",
+            "detail": "5"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "25 objects shared equally among 5 children. Each?",
+            "5"
+          ],
+          "visualExample": "5",
+          "narration": "कुल २५ वस्तुएँ हैं और ५ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ५ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 6.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "36 objects shared equally among 6 children. Each?",
+            "detail": "6"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "36 objects shared equally among 6 children. Each?",
+            "6"
+          ],
+          "visualExample": "6",
+          "narration": "कुल ३६ वस्तुएँ हैं और ६ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ६ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "36 objects shared equally among 6 children. Each?",
+            "answer": "6",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "कुल ३६ वस्तुएँ हैं और ६ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ६ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 6.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "49 objects shared equally among 7 children. Each?",
+            "detail": "7"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "49 objects shared equally among 7 children. Each?",
+            "7"
+          ],
+          "visualExample": "7",
+          "narration": "कुल ४९ वस्तुएँ हैं और ७ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ७ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "49 objects shared equally among 7 children. Each?",
+            "answer": "7",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "कुल ४९ वस्तुएँ हैं और ७ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ७ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं।",
+        "sections": [
+          {
+            "title": "1. Equal groups",
+            "body": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं।"
+          },
+          {
+            "title": "2. Fair sharing",
+            "body": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं।"
+          },
+          {
+            "title": "3. Equal groups",
+            "body": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं।"
+          },
+          {
+            "title": "4. Fair sharing",
+            "body": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं।"
+          },
+          {
+            "title": "5. Equal groups",
+            "body": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं।"
+          },
+          {
+            "title": "6. Fair sharing",
+            "body": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं।"
+          }
+        ],
+        "practice": [
+          {
+            "question": "4 groups of 5 objects. How many?",
+            "answer": "20"
+          },
+          {
+            "question": "5 groups of 6 objects. How many?",
+            "answer": "30"
+          },
+          {
+            "question": "30 objects shared equally among 5 children. Each?",
+            "answer": "6"
+          },
+          {
+            "question": "42 objects shared equally among 6 children. Each?",
+            "answer": "7"
+          },
+          {
+            "question": "6 groups of 7 objects. How many?",
+            "answer": "42"
+          },
+          {
+            "question": "7 groups of 8 objects. How many?",
+            "answer": "56"
+          },
+          {
+            "question": "32 objects shared equally among 4 children. Each?",
+            "answer": "8"
+          },
+          {
+            "question": "45 objects shared equally among 5 children. Each?",
+            "answer": "9"
+          },
+          {
+            "question": "5 groups of 5 objects. How many?",
+            "answer": "25"
+          },
+          {
+            "question": "6 groups of 6 objects. How many?",
+            "answer": "36"
+          },
+          {
+            "question": "36 objects shared equally among 6 children. Each?",
+            "answer": "6"
+          },
+          {
+            "question": "49 objects shared equally among 7 children. Each?",
+            "answer": "7"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-English-Santoor-Night",
+    "grade": 3,
+    "subject": "English",
+    "book": "Santoor",
+    "chapter": "Night",
+    "topic": "Night",
+    "key": "g03-class3-010",
+    "targetSeconds": 330,
+    "story": {
+      "title": "Night",
+      "scenes": [
+        {
+          "title": "Night sky",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "space-stars",
+            "main": "Night sky",
+            "detail": "What shines in the night sky?"
+          },
+          "pictures": [
+            "space-stars",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Night sky",
+            "What shines in the night sky?"
+          ],
+          "visualExample": "What shines in the night sky?",
+          "narration": "रात में मून और स्टार्स दिखाई दे सकते हैं। रात का वातावरण दिन से अलग लगता है। कविता में कौन सी चीजें शांत या चमकती दिखाई देती हैं, खोजो।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "space-stars",
+            "main": "What shines in the night sky?",
+            "detail": "Moon and stars"
+          },
+          "pictures": [
+            "space-stars",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "What shines in the night sky?",
+            "Moon and stars"
+          ],
+          "visualExample": "Moon and stars",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। रात में मून और स्टार्स दिखाई दे सकते हैं। रात का वातावरण दिन से अलग लगता है। कविता में कौन सी चीजें शांत या चमकती दिखाई देती हैं, खोजो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Night words",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "poem",
+            "main": "Night words",
+            "detail": "Which rhymes with night?"
+          },
+          "pictures": [
+            "poem",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Night words",
+            "Which rhymes with night?"
+          ],
+          "visualExample": "Which rhymes with night?",
+          "narration": "नाइट का अर्थ रात, डार्क का अर्थ अँधेरा और ब्राइट का अर्थ चमकीला। लाइट और नाइट की ध्वनि भी मिलती है।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "poem",
+            "main": "Which rhymes with night?",
+            "detail": "Light"
+          },
+          "pictures": [
+            "poem",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which rhymes with night?",
+            "Light"
+          ],
+          "visualExample": "Light",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। नाइट का अर्थ रात, डार्क का अर्थ अँधेरा और ब्राइट का अर्थ चमकीला। लाइट और नाइट की ध्वनि भी मिलती है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Describe a scene",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Describe a scene",
+            "detail": "Opposite of dark?"
+          },
+          "pictures": [
+            "book",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Describe a scene",
+            "Opposite of dark?"
+          ],
+          "visualExample": "Opposite of dark?",
+          "narration": "एक अपना वाक्य बनाओ, द मून इज ब्राइट। आकाश को कभी दूरबीन से सूरज की ओर देखकर न देखो। रात के वर्णन में रंग और ध्वनि के शब्द चुनो।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Opposite of dark?",
+            "detail": "Bright"
+          },
+          "pictures": [
+            "book",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Opposite of dark?",
+            "Bright"
+          ],
+          "visualExample": "Bright",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। एक अपना वाक्य बनाओ, द मून इज ब्राइट। आकाश को कभी दूरबीन से सूरज की ओर देखकर न देखो। रात के वर्णन में रंग और ध्वनि के शब्द चुनो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "space-stars",
+            "main": "Night sky",
+            "detail": "Moon and stars"
+          },
+          "pictures": [
+            "space-stars",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Night sky",
+            "Moon and stars"
+          ],
+          "visualExample": "Moon and stars",
+          "narration": "रात में मून और स्टार्स दिखाई दे सकते हैं। रात का वातावरण दिन से अलग लगता है। कविता में कौन सी चीजें शांत या चमकती दिखाई देती हैं, खोजो।",
+          "exercise": {
+            "prompt": "What shines in the night sky?",
+            "answer": "Moon and stars",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। रात में मून और स्टार्स दिखाई दे सकते हैं। रात का वातावरण दिन से अलग लगता है। कविता में कौन सी चीजें शांत या चमकती दिखाई देती हैं, खोजो।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "space-stars",
+            "main": "Night sky",
+            "detail": "Moon and stars"
+          },
+          "pictures": [
+            "space-stars",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Night sky",
+            "Moon and stars"
+          ],
+          "visualExample": "Moon and stars",
+          "narration": "रात में मून और स्टार्स दिखाई दे सकते हैं। रात का वातावरण दिन से अलग लगता है। कविता में कौन सी चीजें शांत या चमकती दिखाई देती हैं, खोजो।",
+          "exercise": {
+            "prompt": "What shines in the night sky? Choose: Moon and stars / Light",
+            "answer": "Moon and stars",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। रात में मून और स्टार्स दिखाई दे सकते हैं। रात का वातावरण दिन से अलग लगता है। कविता में कौन सी चीजें शांत या चमकती दिखाई देती हैं, खोजो।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "poem",
+            "main": "Night words",
+            "detail": "Light"
+          },
+          "pictures": [
+            "poem",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Night words",
+            "Light"
+          ],
+          "visualExample": "Light",
+          "narration": "नाइट का अर्थ रात, डार्क का अर्थ अँधेरा और ब्राइट का अर्थ चमकीला। लाइट और नाइट की ध्वनि भी मिलती है।",
+          "exercise": {
+            "prompt": "Which rhymes with night?",
+            "answer": "Light",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। नाइट का अर्थ रात, डार्क का अर्थ अँधेरा और ब्राइट का अर्थ चमकीला। लाइट और नाइट की ध्वनि भी मिलती है।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "poem",
+            "main": "Night words",
+            "detail": "Light"
+          },
+          "pictures": [
+            "poem",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Night words",
+            "Light"
+          ],
+          "visualExample": "Light",
+          "narration": "नाइट का अर्थ रात, डार्क का अर्थ अँधेरा और ब्राइट का अर्थ चमकीला। लाइट और नाइट की ध्वनि भी मिलती है।",
+          "exercise": {
+            "prompt": "Which rhymes with night? Choose: Light / Bright",
+            "answer": "Light",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। नाइट का अर्थ रात, डार्क का अर्थ अँधेरा और ब्राइट का अर्थ चमकीला। लाइट और नाइट की ध्वनि भी मिलती है।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Describe a scene",
+            "detail": "Bright"
+          },
+          "pictures": [
+            "book",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Describe a scene",
+            "Bright"
+          ],
+          "visualExample": "Bright",
+          "narration": "एक अपना वाक्य बनाओ, द मून इज ब्राइट। आकाश को कभी दूरबीन से सूरज की ओर देखकर न देखो। रात के वर्णन में रंग और ध्वनि के शब्द चुनो।",
+          "exercise": {
+            "prompt": "Opposite of dark?",
+            "answer": "Bright",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। एक अपना वाक्य बनाओ, द मून इज ब्राइट। आकाश को कभी दूरबीन से सूरज की ओर देखकर न देखो। रात के वर्णन में रंग और ध्वनि के शब्द चुनो।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "Describe a scene",
+            "detail": "Bright"
+          },
+          "pictures": [
+            "book",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Describe a scene",
+            "Bright"
+          ],
+          "visualExample": "Bright",
+          "narration": "एक अपना वाक्य बनाओ, द मून इज ब्राइट। आकाश को कभी दूरबीन से सूरज की ओर देखकर न देखो। रात के वर्णन में रंग और ध्वनि के शब्द चुनो।",
+          "exercise": {
+            "prompt": "Opposite of dark? Choose: Bright / Moon and stars",
+            "answer": "Bright",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। एक अपना वाक्य बनाओ, द मून इज ब्राइट। आकाश को कभी दूरबीन से सूरज की ओर देखकर न देखो। रात के वर्णन में रंग और ध्वनि के शब्द चुनो।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "रात में मून और स्टार्स दिखाई दे सकते हैं। रात का वातावरण दिन से अलग लगता है। कविता में कौन सी चीजें शांत या चमकती दिखाई देती हैं, खोजो। What shines in the night sky? Moon and stars नाइट का अर्थ रात, डार्क का अर्थ अँधेरा और ब्राइट का अर्थ चमकीला। लाइट और नाइट की ध्वनि भी मिलती है। Which rhymes with night? Light एक अपना वाक्य बनाओ, द मून इज ब्राइट। आकाश को कभी दूरबीन से सूरज की ओर देखकर न देखो। रात के वर्णन में रंग और ध्वनि के शब्द चुनो। Opposite of dark? Bright",
+        "sections": [
+          {
+            "title": "Night sky",
+            "body": "रात में मून और स्टार्स दिखाई दे सकते हैं। रात का वातावरण दिन से अलग लगता है। कविता में कौन सी चीजें शांत या चमकती दिखाई देती हैं, खोजो। What shines in the night sky? Moon and stars"
+          },
+          {
+            "title": "Night words",
+            "body": "नाइट का अर्थ रात, डार्क का अर्थ अँधेरा और ब्राइट का अर्थ चमकीला। लाइट और नाइट की ध्वनि भी मिलती है। Which rhymes with night? Light"
+          },
+          {
+            "title": "Describe a scene",
+            "body": "एक अपना वाक्य बनाओ, द मून इज ब्राइट। आकाश को कभी दूरबीन से सूरज की ओर देखकर न देखो। रात के वर्णन में रंग और ध्वनि के शब्द चुनो। Opposite of dark? Bright"
+          }
+        ],
+        "practice": [
+          {
+            "question": "What shines in the night sky?",
+            "answer": "Moon and stars"
+          },
+          {
+            "question": "What shines in the night sky? Choose: Moon and stars / Light",
+            "answer": "Moon and stars"
+          },
+          {
+            "question": "Which rhymes with night?",
+            "answer": "Light"
+          },
+          {
+            "question": "Which rhymes with night? Choose: Light / Bright",
+            "answer": "Light"
+          },
+          {
+            "question": "Opposite of dark?",
+            "answer": "Bright"
+          },
+          {
+            "question": "Opposite of dark? Choose: Bright / Moon and stars",
+            "answer": "Bright"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-Hindi-Veena-अपना-अपना काम",
+    "grade": 3,
+    "subject": "Hindi",
+    "book": "Veena",
+    "chapter": "अपना-अपना काम",
+    "topic": "अपना-अपना काम",
+    "key": "g03-class3-024",
+    "targetSeconds": 330,
+    "story": {
+      "title": "अपना-अपना काम",
+      "scenes": [
+        {
+          "title": "काम का सम्मान",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "community",
+            "main": "काम का सम्मान",
+            "detail": "क्या सभी काम महत्वपूर्ण हैं?"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "काम का सम्मान",
+            "क्या सभी काम महत्वपूर्ण हैं?"
+          ],
+          "visualExample": "क्या सभी काम महत्वपूर्ण हैं?",
+          "narration": "घर, स्कूल और आसपास अलग लोग कई जरूरी काम करते हैं। हर काम का अपना महत्व है और मदद को सम्मान देना चाहिए।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "community",
+            "main": "क्या सभी काम महत्वपूर्ण हैं?",
+            "detail": "हाँ"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "क्या सभी काम महत्वपूर्ण हैं?",
+            "हाँ"
+          ],
+          "visualExample": "हाँ",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। घर, स्कूल और आसपास अलग लोग कई जरूरी काम करते हैं। हर काम का अपना महत्व है और मदद को सम्मान देना चाहिए। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "जिम्मेदारी",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "work",
+            "main": "जिम्मेदारी",
+            "detail": "अपना सामान संभालना क्या है?"
+          },
+          "pictures": [
+            "work",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "जिम्मेदारी",
+            "अपना सामान संभालना क्या है?"
+          ],
+          "visualExample": "अपना सामान संभालना क्या है?",
+          "narration": "अपनी किताबें संभालना और इस्तेमाल की हुई चीज जगह पर रखना हमारा काम हो सकता है। दूसरों से सहायता मांगना भी ठीक है।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "work",
+            "main": "अपना सामान संभालना क्या है?",
+            "detail": "जिम्मेदारी"
+          },
+          "pictures": [
+            "work",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "अपना सामान संभालना क्या है?",
+            "जिम्मेदारी"
+          ],
+          "visualExample": "जिम्मेदारी",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। अपनी किताबें संभालना और इस्तेमाल की हुई चीज जगह पर रखना हमारा काम हो सकता है। दूसरों से सहायता मांगना भी ठीक है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "काम वाले शब्द",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "काम वाले शब्द",
+            "detail": "पढ़ाना किस प्रकार का शब्द है?"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "काम वाले शब्द",
+            "पढ़ाना किस प्रकार का शब्द है?"
+          ],
+          "visualExample": "पढ़ाना किस प्रकार का शब्द है?",
+          "narration": "पढ़ना, बनाना, साफ करना और सिखाना क्रिया के उदाहरण हैं। वाक्य में कौन क्या करता है, पहचानो।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "पढ़ाना किस प्रकार का शब्द है?",
+            "detail": "क्रिया"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "पढ़ाना किस प्रकार का शब्द है?",
+            "क्रिया"
+          ],
+          "visualExample": "क्रिया",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। पढ़ना, बनाना, साफ करना और सिखाना क्रिया के उदाहरण हैं। वाक्य में कौन क्या करता है, पहचानो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "community",
+            "main": "काम का सम्मान",
+            "detail": "हाँ"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "काम का सम्मान",
+            "हाँ"
+          ],
+          "visualExample": "हाँ",
+          "narration": "घर, स्कूल और आसपास अलग लोग कई जरूरी काम करते हैं। हर काम का अपना महत्व है और मदद को सम्मान देना चाहिए।",
+          "exercise": {
+            "prompt": "क्या सभी काम महत्वपूर्ण हैं?",
+            "answer": "हाँ",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। घर, स्कूल और आसपास अलग लोग कई जरूरी काम करते हैं। हर काम का अपना महत्व है और मदद को सम्मान देना चाहिए।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "community",
+            "main": "काम का सम्मान",
+            "detail": "हाँ"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "काम का सम्मान",
+            "हाँ"
+          ],
+          "visualExample": "हाँ",
+          "narration": "घर, स्कूल और आसपास अलग लोग कई जरूरी काम करते हैं। हर काम का अपना महत्व है और मदद को सम्मान देना चाहिए।",
+          "exercise": {
+            "prompt": "क्या सभी काम महत्वपूर्ण हैं? Choose: हाँ / जिम्मेदारी",
+            "answer": "हाँ",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। घर, स्कूल और आसपास अलग लोग कई जरूरी काम करते हैं। हर काम का अपना महत्व है और मदद को सम्मान देना चाहिए।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "work",
+            "main": "जिम्मेदारी",
+            "detail": "जिम्मेदारी"
+          },
+          "pictures": [
+            "work",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "जिम्मेदारी",
+            "जिम्मेदारी"
+          ],
+          "visualExample": "जिम्मेदारी",
+          "narration": "अपनी किताबें संभालना और इस्तेमाल की हुई चीज जगह पर रखना हमारा काम हो सकता है। दूसरों से सहायता मांगना भी ठीक है।",
+          "exercise": {
+            "prompt": "अपना सामान संभालना क्या है?",
+            "answer": "जिम्मेदारी",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। अपनी किताबें संभालना और इस्तेमाल की हुई चीज जगह पर रखना हमारा काम हो सकता है। दूसरों से सहायता मांगना भी ठीक है।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "work",
+            "main": "जिम्मेदारी",
+            "detail": "जिम्मेदारी"
+          },
+          "pictures": [
+            "work",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "जिम्मेदारी",
+            "जिम्मेदारी"
+          ],
+          "visualExample": "जिम्मेदारी",
+          "narration": "अपनी किताबें संभालना और इस्तेमाल की हुई चीज जगह पर रखना हमारा काम हो सकता है। दूसरों से सहायता मांगना भी ठीक है।",
+          "exercise": {
+            "prompt": "अपना सामान संभालना क्या है? Choose: जिम्मेदारी / क्रिया",
+            "answer": "जिम्मेदारी",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। अपनी किताबें संभालना और इस्तेमाल की हुई चीज जगह पर रखना हमारा काम हो सकता है। दूसरों से सहायता मांगना भी ठीक है।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "काम वाले शब्द",
+            "detail": "क्रिया"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "काम वाले शब्द",
+            "क्रिया"
+          ],
+          "visualExample": "क्रिया",
+          "narration": "पढ़ना, बनाना, साफ करना और सिखाना क्रिया के उदाहरण हैं। वाक्य में कौन क्या करता है, पहचानो।",
+          "exercise": {
+            "prompt": "पढ़ाना किस प्रकार का शब्द है?",
+            "answer": "क्रिया",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। पढ़ना, बनाना, साफ करना और सिखाना क्रिया के उदाहरण हैं। वाक्य में कौन क्या करता है, पहचानो।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "काम वाले शब्द",
+            "detail": "क्रिया"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "काम वाले शब्द",
+            "क्रिया"
+          ],
+          "visualExample": "क्रिया",
+          "narration": "पढ़ना, बनाना, साफ करना और सिखाना क्रिया के उदाहरण हैं। वाक्य में कौन क्या करता है, पहचानो।",
+          "exercise": {
+            "prompt": "पढ़ाना किस प्रकार का शब्द है? Choose: क्रिया / हाँ",
+            "answer": "क्रिया",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। पढ़ना, बनाना, साफ करना और सिखाना क्रिया के उदाहरण हैं। वाक्य में कौन क्या करता है, पहचानो।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "घर, स्कूल और आसपास अलग लोग कई जरूरी काम करते हैं। हर काम का अपना महत्व है और मदद को सम्मान देना चाहिए। क्या सभी काम महत्वपूर्ण हैं? हाँ अपनी किताबें संभालना और इस्तेमाल की हुई चीज जगह पर रखना हमारा काम हो सकता है। दूसरों से सहायता मांगना भी ठीक है। अपना सामान संभालना क्या है? जिम्मेदारी पढ़ना, बनाना, साफ करना और सिखाना क्रिया के उदाहरण हैं। वाक्य में कौन क्या करता है, पहचानो। पढ़ाना किस प्रकार का शब्द है? क्रिया",
+        "sections": [
+          {
+            "title": "काम का सम्मान",
+            "body": "घर, स्कूल और आसपास अलग लोग कई जरूरी काम करते हैं। हर काम का अपना महत्व है और मदद को सम्मान देना चाहिए। क्या सभी काम महत्वपूर्ण हैं? हाँ"
+          },
+          {
+            "title": "जिम्मेदारी",
+            "body": "अपनी किताबें संभालना और इस्तेमाल की हुई चीज जगह पर रखना हमारा काम हो सकता है। दूसरों से सहायता मांगना भी ठीक है। अपना सामान संभालना क्या है? जिम्मेदारी"
+          },
+          {
+            "title": "काम वाले शब्द",
+            "body": "पढ़ना, बनाना, साफ करना और सिखाना क्रिया के उदाहरण हैं। वाक्य में कौन क्या करता है, पहचानो। पढ़ाना किस प्रकार का शब्द है? क्रिया"
+          }
+        ],
+        "practice": [
+          {
+            "question": "क्या सभी काम महत्वपूर्ण हैं?",
+            "answer": "हाँ"
+          },
+          {
+            "question": "क्या सभी काम महत्वपूर्ण हैं? Choose: हाँ / जिम्मेदारी",
+            "answer": "हाँ"
+          },
+          {
+            "question": "अपना सामान संभालना क्या है?",
+            "answer": "जिम्मेदारी"
+          },
+          {
+            "question": "अपना सामान संभालना क्या है? Choose: जिम्मेदारी / क्रिया",
+            "answer": "जिम्मेदारी"
+          },
+          {
+            "question": "पढ़ाना किस प्रकार का शब्द है?",
+            "answer": "क्रिया"
+          },
+          {
+            "question": "पढ़ाना किस प्रकार का शब्द है? Choose: क्रिया / हाँ",
+            "answer": "क्रिया"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-EVS-Our Wondrous World-Food We Eat",
+    "grade": 3,
+    "subject": "EVS",
+    "book": "Our Wondrous World",
+    "chapter": "Food We Eat",
+    "topic": "Food We Eat",
+    "key": "g03-class3-052",
+    "targetSeconds": 330,
+    "story": {
+      "title": "Food We Eat",
+      "scenes": [
+        {
+          "title": "Food variety",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Food variety",
+            "detail": "Why eat varied foods?"
+          },
+          "pictures": [
+            "food",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Food variety",
+            "Why eat varied foods?"
+          ],
+          "visualExample": "Why eat varied foods?",
+          "narration": "अलग अनाज, दाल, फल, सब्जियाँ और अन्य भोजन शरीर की अलग जरूरतों में मदद करते हैं। परिवार और संस्कृति के अनुसार भोजन भिन्न हो सकता है।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Why eat varied foods?",
+            "detail": "They provide different nutrients"
+          },
+          "pictures": [
+            "food",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Why eat varied foods?",
+            "They provide different nutrients"
+          ],
+          "visualExample": "They provide different nutrients",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। अलग अनाज, दाल, फल, सब्जियाँ और अन्य भोजन शरीर की अलग जरूरतों में मदद करते हैं। परिवार और संस्कृति के अनुसार भोजन भिन्न हो सकता है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Food gives energy",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nutrients",
+            "main": "Food gives energy",
+            "detail": "What does food provide?"
+          },
+          "pictures": [
+            "nutrients",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Food gives energy",
+            "What does food provide?"
+          ],
+          "visualExample": "What does food provide?",
+          "narration": "खाना शरीर को ऊर्जा, बढ़ने और कई काम करने में मदद करता है। भोजन के बारे में किसी को चिढ़ाना नहीं चाहिए।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nutrients",
+            "main": "What does food provide?",
+            "detail": "Energy and nutrients"
+          },
+          "pictures": [
+            "nutrients",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "What does food provide?",
+            "Energy and nutrients"
+          ],
+          "visualExample": "Energy and nutrients",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। खाना शरीर को ऊर्जा, बढ़ने और कई काम करने में मदद करता है। भोजन के बारे में किसी को चिढ़ाना नहीं चाहिए। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Food hygiene",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "label",
+            "main": "Food hygiene",
+            "detail": "What do we do before eating?"
+          },
+          "pictures": [
+            "label",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Food hygiene",
+            "What do we do before eating?"
+          ],
+          "visualExample": "What do we do before eating?",
+          "narration": "खाना खाने से पहले हाथ धोओ। सुरक्षित पानी पियो और खाने को साफ ढककर रखो। एलर्जी हो तो भरोसेमंद बड़े से पूछो।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "label",
+            "main": "What do we do before eating?",
+            "detail": "Wash hands"
+          },
+          "pictures": [
+            "label",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "What do we do before eating?",
+            "Wash hands"
+          ],
+          "visualExample": "Wash hands",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। खाना खाने से पहले हाथ धोओ। सुरक्षित पानी पियो और खाने को साफ ढककर रखो। एलर्जी हो तो भरोसेमंद बड़े से पूछो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Food variety",
+            "detail": "They provide different nutrients"
+          },
+          "pictures": [
+            "food",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Food variety",
+            "They provide different nutrients"
+          ],
+          "visualExample": "They provide different nutrients",
+          "narration": "अलग अनाज, दाल, फल, सब्जियाँ और अन्य भोजन शरीर की अलग जरूरतों में मदद करते हैं। परिवार और संस्कृति के अनुसार भोजन भिन्न हो सकता है।",
+          "exercise": {
+            "prompt": "Why eat varied foods?",
+            "answer": "They provide different nutrients",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। अलग अनाज, दाल, फल, सब्जियाँ और अन्य भोजन शरीर की अलग जरूरतों में मदद करते हैं। परिवार और संस्कृति के अनुसार भोजन भिन्न हो सकता है।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Food variety",
+            "detail": "They provide different nutrients"
+          },
+          "pictures": [
+            "food",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Food variety",
+            "They provide different nutrients"
+          ],
+          "visualExample": "They provide different nutrients",
+          "narration": "अलग अनाज, दाल, फल, सब्जियाँ और अन्य भोजन शरीर की अलग जरूरतों में मदद करते हैं। परिवार और संस्कृति के अनुसार भोजन भिन्न हो सकता है।",
+          "exercise": {
+            "prompt": "Why eat varied foods? Choose: They provide different nutrients / Energy and nutrients",
+            "answer": "They provide different nutrients",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। अलग अनाज, दाल, फल, सब्जियाँ और अन्य भोजन शरीर की अलग जरूरतों में मदद करते हैं। परिवार और संस्कृति के अनुसार भोजन भिन्न हो सकता है।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nutrients",
+            "main": "Food gives energy",
+            "detail": "Energy and nutrients"
+          },
+          "pictures": [
+            "nutrients",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Food gives energy",
+            "Energy and nutrients"
+          ],
+          "visualExample": "Energy and nutrients",
+          "narration": "खाना शरीर को ऊर्जा, बढ़ने और कई काम करने में मदद करता है। भोजन के बारे में किसी को चिढ़ाना नहीं चाहिए।",
+          "exercise": {
+            "prompt": "What does food provide?",
+            "answer": "Energy and nutrients",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। खाना शरीर को ऊर्जा, बढ़ने और कई काम करने में मदद करता है। भोजन के बारे में किसी को चिढ़ाना नहीं चाहिए।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nutrients",
+            "main": "Food gives energy",
+            "detail": "Energy and nutrients"
+          },
+          "pictures": [
+            "nutrients",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Food gives energy",
+            "Energy and nutrients"
+          ],
+          "visualExample": "Energy and nutrients",
+          "narration": "खाना शरीर को ऊर्जा, बढ़ने और कई काम करने में मदद करता है। भोजन के बारे में किसी को चिढ़ाना नहीं चाहिए।",
+          "exercise": {
+            "prompt": "What does food provide? Choose: Energy and nutrients / Wash hands",
+            "answer": "Energy and nutrients",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। खाना शरीर को ऊर्जा, बढ़ने और कई काम करने में मदद करता है। भोजन के बारे में किसी को चिढ़ाना नहीं चाहिए।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "label",
+            "main": "Food hygiene",
+            "detail": "Wash hands"
+          },
+          "pictures": [
+            "label",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Food hygiene",
+            "Wash hands"
+          ],
+          "visualExample": "Wash hands",
+          "narration": "खाना खाने से पहले हाथ धोओ। सुरक्षित पानी पियो और खाने को साफ ढककर रखो। एलर्जी हो तो भरोसेमंद बड़े से पूछो।",
+          "exercise": {
+            "prompt": "What do we do before eating?",
+            "answer": "Wash hands",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। खाना खाने से पहले हाथ धोओ। सुरक्षित पानी पियो और खाने को साफ ढककर रखो। एलर्जी हो तो भरोसेमंद बड़े से पूछो।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "label",
+            "main": "Food hygiene",
+            "detail": "Wash hands"
+          },
+          "pictures": [
+            "label",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Food hygiene",
+            "Wash hands"
+          ],
+          "visualExample": "Wash hands",
+          "narration": "खाना खाने से पहले हाथ धोओ। सुरक्षित पानी पियो और खाने को साफ ढककर रखो। एलर्जी हो तो भरोसेमंद बड़े से पूछो।",
+          "exercise": {
+            "prompt": "What do we do before eating? Choose: Wash hands / They provide different nutrients",
+            "answer": "Wash hands",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। खाना खाने से पहले हाथ धोओ। सुरक्षित पानी पियो और खाने को साफ ढककर रखो। एलर्जी हो तो भरोसेमंद बड़े से पूछो।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "अलग अनाज, दाल, फल, सब्जियाँ और अन्य भोजन शरीर की अलग जरूरतों में मदद करते हैं। परिवार और संस्कृति के अनुसार भोजन भिन्न हो सकता है। Why eat varied foods? They provide different nutrients खाना शरीर को ऊर्जा, बढ़ने और कई काम करने में मदद करता है। भोजन के बारे में किसी को चिढ़ाना नहीं चाहिए। What does food provide? Energy and nutrients खाना खाने से पहले हाथ धोओ। सुरक्षित पानी पियो और खाने को साफ ढककर रखो। एलर्जी हो तो भरोसेमंद बड़े से पूछो। What do we do before eating? Wash hands",
+        "sections": [
+          {
+            "title": "Food variety",
+            "body": "अलग अनाज, दाल, फल, सब्जियाँ और अन्य भोजन शरीर की अलग जरूरतों में मदद करते हैं। परिवार और संस्कृति के अनुसार भोजन भिन्न हो सकता है। Why eat varied foods? They provide different nutrients"
+          },
+          {
+            "title": "Food gives energy",
+            "body": "खाना शरीर को ऊर्जा, बढ़ने और कई काम करने में मदद करता है। भोजन के बारे में किसी को चिढ़ाना नहीं चाहिए। What does food provide? Energy and nutrients"
+          },
+          {
+            "title": "Food hygiene",
+            "body": "खाना खाने से पहले हाथ धोओ। सुरक्षित पानी पियो और खाने को साफ ढककर रखो। एलर्जी हो तो भरोसेमंद बड़े से पूछो। What do we do before eating? Wash hands"
+          }
+        ],
+        "practice": [
+          {
+            "question": "Why eat varied foods?",
+            "answer": "They provide different nutrients"
+          },
+          {
+            "question": "Why eat varied foods? Choose: They provide different nutrients / Energy and nutrients",
+            "answer": "They provide different nutrients"
+          },
+          {
+            "question": "What does food provide?",
+            "answer": "Energy and nutrients"
+          },
+          {
+            "question": "What does food provide? Choose: Energy and nutrients / Wash hands",
+            "answer": "Energy and nutrients"
+          },
+          {
+            "question": "What do we do before eating?",
+            "answer": "Wash hands"
+          },
+          {
+            "question": "What do we do before eating? Choose: Wash hands / They provide different nutrients",
+            "answer": "Wash hands"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-Hindi-भाषा कौशल-विशेषण और क्रिया",
+    "grade": 3,
+    "subject": "Hindi",
+    "book": "भाषा कौशल",
+    "chapter": "विशेषण और क्रिया",
+    "topic": "विशेषण और क्रिया",
+    "key": "g03-class3-066",
+    "targetSeconds": 330,
+    "story": {
+      "title": "विशेषण और क्रिया",
+      "scenes": [
+        {
+          "title": "विशेषण",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "विशेषण",
+            "detail": "लाल फूल में विशेषण?"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "विशेषण",
+            "लाल फूल में विशेषण?"
+          ],
+          "visualExample": "लाल फूल में विशेषण?",
+          "narration": "विशेषण किसी व्यक्ति, वस्तु या स्थान की खासियत बताता है। लाल फूल में लाल रंग का गुण बताता है।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "लाल फूल में विशेषण?",
+            "detail": "लाल"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "लाल फूल में विशेषण?",
+            "लाल"
+          ],
+          "visualExample": "लाल",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। विशेषण किसी व्यक्ति, वस्तु या स्थान की खासियत बताता है। लाल फूल में लाल रंग का गुण बताता है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "क्रिया",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "क्रिया",
+            "detail": "बच्चा दौड़ता है में क्रिया?"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "क्रिया",
+            "बच्चा दौड़ता है में क्रिया?"
+          ],
+          "visualExample": "बच्चा दौड़ता है में क्रिया?",
+          "narration": "काम या अवस्था बताने वाले शब्द क्रिया होते हैं। दौड़ना, पढ़ना, खाना और सोना क्रिया हैं।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "बच्चा दौड़ता है में क्रिया?",
+            "detail": "दौड़ता है"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "बच्चा दौड़ता है में क्रिया?",
+            "दौड़ता है"
+          ],
+          "visualExample": "दौड़ता है",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। काम या अवस्था बताने वाले शब्द क्रिया होते हैं। दौड़ना, पढ़ना, खाना और सोना क्रिया हैं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "गुण और काम",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "गुण और काम",
+            "detail": "हरी किस प्रकार का शब्द है?"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "गुण और काम",
+            "हरी किस प्रकार का शब्द है?"
+          ],
+          "visualExample": "हरी किस प्रकार का शब्द है?",
+          "narration": "हरी चिड़िया उड़ती है में हरी गुण है और उड़ती है काम। अपना वाक्य बनाकर दोनों प्रकार के शब्द पहचानो।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "हरी किस प्रकार का शब्द है?",
+            "detail": "विशेषण"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "हरी किस प्रकार का शब्द है?",
+            "विशेषण"
+          ],
+          "visualExample": "विशेषण",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। हरी चिड़िया उड़ती है में हरी गुण है और उड़ती है काम। अपना वाक्य बनाकर दोनों प्रकार के शब्द पहचानो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "विशेषण",
+            "detail": "लाल"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "विशेषण",
+            "लाल"
+          ],
+          "visualExample": "लाल",
+          "narration": "विशेषण किसी व्यक्ति, वस्तु या स्थान की खासियत बताता है। लाल फूल में लाल रंग का गुण बताता है।",
+          "exercise": {
+            "prompt": "लाल फूल में विशेषण?",
+            "answer": "लाल",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। विशेषण किसी व्यक्ति, वस्तु या स्थान की खासियत बताता है। लाल फूल में लाल रंग का गुण बताता है।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "विशेषण",
+            "detail": "लाल"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "विशेषण",
+            "लाल"
+          ],
+          "visualExample": "लाल",
+          "narration": "विशेषण किसी व्यक्ति, वस्तु या स्थान की खासियत बताता है। लाल फूल में लाल रंग का गुण बताता है।",
+          "exercise": {
+            "prompt": "लाल फूल में विशेषण? Choose: लाल / दौड़ता है",
+            "answer": "लाल",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। विशेषण किसी व्यक्ति, वस्तु या स्थान की खासियत बताता है। लाल फूल में लाल रंग का गुण बताता है।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "क्रिया",
+            "detail": "दौड़ता है"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "क्रिया",
+            "दौड़ता है"
+          ],
+          "visualExample": "दौड़ता है",
+          "narration": "काम या अवस्था बताने वाले शब्द क्रिया होते हैं। दौड़ना, पढ़ना, खाना और सोना क्रिया हैं।",
+          "exercise": {
+            "prompt": "बच्चा दौड़ता है में क्रिया?",
+            "answer": "दौड़ता है",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। काम या अवस्था बताने वाले शब्द क्रिया होते हैं। दौड़ना, पढ़ना, खाना और सोना क्रिया हैं।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "क्रिया",
+            "detail": "दौड़ता है"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "क्रिया",
+            "दौड़ता है"
+          ],
+          "visualExample": "दौड़ता है",
+          "narration": "काम या अवस्था बताने वाले शब्द क्रिया होते हैं। दौड़ना, पढ़ना, खाना और सोना क्रिया हैं।",
+          "exercise": {
+            "prompt": "बच्चा दौड़ता है में क्रिया? Choose: दौड़ता है / विशेषण",
+            "answer": "दौड़ता है",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। काम या अवस्था बताने वाले शब्द क्रिया होते हैं। दौड़ना, पढ़ना, खाना और सोना क्रिया हैं।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "गुण और काम",
+            "detail": "विशेषण"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "गुण और काम",
+            "विशेषण"
+          ],
+          "visualExample": "विशेषण",
+          "narration": "हरी चिड़िया उड़ती है में हरी गुण है और उड़ती है काम। अपना वाक्य बनाकर दोनों प्रकार के शब्द पहचानो।",
+          "exercise": {
+            "prompt": "हरी किस प्रकार का शब्द है?",
+            "answer": "विशेषण",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। हरी चिड़िया उड़ती है में हरी गुण है और उड़ती है काम। अपना वाक्य बनाकर दोनों प्रकार के शब्द पहचानो।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "compare",
+            "main": "गुण और काम",
+            "detail": "विशेषण"
+          },
+          "pictures": [
+            "compare",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "गुण और काम",
+            "विशेषण"
+          ],
+          "visualExample": "विशेषण",
+          "narration": "हरी चिड़िया उड़ती है में हरी गुण है और उड़ती है काम। अपना वाक्य बनाकर दोनों प्रकार के शब्द पहचानो।",
+          "exercise": {
+            "prompt": "हरी किस प्रकार का शब्द है? Choose: विशेषण / लाल",
+            "answer": "विशेषण",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। हरी चिड़िया उड़ती है में हरी गुण है और उड़ती है काम। अपना वाक्य बनाकर दोनों प्रकार के शब्द पहचानो।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "विशेषण किसी व्यक्ति, वस्तु या स्थान की खासियत बताता है। लाल फूल में लाल रंग का गुण बताता है। लाल फूल में विशेषण? लाल काम या अवस्था बताने वाले शब्द क्रिया होते हैं। दौड़ना, पढ़ना, खाना और सोना क्रिया हैं। बच्चा दौड़ता है में क्रिया? दौड़ता है हरी चिड़िया उड़ती है में हरी गुण है और उड़ती है काम। अपना वाक्य बनाकर दोनों प्रकार के शब्द पहचानो। हरी किस प्रकार का शब्द है? विशेषण",
+        "sections": [
+          {
+            "title": "विशेषण",
+            "body": "विशेषण किसी व्यक्ति, वस्तु या स्थान की खासियत बताता है। लाल फूल में लाल रंग का गुण बताता है। लाल फूल में विशेषण? लाल"
+          },
+          {
+            "title": "क्रिया",
+            "body": "काम या अवस्था बताने वाले शब्द क्रिया होते हैं। दौड़ना, पढ़ना, खाना और सोना क्रिया हैं। बच्चा दौड़ता है में क्रिया? दौड़ता है"
+          },
+          {
+            "title": "गुण और काम",
+            "body": "हरी चिड़िया उड़ती है में हरी गुण है और उड़ती है काम। अपना वाक्य बनाकर दोनों प्रकार के शब्द पहचानो। हरी किस प्रकार का शब्द है? विशेषण"
+          }
+        ],
+        "practice": [
+          {
+            "question": "लाल फूल में विशेषण?",
+            "answer": "लाल"
+          },
+          {
+            "question": "लाल फूल में विशेषण? Choose: लाल / दौड़ता है",
+            "answer": "लाल"
+          },
+          {
+            "question": "बच्चा दौड़ता है में क्रिया?",
+            "answer": "दौड़ता है"
+          },
+          {
+            "question": "बच्चा दौड़ता है में क्रिया? Choose: दौड़ता है / विशेषण",
+            "answer": "दौड़ता है"
+          },
+          {
+            "question": "हरी किस प्रकार का शब्द है?",
+            "answer": "विशेषण"
+          },
+          {
+            "question": "हरी किस प्रकार का शब्द है? Choose: विशेषण / लाल",
+            "answer": "विशेषण"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-Art Education-NOVA enrichment-Craft and creative expression",
+    "grade": 3,
+    "subject": "Art Education",
+    "book": "NOVA enrichment",
+    "chapter": "Craft and creative expression",
+    "topic": "Craft and creative expression",
+    "key": "g03-class3-080",
+    "targetSeconds": 330,
+    "story": {
+      "title": "Craft and creative expression",
+      "scenes": [
+        {
+          "title": "Choose materials",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "Choose materials",
+            "detail": "What should you do first?"
+          },
+          "pictures": [
+            "craft",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Choose materials",
+            "What should you do first?"
+          ],
+          "visualExample": "What should you do first?",
+          "narration": "कागज, पुराने साफ डिब्बे और कपड़े के टुकड़े से रचनात्मक चीज बन सकती है। पहले सोचो क्या बनाना है।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "What should you do first?",
+            "detail": "Plan"
+          },
+          "pictures": [
+            "craft",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "What should you do first?",
+            "Plan"
+          ],
+          "visualExample": "Plan",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। कागज, पुराने साफ डिब्बे और कपड़े के टुकड़े से रचनात्मक चीज बन सकती है। पहले सोचो क्या बनाना है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Safe craft",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pencil",
+            "main": "Safe craft",
+            "detail": "Who helps with sharp tools?"
+          },
+          "pictures": [
+            "pencil",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Safe craft",
+            "Who helps with sharp tools?"
+          ],
+          "visualExample": "Who helps with sharp tools?",
+          "narration": "गोंद और रंग संभालकर प्रयोग करो। कैंची या धारदार औजार केवल वयस्क की देखरेख में लो। अपना काम करने की जगह साफ रखो।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pencil",
+            "main": "Who helps with sharp tools?",
+            "detail": "An adult"
+          },
+          "pictures": [
+            "pencil",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Who helps with sharp tools?",
+            "An adult"
+          ],
+          "visualExample": "An adult",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। गोंद और रंग संभालकर प्रयोग करो। कैंची या धारदार औजार केवल वयस्क की देखरेख में लो। अपना काम करने की जगह साफ रखो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Reuse creatively",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "resources",
+            "main": "Reuse creatively",
+            "detail": "Can clean scrap paper be reused?"
+          },
+          "pictures": [
+            "resources",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Reuse creatively",
+            "Can clean scrap paper be reused?"
+          ],
+          "visualExample": "Can clean scrap paper be reused?",
+          "narration": "साफ दोबारा इस्तेमाल होने वाली वस्तु से कार्ड, खिलौना या सजावट बनाओ। पूरा होने पर बताओ कि किस सामग्री का क्या काम है।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "resources",
+            "main": "Can clean scrap paper be reused?",
+            "detail": "Yes"
+          },
+          "pictures": [
+            "resources",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Can clean scrap paper be reused?",
+            "Yes"
+          ],
+          "visualExample": "Yes",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। साफ दोबारा इस्तेमाल होने वाली वस्तु से कार्ड, खिलौना या सजावट बनाओ। पूरा होने पर बताओ कि किस सामग्री का क्या काम है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "Choose materials",
+            "detail": "Plan"
+          },
+          "pictures": [
+            "craft",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Choose materials",
+            "Plan"
+          ],
+          "visualExample": "Plan",
+          "narration": "कागज, पुराने साफ डिब्बे और कपड़े के टुकड़े से रचनात्मक चीज बन सकती है। पहले सोचो क्या बनाना है।",
+          "exercise": {
+            "prompt": "What should you do first?",
+            "answer": "Plan",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। कागज, पुराने साफ डिब्बे और कपड़े के टुकड़े से रचनात्मक चीज बन सकती है। पहले सोचो क्या बनाना है।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "Choose materials",
+            "detail": "Plan"
+          },
+          "pictures": [
+            "craft",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Choose materials",
+            "Plan"
+          ],
+          "visualExample": "Plan",
+          "narration": "कागज, पुराने साफ डिब्बे और कपड़े के टुकड़े से रचनात्मक चीज बन सकती है। पहले सोचो क्या बनाना है।",
+          "exercise": {
+            "prompt": "What should you do first? Choose: Plan / An adult",
+            "answer": "Plan",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। कागज, पुराने साफ डिब्बे और कपड़े के टुकड़े से रचनात्मक चीज बन सकती है। पहले सोचो क्या बनाना है।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pencil",
+            "main": "Safe craft",
+            "detail": "An adult"
+          },
+          "pictures": [
+            "pencil",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Safe craft",
+            "An adult"
+          ],
+          "visualExample": "An adult",
+          "narration": "गोंद और रंग संभालकर प्रयोग करो। कैंची या धारदार औजार केवल वयस्क की देखरेख में लो। अपना काम करने की जगह साफ रखो।",
+          "exercise": {
+            "prompt": "Who helps with sharp tools?",
+            "answer": "An adult",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। गोंद और रंग संभालकर प्रयोग करो। कैंची या धारदार औजार केवल वयस्क की देखरेख में लो। अपना काम करने की जगह साफ रखो।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pencil",
+            "main": "Safe craft",
+            "detail": "An adult"
+          },
+          "pictures": [
+            "pencil",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Safe craft",
+            "An adult"
+          ],
+          "visualExample": "An adult",
+          "narration": "गोंद और रंग संभालकर प्रयोग करो। कैंची या धारदार औजार केवल वयस्क की देखरेख में लो। अपना काम करने की जगह साफ रखो।",
+          "exercise": {
+            "prompt": "Who helps with sharp tools? Choose: An adult / Yes",
+            "answer": "An adult",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। गोंद और रंग संभालकर प्रयोग करो। कैंची या धारदार औजार केवल वयस्क की देखरेख में लो। अपना काम करने की जगह साफ रखो।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "resources",
+            "main": "Reuse creatively",
+            "detail": "Yes"
+          },
+          "pictures": [
+            "resources",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Reuse creatively",
+            "Yes"
+          ],
+          "visualExample": "Yes",
+          "narration": "साफ दोबारा इस्तेमाल होने वाली वस्तु से कार्ड, खिलौना या सजावट बनाओ। पूरा होने पर बताओ कि किस सामग्री का क्या काम है।",
+          "exercise": {
+            "prompt": "Can clean scrap paper be reused?",
+            "answer": "Yes",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। साफ दोबारा इस्तेमाल होने वाली वस्तु से कार्ड, खिलौना या सजावट बनाओ। पूरा होने पर बताओ कि किस सामग्री का क्या काम है।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "resources",
+            "main": "Reuse creatively",
+            "detail": "Yes"
+          },
+          "pictures": [
+            "resources",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Reuse creatively",
+            "Yes"
+          ],
+          "visualExample": "Yes",
+          "narration": "साफ दोबारा इस्तेमाल होने वाली वस्तु से कार्ड, खिलौना या सजावट बनाओ। पूरा होने पर बताओ कि किस सामग्री का क्या काम है।",
+          "exercise": {
+            "prompt": "Can clean scrap paper be reused? Choose: Yes / Plan",
+            "answer": "Yes",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। साफ दोबारा इस्तेमाल होने वाली वस्तु से कार्ड, खिलौना या सजावट बनाओ। पूरा होने पर बताओ कि किस सामग्री का क्या काम है।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "कागज, पुराने साफ डिब्बे और कपड़े के टुकड़े से रचनात्मक चीज बन सकती है। पहले सोचो क्या बनाना है। What should you do first? Plan गोंद और रंग संभालकर प्रयोग करो। कैंची या धारदार औजार केवल वयस्क की देखरेख में लो। अपना काम करने की जगह साफ रखो। Who helps with sharp tools? An adult साफ दोबारा इस्तेमाल होने वाली वस्तु से कार्ड, खिलौना या सजावट बनाओ। पूरा होने पर बताओ कि किस सामग्री का क्या काम है। Can clean scrap paper be reused? Yes",
+        "sections": [
+          {
+            "title": "Choose materials",
+            "body": "कागज, पुराने साफ डिब्बे और कपड़े के टुकड़े से रचनात्मक चीज बन सकती है। पहले सोचो क्या बनाना है। What should you do first? Plan"
+          },
+          {
+            "title": "Safe craft",
+            "body": "गोंद और रंग संभालकर प्रयोग करो। कैंची या धारदार औजार केवल वयस्क की देखरेख में लो। अपना काम करने की जगह साफ रखो। Who helps with sharp tools? An adult"
+          },
+          {
+            "title": "Reuse creatively",
+            "body": "साफ दोबारा इस्तेमाल होने वाली वस्तु से कार्ड, खिलौना या सजावट बनाओ। पूरा होने पर बताओ कि किस सामग्री का क्या काम है। Can clean scrap paper be reused? Yes"
+          }
+        ],
+        "practice": [
+          {
+            "question": "What should you do first?",
+            "answer": "Plan"
+          },
+          {
+            "question": "What should you do first? Choose: Plan / An adult",
+            "answer": "Plan"
+          },
+          {
+            "question": "Who helps with sharp tools?",
+            "answer": "An adult"
+          },
+          {
+            "question": "Who helps with sharp tools? Choose: An adult / Yes",
+            "answer": "An adult"
+          },
+          {
+            "question": "Can clean scrap paper be reused?",
+            "answer": "Yes"
+          },
+          {
+            "question": "Can clean scrap paper be reused? Choose: Yes / Plan",
+            "answer": "Yes"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "grammar-gu-03-04",
+    "grade": 3,
+    "subject": "Gujarati",
+    "chapter": "ક્રિયાપદ",
+    "topic": "ક્રિયાપદ",
+    "book": "ગુજરાતી વ્યાકરણ · Vyakaran / Grammar",
+    "board": "NOVA grammar progression (verify prescribed syllabus)",
+    "order": 4,
+    "source": "Original NOVA grammar lesson for Class 3: ક્રિયાપદ. Explain the Gujarati grammar with original examples in the target language, conversational explanation, guided practice, and answers. Verify board and book before claiming prescribed coverage.",
+    "key": "g03-class3-094",
+    "targetSeconds": 330,
+    "story": {
+      "title": "ક્રિયાપદ",
+      "scenes": [
+        {
+          "title": "કામ બતાવતો શબ્દ",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "કામ બતાવતો શબ્દ",
+            "detail": "રમવું કયો શબ્દ છે?"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "કામ બતાવતો શબ્દ",
+            "રમવું કયો શબ્દ છે?"
+          ],
+          "visualExample": "રમવું કયો શબ્દ છે?",
+          "narration": "વાંચવું, દોડવું, રમવું અને લખવું ક્રિયાપદ છે. તે કોઈ કામ કે સ્થિતિ જણાવે છે."
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "રમવું કયો શબ્દ છે?",
+            "detail": "ક્રિયાપદ"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "રમવું કયો શબ્દ છે?",
+            "ક્રિયાપદ"
+          ],
+          "visualExample": "ક્રિયાપદ",
+          "narration": "હવે ચિત્ર અને પ્રશ્ન ધ્યાનથી જુઓ. જવાબ સમજવા માટે આપણે પહેલાંનો મુદ્દો યાદ કરીએ. વાંચવું, દોડવું, રમવું અને લખવું ક્રિયાપદ છે. તે કોઈ કામ કે સ્થિતિ જણાવે છે. હવે તમારા પોતાના શબ્દોમાં જવાબ બોલો."
+        },
+        {
+          "title": "કોણ શું કરે છે",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "કોણ શું કરે છે",
+            "detail": "પક્ષી ઊડે છે માં ક્રિયાપદ?"
+          },
+          "pictures": [
+            "sport",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "કોણ શું કરે છે",
+            "પક્ષી ઊડે છે માં ક્રિયાપદ?"
+          ],
+          "visualExample": "પક્ષી ઊડે છે માં ક્રિયાપદ?",
+          "narration": "બાળક દોડે છે માં બાળક કામ કરનાર અને દોડે છે ક્રિયાપદ છે. ચિત્ર જોઈને કામનું નામ કહો."
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "પક્ષી ઊડે છે માં ક્રિયાપદ?",
+            "detail": "ઊડે છે"
+          },
+          "pictures": [
+            "sport",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "પક્ષી ઊડે છે માં ક્રિયાપદ?",
+            "ઊડે છે"
+          ],
+          "visualExample": "ઊડે છે",
+          "narration": "હવે ચિત્ર અને પ્રશ્ન ધ્યાનથી જુઓ. જવાબ સમજવા માટે આપણે પહેલાંનો મુદ્દો યાદ કરીએ. બાળક દોડે છે માં બાળક કામ કરનાર અને દોડે છે ક્રિયાપદ છે. ચિત્ર જોઈને કામનું નામ કહો. હવે તમારા પોતાના શબ્દોમાં જવાબ બોલો."
+        },
+        {
+          "title": "સમય પ્રમાણે",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "timeline",
+            "main": "સમય પ્રમાણે",
+            "detail": "હું રમીશ કયો સમય બતાવે છે?"
+          },
+          "pictures": [
+            "timeline",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "સમય પ્રમાણે",
+            "હું રમીશ કયો સમય બતાવે છે?"
+          ],
+          "visualExample": "હું રમીશ કયો સમય બતાવે છે?",
+          "narration": "હું રમું છું, હું રમ્યો અને હું રમીશ અલગ સમય બતાવે છે. ગઈકાલ, આજે અને આવતીકાલથી વાક્ય બનાવો."
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "timeline",
+            "main": "હું રમીશ કયો સમય બતાવે છે?",
+            "detail": "આવનાર સમય"
+          },
+          "pictures": [
+            "timeline",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "હું રમીશ કયો સમય બતાવે છે?",
+            "આવનાર સમય"
+          ],
+          "visualExample": "આવનાર સમય",
+          "narration": "હવે ચિત્ર અને પ્રશ્ન ધ્યાનથી જુઓ. જવાબ સમજવા માટે આપણે પહેલાંનો મુદ્દો યાદ કરીએ. હું રમું છું, હું રમ્યો અને હું રમીશ અલગ સમય બતાવે છે. ગઈકાલ, આજે અને આવતીકાલથી વાક્ય બનાવો. હવે તમારા પોતાના શબ્દોમાં જવાબ બોલો."
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "કામ બતાવતો શબ્દ",
+            "detail": "ક્રિયાપદ"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "કામ બતાવતો શબ્દ",
+            "ક્રિયાપદ"
+          ],
+          "visualExample": "ક્રિયાપદ",
+          "narration": "વાંચવું, દોડવું, રમવું અને લખવું ક્રિયાપદ છે. તે કોઈ કામ કે સ્થિતિ જણાવે છે.",
+          "exercise": {
+            "prompt": "રમવું કયો શબ્દ છે?",
+            "answer": "ક્રિયાપદ",
+            "questionHindi": "સ્ક્રીન પરનો પ્રશ્ન વાંચો અને સાચો જવાબ વિચારો.",
+            "answerHindi": "જવાબ સ્ક્રીન પર જુઓ. વાંચવું, દોડવું, રમવું અને લખવું ક્રિયાપદ છે. તે કોઈ કામ કે સ્થિતિ જણાવે છે."
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "કામ બતાવતો શબ્દ",
+            "detail": "ક્રિયાપદ"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "કામ બતાવતો શબ્દ",
+            "ક્રિયાપદ"
+          ],
+          "visualExample": "ક્રિયાપદ",
+          "narration": "વાંચવું, દોડવું, રમવું અને લખવું ક્રિયાપદ છે. તે કોઈ કામ કે સ્થિતિ જણાવે છે.",
+          "exercise": {
+            "prompt": "રમવું કયો શબ્દ છે? Choose: ક્રિયાપદ / ઊડે છે",
+            "answer": "ક્રિયાપદ",
+            "questionHindi": "બે વિકલ્પ જુઓ અને યોગ્ય જવાબ પસંદ કરો. કારણ પણ વિચારજો.",
+            "answerHindi": "જવાબ સ્ક્રીન પર જુઓ. વાંચવું, દોડવું, રમવું અને લખવું ક્રિયાપદ છે. તે કોઈ કામ કે સ્થિતિ જણાવે છે."
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "કોણ શું કરે છે",
+            "detail": "ઊડે છે"
+          },
+          "pictures": [
+            "sport",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "કોણ શું કરે છે",
+            "ઊડે છે"
+          ],
+          "visualExample": "ઊડે છે",
+          "narration": "બાળક દોડે છે માં બાળક કામ કરનાર અને દોડે છે ક્રિયાપદ છે. ચિત્ર જોઈને કામનું નામ કહો.",
+          "exercise": {
+            "prompt": "પક્ષી ઊડે છે માં ક્રિયાપદ?",
+            "answer": "ઊડે છે",
+            "questionHindi": "સ્ક્રીન પરનો પ્રશ્ન વાંચો અને સાચો જવાબ વિચારો.",
+            "answerHindi": "જવાબ સ્ક્રીન પર જુઓ. બાળક દોડે છે માં બાળક કામ કરનાર અને દોડે છે ક્રિયાપદ છે. ચિત્ર જોઈને કામનું નામ કહો."
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "કોણ શું કરે છે",
+            "detail": "ઊડે છે"
+          },
+          "pictures": [
+            "sport",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "કોણ શું કરે છે",
+            "ઊડે છે"
+          ],
+          "visualExample": "ઊડે છે",
+          "narration": "બાળક દોડે છે માં બાળક કામ કરનાર અને દોડે છે ક્રિયાપદ છે. ચિત્ર જોઈને કામનું નામ કહો.",
+          "exercise": {
+            "prompt": "પક્ષી ઊડે છે માં ક્રિયાપદ? Choose: ઊડે છે / આવનાર સમય",
+            "answer": "ઊડે છે",
+            "questionHindi": "બે વિકલ્પ જુઓ અને યોગ્ય જવાબ પસંદ કરો. કારણ પણ વિચારજો.",
+            "answerHindi": "જવાબ સ્ક્રીન પર જુઓ. બાળક દોડે છે માં બાળક કામ કરનાર અને દોડે છે ક્રિયાપદ છે. ચિત્ર જોઈને કામનું નામ કહો."
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "timeline",
+            "main": "સમય પ્રમાણે",
+            "detail": "આવનાર સમય"
+          },
+          "pictures": [
+            "timeline",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "સમય પ્રમાણે",
+            "આવનાર સમય"
+          ],
+          "visualExample": "આવનાર સમય",
+          "narration": "હું રમું છું, હું રમ્યો અને હું રમીશ અલગ સમય બતાવે છે. ગઈકાલ, આજે અને આવતીકાલથી વાક્ય બનાવો.",
+          "exercise": {
+            "prompt": "હું રમીશ કયો સમય બતાવે છે?",
+            "answer": "આવનાર સમય",
+            "questionHindi": "સ્ક્રીન પરનો પ્રશ્ન વાંચો અને સાચો જવાબ વિચારો.",
+            "answerHindi": "જવાબ સ્ક્રીન પર જુઓ. હું રમું છું, હું રમ્યો અને હું રમીશ અલગ સમય બતાવે છે. ગઈકાલ, આજે અને આવતીકાલથી વાક્ય બનાવો."
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "timeline",
+            "main": "સમય પ્રમાણે",
+            "detail": "આવનાર સમય"
+          },
+          "pictures": [
+            "timeline",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "સમય પ્રમાણે",
+            "આવનાર સમય"
+          ],
+          "visualExample": "આવનાર સમય",
+          "narration": "હું રમું છું, હું રમ્યો અને હું રમીશ અલગ સમય બતાવે છે. ગઈકાલ, આજે અને આવતીકાલથી વાક્ય બનાવો.",
+          "exercise": {
+            "prompt": "હું રમીશ કયો સમય બતાવે છે? Choose: આવનાર સમય / ક્રિયાપદ",
+            "answer": "આવનાર સમય",
+            "questionHindi": "બે વિકલ્પ જુઓ અને યોગ્ય જવાબ પસંદ કરો. કારણ પણ વિચારજો.",
+            "answerHindi": "જવાબ સ્ક્રીન પર જુઓ. હું રમું છું, હું રમ્યો અને હું રમીશ અલગ સમય બતાવે છે. ગઈકાલ, આજે અને આવતીકાલથી વાક્ય બનાવો."
+          }
+        }
+      ],
+      "study": {
+        "summary": "વાંચવું, દોડવું, રમવું અને લખવું ક્રિયાપદ છે. તે કોઈ કામ કે સ્થિતિ જણાવે છે. રમવું કયો શબ્દ છે? ક્રિયાપદ બાળક દોડે છે માં બાળક કામ કરનાર અને દોડે છે ક્રિયાપદ છે. ચિત્ર જોઈને કામનું નામ કહો. પક્ષી ઊડે છે માં ક્રિયાપદ? ઊડે છે હું રમું છું, હું રમ્યો અને હું રમીશ અલગ સમય બતાવે છે. ગઈકાલ, આજે અને આવતીકાલથી વાક્ય બનાવો. હું રમીશ કયો સમય બતાવે છે? આવનાર સમય",
+        "sections": [
+          {
+            "title": "કામ બતાવતો શબ્દ",
+            "body": "વાંચવું, દોડવું, રમવું અને લખવું ક્રિયાપદ છે. તે કોઈ કામ કે સ્થિતિ જણાવે છે. રમવું કયો શબ્દ છે? ક્રિયાપદ"
+          },
+          {
+            "title": "કોણ શું કરે છે",
+            "body": "બાળક દોડે છે માં બાળક કામ કરનાર અને દોડે છે ક્રિયાપદ છે. ચિત્ર જોઈને કામનું નામ કહો. પક્ષી ઊડે છે માં ક્રિયાપદ? ઊડે છે"
+          },
+          {
+            "title": "સમય પ્રમાણે",
+            "body": "હું રમું છું, હું રમ્યો અને હું રમીશ અલગ સમય બતાવે છે. ગઈકાલ, આજે અને આવતીકાલથી વાક્ય બનાવો. હું રમીશ કયો સમય બતાવે છે? આવનાર સમય"
+          }
+        ],
+        "practice": [
+          {
+            "question": "રમવું કયો શબ્દ છે?",
+            "answer": "ક્રિયાપદ"
+          },
+          {
+            "question": "રમવું કયો શબ્દ છે? Choose: ક્રિયાપદ / ઊડે છે",
+            "answer": "ક્રિયાપદ"
+          },
+          {
+            "question": "પક્ષી ઊડે છે માં ક્રિયાપદ?",
+            "answer": "ઊડે છે"
+          },
+          {
+            "question": "પક્ષી ઊડે છે માં ક્રિયાપદ? Choose: ઊડે છે / આવનાર સમય",
+            "answer": "ઊડે છે"
+          },
+          {
+            "question": "હું રમીશ કયો સમય બતાવે છે?",
+            "answer": "આવનાર સમય"
+          },
+          {
+            "question": "હું રમીશ કયો સમય બતાવે છે? Choose: આવનાર સમય / ક્રિયાપદ",
+            "answer": "આવનાર સમય"
+          }
+        ]
+      }
+    }
   }
 ]
