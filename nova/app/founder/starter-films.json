@@ -2054,5 +2054,95 @@
         "sha256": "e5e976759d199e3d5cf8784853fcafd4c16fa4e34196388c2d007a7e54d856ef"
       }
     ]
+  },
+  "class6-Mathematics-Prime Time": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 266.533333,
+    "bytes": 2248582,
+    "sha256": "f200b9fd87f28c540eb7bce6ef95baa1aaaddb618b8ce1e760d94a7387500d5e",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-05/film-00.part",
+        "bytes": 1572864,
+        "sha256": "9b1ec8f5e6b2fca42ca70123121194d53479d3304824dda5aa5b9a009e60fb62"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-05/film-01.part",
+        "bytes": 675718,
+        "sha256": "d091db45996ad7b1c20b7fc5871ba157254fa6e3ca4d2a188380bf8632fbf97b"
+      }
+    ]
+  },
+  "NCERT/CBSE::6::Mathematics::fractions::part5": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 261.6,
+    "bytes": 2138244,
+    "sha256": "f442d6068c5c9091a883f99c1d908fc8c930f4ec400d4b343aa3e4aa50dd2b53",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-11/film-00.part",
+        "bytes": 1572864,
+        "sha256": "baf6eb932e888245dd4a84cfa4a0447f254ec65a5963b6d7567a060fe973ca18"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-11/film-01.part",
+        "bytes": 565380,
+        "sha256": "a8e559f4518b9ba418438b42598da767d58aa7ce77586a13384bb7e40333098d"
+      }
+    ]
+  },
+  "class6-Social Science-Locating Places on the Earth": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 263.6,
+    "bytes": 2425237,
+    "sha256": "48b6f353cda46edf943c1bee6a660e8ed4966db43cbf99b54c38fda63547f0b7",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-01/film-00.part",
+        "bytes": 1572864,
+        "sha256": "688d7a805a7be15a14c6399429685219e87102e019d14e933dadc9f1c3ed0afa"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-01/film-01.part",
+        "bytes": 852373,
+        "sha256": "28a851acaa8787e0eb678daf9648cce1f076ef1eec3ef899ee8adc55882d453e"
+      }
+    ]
+  },
+  "nova-6-Social Science-Exploring Society: India and Beyond-India’s Cultural Roots": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 265.933333,
+    "bytes": 2325250,
+    "sha256": "13ec32e323a129059335e923d72c15ceb8af89dfc42c0c224f99ceeb51690bf0",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-07/film-00.part",
+        "bytes": 1572864,
+        "sha256": "3242be750c16aca104ede1085f350a1a12093f606f7e9158b6df30698154e7ad"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-07/film-01.part",
+        "bytes": 752386,
+        "sha256": "e1dbb6522e9d285da184ec42bc3e16e1c36454ecfb7f1fc00443fe345054ac87"
+      }
+    ]
+  },
+  "nova-6-Social Science-Exploring Society: India and Beyond-The Value of Work": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 260.4,
+    "bytes": 2258156,
+    "sha256": "2626c716eacc8ab7fd12b039b5578cb8d8907c640a9471a4b37f545dbc6d1964",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-13/film-00.part",
+        "bytes": 1572864,
+        "sha256": "47f51539deb1a9197a056ae9d1eb16aec7fca986b075a039060f3c3f3dfaeb63"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-13/film-01.part",
+        "bytes": 685292,
+        "sha256": "1a2d8083f985619ccdf9357111ffab7663186a346d12fbd7dc4bf49f93f52eae"
+      }
+    ]
   }
 }
