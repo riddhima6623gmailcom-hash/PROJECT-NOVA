@@ -6184,7 +6184,7 @@
   },
   {
     "id": "nova-6-English-Poorvi-Spices that Heal Us",
-    "key": "g06-auto-eng-04",
+    "key": "g06-ah-v2-eng-08",
     "grade": 6,
     "subject": "English",
     "chapter": "Nurturing Nature",
@@ -6201,15 +6201,16 @@
           "narration": "आज हम स्पाइसेज दैट हील अस नाम का इंग्लिश चैप्टर पढ़ने का तरीका सीखेंगे। अगर तुम घर के किचन में अलग अलग रंगों के मसाले देखते हो, तो कुछ की खुशबू और रंग तुम्हें पहचानने में मदद करते होंगे। हल्दी, जीरा और दालचीनी जैसे मसाले कई तरह के खाने में इस्तेमाल होते हैं। इस लेसन में हम इनके बारे में इंग्लिश वोकैबुलरी और इंफॉर्मेशनल रीडिंग समझेंगे। चैप्टर में पारंपरिक ज्ञान से जुड़ी बातें हो सकती हैं, लेकिन हम कोई इलाज या घरेलू नुस्खा नहीं बता रहे। हमारा ध्यान जानकारी पढ़ने, समझने और प्रमाण से अलग करने पर रहेगा।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "spices",
             "main": "A familiar kitchen",
-            "detail": "Spices add flavour and cultural variety to food."
+            "detail": "Spices add flavour and cultural variety to food.",
+            "picture": "spices"
           },
           "pictures": [
             "kitchen",
             "spice-jars",
             "spice-market"
-          ]
+          ],
+          "visualExample": "Spices add flavour and cultural variety to food."
         },
         {
           "title": "Turmeric",
@@ -6219,15 +6220,16 @@
           "narration": "हल्दी को इंग्लिश में टर्मरिक कहते हैं। किचन में इस्तेमाल होने वाली हल्दी का पीला रंग अक्सर खाने को भी अलग रंग देता है। इंग्लिश में कलर, अरोमा और फ्लेवर जैसे शब्द अलग वर्णन बताते हैं। कलर मतलब रंग, अरोमा मतलब खुशबू और फ्लेवर मतलब खाने का स्वाद और उससे जुड़ा एहसास। जब किसी इंफॉर्मेशनल पैराग्राफ में मसाले का रंग बताया जाए, तो उसे स्वाद के बारे में दावा मत समझो। पढ़ते समय अलग अलग जानकारी को सही श्रेणी में रखना अच्छी रीडिंग स्किल है। अपनी कॉपी में टर्मरिक और उसके रंग का एक साफ वर्णन लिखना।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "spices",
             "main": "Turmeric",
-            "detail": "Turmeric is known for its golden-yellow colour."
+            "detail": "Turmeric is known for its golden-yellow colour.",
+            "picture": "spices"
           },
           "pictures": [
             "spice-jars",
             "kitchen",
             "book"
-          ]
+          ],
+          "visualExample": "Turmeric is known for its golden-yellow colour."
         },
         {
           "title": "Cumin",
@@ -6237,15 +6239,16 @@
           "narration": "जीरे को इंग्लिश में क्यूमिन कहते हैं। यह एक अलग तरह की खुशबू वाला मसाला है और कई खाने में फ्लेवर के लिए उपयोग किया जाता है। पढ़ते समय सेंट और अरोमा जैसे शब्दों को पहचानना सीखो। यदि कोई टेक्स्ट किसी मसाले की खुशबू का वर्णन करता है, तो यह उसकी पहचान में मदद कर सकता है। यह किसी स्वास्थ्य परिणाम का प्रमाण नहीं है। अब सोचो कि तुम किसी नए मसाले के बारे में पहली बार पढ़ रहे हो। उसके नाम, रंग, रूप और सामान्य उपयोग को अलग अलग नोट करने से तुम्हें जानकारी याद रखने में आसानी होगी।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "spices",
             "main": "Cumin",
-            "detail": "Cumin is a spice with a distinctive aroma."
+            "detail": "Cumin is a spice with a distinctive aroma.",
+            "picture": "spices"
           },
           "pictures": [
             "spice-market",
             "spice-jars",
             "book"
-          ]
+          ],
+          "visualExample": "Cumin is a spice with a distinctive aroma."
         },
         {
           "title": "Cinnamon",
@@ -6255,15 +6258,16 @@
           "narration": "दालचीनी को इंग्लिश में सिनमन कहते हैं। कई बार यह लकड़ी जैसी छोटी स्टिक या पाउडर के रूप में दिखाई दे सकती है। यह उदाहरण हमें फॉर्म और टेक्सचर जैसे शब्द समझाता है। फॉर्म का मतलब चीज का रूप, और टेक्सचर का मतलब उसकी सतह का एहसास या रूप है। किसी इंफॉर्मेशनल टेक्स्ट में अगर एक ही चीज के अलग रूप बताए गए हों तो उन्हें अलग समझो, लेकिन नाम को एक ही चीज से जोड़कर रखो। अपने वोकैबुलरी चार्ट में सिनमन के आगे स्टिक या पाउडर जैसे रूप के शब्द लिख सकते हो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "spices",
             "main": "Cinnamon",
-            "detail": "Cinnamon has a distinctive bark-like form."
+            "detail": "Cinnamon has a distinctive bark-like form.",
+            "picture": "spices"
           },
           "pictures": [
             "spice-jars",
             "spice-market",
             "book"
-          ]
+          ],
+          "visualExample": "Cinnamon has a distinctive bark-like form."
         },
         {
           "title": "Informational writing",
@@ -6273,15 +6277,16 @@
           "narration": "इंफॉर्मेशनल टेक्स्ट का प्रमुख काम पाठक को किसी विषय के बारे में जानकारी देना होता है। इसमें कई बार हेडिंग, छोटे पैराग्राफ और उदाहरण मिलते हैं। हेडिंग हमें बताती है कि आगे किस बात पर ध्यान देना है। यदि एक पैराग्राफ में टर्मरिक की पहचान और अगले में क्यूमिन की बात हो, तो दोनों की जानकारी मिलाकर गलत जवाब मत बनाना। रीडिंग के समय हर पैराग्राफ का एक मुख्य विचार लिखो। उसके नीचे दो जरूरी विवरण अपने शब्दों में नोट करो। इससे लंबा चैप्टर छोटे हिस्सों में समझ में आता है और परीक्षा से पहले रिवीजन आसान हो जाती है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "spices",
             "main": "Informational writing",
-            "detail": "A heading and details organize information."
+            "detail": "A heading and details organize information.",
+            "picture": "spices"
           },
           "pictures": [
             "book",
             "spice-jars",
             "kitchen"
-          ]
+          ],
+          "visualExample": "A heading and details organize information."
         },
         {
           "title": "Traditional knowledge",
@@ -6291,15 +6296,16 @@
           "narration": "ट्रेडिशनल नॉलेज का मतलब किसी समुदाय में समय के साथ साझा किया जाने वाला ज्ञान और अनुभव हो सकता है। किसी इंफॉर्मेशनल चैप्टर में बताया जा सकता है कि लोग कोई चीज लंबे समय से उपयोग करते आए हैं। इससे किसी बीमारी का इलाज साबित नहीं हो जाता। यह फर्क पढ़ने और समझने के लिए बहुत महत्वपूर्ण है। अगर कोई दावा स्वास्थ्य के बारे में हो तो उसे जांचने के लिए उपयुक्त वैज्ञानिक प्रमाण और विशेषज्ञ की जानकारी जरूरी हो सकती है। अपनी ओर से कोई खुराक या नुस्खा मत बनाना। हमारा प्रश्न इंग्लिश के टेक्स्ट में परंपरा और प्रमाण वाली भाषा पहचानना है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "spices",
             "main": "Traditional knowledge",
-            "detail": "A reported tradition is not proof of a cure."
+            "detail": "A reported tradition is not proof of a cure.",
+            "picture": "spices"
           },
           "pictures": [
             "book",
             "spice-market",
             "kitchen"
-          ]
+          ],
+          "visualExample": "A reported tradition is not proof of a cure."
         },
         {
           "title": "Context clues",
@@ -6309,15 +6315,16 @@
           "narration": "कॉण्टेक्स्ट क्लू यानी किसी नए शब्द के आसपास दिए हुए संकेत। उदाहरण के लिए अगर वाक्य में लिखा हो कि एक स्पाइस ने खाने को खुशबूदार बना दिया, तो फ्रेग्रेंट का अर्थ खुशबू से जुड़ा होने का अनुमान लगाया जा सकता है। पहले वाक्य की बाकी जानकारी पढ़ो, फिर कठिन शब्द की संभावित मीनिंग सोचो। जरूरत होने पर डिक्शनरी में उसे जांचो। सिर्फ पहले से पहचाने शब्द पर भरोसा करने के बजाय पूरा वाक्य पढ़ना महत्वपूर्ण है। इस चैप्टर में मसाले, खुशबू, रंग और परंपरा से जुड़े शब्द मिल सकते हैं जिनका अर्थ कॉण्टेक्स्ट से समझना उपयोगी होगा।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "spices",
             "main": "Context clues",
-            "detail": "Nearby words can help explain a difficult word."
+            "detail": "Nearby words can help explain a difficult word.",
+            "picture": "spices"
           },
           "pictures": [
             "book",
             "kitchen",
             "spice-jars"
-          ]
+          ],
+          "visualExample": "Nearby words can help explain a difficult word."
         },
         {
           "title": "Compare in your own words",
@@ -6327,15 +6334,16 @@
           "narration": "दो मसालों की तुलना करने के लिए एक जैसे आधार पर दोनों की जानकारी लिखना अच्छा तरीका है। जैसे अगर तुम रंग की तुलना कर रहे हो तो दोनों के रंग पर बात करो। यदि रूप की तुलना है तो दोनों का रूप बताओ। एक के रंग और दूसरे की अलग विशेषता लिखने से तुलना अस्पष्ट हो सकती है। इसे एक छोटे टेबल में रख सकते हो, नाम, रंग, रूप और उपयोग। वही जानकारी लिखो जो तुम्हें वास्तव में पता है या जो टेक्स्ट में दी गई है। किसी मसाले के बारे में चिकित्सा या इलाज के अप्रत्यक्ष दावे अनुमान से मत जोड़ना।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "spices",
             "main": "Compare in your own words",
-            "detail": "Compare one shared feature at a time."
+            "detail": "Compare one shared feature at a time.",
+            "picture": "spices"
           },
           "pictures": [
             "spice-jars",
             "spice-market",
             "book"
-          ]
+          ],
+          "visualExample": "Compare one shared feature at a time."
         },
         {
           "title": "Practice: vocabulary",
@@ -6345,9 +6353,9 @@
           "narration": "सही जवाब खुशबू है। अरोमा आम तौर पर किसी चीज की महक का वर्णन करता है। किचन में मसालों की खुशबू की बात करते समय यह उपयोगी शब्द है। अब अपने उत्तर में इसे एक छोटे वाक्य से समझा सकते हो। जैसे अ स्पाइस हैज अ डिस्टिंक्ट अरोमा। इसका अर्थ है उस मसाले की अलग पहचान वाली खुशबू है। यह वाक्य किसी बीमारी या इलाज के बारे में नहीं बोलता। केवल एक वर्णन देता है। ऐसे छोटे उदाहरण वोकैबुलरी और संदर्भ दोनों को समझने में मदद करते हैं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "spices",
             "main": "Practice: vocabulary",
-            "detail": "Aroma refers to smell or fragrance."
+            "detail": "Aroma refers to smell or fragrance.",
+            "picture": "spices"
           },
           "pictures": [
             "kitchen",
@@ -6363,7 +6371,8 @@
           "quiz": {
             "question": "What does aroma refer to: colour, sound or fragrance?",
             "answer": "Fragrance or smell."
-          }
+          },
+          "visualExample": "Aroma refers to smell or fragrance."
         },
         {
           "title": "Practice: identify the main idea",
@@ -6373,9 +6382,9 @@
           "narration": "इसका मुख्य विचार है जीरे का परिचय और उसका वर्णन। नाम, रूप और खुशबू प्रमुख विचार के समर्थन में दिए विवरण हैं। अगर कोई पैराग्राफ तीन तथ्य बताता है तो मुख्य विचार में हर तथ्य को फिर से लिखना जरूरी नहीं। उसे एक छोटी स्पष्ट लाइन में रखो। इसके बाद जरूरत के हिसाब से दो या तीन विवरण लिख सकते हो। यही समरी बनाने की स्किल है। किताब के हर पैराग्राफ के लिए यह अभ्यास करो। जब परीक्षाओं में मुख्य विचार पूछा जाए तो जवाब ज्यादा व्यवस्थित तरीके से दे सकोगे।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "spices",
             "main": "Practice: identify the main idea",
-            "detail": "A main idea summarizes a paragraph."
+            "detail": "A main idea summarizes a paragraph.",
+            "picture": "spices"
           },
           "pictures": [
             "spice-jars",
@@ -6391,7 +6400,8 @@
           "quiz": {
             "question": "What is the main idea of a paragraph naming and describing cumin?",
             "answer": "The paragraph introduces and describes cumin."
-          }
+          },
+          "visualExample": "A main idea summarizes a paragraph."
         },
         {
           "title": "Practice: evidence",
@@ -6401,9 +6411,9 @@
           "narration": "नहीं। किसी उपयोग की परंपरा और उपचार के प्रमाण में अंतर होता है। परंपरा का वर्णन पढ़ना हमें सांस्कृतिक जानकारी दे सकता है। बीमारी के इलाज के बारे में सही निष्कर्ष के लिए अलग तरीके का प्रमाण चाहिए। इस जवाब में हमें कोई नुस्खा नहीं देना है। केवल यह बताना है कि सूचना का प्रकार क्या है। यह क्रिटिकल रीडिंग की स्किल है। किसी भी चैप्टर में अगर दावा पढ़ो, तो यह पहचानना सीखो कि लेखक अनुभव बता रहा है, कोई तथ्य बता रहा है, या कोई ऐसा निष्कर्ष दे रहा है जिसे जांचने की जरूरत है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "spices",
             "main": "Practice: evidence",
-            "detail": "Tradition and verified evidence are different."
+            "detail": "Tradition and verified evidence are different.",
+            "picture": "spices"
           },
           "pictures": [
             "book",
@@ -6419,7 +6429,8 @@
           "quiz": {
             "question": "Does a description of traditional use prove a medical treatment?",
             "answer": "No. A treatment claim needs appropriate evidence."
-          }
+          },
+          "visualExample": "Tradition and verified evidence are different."
         },
         {
           "title": "Recap",
@@ -6429,15 +6440,16 @@
           "narration": "आज हम तीन परिचित इंग्लिश शब्दों से मिले, टर्मरिक, क्यूमिन और सिनमन। हमने अरोमा, फ्लेवर और टेक्सचर का फर्क सीखा। फिर इंफॉर्मेशनल टेक्स्ट में हेडिंग, मुख्य विचार और सपोर्टिंग डिटेल्स पहचानने का अभ्यास किया। अपनी कॉपी में हर मसाले का इंग्लिश नाम लिखो और एक सुरक्षित वर्णन जोड़ो। अब किताब का चैप्टर पढ़कर उसके प्रत्येक महत्वपूर्ण पैराग्राफ का एक लाइन का सार अपने शब्दों में लिखो। जहां पारंपरिक उपयोग का जिक्र हो, उसे उसी रूप में समझो। यह तरीका किसी भी इंफॉर्मेशनल चैप्टर को पढ़ने में तुम्हारी मदद करेगा।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "spices",
             "main": "Recap",
-            "detail": "Name, describe, compare and check information."
+            "detail": "Name, describe, compare and check information.",
+            "picture": "spices"
           },
           "pictures": [
             "kitchen",
             "spice-market",
             "book"
-          ]
+          ],
+          "visualExample": "Name, describe, compare and check information."
         }
       ],
       "study": {
@@ -10364,7 +10376,7 @@
   },
   {
     "id": "class6-English-Nouns and pronouns",
-    "key": "g06-auto-eng-13",
+    "key": "g06-ah-v2-eng-20",
     "grade": 6,
     "subject": "English",
     "chapter": "Nouns and pronouns",
@@ -10381,9 +10393,9 @@
           "narration": "नाउन यानी नाम बताने वाला शब्द। गर्ल, सिटी, बुक और काइंडनेस चार अलग तरह के नाउन हैं। पहले में व्यक्ति, दूसरे में जगह, तीसरे में चीज और चौथे में एक विचार का नाम है। वाक्य में नाम पहचानना पहला कदम है। जैसे रिया रीड्स अ बुक में रिया और बुक नाउन हैं। अब स्क्रीन पर दिए छोटे उदाहरण को ध्यान से पढ़ो। पहले अपना अनुमान बनाओ कि उसमें कौन सी बात समझाई जा रही है। फिर अभी बताए हुए नियम से उसे मिलाओ। इस तुलना से परिभाषा का वास्तविक उपयोग समझ आता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Naming words",
-            "detail": "Nouns name a person, place, thing or idea."
+            "detail": "Nouns name a person, place, thing or idea.",
+            "picture": "cards"
           },
           "pictures": [
             "grammar-cards",
@@ -10400,9 +10412,9 @@
           "narration": "सिटी एक कॉमन नाउन है क्योंकि यह किसी भी शहर का नाम हो सकता है। अहमदाबाद एक प्रॉपर नाउन है क्योंकि यह खास शहर का नाम है। इंग्लिश में प्रॉपर नाउन की शुरुआत कैपिटल लेटर से होती है। टीचर और मिस पटेल का अंतर भी इसी तरह समझ सकते हो। अपने नोटबुक में दो अलग उदाहरण लिखकर उनके बीच का फर्क बताओ। सिर्फ शब्द की पहचान नहीं, उसकी वजह भी लिखने की कोशिश करो। यदि उदाहरण बदल जाए तो जांचो कि वही नियम उस नए वाक्य में सही बैठता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Common and proper",
-            "detail": "Common nouns are general; proper nouns name particular people or places."
+            "detail": "Common nouns are general; proper nouns name particular people or places.",
+            "picture": "cards"
           },
           "pictures": [
             "word-web",
@@ -10419,9 +10431,9 @@
           "narration": "पेंसिल, फूल और घंटी ऐसे नाउन हैं जिन्हें हम इंद्रियों से पहचान सकते हैं। काइंडनेस, करेज और हैप्पीनेस विचार या भाव हैं। इनको उसी तरह छू नहीं सकते जैसे पेंसिल को। इन्हें एब्स्ट्रैक्ट नाउन कहते हैं। ध्यान रखो कि कोई विचार भी नाउन हो सकता है। एक मिनट के लिए सोचो कि तुम्हें यह बात किसी छोटे विद्यार्थी को समझानी है। लंबी परिभाषा की जगह सरल उदाहरण चुनो और बताओ कि कौन सी बात उसे सही बनाती है। अपने उदाहरण को स्क्रीन के उदाहरण से मिलाकर देखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Concrete and abstract",
-            "detail": "Concrete nouns name things perceived by senses; abstract nouns name ideas or qualities."
+            "detail": "Concrete nouns name things perceived by senses; abstract nouns name ideas or qualities.",
+            "picture": "cards"
           },
           "pictures": [
             "dialogue",
@@ -10438,9 +10450,9 @@
           "narration": "वन बुक, टू बुक्स सही है। लेकिन वॉटर को सामान्य उपयोग में वन वॉटर, टू वॉटर्स नहीं कहते। टू ग्लासेज ऑफ वॉटर कह सकते हैं। फर्निचर के साथ भी पीसेज ऑफ फर्निचर इस्तेमाल करते हैं। नाउन का उपयोग संदर्भ के अनुसार बदल सकता है। इस उदाहरण को पढ़ते हुए पहले पूरे वाक्य का अर्थ समझो। फिर जरूरी शब्दों या हिस्सों पर ध्यान दो। कोई छोटा बदलाव करने पर अर्थ या व्याकरण बदलता है या नहीं, यह जांचने से तुम्हारी समझ और मजबूत होगी।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Countable and uncountable",
-            "detail": "Use numbers with countable nouns; use quantities for uncountable nouns."
+            "detail": "Use numbers with countable nouns; use quantities for uncountable nouns.",
+            "picture": "cards"
           },
           "pictures": [
             "grammar-cards",
@@ -10457,9 +10469,9 @@
           "narration": "रिया फाउंड अ बुक। रिया रीड द बुक। इन दो वाक्यों को बेहतर बनाते हैं। रिया फाउंड अ बुक। शी रीड इट। शी रिया के लिए और इट बुक के लिए आया है। प्रोनाउन से वाक्य छोटे और स्वाभाविक बनते हैं। अब अपने आसपास से मिलता हुआ एक नया वाक्य या स्थिति सोचो। उसे पहले बताए नियम से जांचो। किताब के उदाहरण को केवल याद कर लेने की बजाय अपने बनाए उदाहरण के साथ प्रयोग करना अधिक उपयोगी होता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Pronouns",
-            "detail": "Pronouns help us refer to nouns without unnecessary repetition."
+            "detail": "Pronouns help us refer to nouns without unnecessary repetition.",
+            "picture": "cards"
           },
           "pictures": [
             "word-web",
@@ -10476,9 +10488,9 @@
           "narration": "शी हेल्प्स मी में शी काम करने वाला सब्जेक्ट है और मी वह व्यक्ति है जिसे मदद मिलती है। मी हेल्प्स शी कहना गलत है। दे प्ले टुगेदर में दे सब्जेक्ट है। किसी प्रोनाउन का सही रूप उसके वाक्य में काम पर निर्भर करता है। इस अवधारणा का उपयोग करते समय अक्सर दो विकल्प सही जैसे लग सकते हैं। पहले वाक्य का उद्देश्य और संदर्भ समझो। फिर सबसे उपयुक्त विकल्प चुनकर उसकी वजह बताओ। सही उत्तर के साथ स्पष्ट कारण रखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Subject and object",
-            "detail": "I, she and they are subject forms; me, her and them are object forms."
+            "detail": "I, she and they are subject forms; me, her and them are object forms.",
+            "picture": "cards"
           },
           "pictures": [
             "dialogue",
@@ -10495,9 +10507,9 @@
           "narration": "माय बुक में माय के बाद नाउन आता है। द बुक इज माइन में माइन के बाद बुक दोहराने की जरूरत नहीं है। हर बैग और द बैग इज हर्ज भी इसी तरह काम करते हैं। इट्स और इट इज की स्पेलिंग में भी फर्क देखना जरूरी है। स्क्रीन के उदाहरण को नोटबुक में लिखने के बाद उसमें एक छोटा बदलाव करके नया उदाहरण बनाओ। ध्यान दो कि नया उदाहरण पहले जैसा नियम दिखाता है या अलग अवधारणा। यदि गलती आए तो मूल नियम दोबारा पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Possessive forms",
-            "detail": "My book and mine express possession differently."
+            "detail": "My book and mine express possession differently.",
+            "picture": "cards"
           },
           "pictures": [
             "grammar-cards",
@@ -10514,9 +10526,9 @@
           "narration": "आशा टोल्ड मीरा शी वॉन। यहां शी किसके लिए है, आशा या मीरा? साफ नहीं है। अगर आशा जीती तो आशा टोल्ड मीरा दैट आशा हैड वॉन लिख सकते हो। नाम दोहराना कभी कभी भ्रम दूर करने का सबसे आसान तरीका होता है। अब आज की इस स्किल का एक छोटा चेक करो। बिना स्क्रीन देखे अपने शब्दों में नियम समझाने की कोशिश करो। फिर स्क्रीन पर वापस देखकर जांचो कि कोई जरूरी बात छूट गई है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Clear reference",
-            "detail": "A pronoun should have an unambiguous antecedent."
+            "detail": "A pronoun should have an unambiguous antecedent.",
+            "picture": "cards"
           },
           "pictures": [
             "word-web",
@@ -10533,9 +10545,9 @@
           "narration": "एक नया उदाहरण सुनो। कबीर फाउंड अ पेंसिल। द पेंसिल वॉज ऑन द फ्लोर। कबीर पिक्ड इट अप। ही गेव इट टू द टीचर। यहां पहले नाम स्पष्ट किए गए हैं। ही कबीर को और इट पेंसिल को बताता है। अगर हमने पहले पेंसिल का नाम नहीं बताया होता तो इट का अर्थ समझना मुश्किल होता। अब तुम एक छोटी कहानी बनाओ जिसमें पहले कोई नाम हो और फिर वही नाम दोहराने की बजाय सही प्रोनाउन आए। ध्यान रखो कि पाठक को हर प्रोनाउन का संदर्भ साफ पता चले।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "A clear paragraph",
-            "detail": "Use nouns to introduce ideas, and clear pronouns to continue."
+            "detail": "Use nouns to introduce ideas, and clear pronouns to continue.",
+            "picture": "cards"
           },
           "pictures": [
             "grammar-cards",
@@ -10552,9 +10564,9 @@
           "narration": "चाइल्ड किसी व्यक्ति का सामान्य नाम है और डोर किसी चीज का नाम है। ओपन्ड क्रिया है। द एक आर्टिकल है। इसलिए दो नाउन हैं, चाइल्ड और डोर। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Practice 1",
-            "detail": "Child and door."
+            "detail": "Child and door.",
+            "picture": "cards"
           },
           "pictures": [
             "grammar-cards",
@@ -10570,7 +10582,8 @@
           "quiz": {
             "question": "Find nouns: The child opened the door.",
             "answer": "Child and door."
-          }
+          },
+          "visualExample": "Child and door."
         },
         {
           "title": "Practice 2",
@@ -10580,9 +10593,9 @@
           "narration": "आई सब्जेक्ट रूप है। इसलिए आई ऐम रेडी सही है। मी ऑब्जेक्ट रूप है, जैसे शी कॉल्ड मी। दोनों शब्द एक ही व्यक्ति की ओर इशारा कर सकते हैं लेकिन उनका व्याकरण में काम अलग है। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Practice 2",
-            "detail": "I am ready."
+            "detail": "I am ready.",
+            "picture": "cards"
           },
           "pictures": [
             "grammar-cards",
@@ -10598,7 +10611,8 @@
           "quiz": {
             "question": "Choose: Me / I am ready.",
             "answer": "I am ready."
-          }
+          },
+          "visualExample": "I am ready."
         },
         {
           "title": "Practice 3",
@@ -10608,9 +10622,9 @@
           "narration": "फर्निचर सामान्य इंग्लिश में अनकाउंटेबल है। दो अलग चीजें बताने के लिए टू पीसेज ऑफ फर्निचर कहेंगे। अगर कुर्सियों की बात है तो टू चेयर्स भी कह सकते हो। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Practice 3",
-            "detail": "Two pieces of furniture."
+            "detail": "Two pieces of furniture.",
+            "picture": "cards"
           },
           "pictures": [
             "grammar-cards",
@@ -10626,7 +10640,8 @@
           "quiz": {
             "question": "Correct: two furnitures.",
             "answer": "Two pieces of furniture."
-          }
+          },
+          "visualExample": "Two pieces of furniture."
         },
         {
           "title": "Practice 4",
@@ -10636,9 +10651,9 @@
           "narration": "दो लोगों के लिए दे सब्जेक्ट प्रोनाउन है। दे आर रीडिंग पूरा सही वाक्य है। आर को बदलने की जरूरत नहीं है क्योंकि दे के साथ आर आता है। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Practice 4",
-            "detail": "They are reading."
+            "detail": "They are reading.",
+            "picture": "cards"
           },
           "pictures": [
             "grammar-cards",
@@ -10654,7 +10669,8 @@
           "quiz": {
             "question": "Replace: Mira and Asha are reading.",
             "answer": "They are reading."
-          }
+          },
+          "visualExample": "They are reading."
         },
         {
           "title": "Recap and revision",
@@ -10664,9 +10680,9 @@
           "narration": "अब पूरे लेसन का छोटा रिवीजन करो। स्क्रीन पर दिख रहे मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के लिए एक अपना उदाहरण बनाओ और बताओ कि वह उस नियम से कैसे जुड़ा है। आज के नोट्स में मुश्किल शब्दों के अर्थ भी लिखो। प्रैक्टिस सवाल हल करके अपने मुकाबले में खुद की समझ बढ़ाओ। यदि कोई जवाब गलत हुआ है तो सिर्फ सही उत्तर मत रटो, उसका कारण समझो। फिर अपने स्कूल की निर्धारित किताब से संबंधित अभ्यास पढ़कर उन्हें हल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "cards",
             "main": "Revision checklist",
-            "detail": "Recall • Apply • Check"
+            "detail": "Recall • Apply • Check",
+            "picture": "cards"
           },
           "pictures": [
             "grammar-cards",
@@ -14792,7 +14808,7 @@
   },
   {
     "id": "class6-Science-Living Creatures",
-    "key": "g06-auto-sci-12",
+    "key": "g06-ah-v2-sci-04",
     "grade": 6,
     "subject": "Science",
     "chapter": "Living Creatures",
@@ -14809,9 +14825,9 @@
           "narration": "आज हम जीवित और निर्जीव चीजों के फर्क को उदाहरणों से समझेंगे। पौधा और खिलौना कार दोनों में कुछ बदलाव दिखाई दे सकता है। लेकिन पौधे में आंतरिक वृद्धि और कई लाइफ प्रोसेस होती हैं। खिलौना कार का चलना मोटर से होता है। केवल एक फीचर पर फैसला मत करो। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Compare living and nonliving",
-            "detail": "Life is recognised through a combination of characteristics."
+            "detail": "Life is recognised through a combination of characteristics.",
+            "picture": "life"
           },
           "pictures": [
             "life",
@@ -14828,9 +14844,9 @@
           "narration": "बीज लंबे समय तक शांत दिखाई दे सकता है। उसे देखकर तुरंत निर्जीव नहीं मान सकते। उचित परिस्थितियों में जीवित बीज जर्मिनेट कर सकता है। बीज की किस्म और हालत का भी असर होता है। हर बीज को अंकुरित होना ही है, ऐसा दावा सही नहीं होगा। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Dormant seeds",
-            "detail": "Dormant living seeds may show little visible activity."
+            "detail": "Dormant living seeds may show little visible activity.",
+            "picture": "life"
           },
           "pictures": [
             "life-cycle",
@@ -14847,9 +14863,9 @@
           "narration": "रोशनी, तापमान या दूसरी परिस्थितियों में बदलाव एक स्टिम्युलस हो सकता है। किसी जीव का उस बदलाव के प्रति व्यवहार या वृद्धि बदलना रिस्पॉन्स का उदाहरण हो सकता है। सभी जीव एक ही तरह की प्रतिक्रिया नहीं दिखाते। जीव को नुकसान पहुंचाकर प्रतिक्रिया जांचना जरूरी नहीं। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Stimulus and response",
-            "detail": "A stimulus is a change to which an organism can respond."
+            "detail": "A stimulus is a change to which an organism can respond.",
+            "picture": "life"
           },
           "pictures": [
             "germination",
@@ -14866,9 +14882,9 @@
           "narration": "अंकुर से पौधे में नई पत्तियां विकसित हो सकती हैं। पौधे की ग्रोथ में रोशनी, पानी, तापमान और उसकी किस्म जैसे फैक्टर जुड़ सकते हैं। केवल एक दिन का निरीक्षण पूरी ग्रोथ नहीं दिखाता। समय के साथ सुरक्षित फोटो या माप की मदद से बदलाव नोट कर सकते हैं। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Plant growth",
-            "detail": "Plants develop over time and respond to conditions."
+            "detail": "Plants develop over time and respond to conditions.",
+            "picture": "life"
           },
           "pictures": [
             "life",
@@ -14885,9 +14901,9 @@
           "narration": "पौधे, तितली और अन्य जीवों के लाइफ साइकल अलग हो सकते हैं। तितली में अंडा, लार्वा, प्यूपा और एडल्ट सामान्य चरण हैं। बहुत सारे जीवों का लाइफ साइकल बिल्कुल ऐसा नहीं होता। प्रत्येक उदाहरण को सही जीव से जोड़ना जरूरी है। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Life cycle differences",
-            "detail": "Different organisms have different stages of development."
+            "detail": "Different organisms have different stages of development.",
+            "picture": "life"
           },
           "pictures": [
             "life-cycle",
@@ -14904,9 +14920,9 @@
           "narration": "जीवों के शरीर में कई काम चलते रहते हैं। सेल्स ऊर्जा के उपयोग से जुड़े काम करते हैं। पौधे और जानवर सामग्री तथा ऊर्जा अलग तरीकों से प्राप्त कर सकते हैं। निर्जीव मशीन भी ऊर्जा उपयोग कर सकती है, लेकिन इससे वह जीवित शरीर नहीं बन जाती। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Energy use",
-            "detail": "Living organisms use energy to maintain their life processes."
+            "detail": "Living organisms use energy to maintain their life processes.",
+            "picture": "life"
           },
           "pictures": [
             "germination",
@@ -14923,9 +14939,9 @@
           "narration": "मान लो कोई चीज बढ़ती दिखाई देती है। हमें पूछना चाहिए कि क्या यह आंतरिक ग्रोथ है या सिर्फ बाहर से सामग्री बढ़ रही है। क्या उसमें अन्य लाइफ प्रोसेस भी हैं। निष्कर्ष के लिए अलग प्रमाणों को साथ देखना ज्यादा अच्छा है। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Evidence from more than one feature",
-            "detail": "Explain a conclusion with multiple observations."
+            "detail": "Explain a conclusion with multiple observations.",
+            "picture": "life"
           },
           "pictures": [
             "life",
@@ -14942,9 +14958,9 @@
           "narration": "किसी कीड़े को बंद करना या जानवर को डराना साइंस सीखने के लिए जरूरी नहीं है। सुरक्षित दूरी से देखना, उचित किताब या तस्वीर से सीखना और अभिभावक या शिक्षक से पूछना अच्छा तरीका है। जीवित चीजों का सम्मान वैज्ञानिक निरीक्षण का हिस्सा है। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Protect living organisms",
-            "detail": "Observe respectfully and avoid harmful tests."
+            "detail": "Observe respectfully and avoid harmful tests.",
+            "picture": "life"
           },
           "pictures": [
             "life-cycle",
@@ -14961,9 +14977,9 @@
           "narration": "एक छात्र स्कूल के पौधे को दूर से सुरक्षित तरीके से देखता है। पहले दिन नई छोटी पत्ती दिखाई देती है। कुछ दिनों बाद वह पत्ती आकार में बढ़ सकती है और दूसरी पत्ती भी विकसित हो सकती है। छात्र तारीख के साथ जो दिखाई दिया वही नोट करता है। वह इस परिणाम से यह दावा नहीं करता कि हर पौधा हर जगह उसी दर से बढ़ता है। तुलना के लिए पौधे की किस्म और पर्यावरण भी महत्वपूर्ण हो सकते हैं। इस तरह ग्रोथ, समय, निरीक्षण और सबूत का संबंध समझ आता है। किसी पौधे को काटने या उखाड़ने की जरूरत नहीं है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "An observation log",
-            "detail": "Use evidence from a safe example over time."
+            "detail": "Use evidence from a safe example over time.",
+            "picture": "life"
           },
           "pictures": [
             "life",
@@ -14980,9 +14996,9 @@
           "narration": "नहीं। वह डॉर्मेंट हो सकता है। यदि जीवित और उपयुक्त परिस्थितियों में है तो अंकुर निकल सकता है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Practice 1",
-            "detail": "No; it may germinate under suitable conditions."
+            "detail": "No; it may germinate under suitable conditions.",
+            "picture": "life"
           },
           "pictures": [
             "life",
@@ -14998,7 +15014,8 @@
           "quiz": {
             "question": "Is a dormant seed always dead?",
             "answer": "No; it may germinate under suitable conditions."
-          }
+          },
+          "visualExample": "No; it may germinate under suitable conditions."
         },
         {
           "title": "Practice 2",
@@ -15008,9 +15025,9 @@
           "narration": "ऐसा बदलाव जिसके प्रति जीव प्रतिक्रिया दिखा सकता है। उदाहरण में रोशनी जैसी पर्यावरण की स्थितियां आती हैं। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Practice 2",
-            "detail": "A change that an organism can respond to."
+            "detail": "A change that an organism can respond to.",
+            "picture": "life"
           },
           "pictures": [
             "life",
@@ -15026,7 +15043,8 @@
           "quiz": {
             "question": "What is a stimulus?",
             "answer": "A change that an organism can respond to."
-          }
+          },
+          "visualExample": "A change that an organism can respond to."
         },
         {
           "title": "Practice 3",
@@ -15036,9 +15054,9 @@
           "narration": "एग, लार्वा, प्यूपा और एडल्ट। अलग जीवों की वृद्धि का क्रम अलग हो सकता है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Practice 3",
-            "detail": "Egg, larva, pupa, adult."
+            "detail": "Egg, larva, pupa, adult.",
+            "picture": "life"
           },
           "pictures": [
             "life",
@@ -15054,7 +15072,8 @@
           "quiz": {
             "question": "Name the stages of a butterfly life cycle.",
             "answer": "Egg, larva, pupa, adult."
-          }
+          },
+          "visualExample": "Egg, larva, pupa, adult."
         },
         {
           "title": "Practice 4",
@@ -15064,9 +15083,9 @@
           "narration": "नहीं। ऊर्जा उपयोग अकेला जीवित होने का प्रमाण नहीं है। कई लाइफ प्रोसेस को साथ देखना पड़ता है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Practice 4",
-            "detail": "No."
+            "detail": "No.",
+            "picture": "life"
           },
           "pictures": [
             "life",
@@ -15082,7 +15101,8 @@
           "quiz": {
             "question": "Does energy use by a machine make it alive?",
             "answer": "No."
-          }
+          },
+          "visualExample": "No."
         },
         {
           "title": "Recap and revision",
@@ -15092,9 +15112,9 @@
           "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Revision checklist",
-            "detail": "Recall • Explain • Check"
+            "detail": "Recall • Explain • Check",
+            "picture": "life"
           },
           "pictures": [
             "life",
@@ -34526,12 +34546,12 @@
   },
   {
     "id": "NCERT/CBSE::6::Mathematics::fractions::part6",
-    "key": "g06-auto-math-12",
+    "key": "g06-ah-v2-math-12",
     "grade": 6,
     "subject": "Mathematics",
     "chapter": "Fractions",
     "topic": "Fractions — Part 6: Subtracting fractions",
-    "targetSeconds": 420,
+    "targetSeconds": 660,
     "story": {
       "title": "Fractions — Part 6: Subtracting fractions",
       "scenes": [
@@ -34555,6 +34575,46 @@
           "visualExample": "5/8 − 2/8 = 3/8"
         },
         {
+          "title": "Worked example 1A",
+          "points": [
+            "5/8 − 2/8",
+            "3/8"
+          ],
+          "narration": "दोनों हिस्से बराबर आकार के हैं। पाँच हिस्सों में से दो हटाओ। तीन हिस्से रह जाते हैं। डिनॉमिनेटर वही आठ है। सरल रूप में जवाब तीन बटा आठ है। घटाए हुए हिस्से वापस जोड़कर शुरुआत की मात्रा मिलनी चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "5/8 − 2/8",
+            "detail": "3/8"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "5/8 − 2/8 → 3/8"
+        },
+        {
+          "title": "Worked example 1B",
+          "points": [
+            "6/9 − 2/9",
+            "4/9"
+          ],
+          "narration": "दोनों हिस्से बराबर आकार के हैं। छह हिस्सों में से दो हटाओ। चार हिस्से रह जाते हैं। डिनॉमिनेटर वही नौ है। सरल रूप में जवाब चार बटा नौ है। घटाए हुए हिस्से वापस जोड़कर शुरुआत की मात्रा मिलनी चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "6/9 − 2/9",
+            "detail": "4/9"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "6/9 − 2/9 → 4/9"
+        },
+        {
           "title": "Unlike denominators",
           "points": [
             "3/4 − 1/2 = 3/4 − 2/4"
@@ -34572,6 +34632,46 @@
             "pencil"
           ],
           "visualExample": "3/4 − 1/2 = 3/4 − 2/4"
+        },
+        {
+          "title": "Worked example 2A",
+          "points": [
+            "3/4 − 1/3",
+            "5/12"
+          ],
+          "narration": "पहले दोनों के समान डिनॉमिनेटर बारह बनाओ। ऊपर पहली संख्या नौ है और दूसरी चार। दूसरी को पहली से घटाने पर पाँच मिलता है। नीचे वाली संख्या वैसी ही रहती है। जवाब सरल रूप में पाँच बटा बारह है। घटाने से मात्रा छोटी होनी चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/4 − 1/3",
+            "detail": "5/12"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/4 − 1/3 → 5/12"
+        },
+        {
+          "title": "Worked example 2B",
+          "points": [
+            "4/5 − 1/3",
+            "7/15"
+          ],
+          "narration": "पहले दोनों के समान डिनॉमिनेटर पंद्रह बनाओ। ऊपर पहली संख्या बारह है और दूसरी पाँच। दूसरी को पहली से घटाने पर सात मिलता है। नीचे वाली संख्या वैसी ही रहती है। जवाब सरल रूप में सात बटा पंद्रह है। घटाने से मात्रा छोटी होनी चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "4/5 − 1/3",
+            "detail": "7/15"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4/5 − 1/3 → 7/15"
         },
         {
           "title": "Worked example",
@@ -34593,6 +34693,46 @@
           "visualExample": "5/6 − 1/4 = 10/12 − 3/12 = 7/12"
         },
         {
+          "title": "Worked example 3A",
+          "points": [
+            "3/4 − 1/4",
+            "1/2"
+          ],
+          "narration": "पहले दोनों के समान डिनॉमिनेटर सोलह बनाओ। ऊपर पहली संख्या बारह है और दूसरी चार। दूसरी को पहली से घटाने पर आठ मिलता है। नीचे वाली संख्या वैसी ही रहती है। जवाब सरल रूप में एक बटा दो है। घटाने से मात्रा छोटी होनी चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/4 − 1/4",
+            "detail": "1/2"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/4 − 1/4 → 1/2"
+        },
+        {
+          "title": "Worked example 3B",
+          "points": [
+            "4/5 − 1/4",
+            "11/20"
+          ],
+          "narration": "पहले दोनों के समान डिनॉमिनेटर बीस बनाओ। ऊपर पहली संख्या सोलह है और दूसरी पाँच। दूसरी को पहली से घटाने पर ग्यारह मिलता है। नीचे वाली संख्या वैसी ही रहती है। जवाब सरल रूप में ग्यारह बटा बीस है। घटाने से मात्रा छोटी होनी चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "4/5 − 1/4",
+            "detail": "11/20"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4/5 − 1/4 → 11/20"
+        },
+        {
           "title": "Subtract from a whole",
           "points": [
             "1 − 3/5 = 5/5 − 3/5 = 2/5"
@@ -34610,6 +34750,46 @@
             "pencil"
           ],
           "visualExample": "1 − 3/5 = 5/5 − 3/5 = 2/5"
+        },
+        {
+          "title": "Worked example 4A",
+          "points": [
+            "5/8 − 2/8",
+            "3/8"
+          ],
+          "narration": "दोनों हिस्से बराबर आकार के हैं। पाँच हिस्सों में से दो हटाओ। तीन हिस्से रह जाते हैं। डिनॉमिनेटर वही आठ है। सरल रूप में जवाब तीन बटा आठ है। घटाए हुए हिस्से वापस जोड़कर शुरुआत की मात्रा मिलनी चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "5/8 − 2/8",
+            "detail": "3/8"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "5/8 − 2/8 → 3/8"
+        },
+        {
+          "title": "Worked example 4B",
+          "points": [
+            "6/9 − 2/9",
+            "4/9"
+          ],
+          "narration": "दोनों हिस्से बराबर आकार के हैं। छह हिस्सों में से दो हटाओ। चार हिस्से रह जाते हैं। डिनॉमिनेटर वही नौ है। सरल रूप में जवाब चार बटा नौ है। घटाए हुए हिस्से वापस जोड़कर शुरुआत की मात्रा मिलनी चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "6/9 − 2/9",
+            "detail": "4/9"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "6/9 − 2/9 → 4/9"
         },
         {
           "title": "Mixed numbers",
@@ -34631,6 +34811,46 @@
           "visualExample": "2 1/4 − 3/4 = 1 1/2"
         },
         {
+          "title": "Worked example 5A",
+          "points": [
+            "3/4 − 1/3",
+            "5/12"
+          ],
+          "narration": "पहले दोनों के समान डिनॉमिनेटर बारह बनाओ। ऊपर पहली संख्या नौ है और दूसरी चार। दूसरी को पहली से घटाने पर पाँच मिलता है। नीचे वाली संख्या वैसी ही रहती है। जवाब सरल रूप में पाँच बटा बारह है। घटाने से मात्रा छोटी होनी चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/4 − 1/3",
+            "detail": "5/12"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/4 − 1/3 → 5/12"
+        },
+        {
+          "title": "Worked example 5B",
+          "points": [
+            "4/5 − 1/3",
+            "7/15"
+          ],
+          "narration": "पहले दोनों के समान डिनॉमिनेटर पंद्रह बनाओ। ऊपर पहली संख्या बारह है और दूसरी पाँच। दूसरी को पहली से घटाने पर सात मिलता है। नीचे वाली संख्या वैसी ही रहती है। जवाब सरल रूप में सात बटा पंद्रह है। घटाने से मात्रा छोटी होनी चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "4/5 − 1/3",
+            "detail": "7/15"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4/5 − 1/3 → 7/15"
+        },
+        {
           "title": "Check by adding",
           "points": [
             "7/12 + 3/12 = 10/12"
@@ -34648,6 +34868,46 @@
             "pencil"
           ],
           "visualExample": "7/12 + 3/12 = 10/12"
+        },
+        {
+          "title": "Worked example 6A",
+          "points": [
+            "3/4 − 1/4",
+            "1/2"
+          ],
+          "narration": "पहले दोनों के समान डिनॉमिनेटर सोलह बनाओ। ऊपर पहली संख्या बारह है और दूसरी चार। दूसरी को पहली से घटाने पर आठ मिलता है। नीचे वाली संख्या वैसी ही रहती है। जवाब सरल रूप में एक बटा दो है। घटाने से मात्रा छोटी होनी चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/4 − 1/4",
+            "detail": "1/2"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/4 − 1/4 → 1/2"
+        },
+        {
+          "title": "Worked example 6B",
+          "points": [
+            "4/5 − 1/4",
+            "11/20"
+          ],
+          "narration": "पहले दोनों के समान डिनॉमिनेटर बीस बनाओ। ऊपर पहली संख्या सोलह है और दूसरी पाँच। दूसरी को पहली से घटाने पर ग्यारह मिलता है। नीचे वाली संख्या वैसी ही रहती है। जवाब सरल रूप में ग्यारह बटा बीस है। घटाने से मात्रा छोटी होनी चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "4/5 − 1/4",
+            "detail": "11/20"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4/5 − 1/4 → 11/20"
         },
         {
           "title": "Practice 1",
@@ -34798,6 +35058,162 @@
             "answer": "1 1/4",
             "answerHindi": "आठ चौथाई में से तीन चौथाई पाँच चौथाई।"
           }
+        },
+        {
+          "title": "Challenge 1",
+          "points": [
+            "7/10 − 2/10",
+            "1/2"
+          ],
+          "narration": "दोनों हिस्से बराबर आकार के हैं। सात हिस्सों में से दो हटाओ। पाँच हिस्से रह जाते हैं। डिनॉमिनेटर वही दस है। सरल रूप में जवाब एक बटा दो है। घटाए हुए हिस्से वापस जोड़कर शुरुआत की मात्रा मिलनी चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "7/10 − 2/10",
+            "detail": "1/2"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "7/10 − 2/10 → 1/2",
+          "exercise": {
+            "prompt": "7/10 − 2/10",
+            "answer": "1/2",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "दोनों हिस्से बराबर आकार के हैं। सात हिस्सों में से दो हटाओ। पाँच हिस्से रह जाते हैं। डिनॉमिनेटर वही दस है। सरल रूप में जवाब एक बटा दो है। घटाए हुए हिस्से वापस जोड़कर शुरुआत की मात्रा मिलनी चाहिए।"
+          }
+        },
+        {
+          "title": "Challenge 2",
+          "points": [
+            "5/6 − 1/3",
+            "1/2"
+          ],
+          "narration": "पहले दोनों के समान डिनॉमिनेटर अठारह बनाओ। ऊपर पहली संख्या पंद्रह है और दूसरी छह। दूसरी को पहली से घटाने पर नौ मिलता है। नीचे वाली संख्या वैसी ही रहती है। जवाब सरल रूप में एक बटा दो है। घटाने से मात्रा छोटी होनी चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "5/6 − 1/3",
+            "detail": "1/2"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "5/6 − 1/3 → 1/2",
+          "exercise": {
+            "prompt": "5/6 − 1/3",
+            "answer": "1/2",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "पहले दोनों के समान डिनॉमिनेटर अठारह बनाओ। ऊपर पहली संख्या पंद्रह है और दूसरी छह। दूसरी को पहली से घटाने पर नौ मिलता है। नीचे वाली संख्या वैसी ही रहती है। जवाब सरल रूप में एक बटा दो है। घटाने से मात्रा छोटी होनी चाहिए।"
+          }
+        },
+        {
+          "title": "Challenge 3",
+          "points": [
+            "5/6 − 1/4",
+            "7/12"
+          ],
+          "narration": "पहले दोनों के समान डिनॉमिनेटर चौबीस बनाओ। ऊपर पहली संख्या बीस है और दूसरी छह। दूसरी को पहली से घटाने पर चौदह मिलता है। नीचे वाली संख्या वैसी ही रहती है। जवाब सरल रूप में सात बटा बारह है। घटाने से मात्रा छोटी होनी चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "5/6 − 1/4",
+            "detail": "7/12"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "5/6 − 1/4 → 7/12",
+          "exercise": {
+            "prompt": "5/6 − 1/4",
+            "answer": "7/12",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "पहले दोनों के समान डिनॉमिनेटर चौबीस बनाओ। ऊपर पहली संख्या बीस है और दूसरी छह। दूसरी को पहली से घटाने पर चौदह मिलता है। नीचे वाली संख्या वैसी ही रहती है। जवाब सरल रूप में सात बटा बारह है। घटाने से मात्रा छोटी होनी चाहिए।"
+          }
+        },
+        {
+          "title": "Challenge 4",
+          "points": [
+            "7/10 − 2/10",
+            "1/2"
+          ],
+          "narration": "दोनों हिस्से बराबर आकार के हैं। सात हिस्सों में से दो हटाओ। पाँच हिस्से रह जाते हैं। डिनॉमिनेटर वही दस है। सरल रूप में जवाब एक बटा दो है। घटाए हुए हिस्से वापस जोड़कर शुरुआत की मात्रा मिलनी चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "7/10 − 2/10",
+            "detail": "1/2"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "7/10 − 2/10 → 1/2",
+          "exercise": {
+            "prompt": "7/10 − 2/10",
+            "answer": "1/2",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "दोनों हिस्से बराबर आकार के हैं। सात हिस्सों में से दो हटाओ। पाँच हिस्से रह जाते हैं। डिनॉमिनेटर वही दस है। सरल रूप में जवाब एक बटा दो है। घटाए हुए हिस्से वापस जोड़कर शुरुआत की मात्रा मिलनी चाहिए।"
+          }
+        },
+        {
+          "title": "Challenge 5",
+          "points": [
+            "5/6 − 1/3",
+            "1/2"
+          ],
+          "narration": "पहले दोनों के समान डिनॉमिनेटर अठारह बनाओ। ऊपर पहली संख्या पंद्रह है और दूसरी छह। दूसरी को पहली से घटाने पर नौ मिलता है। नीचे वाली संख्या वैसी ही रहती है। जवाब सरल रूप में एक बटा दो है। घटाने से मात्रा छोटी होनी चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "5/6 − 1/3",
+            "detail": "1/2"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "5/6 − 1/3 → 1/2",
+          "exercise": {
+            "prompt": "5/6 − 1/3",
+            "answer": "1/2",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "पहले दोनों के समान डिनॉमिनेटर अठारह बनाओ। ऊपर पहली संख्या पंद्रह है और दूसरी छह। दूसरी को पहली से घटाने पर नौ मिलता है। नीचे वाली संख्या वैसी ही रहती है। जवाब सरल रूप में एक बटा दो है। घटाने से मात्रा छोटी होनी चाहिए।"
+          }
+        },
+        {
+          "title": "Challenge 6",
+          "points": [
+            "5/6 − 1/4",
+            "7/12"
+          ],
+          "narration": "पहले दोनों के समान डिनॉमिनेटर चौबीस बनाओ। ऊपर पहली संख्या बीस है और दूसरी छह। दूसरी को पहली से घटाने पर चौदह मिलता है। नीचे वाली संख्या वैसी ही रहती है। जवाब सरल रूप में सात बटा बारह है। घटाने से मात्रा छोटी होनी चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "5/6 − 1/4",
+            "detail": "7/12"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "5/6 − 1/4 → 7/12",
+          "exercise": {
+            "prompt": "5/6 − 1/4",
+            "answer": "7/12",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "पहले दोनों के समान डिनॉमिनेटर चौबीस बनाओ। ऊपर पहली संख्या बीस है और दूसरी छह। दूसरी को पहली से घटाने पर चौदह मिलता है। नीचे वाली संख्या वैसी ही रहती है। जवाब सरल रूप में सात बटा बारह है। घटाने से मात्रा छोटी होनी चाहिए।"
+          }
         }
       ],
       "study": {
@@ -34826,6 +35242,30 @@
           {
             "title": "Check by adding",
             "body": "7/12 + 3/12 = 10/12\nघटाव के जवाब में घटाई हुई मात्रा जोड़कर शुरुआती मात्रा मिलनी चाहिए। सात बटा बारह और तीन बटा बारह दस बटा बारह हैं। दस बटा बारह पाँच बटा छह है। इससे हमारा उत्तर चेक हो गया।"
+          },
+          {
+            "title": "Worked example 1A",
+            "body": "5/8 − 2/8 → 3/8 का तरीका: दोनों हिस्से बराबर आकार के हैं। पाँच हिस्सों में से दो हटाओ। तीन हिस्से रह जाते हैं। डिनॉमिनेटर वही आठ है। सरल रूप में जवाब तीन बटा आठ है। घटाए हुए हिस्से वापस जोड़कर शुरुआत की मात्रा मिलनी चाहिए।"
+          },
+          {
+            "title": "Worked example 2A",
+            "body": "3/4 − 1/3 → 5/12 का तरीका: पहले दोनों के समान डिनॉमिनेटर बारह बनाओ। ऊपर पहली संख्या नौ है और दूसरी चार। दूसरी को पहली से घटाने पर पाँच मिलता है। नीचे वाली संख्या वैसी ही रहती है। जवाब सरल रूप में पाँच बटा बारह है। घटाने से मात्रा छोटी होनी चाहिए।"
+          },
+          {
+            "title": "Worked example 3A",
+            "body": "3/4 − 1/4 → 1/2 का तरीका: पहले दोनों के समान डिनॉमिनेटर सोलह बनाओ। ऊपर पहली संख्या बारह है और दूसरी चार। दूसरी को पहली से घटाने पर आठ मिलता है। नीचे वाली संख्या वैसी ही रहती है। जवाब सरल रूप में एक बटा दो है। घटाने से मात्रा छोटी होनी चाहिए।"
+          },
+          {
+            "title": "Worked example 4A",
+            "body": "5/8 − 2/8 → 3/8 का तरीका: दोनों हिस्से बराबर आकार के हैं। पाँच हिस्सों में से दो हटाओ। तीन हिस्से रह जाते हैं। डिनॉमिनेटर वही आठ है। सरल रूप में जवाब तीन बटा आठ है। घटाए हुए हिस्से वापस जोड़कर शुरुआत की मात्रा मिलनी चाहिए।"
+          },
+          {
+            "title": "Worked example 5A",
+            "body": "3/4 − 1/3 → 5/12 का तरीका: पहले दोनों के समान डिनॉमिनेटर बारह बनाओ। ऊपर पहली संख्या नौ है और दूसरी चार। दूसरी को पहली से घटाने पर पाँच मिलता है। नीचे वाली संख्या वैसी ही रहती है। जवाब सरल रूप में पाँच बटा बारह है। घटाने से मात्रा छोटी होनी चाहिए।"
+          },
+          {
+            "title": "Worked example 6A",
+            "body": "3/4 − 1/4 → 1/2 का तरीका: पहले दोनों के समान डिनॉमिनेटर सोलह बनाओ। ऊपर पहली संख्या बारह है और दूसरी चार। दूसरी को पहली से घटाने पर आठ मिलता है। नीचे वाली संख्या वैसी ही रहती है। जवाब सरल रूप में एक बटा दो है। घटाने से मात्रा छोटी होनी चाहिए।"
           }
         ],
         "practice": [
@@ -34852,6 +35292,30 @@
           {
             "question": "2 − 3/4?",
             "answer": "1 1/4 — आठ चौथाई में से तीन चौथाई पाँच चौथाई।"
+          },
+          {
+            "question": "7/10 − 2/10",
+            "answer": "1/2"
+          },
+          {
+            "question": "5/6 − 1/3",
+            "answer": "1/2"
+          },
+          {
+            "question": "5/6 − 1/4",
+            "answer": "7/12"
+          },
+          {
+            "question": "7/10 − 2/10",
+            "answer": "1/2"
+          },
+          {
+            "question": "5/6 − 1/3",
+            "answer": "1/2"
+          },
+          {
+            "question": "5/6 − 1/4",
+            "answer": "7/12"
           }
         ]
       }
