@@ -5383,7 +5383,7 @@
   },
   {
     "id": "nova-6-English-Poorvi-A Friend’s Prayer",
-    "key": "g06-auto-eng-00",
+    "key": "g06-ah-v2-eng-05",
     "grade": 6,
     "subject": "English",
     "chapter": "Friendship",
@@ -5400,10 +5400,16 @@
           "narration": "आज हम अ फ्रेंड्स प्रेयर नाम की पोएम का आइडिया समझेंगे। सोचो, तुम्हारी एक दोस्त को ड्रॉइंग बहुत पसंद है और तुम्हें क्रिकेट। क्या दोस्त बनने के लिए दोनों की पसंद एक जैसी होनी चाहिए? बिल्कुल नहीं। अच्छी दोस्ती में हम दूसरे इंसान को उसकी अपनी पसंद और सोच के साथ स्वीकार करते हैं। पोएम पढ़ते समय देखना कि स्पीकर अपने दोस्त के लिए क्या चाहता है। ध्यान देना कि उसकी इच्छाओं में अपना फायदा पाने की बात ज्यादा है, या दोस्त की खुशी की चिंता ज्यादा है। इसी सवाल से हम पोएम की थीम खोजेंगे।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "friendship",
             "main": "What is a caring friend?",
-            "detail": "Friendship starts with care, not rewards."
-          }
+            "detail": "Friendship starts with care, not rewards.",
+            "picture": "friendship"
+          },
+          "pictures": [
+            "friendship",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Friendship starts with care, not rewards."
         },
         {
           "title": "The speaker and the wish",
@@ -5413,10 +5419,16 @@
           "narration": "इंग्लिश पोएट्री में स्पीकर का मतलब है वह आवाज जो हमें पोएम में बोलती हुई महसूस होती है। हर बार यह कहना सही नहीं होगा कि स्पीकर और पोएट बिल्कुल एक ही इंसान हैं। इस पोएम को एक ऐसे स्पीकर की आवाज की तरह पढ़ो जो दोस्ती को खास मानता है। प्रेयर शब्द यहाँ दिल से किसी के लिए अच्छी इच्छा करने का एहसास देता है। कोई इंसान परीक्षा से पहले चाहे कि उसके दोस्त को अपनी तैयारी पर भरोसा रहे। यह एक अच्छी इच्छा है। उस इच्छा में दोस्त के हित को महत्व दिया गया है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "friendship",
             "main": "The speaker and the wish",
-            "detail": "The speaker expresses hopes for a friend."
-          }
+            "detail": "The speaker expresses hopes for a friend.",
+            "picture": "friendship"
+          },
+          "pictures": [
+            "friendship",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "The speaker expresses hopes for a friend."
         },
         {
           "title": "Acceptance and respect",
@@ -5426,10 +5438,16 @@
           "narration": "एक्सेप्टेंस का मतलब किसी व्यक्ति को उसकी अलग पहचान के साथ स्वीकार करना है। मान लो दो दोस्त स्कूल में साथ पढ़ते हैं। एक बहुत बोलता है और दूसरा थोड़ा शांत रहता है। पहला दोस्त अगर दूसरे को हर समय अपने जैसा बनने के लिए कहे तो वह उसे असहज कर सकता है। बेहतर है कि दोनों एक दूसरे की बात सुनें और जब जरूरत हो तो जगह दें। समझने वाली बात यह है कि स्वीकार करने का मतलब हर गलत काम को सही मान लेना नहीं है। अच्छी दोस्ती में हम सम्मान से असहमति भी बता सकते हैं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "friendship",
             "main": "Acceptance and respect",
-            "detail": "Accept someone without forcing them to change."
-          }
+            "detail": "Accept someone without forcing them to change.",
+            "picture": "friendship"
+          },
+          "pictures": [
+            "friendship",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Accept someone without forcing them to change."
         },
         {
           "title": "Unselfish kindness",
@@ -5439,10 +5457,16 @@
           "narration": "अनसेल्फिश शब्द का मतलब है बिना केवल अपने फायदे के बारे में सोचे किसी का भला चाहना। सोचो, तुमने एक क्लासमेट को मुश्किल सवाल समझाया और बदले में कुछ नहीं मांगा। अगले दिन उसी क्लासमेट ने किसी और की मदद की। यहाँ मदद का असर आगे तक पहुंचा। इस तरह का उदाहरण हमें पोएम के भाव को समझने में मदद करता है। कोई दोस्त हमारी हर इच्छा पूरी करे तभी वह अच्छा है, यह सोच ठीक नहीं। रिश्ते में दोनों की भावनाएं मायने रखती हैं। जब स्पीकर किसी दोस्त के लिए अच्छी चीजें चाहता है, तो उसके शब्दों में इस भावना को खोजो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "friendship",
             "main": "Unselfish kindness",
-            "detail": "Care about a friend even without a reward."
-          }
+            "detail": "Care about a friend even without a reward.",
+            "picture": "friendship"
+          },
+          "pictures": [
+            "friendship",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Care about a friend even without a reward."
         },
         {
           "title": "Tone and feeling",
@@ -5452,10 +5476,16 @@
           "narration": "टोन का अर्थ बोलने या लिखने का भाव है। यह हमें बताता है कि शब्दों के पीछे कैसा एटिट्यूड महसूस होता है। मिसाल के तौर पर किसी दोस्त को कहो, मुझे उम्मीद है कि तुम अपने लक्ष्य तक पहुंचोगे। यह वाक्य मददगार और आशा से भरा लगता है। अब सोचो यदि कोई कहे कि तुम्हें हमेशा मेरी बात माननी होगी। इसमें कंट्रोल करने का भाव आ सकता है। दोनों वाक्यों का असर अलग है। पोएम में स्पीकर की इच्छाओं और शब्दों को देखकर बताना कि टोन केयरिंग है, होपफुल है या कोई और भावना दिखाती है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "friendship",
             "main": "Tone and feeling",
-            "detail": "Tone is the attitude expressed by words."
-          }
+            "detail": "Tone is the attitude expressed by words.",
+            "picture": "friendship"
+          },
+          "pictures": [
+            "friendship",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Tone is the attitude expressed by words."
         },
         {
           "title": "Wish and request",
@@ -5465,10 +5495,16 @@
           "narration": "विश और रिक्वेस्ट में अंतर समझते हैं। अगर तुम कहो, आई होप यू हैव अ गुड डे, तो तुम किसी के अच्छे दिन की इच्छा कर रहे हो। लेकिन प्लीज हेल्प मी विद दिस क्वेश्चन में किसी से काम करने का अनुरोध है। पहला वाक्य विश है और दूसरा रिक्वेस्ट। प्रेयर में भी अच्छी इच्छा और उम्मीद का भाव हो सकता है। इसे हर बार आदेश मत समझो। पोएम के संदर्भ में यह देखना महत्वपूर्ण है कि स्पीकर दूसरे इंसान से कुछ मांग रहा है या उसके लिए खुशी और सम्मान जैसी चीजों की कामना कर रहा है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "friendship",
             "main": "Wish and request",
-            "detail": "A wish expresses hope; a request asks someone to act."
-          }
+            "detail": "A wish expresses hope; a request asks someone to act.",
+            "picture": "friendship"
+          },
+          "pictures": [
+            "friendship",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "A wish expresses hope; a request asks someone to act."
         },
         {
           "title": "Rhyme and sound",
@@ -5478,10 +5514,16 @@
           "narration": "अब पोएट्री का एक लैंग्वेज टूल समझते हैं। राइम में शब्दों की अंतिम आवाज मिलती है। जैसे लाइट और नाइट, या प्ले और डे। यह उदाहरण हमने अभी सीखने के लिए बनाए हैं। सिर्फ स्पेलिंग को देखकर फैसला मत करना, शब्द को बोलकर उसकी आवाज सुनना। कभी पोएम में नियमित राइम मिलता है और कभी नहीं। दोनों तरीकों से अच्छी पोएट्री बन सकती है। राइम पोएम के भाव को याद रखने में मदद कर सकता है। जब अपनी किताब में पोएम पढ़ो तो देखना कि कौन से शब्दों की आवाज मिलती है और इसका पढ़ने के अनुभव पर क्या असर पड़ता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "friendship",
             "main": "Rhyme and sound",
-            "detail": "Similar ending sounds can create rhyme."
-          }
+            "detail": "Similar ending sounds can create rhyme.",
+            "picture": "friendship"
+          },
+          "pictures": [
+            "friendship",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Similar ending sounds can create rhyme."
         },
         {
           "title": "Answer with evidence",
@@ -5491,10 +5533,16 @@
           "narration": "अब एग्जाम का सवाल सोचो, यह पोएम दोस्ती के बारे में क्या सिखाती है? केवल लिखना कि फ्रेंडशिप इज गुड, बहुत सामान्य जवाब होगा। पहले एक साफ आइडिया दो कि सच्ची दोस्ती में सम्मान और दूसरे की खुशी की चिंता होती है। उसके बाद बताओ कि पोएम की इच्छाओं और भावनाओं से यह आइडिया कैसे समझ आता है। अपनी किताब में कोई उपयुक्त बात खोजकर अपने शब्दों में उसका अर्थ समझाओ। यही एविडेंस का उपयोग है। जवाब में एक ही बात बार बार न दो। एक विचार, उसका कारण और टेक्स्ट से संबंध, इन तीन हिस्सों से जवाब मजबूत बनता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "friendship",
             "main": "Answer with evidence",
-            "detail": "Name a theme, explain it, then support it."
-          }
+            "detail": "Name a theme, explain it, then support it.",
+            "picture": "friendship"
+          },
+          "pictures": [
+            "friendship",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Name a theme, explain it, then support it."
         },
         {
           "title": "Practice: acceptance",
@@ -5504,9 +5552,9 @@
           "narration": "अगर दोस्त को अलग तरह की किताबें पसंद हैं तो उसे अपनी पसंद चुनने दो। तुम उसकी बात सुन सकते हो और अपनी पसंद भी शेयर कर सकते हो। यह बताता है कि दोस्ती में दोनों की जगह है। यह जवाब इसलिए मजबूत है क्योंकि इसमें एक वास्तविक काम बताया गया है। केवल अच्छे दोस्त बनो कहने के बजाय सुनना और सम्मान देना साफ तरीके हैं। तुम चाहो तो अपने जवाब में ऐसा उदाहरण दे सकते हो जिसमें दोनों दोस्त बारी बारी से अपनी पसंद की एक्टिविटी चुनते हैं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "friendship",
             "main": "Practice: acceptance",
-            "detail": "Respect different interests."
+            "detail": "Respect different interests.",
+            "picture": "friendship"
           },
           "exercise": {
             "questionHindi": "अगर तुम्हारी दोस्त की पसंद तुमसे अलग है, तो उसे सम्मान देने का एक तरीका बताओ।",
@@ -5517,7 +5565,13 @@
           "quiz": {
             "question": "What can you do when a friend's interests differ from yours?",
             "answer": "Listen and respect their preferences."
-          }
+          },
+          "pictures": [
+            "friendship",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Respect different interests."
         },
         {
           "title": "Practice: tone",
@@ -5527,9 +5581,9 @@
           "narration": "यहाँ केयरिंग और होपफुल दोनों उचित शब्द हैं। केयरिंग इसलिए क्योंकि स्पीकर दोस्त की खुशी को महत्व देता है। होपफुल इसलिए क्योंकि वह भविष्य में अच्छी चीज होने की इच्छा करता है। ध्यान रखना कि एग्जाम में टोन का नाम बताने के साथ वजह भी लिखनी है। वही वजह तुम्हारे उत्तर को टेक्स्ट से जोड़ती है। अगर तुमने अपनी किताब में अलग भाव महसूस किया है तो उसे भी उसके शब्दों के आधार पर समझा सकते हो। बस ऐसा भाव मत चुनना जो पढ़े हुए टेक्स्ट से कोई संबंध न रखता हो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "friendship",
             "main": "Practice: tone",
-            "detail": "A caring tone shows concern for someone."
+            "detail": "A caring tone shows concern for someone.",
+            "picture": "friendship"
           },
           "exercise": {
             "questionHindi": "एक स्पीकर अपने दोस्त की खुशी की उम्मीद करता है। उसका टोन कैसा है और क्यों?",
@@ -5540,7 +5594,13 @@
           "quiz": {
             "question": "Which tone suits a speaker who hopes for a friend's happiness?",
             "answer": "Caring and hopeful, because the wish concerns the friend."
-          }
+          },
+          "pictures": [
+            "friendship",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "A caring tone shows concern for someone."
         },
         {
           "title": "Practice: rhyme",
@@ -5550,9 +5610,9 @@
           "narration": "सही जोड़ी है लाइट और नाइट। दोनों के अंत में आइट की आवाज सुनाई देती है। बुक का अंतिम साउंड अलग है। अब खुद एक नई जोड़ी सोचो। उदाहरण के लिए डे और वे। इन दोनों की राइम सुनकर पहचानो। यह छोटा अभ्यास पोएम में ध्वनि के पैटर्न ढूंढने की स्किल बनाता है। राइम को थीम से अलग समझना भी जरूरी है। राइम आवाज की समानता है, जबकि थीम पोएम के बड़े विचार का नाम है। दोनों मिलकर पोएम की खासियत बन सकते हैं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "friendship",
             "main": "Practice: rhyme",
-            "detail": "Rhyme depends on sound."
+            "detail": "Rhyme depends on sound.",
+            "picture": "friendship"
           },
           "exercise": {
             "questionHindi": "लाइट, नाइट और बुक में से कौन से दो शब्द राइम करते हैं?",
@@ -5563,7 +5623,13 @@
           "quiz": {
             "question": "Which two words rhyme: light, night, book?",
             "answer": "Light and night."
-          }
+          },
+          "pictures": [
+            "friendship",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Rhyme depends on sound."
         },
         {
           "title": "Recap and notebook",
@@ -5573,10 +5639,16 @@
           "narration": "आज हमने स्पीकर, विश, टोन, राइम और थीम के बीच फर्क सीखा। अपने नोटबुक में चार कीवर्ड लिखो, एक्सेप्टेंस, रिस्पेक्ट, काइंडनेस और होप। हर शब्द के आगे अपनी लाइफ का एक सुरक्षित छोटा उदाहरण जोड़ो। फिर किताब से पोएम दोबारा पढ़ो और सोचो कि कौन सा विचार उसके भाव से सबसे ज्यादा जुड़ता है। याद रखना कि किसी कविता का अर्थ समझना केवल शब्दों का मतलब याद करना नहीं है। उसकी भावना, बोलने का तरीका और संदेश भी समझना है। अगली बार जब कोई पोएम पढ़ो, यही तरीका अपनाओ और अपने उत्तर के कारण साफ तरीके से लिखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "friendship",
             "main": "Recap and notebook",
-            "detail": "Friendship: acceptance, kindness, hope and respect."
-          }
+            "detail": "Friendship: acceptance, kindness, hope and respect.",
+            "picture": "friendship"
+          },
+          "pictures": [
+            "friendship",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Friendship: acceptance, kindness, hope and respect."
         }
       ],
       "study": {
@@ -9281,7 +9353,7 @@
   },
   {
     "id": "nova-6-English-Poorvi-National War Memorial",
-    "key": "g06-auto-eng-11",
+    "key": "g06-ah-v2-eng-17",
     "grade": 6,
     "subject": "English",
     "chapter": "Culture and Tradition",
@@ -9298,15 +9370,16 @@
           "narration": "नेशनल वॉर मेमोरियल नई दिल्ली में एक स्मरण स्थल है। इस विषय पर पढ़ते समय हमारा ध्यान सम्मान, याद और शांति पर है। ऐसी जगह लोगों को उन व्यक्तियों के योगदान को याद करने का अवसर देती है जिनकी सेवा को समाज महत्वपूर्ण मानता है। स्मारक के बारे में पढ़ते हुए सोचो कि लोग किसी योगदान को सार्वजनिक रूप से याद क्यों रखना चाहते हैं। याद रखना समाज को अपने इतिहास और जिम्मेदारियों पर सोचने का अवसर देता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "memorial",
             "main": "A place of remembrance",
-            "detail": "The memorial honours service and sacrifice."
+            "detail": "The memorial honours service and sacrifice.",
+            "picture": "memorial"
           },
           "pictures": [
             "memorial",
             "landscape",
             "book"
-          ]
+          ],
+          "visualExample": "The memorial honours service and sacrifice."
         },
         {
           "title": "Meaning of memorial",
@@ -9316,15 +9389,16 @@
           "narration": "मेमोरियल का मतलब स्मारक हो सकता है। किसी व्यक्ति या घटना की स्मृति को बनाए रखने के लिए स्मारक बनाया जाता है। एक स्कूल में भी किसी सम्मानित शिक्षक की स्मृति में एक छोटा कोना हो सकता है। जगह का उद्देश्य केवल उसकी इमारत से ज्यादा महत्वपूर्ण है। किसी वस्तु की कीमत और उसका भावनात्मक महत्व अलग हो सकते हैं। एक साधारण यादगार वस्तु भी किसी व्यक्ति के लिए महत्वपूर्ण हो सकती है। स्मारक की भावना समझने में यह उदाहरण मदद करता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "memorial",
             "main": "Meaning of memorial",
-            "detail": "A memorial preserves public memory and respect."
+            "detail": "A memorial preserves public memory and respect.",
+            "picture": "memorial"
           },
           "pictures": [
             "landscape",
             "book",
             "memorial"
-          ]
+          ],
+          "visualExample": "A memorial preserves public memory and respect."
         },
         {
           "title": "Symbolism",
@@ -9334,15 +9408,16 @@
           "narration": "सिंबल वह चीज है जो किसी बड़े विचार की ओर इशारा करती है। स्मारक पर लिखे नाम याद और व्यक्तिगत पहचान का संकेत हो सकते हैं। एक जलती लौ निरंतर स्मरण का प्रतीक मानी जा सकती है। पोएम में ऐसे प्रतीकों का असर समझने की कोशिश करो। अगर किसी स्मारक में नाम हैं तो वे अलग व्यक्तियों को याद करने का अवसर देते हैं। यदि लौ का जिक्र है तो उसके भाव पर सोचो। प्रतीक समझने के लिए पूरा संदर्भ पढ़ना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "memorial",
             "main": "Symbolism",
-            "detail": "Names and flames can stand for memory and continuity."
+            "detail": "Names and flames can stand for memory and continuity.",
+            "picture": "memorial"
           },
           "pictures": [
             "book",
             "memorial",
             "landscape"
-          ]
+          ],
+          "visualExample": "Names and flames can stand for memory and continuity."
         },
         {
           "title": "Respectful tone",
@@ -9352,15 +9427,16 @@
           "narration": "टोन से हमें लेखक के नजरिए का पता चलता है। इस विषय में गरिमा और सम्मान का भाव महत्वपूर्ण है। अगर हम किसी स्मारक पर शांत खड़े होते हैं तो यह सम्मान दिखाने का एक तरीका हो सकता है। पोएम के शब्दों से ऐसा भाव कैसे बनता है, ध्यान दो। किसी खुशी वाले विज्ञापन की भाषा और एक स्मरण संदेश की भाषा अलग होती है। लेखक का टोन उसके उद्देश्य के अनुसार बदलता है। इसे समझकर पाठ की भावना पहचानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "memorial",
             "main": "Respectful tone",
-            "detail": "A solemn tone expresses seriousness and respect."
+            "detail": "A solemn tone expresses seriousness and respect.",
+            "picture": "memorial"
           },
           "pictures": [
             "memorial",
             "landscape",
             "book"
-          ]
+          ],
+          "visualExample": "A solemn tone expresses seriousness and respect."
         },
         {
           "title": "Gratitude and peace",
@@ -9370,15 +9446,16 @@
           "narration": "ग्रैटिट्यूड का अर्थ आभार है। जब हम किसी की सेवा को याद करते हैं तो उसके योगदान का महत्व समझते हैं। साथ ही शांति का मूल्य भी सोच सकते हैं। पाठ को प्रतियोगिता या हिंसा की चर्चा बनाने की बजाय स्मरण के मुख्य विचार से जोड़ना उचित है। सम्मान प्रकट करने के कई शांत तरीके हो सकते हैं। ध्यान से सुनना, स्मारक के नियम मानना और दूसरों के प्रति संवेदनशील रहना ऐसे कुछ उदाहरण हैं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "memorial",
             "main": "Gratitude and peace",
-            "detail": "Remembrance invites thoughtful gratitude and reflection on peace."
+            "detail": "Remembrance invites thoughtful gratitude and reflection on peace.",
+            "picture": "memorial"
           },
           "pictures": [
             "landscape",
             "book",
             "memorial"
-          ]
+          ],
+          "visualExample": "Remembrance invites thoughtful gratitude and reflection on peace."
         },
         {
           "title": "Vocabulary",
@@ -9388,15 +9465,16 @@
           "narration": "सैक्रिफाइस का अर्थ त्याग हो सकता है। ऑनर सम्मान बताता है। रिमेंबरेंस याद रखने की क्रिया है। ट्रिब्यूट किसी के योगदान के प्रति सम्मान का प्रदर्शन हो सकता है। हर शब्द को अपने अलग वाक्य में लिखो ताकि उनके बीच का अंतर स्पष्ट हो। शब्दों में थोड़ा अंतर होता है। ऑनर एक सम्मान है और ट्रिब्यूट उस सम्मान को व्यक्त करने का तरीका हो सकता है। अपने वाक्यों में अर्थ जांचकर सही शब्द उपयोग करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "memorial",
             "main": "Vocabulary",
-            "detail": "Sacrifice, honour, remembrance and tribute carry distinct meanings."
+            "detail": "Sacrifice, honour, remembrance and tribute carry distinct meanings.",
+            "picture": "memorial"
           },
           "pictures": [
             "book",
             "memorial",
             "landscape"
-          ]
+          ],
+          "visualExample": "Sacrifice, honour, remembrance and tribute carry distinct meanings."
         },
         {
           "title": "Poetry and public places",
@@ -9406,15 +9484,16 @@
           "narration": "कभी हम किसी वास्तविक जगह के बारे में जानकारी पढ़ते हैं। कविता उस जगह से जुड़ी भावना और विचार भी दिखा सकती है। इसलिए स्मारक की जानकारी और कवि की भावनात्मक अभिव्यक्ति अलग चीजें हैं। दोनों से हमें पाठ को समझने में मदद मिलती है। इन्फॉर्मेशनल लेख स्थान और अर्थ के बारे में तथ्य दे सकता है। पोएम उन बातों के साथ पाठक की भावना भी जोड़ सकती है। दोनों को पढ़ते समय अलग सवाल पूछे जा सकते हैं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "memorial",
             "main": "Poetry and public places",
-            "detail": "Poetry can express feelings associated with real places."
+            "detail": "Poetry can express feelings associated with real places.",
+            "picture": "memorial"
           },
           "pictures": [
             "memorial",
             "landscape",
             "book"
-          ]
+          ],
+          "visualExample": "Poetry can express feelings associated with real places."
         },
         {
           "title": "Writing a thoughtful answer",
@@ -9424,15 +9503,16 @@
           "narration": "अगर पूछा जाए कि स्मारक क्यों महत्वपूर्ण है तो अपने उत्तर में स्मरण और सम्मान का अर्थ बताओ। फिर पाठ से कोई उपयुक्त संकेत चुनो। आखिर में लोगों की याद और शांति से उसका संबंध स्पष्ट करो। बिना पुष्टि के ऐतिहासिक जानकारी जोड़ने की जरूरत नहीं है। जवाब में गंभीर भाषा रखना और सरल शब्द इस्तेमाल करना दोनों संभव हैं। जो बात पाठ में स्पष्ट है उसे सटीक तरीके से लिखो। अतिरिक्त ऐतिहासिक दावों की जरूरत नहीं है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "memorial",
             "main": "Writing a thoughtful answer",
-            "detail": "Explain the central message with precise words."
+            "detail": "Explain the central message with precise words.",
+            "picture": "memorial"
           },
           "pictures": [
             "landscape",
             "book",
             "memorial"
-          ]
+          ],
+          "visualExample": "Explain the central message with precise words."
         },
         {
           "title": "Remember with care",
@@ -9442,15 +9522,16 @@
           "narration": "एक नया उदाहरण लो। किसी स्कूल में उन लोगों की याद में एक पेड़ लगाया गया है जिन्होंने स्कूल की सेवा की। पेड़ के पास एक छोटा बोर्ड है जिस पर उनके योगदान के बारे में जानकारी है। पेड़ केवल छाया देने वाली चीज नहीं रह जाता। उस जगह पर वह याद और सम्मान का संकेत बन सकता है। बोर्ड की जानकारी और पेड़ की प्रतीकात्मक भूमिका अलग होते हुए भी जुड़े हुए हैं। इसी तरह किसी स्मारक की चीजों का अर्थ उनके संदर्भ से समझना जरूरी है। कविता में लेखक के सम्मानजनक भाव को पहचानकर अपने शब्दों में समझाने की कोशिश करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "memorial",
             "main": "Remember with care",
-            "detail": "Explain how a symbolic object communicates a larger idea."
+            "detail": "Explain how a symbolic object communicates a larger idea.",
+            "picture": "memorial"
           },
           "pictures": [
             "memorial",
             "landscape",
             "book"
-          ]
+          ],
+          "visualExample": "Explain how a symbolic object communicates a larger idea."
         },
         {
           "title": "Practice 1",
@@ -9460,9 +9541,9 @@
           "narration": "किसी व्यक्ति, योगदान या घटना की स्मृति बनाए रखने वाला स्थान या वस्तु। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "memorial",
             "main": "Practice 1",
-            "detail": "A place or object that preserves memory and honours people or events."
+            "detail": "A place or object that preserves memory and honours people or events.",
+            "picture": "memorial"
           },
           "pictures": [
             "memorial",
@@ -9478,7 +9559,8 @@
           "quiz": {
             "question": "What is a memorial?",
             "answer": "A place or object that preserves memory and honours people or events."
-          }
+          },
+          "visualExample": "A place or object that preserves memory and honours people or events."
         },
         {
           "title": "Practice 2",
@@ -9488,9 +9570,9 @@
           "narration": "लगातार स्मरण करने का भाव। एक प्रतीक का पूरा अर्थ उसके संदर्भ में समझना चाहिए। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "memorial",
             "main": "Practice 2",
-            "detail": "Continuing remembrance."
+            "detail": "Continuing remembrance.",
+            "picture": "memorial"
           },
           "pictures": [
             "landscape",
@@ -9506,7 +9588,8 @@
           "quiz": {
             "question": "What can a flame symbolise?",
             "answer": "Continuing remembrance."
-          }
+          },
+          "visualExample": "Continuing remembrance."
         },
         {
           "title": "Practice 3",
@@ -9516,9 +9599,9 @@
           "narration": "सम्मानजनक और गंभीर टोन। भाषा में गरिमा और संवेदनशीलता होनी चाहिए। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "memorial",
             "main": "Practice 3",
-            "detail": "Respectful and solemn."
+            "detail": "Respectful and solemn.",
+            "picture": "memorial"
           },
           "pictures": [
             "book",
@@ -9534,7 +9617,8 @@
           "quiz": {
             "question": "Which tone suits remembrance?",
             "answer": "Respectful and solemn."
-          }
+          },
+          "visualExample": "Respectful and solemn."
         },
         {
           "title": "Recap and revision",
@@ -9544,15 +9628,16 @@
           "narration": "आज हमने मेमोरियल का उद्देश्य, प्रतीक, सम्मानजनक टोन और स्मरण को समझा। नाम और लौ जैसी चीजें बड़े विचारों का संकेत दे सकती हैं। पोएम किसी वास्तविक जगह से जुड़ी भावना को भी व्यक्त करती है। सवालों के जवाब में सही संदर्भ और सम्मानजनक भाषा रखो। अब स्क्रीन के मुख्य बिंदुओं को देखकर अपनी नोटबुक में तीन जरूरी शब्द और उनके अर्थ लिखो। फिर आज के पाठ से एक ऐसा विचार चुनो जिसे तुम किसी दोस्त को समझा सकते हो। बिना वीडियो देखे दो वाक्य बोलकर अपनी समझ जांचो। अगर किसी शब्द का अर्थ साफ नहीं है तो नोट्स खोलकर उसे फिर पढ़ो। पाठ के अभ्यास सवाल अपने शब्दों में हल करो। मूल पाठ को साथ में पढ़ना मत भूलना।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "memorial",
             "main": "Recap and revision",
-            "detail": "Recall the key ideas and complete the practice."
+            "detail": "Recall the key ideas and complete the practice.",
+            "picture": "memorial"
           },
           "pictures": [
             "memorial",
             "landscape",
             "book"
-          ]
+          ],
+          "visualExample": "Recall the key ideas and complete the practice."
         }
       ],
       "study": {
@@ -13667,7 +13752,7 @@
   },
   {
     "id": "class6-science-example",
-    "key": "g06-auto-sci-00",
+    "key": "g06-ah-v2-sci-01",
     "grade": 6,
     "subject": "Science",
     "chapter": "The Wonderful World of Science",
@@ -13684,9 +13769,9 @@
           "narration": "सोचो बारिश के बाद सड़क पर पानी की छोटी छोटी बूंदें क्यों दिखाई देती हैं। ऐसे सवालों से साइंस शुरू हो सकती है। साइंस में हम केवल अनुमान नहीं लगाते, ध्यान से देखते हैं, सवाल पूछते हैं और सबूत की मदद से अपनी समझ बनाते हैं। हर दिन के अनुभव से नई सीख मिल सकती है। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "investigate",
             "main": "Science begins with curiosity",
-            "detail": "Science uses questions and evidence to understand the world."
+            "detail": "Science uses questions and evidence to understand the world.",
+            "picture": "investigate"
           },
           "pictures": [
             "investigate",
@@ -13703,9 +13788,9 @@
           "narration": "खिड़की के पास रखे पौधे के पत्ते हरे हैं। यह ऑब्जर्वेशन है। पौधा इसलिए हरा है क्योंकि उसे ज्यादा पानी मिला, यह एक अनुमान हो सकता है। दोनों में फर्क रखना जरूरी है। हम देखी गई बात और उसके संभावित कारण को अलग अलग लिखते हैं। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "investigate",
             "main": "Observation",
-            "detail": "An observation records what you notice, not your explanation."
+            "detail": "An observation records what you notice, not your explanation.",
+            "picture": "investigate"
           },
           "pictures": [
             "observation",
@@ -13722,9 +13807,9 @@
           "narration": "मान लो दो कागज हैं, एक फ्लैट और एक मोड़कर रखा गया है। हम पूछ सकते हैं कि कौन सा कागज हवा में अलग ढंग से चलता है। पहले एक प्रेडिक्शन बनाओ और कारण सोचो। प्रेडिक्शन पक्का तथ्य नहीं है। उसे उचित जांच से परख सकते हैं। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "investigate",
             "main": "Questions and predictions",
-            "detail": "A prediction is a testable expectation."
+            "detail": "A prediction is a testable expectation.",
+            "picture": "investigate"
           },
           "pictures": [
             "evidence",
@@ -13741,9 +13826,9 @@
           "narration": "दो छोटे पौधों के उदाहरण में एक चीज की तुलना करनी हो तो बाकी स्थितियों को समान रखने की कोशिश करते हैं। पौधों की किस्म, मिट्टी और देखभाल में भी फर्क है तो परिणाम का कारण पहचानना मुश्किल हो सकता है। फेयर टेस्ट में अनावश्यक बदलाव कम करते हैं। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "investigate",
             "main": "Fair comparison",
-            "detail": "Change one factor where possible and keep others similar."
+            "detail": "Change one factor where possible and keep others similar.",
+            "picture": "investigate"
           },
           "pictures": [
             "investigate",
@@ -13760,9 +13845,9 @@
           "narration": "अगर हम किसी डिब्बे की लंबाई मापते हैं तो सिर्फ लंबा लिखने की बजाय रूलर से संख्या और यूनिट लिख सकते हैं। पांच सेंटीमीटर और दस सेंटीमीटर के बीच का फर्क स्पष्ट है। डेट और समय का रिकॉर्ड भी जांच को दोहराने में मदद कर सकता है। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "investigate",
             "main": "Evidence and measurements",
-            "detail": "Record numbers, observations and units accurately."
+            "detail": "Record numbers, observations and units accurately.",
+            "picture": "investigate"
           },
           "pictures": [
             "observation",
@@ -13779,9 +13864,9 @@
           "narration": "यदि कई दिनों में कोई बदलाव बार बार दिखाई देता है तो हम उसमें पैटर्न खोज सकते हैं। लेकिन एक ही उदाहरण देखकर हर जगह वही नियम मान लेना सही नहीं है। एक्सप्लेनेशन को उपलब्ध जानकारी से जोड़ो और दूसरी संभावनाओं के बारे में भी सोचो। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "investigate",
             "main": "Patterns and explanations",
-            "detail": "Use observed patterns to propose explanations."
+            "detail": "Use observed patterns to propose explanations.",
+            "picture": "investigate"
           },
           "pictures": [
             "evidence",
@@ -13798,9 +13883,9 @@
           "narration": "कभी किसी टेस्ट का परिणाम प्रेडिक्शन जैसा नहीं होता। इसका मतलब जरूरी नहीं कि विद्यार्थी ने खराब काम किया है। हो सकता है अनुमान गलत था या टेस्ट में कोई दूसरा फैक्टर बदल गया। रिकॉर्ड को ध्यान से देखो और अगली बार जांच बेहतर बनाने का तरीका सोचो। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "investigate",
             "main": "Learning from unexpected results",
-            "detail": "Unexpected results can suggest a new question."
+            "detail": "Unexpected results can suggest a new question.",
+            "picture": "investigate"
           },
           "pictures": [
             "investigate",
@@ -13817,9 +13902,9 @@
           "narration": "साइंस का उपयोग मौसम समझने, सामग्री चुनने और चीजों की माप लेने में होता है। घर में अनजान पदार्थ मिलाने या बिजली से प्रयोग करने की जरूरत नहीं है। शिक्षक की निगरानी में सुरक्षित गतिविधियां चुनो। सवाल पूछना और सही जानकारी जांचना साइंस का हिस्सा है। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "investigate",
             "main": "Science and everyday life",
-            "detail": "Use scientific thinking with care and safety."
+            "detail": "Use scientific thinking with care and safety.",
+            "picture": "investigate"
           },
           "pictures": [
             "observation",
@@ -13836,9 +13921,9 @@
           "narration": "एक नया सुरक्षित उदाहरण सोचो। एक कागज पर पानी की एक बूंद दिखाई देती है। हमारा सवाल है कि कागज की दो अलग किस्में पानी को अलग तरह से सोखती हैं या नहीं। पहले हम संभावित परिणाम लिखते हैं। समान आकार के कागज और समान मात्रा के पानी की तुलना करने की योजना बनाते हैं। फिर देखते हैं कि कौन सा कागज ज्यादा गीला दिखाई देता है। यदि अलग परिणाम मिलता है तो नोट करते हैं। इस चर्चा में हमने कोई परिणाम पहले से तय नहीं किया है। सही नतीजा वास्तविक सुरक्षित जांच से मिलेगा। यही साइंस में सबूत का महत्व है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "investigate",
             "main": "A science notebook",
-            "detail": "Record question, prediction, observation and evidence."
+            "detail": "Record question, prediction, observation and evidence.",
+            "picture": "investigate"
           },
           "pictures": [
             "investigate",
@@ -13855,9 +13940,9 @@
           "narration": "कप गर्म है वह देखी या महसूस की गई बात है। किसी ने उसे गर्म किया यह कारण के बारे में अनुमान हो सकता है। गर्म चीज को छूकर टेस्ट मत करो, सुरक्षित जानकारी से समझो। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "investigate",
             "main": "Practice 1",
-            "detail": "The cup is warm."
+            "detail": "The cup is warm.",
+            "picture": "investigate"
           },
           "pictures": [
             "investigate",
@@ -13873,7 +13958,8 @@
           "quiz": {
             "question": "Which is an observation: the cup is warm, or it was heated?",
             "answer": "The cup is warm."
-          }
+          },
+          "visualExample": "The cup is warm."
         },
         {
           "title": "Practice 2",
@@ -13883,9 +13969,9 @@
           "narration": "जांच से पहले संभावित परिणाम की उम्मीद। यह अंतिम प्रमाण नहीं है। टेस्ट के नतीजे से अनुमान को मिलाते हैं। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "investigate",
             "main": "Practice 2",
-            "detail": "A testable expectation about what may happen."
+            "detail": "A testable expectation about what may happen.",
+            "picture": "investigate"
           },
           "pictures": [
             "investigate",
@@ -13901,7 +13987,8 @@
           "quiz": {
             "question": "What is a prediction?",
             "answer": "A testable expectation about what may happen."
-          }
+          },
+          "visualExample": "A testable expectation about what may happen."
         },
         {
           "title": "Practice 3",
@@ -13911,9 +13998,9 @@
           "narration": "जिस फैक्टर की जांच कर रहे हैं उसका असर बेहतर पहचानने के लिए। बहुत चीजें साथ बदलें तो कारण पता करना कठिन होगा। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "investigate",
             "main": "Practice 3",
-            "detail": "To better isolate the effect of the factor being tested."
+            "detail": "To better isolate the effect of the factor being tested.",
+            "picture": "investigate"
           },
           "pictures": [
             "investigate",
@@ -13929,7 +14016,8 @@
           "quiz": {
             "question": "Why keep most factors similar in a comparison?",
             "answer": "To better isolate the effect of the factor being tested."
-          }
+          },
+          "visualExample": "To better isolate the effect of the factor being tested."
         },
         {
           "title": "Practice 4",
@@ -13939,9 +14027,9 @@
           "narration": "नतीजा ईमानदारी से दर्ज करो। देखो कि अनुमान या प्रक्रिया में सुधार चाहिए। डेटा को अपने अनुमान के हिसाब से मत बदलो। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "investigate",
             "main": "Practice 4",
-            "detail": "Record it honestly and examine the possible reasons."
+            "detail": "Record it honestly and examine the possible reasons.",
+            "picture": "investigate"
           },
           "pictures": [
             "investigate",
@@ -13957,7 +14045,8 @@
           "quiz": {
             "question": "If the result differs from prediction, what should you do?",
             "answer": "Record it honestly and examine the possible reasons."
-          }
+          },
+          "visualExample": "Record it honestly and examine the possible reasons."
         },
         {
           "title": "Recap and revision",
@@ -13967,9 +14056,9 @@
           "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "investigate",
             "main": "Revision checklist",
-            "detail": "Recall • Explain • Check"
+            "detail": "Recall • Explain • Check",
+            "picture": "investigate"
           },
           "pictures": [
             "investigate",
@@ -18167,7 +18256,7 @@
   },
   {
     "id": "class6-Science-Mindful Eating",
-    "key": "g06-auto-sci-11",
+    "key": "g06-ah-v2-sci-13",
     "grade": 6,
     "subject": "Science",
     "chapter": "Mindful Eating",
@@ -18184,9 +18273,9 @@
           "narration": "आज हम माइंडफुल ईटिंग का रिवीजन करेंगे। फूड टेबल पढ़कर पोषक तत्वों के अलग रोल समझना सीखेंगे। उदाहरण में चावल, दाल, फल, दूध और दूसरे खाद्य पदार्थ हो सकते हैं। किसी विद्यार्थी की प्लेट को अच्छे या बुरे की रैंकिंग नहीं देनी है। हमारी जरूरतें अलग हो सकती हैं। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "food",
             "main": "Read a food table",
-            "detail": "Identify nutrient roles without judging a person's meal."
+            "detail": "Identify nutrient roles without judging a person's meal.",
+            "picture": "food"
           },
           "pictures": [
             "food",
@@ -18203,9 +18292,9 @@
           "narration": "जब कोई कहता है कि अनाज में कार्बोहाइड्रेट होते हैं, इसका अर्थ यह नहीं कि अनाज में केवल कार्बोहाइड्रेट हैं। दाल में प्रोटीन के साथ दूसरे पोषक तत्व भी हो सकते हैं। फूड ग्रुप और न्यूट्रिएंट एक ही चीज नहीं हैं। उन्हें अलग पहचानो। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "food",
             "main": "Nutrients are not food labels",
-            "detail": "A food may contain a combination of nutrients."
+            "detail": "A food may contain a combination of nutrients.",
+            "picture": "food"
           },
           "pictures": [
             "nutrients",
@@ -18222,9 +18311,9 @@
           "narration": "कार्बोहाइड्रेट और फैट शरीर को ऊर्जा दे सकते हैं। प्रोटीन शरीर की वृद्धि और मरम्मत में महत्वपूर्ण है। ये काम पूरी तरह अलग डिब्बों में बंद नहीं हैं। शरीर की प्रक्रियाएं साथ काम करती हैं। स्कूल की टेबल सामान्य भूमिकाएं समझाने का सरल तरीका है। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "food",
             "main": "Energy and growth",
-            "detail": "Energy supply and growth support are different roles."
+            "detail": "Energy supply and growth support are different roles.",
+            "picture": "food"
           },
           "pictures": [
             "label",
@@ -18241,9 +18330,9 @@
           "narration": "विटामिन और मिनरल को शरीर के सामान्य कामों से जोड़कर पढ़ो। हर विटामिन या मिनरल का रोल एक जैसा नहीं है। अलग खाद्य पदार्थ उनके अलग स्रोत हो सकते हैं। किसी कमी का संदेह होने पर अपने आप सप्लीमेंट या इलाज तय करना सही नहीं है। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "food",
             "main": "Micronutrients",
-            "detail": "Vitamins and minerals help normal functions in different ways."
+            "detail": "Vitamins and minerals help normal functions in different ways.",
+            "picture": "food"
           },
           "pictures": [
             "food",
@@ -18260,9 +18349,9 @@
           "narration": "कई खाद्य पदार्थ खेत से आते हैं। उनमें से कुछ को साफ किया जाता है या पकाने योग्य बनाया जाता है, फिर बाजार और घर तक आते हैं। स्थानीय भोजन, मौसम और उपलब्धता से खाने में अंतर हो सकता है। इस जर्नी को समझना भोजन के महत्व को जानने में मदद करता है। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "food",
             "main": "Food journeys",
-            "detail": "Food can travel from farms and producers to markets and homes."
+            "detail": "Food can travel from farms and producers to markets and homes.",
+            "picture": "food"
           },
           "pictures": [
             "nutrients",
@@ -18279,9 +18368,9 @@
           "narration": "काल्पनिक पैकेट पर इंग्रीडिएंट्स की सूची और स्टोरेज निर्देश हो सकते हैं। तारीख भी जरूरी जानकारी है। लेबल से एक जानकारी पढ़कर पूरे भोजन के बारे में जल्दी निष्कर्ष मत निकालो। जरूरत पर घर के जिम्मेदार बड़े से समझने में मदद लो। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "food",
             "main": "Read package information",
-            "detail": "Identify ingredients, storage and dates on a label."
+            "detail": "Identify ingredients, storage and dates on a label.",
+            "picture": "food"
           },
           "pictures": [
             "label",
@@ -18298,9 +18387,9 @@
           "narration": "हर घर के खाने और भोजन करने के तरीके अलग हो सकते हैं। कुछ लोग विशेष स्वास्थ्य या सांस्कृतिक कारण से अलग चीजें खाते हैं। दूसरे की प्लेट पर टिप्पणी करके उसे शर्मिंदा करना ठीक नहीं है। विज्ञान के तथ्य सीखना और सम्मानजनक भाषा उपयोग करना दोनों जरूरी हैं। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "food",
             "main": "Respect differences",
-            "detail": "Eating practices vary across cultures and individual needs."
+            "detail": "Eating practices vary across cultures and individual needs.",
+            "picture": "food"
           },
           "pictures": [
             "food",
@@ -18317,9 +18406,9 @@
           "narration": "खाने की खुशबू, स्वाद और अनुभव को ध्यान से महसूस करना माइंडफुलनेस का सरल उदाहरण है। इसे वजन कम करने, मात्रा पर सख्त रोक लगाने या किसी खाने से डरने की बात नहीं बनाना है। भोजन के बारे में चिंता हो तो भरोसेमंद बड़े या योग्य विशेषज्ञ से बात करो। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "food",
             "main": "Mindful attention",
-            "detail": "Mindful eating means noticing the meal without imposing rigid rules."
+            "detail": "Mindful eating means noticing the meal without imposing rigid rules.",
+            "picture": "food"
           },
           "pictures": [
             "nutrients",
@@ -18336,9 +18425,9 @@
           "narration": "कल्पना करो क्लास में अलग अलग खाद्य पदार्थों के नाम का एक चार्ट है। हम अनाज के बारे में पूछते हैं कि उसमें कौन से पोषक तत्व हो सकते हैं। दाल के लिए प्रोटीन की भूमिका याद करते हैं। फल और सब्जियों के लिए विभिन्न विटामिन, मिनरल और फाइबर के विचार से जोड़ते हैं। हर खाद्य पदार्थ में कई घटक हो सकते हैं, इसलिए चार्ट को सरल सीखने का साधन मानते हैं। किसी छात्र को अपना खाना बदलने या खाने की मात्रा घटाने की सलाह नहीं देते। अब अपनी किताब के पोषक तत्वों वाले पाठ से इस चार्ट को मिलाओ।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "food",
             "main": "A classroom food-information chart",
-            "detail": "Match fictional foods with broad nutrient roles and respect differences."
+            "detail": "Match fictional foods with broad nutrient roles and respect differences.",
+            "picture": "food"
           },
           "pictures": [
             "food",
@@ -18355,9 +18444,9 @@
           "narration": "हां। खाना कई घटकों का मिश्रण हो सकता है। दाल में प्रोटीन और दूसरे पोषक तत्व भी हो सकते हैं। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "food",
             "main": "Practice 1",
-            "detail": "Yes."
+            "detail": "Yes.",
+            "picture": "food"
           },
           "pictures": [
             "food",
@@ -18373,7 +18462,8 @@
           "quiz": {
             "question": "Can one food contain more than one nutrient?",
             "answer": "Yes."
-          }
+          },
+          "visualExample": "Yes."
         },
         {
           "title": "Practice 2",
@@ -18383,9 +18473,9 @@
           "narration": "शरीर की ग्रोथ और रिपेयर में सहायता करना। यह पोषक तत्व की सामान्य भूमिका है, कोई व्यक्तिगत उपचार की सलाह नहीं। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "food",
             "main": "Practice 2",
-            "detail": "Support growth and repair."
+            "detail": "Support growth and repair.",
+            "picture": "food"
           },
           "pictures": [
             "food",
@@ -18401,7 +18491,8 @@
           "quiz": {
             "question": "What is one role of protein?",
             "answer": "Support growth and repair."
-          }
+          },
+          "visualExample": "Support growth and repair."
         },
         {
           "title": "Practice 3",
@@ -18411,9 +18502,9 @@
           "narration": "संस्कृति, उपलब्धता, पसंद और व्यक्तिगत जरूरतें अलग हो सकती हैं। इस अंतर का सम्मान करना जरूरी है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "food",
             "main": "Practice 3",
-            "detail": "Culture, availability, preferences and individual needs vary."
+            "detail": "Culture, availability, preferences and individual needs vary.",
+            "picture": "food"
           },
           "pictures": [
             "food",
@@ -18429,7 +18520,8 @@
           "quiz": {
             "question": "Why do food choices differ across households?",
             "answer": "Culture, availability, preferences and individual needs vary."
-          }
+          },
+          "visualExample": "Culture, availability, preferences and individual needs vary."
         },
         {
           "title": "Practice 4",
@@ -18439,9 +18531,9 @@
           "narration": "इंग्रीडिएंट्स, स्टोरेज के निर्देश और तारीख। इन्हें समझने में जिम्मेदार बड़े की मदद ले सकते हैं। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "food",
             "main": "Practice 4",
-            "detail": "Ingredients, storage instructions and dates."
+            "detail": "Ingredients, storage instructions and dates.",
+            "picture": "food"
           },
           "pictures": [
             "food",
@@ -18457,7 +18549,8 @@
           "quiz": {
             "question": "What can you check on a food label?",
             "answer": "Ingredients, storage instructions and dates."
-          }
+          },
+          "visualExample": "Ingredients, storage instructions and dates."
         },
         {
           "title": "Recap and revision",
@@ -18467,9 +18560,9 @@
           "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "food",
             "main": "Revision checklist",
-            "detail": "Recall • Explain • Check"
+            "detail": "Recall • Explain • Check",
+            "picture": "food"
           },
           "pictures": [
             "food",
@@ -29531,12 +29624,12 @@
   },
   {
     "id": "NCERT/CBSE::6::Mathematics::fractions::part3",
-    "key": "g06-auto-math-09",
+    "key": "g06-ah-v2-math-09",
     "grade": 6,
     "subject": "Mathematics",
     "chapter": "Fractions",
     "topic": "Fractions — Part 3: Equivalent fractions",
-    "targetSeconds": 420,
+    "targetSeconds": 660,
     "story": {
       "title": "Fractions — Part 3: Equivalent fractions",
       "scenes": [
@@ -29560,6 +29653,46 @@
           "visualExample": "1/2 = 2/4"
         },
         {
+          "title": "Worked example 1A",
+          "points": [
+            "2/4 = ?/8",
+            "4"
+          ],
+          "narration": "डिनॉमिनेटर चार को दो से गुणा करके आठ बनाया गया। वही गुणा न्यूमरेटर के साथ करना है। दो गुणा दो बराबर चार। इस प्रकार समान मात्रा को छोटे हिस्सों की अधिक संख्या में लिखा है। दोनों को एक ही फैक्टर से बदलना इक्विवेलेंट फ्रैक्शन का नियम है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2/4 = ?/8",
+            "detail": "4"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2/4 = ?/8 → 4"
+        },
+        {
+          "title": "Worked example 1B",
+          "points": [
+            "3/5 = ?/10",
+            "6"
+          ],
+          "narration": "डिनॉमिनेटर पाँच को दो से गुणा करके दस बनाया गया। वही गुणा न्यूमरेटर के साथ करना है। तीन गुणा दो बराबर छह। इस प्रकार समान मात्रा को छोटे हिस्सों की अधिक संख्या में लिखा है। दोनों को एक ही फैक्टर से बदलना इक्विवेलेंट फ्रैक्शन का नियम है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/5 = ?/10",
+            "detail": "6"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/5 = ?/10 → 6"
+        },
+        {
           "title": "Multiply both",
           "points": [
             "2/3 × 2/2 = 4/6"
@@ -29577,6 +29710,46 @@
             "pencil"
           ],
           "visualExample": "2/3 × 2/2 = 4/6"
+        },
+        {
+          "title": "Worked example 2A",
+          "points": [
+            "2/5 = ?/15",
+            "6"
+          ],
+          "narration": "डिनॉमिनेटर पाँच को तीन से गुणा करके पंद्रह बनाया गया। वही गुणा न्यूमरेटर के साथ करना है। दो गुणा तीन बराबर छह। इस प्रकार समान मात्रा को छोटे हिस्सों की अधिक संख्या में लिखा है। दोनों को एक ही फैक्टर से बदलना इक्विवेलेंट फ्रैक्शन का नियम है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2/5 = ?/15",
+            "detail": "6"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2/5 = ?/15 → 6"
+        },
+        {
+          "title": "Worked example 2B",
+          "points": [
+            "3/6 = ?/18",
+            "9"
+          ],
+          "narration": "डिनॉमिनेटर छह को तीन से गुणा करके अठारह बनाया गया। वही गुणा न्यूमरेटर के साथ करना है। तीन गुणा तीन बराबर नौ। इस प्रकार समान मात्रा को छोटे हिस्सों की अधिक संख्या में लिखा है। दोनों को एक ही फैक्टर से बदलना इक्विवेलेंट फ्रैक्शन का नियम है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/6 = ?/18",
+            "detail": "9"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/6 = ?/18 → 9"
         },
         {
           "title": "Divide both",
@@ -29598,6 +29771,46 @@
           "visualExample": "6/8 = 3/4"
         },
         {
+          "title": "Worked example 3A",
+          "points": [
+            "4/12 simplify",
+            "1/3"
+          ],
+          "narration": "न्यूमरेटर और डिनॉमिनेटर में कॉमन फैक्टर खोजो। दोनों को एक ही संख्या से भाग देने पर मात्रा नहीं बदलती। पहले दो से भाग दो। यदि अब भी कॉमन फैक्टर है तो फिर से भाग दो। अंत में एक बटा तीन मिलता है। अलग-अलग संख्या से भाग देना सही नहीं है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "4/12 simplify",
+            "detail": "1/3"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4/12 simplify → 1/3"
+        },
+        {
+          "title": "Worked example 3B",
+          "points": [
+            "6/14 simplify",
+            "3/7"
+          ],
+          "narration": "न्यूमरेटर और डिनॉमिनेटर में कॉमन फैक्टर खोजो। दोनों को एक ही संख्या से भाग देने पर मात्रा नहीं बदलती। पहले दो से भाग दो। यदि अब भी कॉमन फैक्टर है तो फिर से भाग दो। अंत में तीन बटा सात मिलता है। अलग-अलग संख्या से भाग देना सही नहीं है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "6/14 simplify",
+            "detail": "3/7"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "6/14 simplify → 3/7"
+        },
+        {
           "title": "Simplest form",
           "points": [
             "12/18 = 2/3"
@@ -29615,6 +29828,46 @@
             "pencil"
           ],
           "visualExample": "12/18 = 2/3"
+        },
+        {
+          "title": "Worked example 4A",
+          "points": [
+            "6/21 simplify",
+            "2/7"
+          ],
+          "narration": "न्यूमरेटर और डिनॉमिनेटर में कॉमन फैक्टर खोजो। दोनों को एक ही संख्या से भाग देने पर मात्रा नहीं बदलती। पहले तीन से भाग दो। यदि अब भी कॉमन फैक्टर है तो फिर से भाग दो। अंत में दो बटा सात मिलता है। अलग-अलग संख्या से भाग देना सही नहीं है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "6/21 simplify",
+            "detail": "2/7"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "6/21 simplify → 2/7"
+        },
+        {
+          "title": "Worked example 4B",
+          "points": [
+            "9/24 simplify",
+            "3/8"
+          ],
+          "narration": "न्यूमरेटर और डिनॉमिनेटर में कॉमन फैक्टर खोजो। दोनों को एक ही संख्या से भाग देने पर मात्रा नहीं बदलती। पहले तीन से भाग दो। यदि अब भी कॉमन फैक्टर है तो फिर से भाग दो। अंत में तीन बटा आठ मिलता है। अलग-अलग संख्या से भाग देना सही नहीं है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "9/24 simplify",
+            "detail": "3/8"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "9/24 simplify → 3/8"
         },
         {
           "title": "Check equality",
@@ -29636,6 +29889,46 @@
           "visualExample": "3/5 = 6/10"
         },
         {
+          "title": "Worked example 5A",
+          "points": [
+            "4/16 simplify",
+            "1/4"
+          ],
+          "narration": "न्यूमरेटर और डिनॉमिनेटर में कॉमन फैक्टर खोजो। दोनों को एक ही संख्या से भाग देने पर मात्रा नहीं बदलती। पहले दो से भाग दो। यदि अब भी कॉमन फैक्टर है तो फिर से भाग दो। अंत में एक बटा चार मिलता है। अलग-अलग संख्या से भाग देना सही नहीं है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "4/16 simplify",
+            "detail": "1/4"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4/16 simplify → 1/4"
+        },
+        {
+          "title": "Worked example 5B",
+          "points": [
+            "6/18 simplify",
+            "1/3"
+          ],
+          "narration": "न्यूमरेटर और डिनॉमिनेटर में कॉमन फैक्टर खोजो। दोनों को एक ही संख्या से भाग देने पर मात्रा नहीं बदलती। पहले दो से भाग दो। यदि अब भी कॉमन फैक्टर है तो फिर से भाग दो। अंत में एक बटा तीन मिलता है। अलग-अलग संख्या से भाग देना सही नहीं है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "6/18 simplify",
+            "detail": "1/3"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "6/18 simplify → 1/3"
+        },
+        {
           "title": "Why numerator and denominator change",
           "points": [
             "3/4 = 9/12"
@@ -29653,6 +29946,46 @@
             "pencil"
           ],
           "visualExample": "3/4 = 9/12"
+        },
+        {
+          "title": "Worked example 6A",
+          "points": [
+            "2/9 = ?/27",
+            "6"
+          ],
+          "narration": "डिनॉमिनेटर नौ को तीन से गुणा करके सत्ताईस बनाया गया। वही गुणा न्यूमरेटर के साथ करना है। दो गुणा तीन बराबर छह। इस प्रकार समान मात्रा को छोटे हिस्सों की अधिक संख्या में लिखा है। दोनों को एक ही फैक्टर से बदलना इक्विवेलेंट फ्रैक्शन का नियम है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2/9 = ?/27",
+            "detail": "6"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2/9 = ?/27 → 6"
+        },
+        {
+          "title": "Worked example 6B",
+          "points": [
+            "3/10 = ?/30",
+            "9"
+          ],
+          "narration": "डिनॉमिनेटर दस को तीन से गुणा करके तीस बनाया गया। वही गुणा न्यूमरेटर के साथ करना है। तीन गुणा तीन बराबर नौ। इस प्रकार समान मात्रा को छोटे हिस्सों की अधिक संख्या में लिखा है। दोनों को एक ही फैक्टर से बदलना इक्विवेलेंट फ्रैक्शन का नियम है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/10 = ?/30",
+            "detail": "9"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/10 = ?/30 → 9"
         },
         {
           "title": "Practice 1",
@@ -29803,6 +30136,162 @@
             "answer": "No",
             "answerHindi": "ऊपर और नीचे एक ही नॉन जीरो फैक्टर चाहिए।"
           }
+        },
+        {
+          "title": "Challenge 1",
+          "points": [
+            "4/6 = ?/12",
+            "8"
+          ],
+          "narration": "डिनॉमिनेटर छह को दो से गुणा करके बारह बनाया गया। वही गुणा न्यूमरेटर के साथ करना है। चार गुणा दो बराबर आठ। इस प्रकार समान मात्रा को छोटे हिस्सों की अधिक संख्या में लिखा है। दोनों को एक ही फैक्टर से बदलना इक्विवेलेंट फ्रैक्शन का नियम है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "4/6 = ?/12",
+            "detail": "8"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4/6 = ?/12 → 8",
+          "exercise": {
+            "prompt": "4/6 = ?/12",
+            "answer": "8",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "डिनॉमिनेटर छह को दो से गुणा करके बारह बनाया गया। वही गुणा न्यूमरेटर के साथ करना है। चार गुणा दो बराबर आठ। इस प्रकार समान मात्रा को छोटे हिस्सों की अधिक संख्या में लिखा है। दोनों को एक ही फैक्टर से बदलना इक्विवेलेंट फ्रैक्शन का नियम है।"
+          }
+        },
+        {
+          "title": "Challenge 2",
+          "points": [
+            "4/7 = ?/21",
+            "12"
+          ],
+          "narration": "डिनॉमिनेटर सात को तीन से गुणा करके इक्कीस बनाया गया। वही गुणा न्यूमरेटर के साथ करना है। चार गुणा तीन बराबर बारह। इस प्रकार समान मात्रा को छोटे हिस्सों की अधिक संख्या में लिखा है। दोनों को एक ही फैक्टर से बदलना इक्विवेलेंट फ्रैक्शन का नियम है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "4/7 = ?/21",
+            "detail": "12"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4/7 = ?/21 → 12",
+          "exercise": {
+            "prompt": "4/7 = ?/21",
+            "answer": "12",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "डिनॉमिनेटर सात को तीन से गुणा करके इक्कीस बनाया गया। वही गुणा न्यूमरेटर के साथ करना है। चार गुणा तीन बराबर बारह। इस प्रकार समान मात्रा को छोटे हिस्सों की अधिक संख्या में लिखा है। दोनों को एक ही फैक्टर से बदलना इक्विवेलेंट फ्रैक्शन का नियम है।"
+          }
+        },
+        {
+          "title": "Challenge 3",
+          "points": [
+            "8/16 simplify",
+            "1/2"
+          ],
+          "narration": "न्यूमरेटर और डिनॉमिनेटर में कॉमन फैक्टर खोजो। दोनों को एक ही संख्या से भाग देने पर मात्रा नहीं बदलती। पहले दो से भाग दो। यदि अब भी कॉमन फैक्टर है तो फिर से भाग दो। अंत में एक बटा दो मिलता है। अलग-अलग संख्या से भाग देना सही नहीं है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "8/16 simplify",
+            "detail": "1/2"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "8/16 simplify → 1/2",
+          "exercise": {
+            "prompt": "8/16 simplify",
+            "answer": "1/2",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "न्यूमरेटर और डिनॉमिनेटर में कॉमन फैक्टर खोजो। दोनों को एक ही संख्या से भाग देने पर मात्रा नहीं बदलती। पहले दो से भाग दो। यदि अब भी कॉमन फैक्टर है तो फिर से भाग दो। अंत में एक बटा दो मिलता है। अलग-अलग संख्या से भाग देना सही नहीं है।"
+          }
+        },
+        {
+          "title": "Challenge 4",
+          "points": [
+            "12/27 simplify",
+            "4/9"
+          ],
+          "narration": "न्यूमरेटर और डिनॉमिनेटर में कॉमन फैक्टर खोजो। दोनों को एक ही संख्या से भाग देने पर मात्रा नहीं बदलती। पहले तीन से भाग दो। यदि अब भी कॉमन फैक्टर है तो फिर से भाग दो। अंत में चार बटा नौ मिलता है। अलग-अलग संख्या से भाग देना सही नहीं है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "12/27 simplify",
+            "detail": "4/9"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "12/27 simplify → 4/9",
+          "exercise": {
+            "prompt": "12/27 simplify",
+            "answer": "4/9",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "न्यूमरेटर और डिनॉमिनेटर में कॉमन फैक्टर खोजो। दोनों को एक ही संख्या से भाग देने पर मात्रा नहीं बदलती। पहले तीन से भाग दो। यदि अब भी कॉमन फैक्टर है तो फिर से भाग दो। अंत में चार बटा नौ मिलता है। अलग-अलग संख्या से भाग देना सही नहीं है।"
+          }
+        },
+        {
+          "title": "Challenge 5",
+          "points": [
+            "8/20 simplify",
+            "2/5"
+          ],
+          "narration": "न्यूमरेटर और डिनॉमिनेटर में कॉमन फैक्टर खोजो। दोनों को एक ही संख्या से भाग देने पर मात्रा नहीं बदलती। पहले दो से भाग दो। यदि अब भी कॉमन फैक्टर है तो फिर से भाग दो। अंत में दो बटा पाँच मिलता है। अलग-अलग संख्या से भाग देना सही नहीं है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "8/20 simplify",
+            "detail": "2/5"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "8/20 simplify → 2/5",
+          "exercise": {
+            "prompt": "8/20 simplify",
+            "answer": "2/5",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "न्यूमरेटर और डिनॉमिनेटर में कॉमन फैक्टर खोजो। दोनों को एक ही संख्या से भाग देने पर मात्रा नहीं बदलती। पहले दो से भाग दो। यदि अब भी कॉमन फैक्टर है तो फिर से भाग दो। अंत में दो बटा पाँच मिलता है। अलग-अलग संख्या से भाग देना सही नहीं है।"
+          }
+        },
+        {
+          "title": "Challenge 6",
+          "points": [
+            "4/11 = ?/33",
+            "12"
+          ],
+          "narration": "डिनॉमिनेटर ग्यारह को तीन से गुणा करके तैंतीस बनाया गया। वही गुणा न्यूमरेटर के साथ करना है। चार गुणा तीन बराबर बारह। इस प्रकार समान मात्रा को छोटे हिस्सों की अधिक संख्या में लिखा है। दोनों को एक ही फैक्टर से बदलना इक्विवेलेंट फ्रैक्शन का नियम है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "4/11 = ?/33",
+            "detail": "12"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4/11 = ?/33 → 12",
+          "exercise": {
+            "prompt": "4/11 = ?/33",
+            "answer": "12",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "डिनॉमिनेटर ग्यारह को तीन से गुणा करके तैंतीस बनाया गया। वही गुणा न्यूमरेटर के साथ करना है। चार गुणा तीन बराबर बारह। इस प्रकार समान मात्रा को छोटे हिस्सों की अधिक संख्या में लिखा है। दोनों को एक ही फैक्टर से बदलना इक्विवेलेंट फ्रैक्शन का नियम है।"
+          }
         }
       ],
       "study": {
@@ -29831,6 +30320,30 @@
           {
             "title": "Why numerator and denominator change",
             "body": "3/4 = 9/12\nतीन चौथाई को तीन से गुणा करके नौ बारहवें हिस्से लिख सकते हैं। एक पूरे की मात्रा नहीं बदली, छोटे हिस्सों की संख्या बढ़ गई। नंबर लाइन पर दोनों फ्रैक्शन एक ही पॉइंट पर मिलते हैं।"
+          },
+          {
+            "title": "Worked example 1A",
+            "body": "2/4 = ?/8 → 4 का तरीका: डिनॉमिनेटर चार को दो से गुणा करके आठ बनाया गया। वही गुणा न्यूमरेटर के साथ करना है। दो गुणा दो बराबर चार। इस प्रकार समान मात्रा को छोटे हिस्सों की अधिक संख्या में लिखा है। दोनों को एक ही फैक्टर से बदलना इक्विवेलेंट फ्रैक्शन का नियम है।"
+          },
+          {
+            "title": "Worked example 2A",
+            "body": "2/5 = ?/15 → 6 का तरीका: डिनॉमिनेटर पाँच को तीन से गुणा करके पंद्रह बनाया गया। वही गुणा न्यूमरेटर के साथ करना है। दो गुणा तीन बराबर छह। इस प्रकार समान मात्रा को छोटे हिस्सों की अधिक संख्या में लिखा है। दोनों को एक ही फैक्टर से बदलना इक्विवेलेंट फ्रैक्शन का नियम है।"
+          },
+          {
+            "title": "Worked example 3A",
+            "body": "4/12 simplify → 1/3 का तरीका: न्यूमरेटर और डिनॉमिनेटर में कॉमन फैक्टर खोजो। दोनों को एक ही संख्या से भाग देने पर मात्रा नहीं बदलती। पहले दो से भाग दो। यदि अब भी कॉमन फैक्टर है तो फिर से भाग दो। अंत में एक बटा तीन मिलता है। अलग-अलग संख्या से भाग देना सही नहीं है।"
+          },
+          {
+            "title": "Worked example 4A",
+            "body": "6/21 simplify → 2/7 का तरीका: न्यूमरेटर और डिनॉमिनेटर में कॉमन फैक्टर खोजो। दोनों को एक ही संख्या से भाग देने पर मात्रा नहीं बदलती। पहले तीन से भाग दो। यदि अब भी कॉमन फैक्टर है तो फिर से भाग दो। अंत में दो बटा सात मिलता है। अलग-अलग संख्या से भाग देना सही नहीं है।"
+          },
+          {
+            "title": "Worked example 5A",
+            "body": "4/16 simplify → 1/4 का तरीका: न्यूमरेटर और डिनॉमिनेटर में कॉमन फैक्टर खोजो। दोनों को एक ही संख्या से भाग देने पर मात्रा नहीं बदलती। पहले दो से भाग दो। यदि अब भी कॉमन फैक्टर है तो फिर से भाग दो। अंत में एक बटा चार मिलता है। अलग-अलग संख्या से भाग देना सही नहीं है।"
+          },
+          {
+            "title": "Worked example 6A",
+            "body": "2/9 = ?/27 → 6 का तरीका: डिनॉमिनेटर नौ को तीन से गुणा करके सत्ताईस बनाया गया। वही गुणा न्यूमरेटर के साथ करना है। दो गुणा तीन बराबर छह। इस प्रकार समान मात्रा को छोटे हिस्सों की अधिक संख्या में लिखा है। दोनों को एक ही फैक्टर से बदलना इक्विवेलेंट फ्रैक्शन का नियम है।"
           }
         ],
         "practice": [
@@ -29857,6 +30370,30 @@
           {
             "question": "Only numerator doubled: equivalent?",
             "answer": "No — ऊपर और नीचे एक ही नॉन जीरो फैक्टर चाहिए।"
+          },
+          {
+            "question": "4/6 = ?/12",
+            "answer": "8"
+          },
+          {
+            "question": "4/7 = ?/21",
+            "answer": "12"
+          },
+          {
+            "question": "8/16 simplify",
+            "answer": "1/2"
+          },
+          {
+            "question": "12/27 simplify",
+            "answer": "4/9"
+          },
+          {
+            "question": "8/20 simplify",
+            "answer": "2/5"
+          },
+          {
+            "question": "4/11 = ?/33",
+            "answer": "12"
           }
         ]
       }
