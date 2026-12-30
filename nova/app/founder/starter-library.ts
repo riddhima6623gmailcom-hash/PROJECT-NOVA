@@ -3,7 +3,7 @@ import lessons from './starter-lessons.json';
 import films from './starter-films.json';
 import grammar from './grammar-lessons.json';
 import full from './full-film-manifest.json';
-export type FilmManifest={durationSeconds:number;bytes:number;sha256:string;parts:{path:string;bytes:number;sha256:string}[]};
+export type FilmManifest={revision?:string;durationSeconds:number;bytes:number;sha256:string;parts:{path:string;bytes:number;sha256:string}[]};
 // Treat the generated catalog as data, not a giant inferred union of chapter-specific keys.
 type StoredLesson={id:string;story:Story};
 const filmCatalog=films as unknown as Record<string,FilmManifest>;
