@@ -2594,5 +2594,142 @@
         "sha256": "38799133d4e80c9b317809d7a81479bd2eb76baa062ab2abfd9808072ccf6d49"
       }
     ]
+  },
+  "nova-6-Hindi-Malhar-सत्रिया और बिहू नृत्य (निबंध)": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 230.933333,
+    "bytes": 1791745,
+    "sha256": "933a412b8f0ae9a8d2f6602d38466f444b14e3ef3cbf0c86e025076d74c66629",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-008/film-00.part",
+        "bytes": 1572864,
+        "sha256": "7f90ca64ee51d8a1ea48808ea5a099b7f0cc6f06fd98b5183c58c26d61aa250f"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-008/film-01.part",
+        "bytes": 218881,
+        "sha256": "0dcc7d32946b75a3dcc55d722e347702c1c793e72fe8d7b9875119e8899fa581"
+      }
+    ]
+  },
+  "nova-6-Sanskrit-Deepakam-संख्यागणना ननु सरला": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 215.867,
+    "bytes": 1534864,
+    "sha256": "20f5516fcae7cd5fd6296ded95fa8384ab0a858e86d7e7db232473633b42d753",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-018/film-00.part",
+        "bytes": 1534864,
+        "sha256": "20f5516fcae7cd5fd6296ded95fa8384ab0a858e86d7e7db232473633b42d753"
+      }
+    ]
+  },
+  "nova-6-Sanskrit-Deepakam-माधवस्य प्रियम् अङ्गम्": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 213.467,
+    "bytes": 1495801,
+    "sha256": "8d29deb6a3bb0772a6a71daf84f813e24c530f875741379deffc323c4af19306",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-028/film-00.part",
+        "bytes": 1495801,
+        "sha256": "8d29deb6a3bb0772a6a71daf84f813e24c530f875741379deffc323c4af19306"
+      }
+    ]
+  },
+  "class6-Gujarati-નામ અને સર્વનામ": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 216.2,
+    "bytes": 1530534,
+    "sha256": "2fd51fb0abd630bcfdf816b0fd2fe5861e2399f9bbb609b9b2c3f806b5c9d5e2",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-038/film-00.part",
+        "bytes": 1530534,
+        "sha256": "2fd51fb0abd630bcfdf816b0fd2fe5861e2399f9bbb609b9b2c3f806b5c9d5e2"
+      }
+    ]
+  },
+  "grammar-sa-06-05": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 209.133333,
+    "bytes": 1401080,
+    "sha256": "5b58ebd48de1b5574d3798bacc137a9136508cd5655eb58dad23ba9c71148b90",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-048/film-00.part",
+        "bytes": 1401080,
+        "sha256": "5b58ebd48de1b5574d3798bacc137a9136508cd5655eb58dad23ba9c71148b90"
+      }
+    ]
+  },
+  "nova-6-Art Education-NOVA enrichment-Craft and creative expression": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 261.8,
+    "bytes": 2168517,
+    "sha256": "8618043fbc144e4ae3b84d6d5f5e1fad73be3bbd8d2d2920cbd1c12adb375025",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-058/film-00.part",
+        "bytes": 1572864,
+        "sha256": "6e56aab9131a3719d44c5a18cd58765e92267390744cd1d18f0d991c3eaf28e1"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-058/film-01.part",
+        "bytes": 595653,
+        "sha256": "a2747566ab8f09aa6da48aab7f7528dd2eecb9cf59cc6683e3bd6619e56a8807"
+      }
+    ]
+  },
+  "class6-Hindi-पत्र लेखन": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 223.733333,
+    "bytes": 1648019,
+    "sha256": "c31a013fcf91f01b244ba3efc6c57ebc9fe7e2579185e535da89c10bdcbc606b",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-068/film-00.part",
+        "bytes": 1572864,
+        "sha256": "2713a0656d028e6156a2171d39e0835d52050578da4b72b7e3eff7cdb3183db0"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-068/film-01.part",
+        "bytes": 75155,
+        "sha256": "bf57a6c83e784defe6a8da15eb0c5dc890667e5f17d10416affe77577357b7d3"
+      }
+    ]
+  },
+  "class6-Sanskrit-सर्वनाम": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 204.667,
+    "bytes": 1352220,
+    "sha256": "581df092274a8887d47007511f0bcce86d14d4fc54b6391426a80a86941f9d9b",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-078/film-00.part",
+        "bytes": 1352220,
+        "sha256": "581df092274a8887d47007511f0bcce86d14d4fc54b6391426a80a86941f9d9b"
+      }
+    ]
+  },
+  "class6-Social Science-Value of Work": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 260.4,
+    "bytes": 2315958,
+    "sha256": "ca4d8d306a1fb659006d3c517d50dd3df878412cd1817f899d0b93f6096f8f7a",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-088/film-00.part",
+        "bytes": 1572864,
+        "sha256": "58e617cb8d9690802294fbf13634d1835f9152de5fa161eebfcef1041a7e326a"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-088/film-01.part",
+        "bytes": 743094,
+        "sha256": "21c54186f04099048d88a379204e935b07d85e397c2b889eaa5b44d89ff885c7"
+      }
+    ]
   }
 }
