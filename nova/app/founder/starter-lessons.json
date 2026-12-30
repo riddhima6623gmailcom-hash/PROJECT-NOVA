@@ -73243,5 +73243,2794 @@
         ]
       }
     }
+  },
+  {
+    "id": "nova-3-Mathematics-Maths Mela-Fair Share",
+    "grade": 3,
+    "subject": "Mathematics",
+    "book": "Maths Mela",
+    "chapter": "Fair Share",
+    "topic": "Fair Share",
+    "key": "g03-class3-038",
+    "targetSeconds": 660,
+    "story": {
+      "title": "Fair Share",
+      "scenes": [
+        {
+          "title": "Method 1: Fair sharing",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "6 objects shared equally among 2 children. Each?",
+            "detail": "3"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "6 objects shared equally among 2 children. Each?",
+            "3"
+          ],
+          "visualExample": "3",
+          "narration": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। कुल ६ वस्तुएँ हैं और २ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ३ वस्तुएँ और कुछ भी बचा नहीं है। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 1.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "6 objects shared equally among 2 children. Each?",
+            "detail": "3"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "6 objects shared equally among 2 children. Each?",
+            "3"
+          ],
+          "visualExample": "3",
+          "narration": "कुल ६ वस्तुएँ हैं और २ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ३ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 1.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "12 objects shared equally among 3 children. Each?",
+            "detail": "4"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "12 objects shared equally among 3 children. Each?",
+            "4"
+          ],
+          "visualExample": "4",
+          "narration": "कुल १२ वस्तुएँ हैं और ३ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ४ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 1.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "20 objects shared equally among 4 children. Each?",
+            "detail": "5"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "20 objects shared equally among 4 children. Each?",
+            "5"
+          ],
+          "visualExample": "5",
+          "narration": "कुल २० वस्तुएँ हैं और ४ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ५ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "20 objects shared equally among 4 children. Each?",
+            "answer": "5",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "कुल २० वस्तुएँ हैं और ४ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ५ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 1.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "30 objects shared equally among 5 children. Each?",
+            "detail": "6"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "30 objects shared equally among 5 children. Each?",
+            "6"
+          ],
+          "visualExample": "6",
+          "narration": "कुल ३० वस्तुएँ हैं और ५ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ६ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "30 objects shared equally among 5 children. Each?",
+            "answer": "6",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "कुल ३० वस्तुएँ हैं और ५ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ६ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 2: Fair sharing",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "12 objects shared equally among 3 children. Each?",
+            "detail": "4"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "12 objects shared equally among 3 children. Each?",
+            "4"
+          ],
+          "visualExample": "4",
+          "narration": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। कुल १२ वस्तुएँ हैं और ३ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ४ वस्तुएँ और कुछ भी बचा नहीं है। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 2.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "12 objects shared equally among 3 children. Each?",
+            "detail": "4"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "12 objects shared equally among 3 children. Each?",
+            "4"
+          ],
+          "visualExample": "4",
+          "narration": "कुल १२ वस्तुएँ हैं और ३ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ४ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 2.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "20 objects shared equally among 4 children. Each?",
+            "detail": "5"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "20 objects shared equally among 4 children. Each?",
+            "5"
+          ],
+          "visualExample": "5",
+          "narration": "कुल २० वस्तुएँ हैं और ४ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ५ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 2.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "30 objects shared equally among 5 children. Each?",
+            "detail": "6"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "30 objects shared equally among 5 children. Each?",
+            "6"
+          ],
+          "visualExample": "6",
+          "narration": "कुल ३० वस्तुएँ हैं और ५ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ६ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "30 objects shared equally among 5 children. Each?",
+            "answer": "6",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "कुल ३० वस्तुएँ हैं और ५ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ६ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 2.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "42 objects shared equally among 6 children. Each?",
+            "detail": "7"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "42 objects shared equally among 6 children. Each?",
+            "7"
+          ],
+          "visualExample": "7",
+          "narration": "कुल ४२ वस्तुएँ हैं और ६ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ७ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "42 objects shared equally among 6 children. Each?",
+            "answer": "7",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "कुल ४२ वस्तुएँ हैं और ६ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ७ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 3: Fair sharing",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "20 objects shared equally among 4 children. Each?",
+            "detail": "5"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "20 objects shared equally among 4 children. Each?",
+            "5"
+          ],
+          "visualExample": "5",
+          "narration": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। कुल २० वस्तुएँ हैं और ४ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ५ वस्तुएँ और कुछ भी बचा नहीं है। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 3.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "20 objects shared equally among 4 children. Each?",
+            "detail": "5"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "20 objects shared equally among 4 children. Each?",
+            "5"
+          ],
+          "visualExample": "5",
+          "narration": "कुल २० वस्तुएँ हैं और ४ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ५ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 3.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "30 objects shared equally among 5 children. Each?",
+            "detail": "6"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "30 objects shared equally among 5 children. Each?",
+            "6"
+          ],
+          "visualExample": "6",
+          "narration": "कुल ३० वस्तुएँ हैं और ५ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ६ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 3.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "42 objects shared equally among 6 children. Each?",
+            "detail": "7"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "42 objects shared equally among 6 children. Each?",
+            "7"
+          ],
+          "visualExample": "7",
+          "narration": "कुल ४२ वस्तुएँ हैं और ६ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ७ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "42 objects shared equally among 6 children. Each?",
+            "answer": "7",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "कुल ४२ वस्तुएँ हैं और ६ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ७ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 3.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "56 objects shared equally among 7 children. Each?",
+            "detail": "8"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "56 objects shared equally among 7 children. Each?",
+            "8"
+          ],
+          "visualExample": "8",
+          "narration": "कुल ५६ वस्तुएँ हैं और ७ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ८ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "56 objects shared equally among 7 children. Each?",
+            "answer": "8",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "कुल ५६ वस्तुएँ हैं और ७ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ८ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 4: Fair sharing",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "12 objects shared equally among 2 children. Each?",
+            "detail": "6"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "12 objects shared equally among 2 children. Each?",
+            "6"
+          ],
+          "visualExample": "6",
+          "narration": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। कुल १२ वस्तुएँ हैं और २ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ६ वस्तुएँ और कुछ भी बचा नहीं है। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 4.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "12 objects shared equally among 2 children. Each?",
+            "detail": "6"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "12 objects shared equally among 2 children. Each?",
+            "6"
+          ],
+          "visualExample": "6",
+          "narration": "कुल १२ वस्तुएँ हैं और २ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ६ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 4.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "21 objects shared equally among 3 children. Each?",
+            "detail": "7"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "21 objects shared equally among 3 children. Each?",
+            "7"
+          ],
+          "visualExample": "7",
+          "narration": "कुल २१ वस्तुएँ हैं और ३ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ७ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 4.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "32 objects shared equally among 4 children. Each?",
+            "detail": "8"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "32 objects shared equally among 4 children. Each?",
+            "8"
+          ],
+          "visualExample": "8",
+          "narration": "कुल ३२ वस्तुएँ हैं और ४ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ८ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "32 objects shared equally among 4 children. Each?",
+            "answer": "8",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "कुल ३२ वस्तुएँ हैं और ४ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ८ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 4.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "45 objects shared equally among 5 children. Each?",
+            "detail": "9"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "45 objects shared equally among 5 children. Each?",
+            "9"
+          ],
+          "visualExample": "9",
+          "narration": "कुल ४५ वस्तुएँ हैं और ५ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ९ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "45 objects shared equally among 5 children. Each?",
+            "answer": "9",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "कुल ४५ वस्तुएँ हैं और ५ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ९ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 5: Fair sharing",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "9 objects shared equally among 3 children. Each?",
+            "detail": "3"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "9 objects shared equally among 3 children. Each?",
+            "3"
+          ],
+          "visualExample": "3",
+          "narration": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। कुल ९ वस्तुएँ हैं और ३ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ३ वस्तुएँ और कुछ भी बचा नहीं है। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Worked example 5.1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "9 objects shared equally among 3 children. Each?",
+            "detail": "3"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "9 objects shared equally among 3 children. Each?",
+            "3"
+          ],
+          "visualExample": "3",
+          "narration": "कुल ९ वस्तुएँ हैं और ३ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ३ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Worked example 5.2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "16 objects shared equally among 4 children. Each?",
+            "detail": "4"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "16 objects shared equally among 4 children. Each?",
+            "4"
+          ],
+          "visualExample": "4",
+          "narration": "कुल १६ वस्तुएँ हैं और ४ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ४ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+        },
+        {
+          "title": "Practice 5.3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "25 objects shared equally among 5 children. Each?",
+            "detail": "5"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "25 objects shared equally among 5 children. Each?",
+            "5"
+          ],
+          "visualExample": "5",
+          "narration": "कुल २५ वस्तुएँ हैं और ५ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ५ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "25 objects shared equally among 5 children. Each?",
+            "answer": "5",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "कुल २५ वस्तुएँ हैं और ५ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ५ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Practice 5.4",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "36 objects shared equally among 6 children. Each?",
+            "detail": "6"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "36 objects shared equally among 6 children. Each?",
+            "6"
+          ],
+          "visualExample": "6",
+          "narration": "कुल ३६ वस्तुएँ हैं और ६ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ६ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।",
+          "exercise": {
+            "prompt": "36 objects shared equally among 6 children. Each?",
+            "answer": "6",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "कुल ३६ वस्तुएँ हैं और ६ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ६ वस्तुएँ और कुछ भी बचा नहीं है। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। जवाब को स्क्रीन पर दिए उदाहरण से मिलाओ।"
+          }
+        },
+        {
+          "title": "Method 6: Fair sharing",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "16 objects shared equally among 4 children. Each?",
+            "detail": "4"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "16 objects shared equally among 4 children. Each?",
+            "4"
+          ],
+          "visualExample": "4",
+          "narration": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। आज इसे एक छोटे उदाहरण से समझते हैं। कुल १६ वस्तुएँ हैं और ४ बच्चों में बराबर बाँटनी हैं। हर बच्चे को एक एक देते जाओ। अंत में हर बच्चे के पास ४ वस्तुएँ और कुछ भी बचा नहीं है। अपनी कॉपी में चित्र या संख्याएँ लिखो और देखो कि हर कदम क्यों सही है।"
+        },
+        {
+          "title": "Half of a whole",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "fraction",
+            "main": "A roti is cut into 2 equal pieces. What is one piece?",
+            "detail": "1/2"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "A roti is cut into 2 equal pieces. What is one piece?",
+            "1/2"
+          ],
+          "visualExample": "1/2",
+          "narration": "रोटी को दो बराबर हिस्सों में बाँटो। एक हिस्सा आधा है। दोनों आधे मिलकर पूरी रोटी बनाते हैं। बराबर आकार होना जरूरी है। अब कॉपी पर अपना चित्र बनाकर उत्तर की जाँच करो।"
+        },
+        {
+          "title": "Quarter of a whole",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "fraction",
+            "main": "A paper is folded into 4 equal parts. One part?",
+            "detail": "1/4"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "A paper is folded into 4 equal parts. One part?",
+            "1/4"
+          ],
+          "visualExample": "1/4",
+          "narration": "कागज को चार बराबर हिस्सों में बाँटो। एक हिस्सा चौथाई है। दो चौथाई मिलकर आधा बनाते हैं और चार चौथाई पूरा कागज बनाते हैं। अब कॉपी पर अपना चित्र बनाकर उत्तर की जाँच करो।"
+        },
+        {
+          "title": "Half of a collection",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "Half of 12 beads = ?",
+            "detail": "6"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Half of 12 beads = ?",
+            "6"
+          ],
+          "visualExample": "6",
+          "narration": "बारह मोतियों को दो बराबर समूह में बाँटते हैं। हर समूह में छह मोती हैं। छह और छह मिलकर बारह होते हैं। अब कॉपी पर अपना चित्र बनाकर उत्तर की जाँच करो।",
+          "exercise": {
+            "prompt": "Half of 12 beads = ?",
+            "answer": "6",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "बारह मोतियों को दो बराबर समूह में बाँटते हैं। हर समूह में छह मोती हैं। छह और छह मिलकर बारह होते हैं। अब कॉपी पर अपना चित्र बनाकर उत्तर की जाँच करो।"
+          }
+        },
+        {
+          "title": "Quarter of a collection",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "factor",
+            "main": "One quarter of 20 counters = ?",
+            "detail": "5"
+          },
+          "pictures": [
+            "factor",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "One quarter of 20 counters = ?",
+            "5"
+          ],
+          "visualExample": "5",
+          "narration": "बीस गोटियों को चार बराबर समूह में बाँटो। हर समूह में पाँच गोटियाँ हैं। पाँच को चार बार जोड़ने पर बीस मिलता है। अब कॉपी पर अपना चित्र बनाकर उत्तर की जाँच करो।",
+          "exercise": {
+            "prompt": "One quarter of 20 counters = ?",
+            "answer": "5",
+            "questionHindi": "अब तुम्हारी बारी है। स्क्रीन पर नया सवाल पढ़ो। कॉपी में अपना तरीका बनाओ और जवाब सोचो।",
+            "answerHindi": "बीस गोटियों को चार बराबर समूह में बाँटो। हर समूह में पाँच गोटियाँ हैं। पाँच को चार बार जोड़ने पर बीस मिलता है। अब कॉपी पर अपना चित्र बनाकर उत्तर की जाँच करो।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं। हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं।",
+        "sections": [
+          {
+            "title": "1. Fair sharing",
+            "body": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं।"
+          },
+          {
+            "title": "2. Fair sharing",
+            "body": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं।"
+          },
+          {
+            "title": "3. Fair sharing",
+            "body": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं।"
+          },
+          {
+            "title": "4. Fair sharing",
+            "body": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं।"
+          },
+          {
+            "title": "5. Fair sharing",
+            "body": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं।"
+          },
+          {
+            "title": "6. Fair sharing",
+            "body": "हर बराबर समूह में समान संख्या होती है। गुणा और भाग एक दूसरे की जाँच कर सकते हैं।"
+          },
+          {
+            "title": "Half of a whole",
+            "body": "रोटी को दो बराबर हिस्सों में बाँटो। एक हिस्सा आधा है। दोनों आधे मिलकर पूरी रोटी बनाते हैं। बराबर आकार होना जरूरी है।"
+          },
+          {
+            "title": "Quarter of a whole",
+            "body": "कागज को चार बराबर हिस्सों में बाँटो। एक हिस्सा चौथाई है। दो चौथाई मिलकर आधा बनाते हैं और चार चौथाई पूरा कागज बनाते हैं।"
+          },
+          {
+            "title": "Half of a collection",
+            "body": "बारह मोतियों को दो बराबर समूह में बाँटते हैं। हर समूह में छह मोती हैं। छह और छह मिलकर बारह होते हैं।"
+          },
+          {
+            "title": "Quarter of a collection",
+            "body": "बीस गोटियों को चार बराबर समूह में बाँटो। हर समूह में पाँच गोटियाँ हैं। पाँच को चार बार जोड़ने पर बीस मिलता है।"
+          }
+        ],
+        "practice": [
+          {
+            "question": "20 objects shared equally among 4 children. Each?",
+            "answer": "5"
+          },
+          {
+            "question": "30 objects shared equally among 5 children. Each?",
+            "answer": "6"
+          },
+          {
+            "question": "30 objects shared equally among 5 children. Each?",
+            "answer": "6"
+          },
+          {
+            "question": "42 objects shared equally among 6 children. Each?",
+            "answer": "7"
+          },
+          {
+            "question": "42 objects shared equally among 6 children. Each?",
+            "answer": "7"
+          },
+          {
+            "question": "56 objects shared equally among 7 children. Each?",
+            "answer": "8"
+          },
+          {
+            "question": "32 objects shared equally among 4 children. Each?",
+            "answer": "8"
+          },
+          {
+            "question": "45 objects shared equally among 5 children. Each?",
+            "answer": "9"
+          },
+          {
+            "question": "25 objects shared equally among 5 children. Each?",
+            "answer": "5"
+          },
+          {
+            "question": "Half of 12 beads = ?",
+            "answer": "6"
+          },
+          {
+            "question": "36 objects shared equally among 6 children. Each?",
+            "answer": "6"
+          },
+          {
+            "question": "One quarter of 20 counters = ?",
+            "answer": "5"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-English-Santoor-Thank God",
+    "grade": 3,
+    "subject": "English",
+    "book": "Santoor",
+    "chapter": "Thank God",
+    "topic": "Thank God",
+    "key": "g03-class3-008",
+    "targetSeconds": 330,
+    "story": {
+      "title": "Thank God",
+      "scenes": [
+        {
+          "title": "Gratitude",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Gratitude",
+            "detail": "What do we say when helped?"
+          },
+          "pictures": [
+            "food",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Gratitude",
+            "What do we say when helped?"
+          ],
+          "visualExample": "What do we say when helped?",
+          "narration": "थैंक यू कहकर हम किसी की मदद की कद्र करते हैं। पाठ में पात्र का अनुभव पढ़कर देखो कि वह किस बात के लिए आभारी है।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "What do we say when helped?",
+            "detail": "Thank you"
+          },
+          "pictures": [
+            "food",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "What do we say when helped?",
+            "Thank you"
+          ],
+          "visualExample": "Thank you",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। थैंक यू कहकर हम किसी की मदद की कद्र करते हैं। पाठ में पात्र का अनुभव पढ़कर देखो कि वह किस बात के लिए आभारी है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Think about choices",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "story-path",
+            "main": "Think about choices",
+            "detail": "What feeling means being thankful?"
+          },
+          "pictures": [
+            "story-path",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Think about choices",
+            "What feeling means being thankful?"
+          ],
+          "visualExample": "What feeling means being thankful?",
+          "narration": "कहानी में किसी चुनाव के अच्छे या बुरे परिणाम हो सकते हैं। एक अपना उदाहरण लो: बारिश में छाता मिलने पर दोस्त का आभार जताना।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "story-path",
+            "main": "What feeling means being thankful?",
+            "detail": "Gratitude"
+          },
+          "pictures": [
+            "story-path",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "What feeling means being thankful?",
+            "Gratitude"
+          ],
+          "visualExample": "Gratitude",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। कहानी में किसी चुनाव के अच्छे या बुरे परिणाम हो सकते हैं। एक अपना उदाहरण लो: बारिश में छाता मिलने पर दोस्त का आभार जताना। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Polite words",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "Polite words",
+            "detail": "Word for a polite request?"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Polite words",
+            "Word for a polite request?"
+          ],
+          "visualExample": "Word for a polite request?",
+          "narration": "प्लीज विनम्र अनुरोध है, थैंक यू आभार और सॉरी गलती पर माफी। इन तीनों का अलग समय पर प्रयोग करो।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "Word for a polite request?",
+            "detail": "Please"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Word for a polite request?",
+            "Please"
+          ],
+          "visualExample": "Please",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। प्लीज विनम्र अनुरोध है, थैंक यू आभार और सॉरी गलती पर माफी। इन तीनों का अलग समय पर प्रयोग करो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Gratitude",
+            "detail": "Thank you"
+          },
+          "pictures": [
+            "food",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Gratitude",
+            "Thank you"
+          ],
+          "visualExample": "Thank you",
+          "narration": "थैंक यू कहकर हम किसी की मदद की कद्र करते हैं। पाठ में पात्र का अनुभव पढ़कर देखो कि वह किस बात के लिए आभारी है।",
+          "exercise": {
+            "prompt": "What do we say when helped?",
+            "answer": "Thank you",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। थैंक यू कहकर हम किसी की मदद की कद्र करते हैं। पाठ में पात्र का अनुभव पढ़कर देखो कि वह किस बात के लिए आभारी है।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "food",
+            "main": "Gratitude",
+            "detail": "Thank you"
+          },
+          "pictures": [
+            "food",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Gratitude",
+            "Thank you"
+          ],
+          "visualExample": "Thank you",
+          "narration": "थैंक यू कहकर हम किसी की मदद की कद्र करते हैं। पाठ में पात्र का अनुभव पढ़कर देखो कि वह किस बात के लिए आभारी है।",
+          "exercise": {
+            "prompt": "What do we say when helped? Choose: Thank you / Gratitude",
+            "answer": "Thank you",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। थैंक यू कहकर हम किसी की मदद की कद्र करते हैं। पाठ में पात्र का अनुभव पढ़कर देखो कि वह किस बात के लिए आभारी है।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "story-path",
+            "main": "Think about choices",
+            "detail": "Gratitude"
+          },
+          "pictures": [
+            "story-path",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Think about choices",
+            "Gratitude"
+          ],
+          "visualExample": "Gratitude",
+          "narration": "कहानी में किसी चुनाव के अच्छे या बुरे परिणाम हो सकते हैं। एक अपना उदाहरण लो: बारिश में छाता मिलने पर दोस्त का आभार जताना।",
+          "exercise": {
+            "prompt": "What feeling means being thankful?",
+            "answer": "Gratitude",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। कहानी में किसी चुनाव के अच्छे या बुरे परिणाम हो सकते हैं। एक अपना उदाहरण लो: बारिश में छाता मिलने पर दोस्त का आभार जताना।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "story-path",
+            "main": "Think about choices",
+            "detail": "Gratitude"
+          },
+          "pictures": [
+            "story-path",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Think about choices",
+            "Gratitude"
+          ],
+          "visualExample": "Gratitude",
+          "narration": "कहानी में किसी चुनाव के अच्छे या बुरे परिणाम हो सकते हैं। एक अपना उदाहरण लो: बारिश में छाता मिलने पर दोस्त का आभार जताना।",
+          "exercise": {
+            "prompt": "What feeling means being thankful? Choose: Gratitude / Please",
+            "answer": "Gratitude",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। कहानी में किसी चुनाव के अच्छे या बुरे परिणाम हो सकते हैं। एक अपना उदाहरण लो: बारिश में छाता मिलने पर दोस्त का आभार जताना।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "Polite words",
+            "detail": "Please"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Polite words",
+            "Please"
+          ],
+          "visualExample": "Please",
+          "narration": "प्लीज विनम्र अनुरोध है, थैंक यू आभार और सॉरी गलती पर माफी। इन तीनों का अलग समय पर प्रयोग करो।",
+          "exercise": {
+            "prompt": "Word for a polite request?",
+            "answer": "Please",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। प्लीज विनम्र अनुरोध है, थैंक यू आभार और सॉरी गलती पर माफी। इन तीनों का अलग समय पर प्रयोग करो।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "Polite words",
+            "detail": "Please"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Polite words",
+            "Please"
+          ],
+          "visualExample": "Please",
+          "narration": "प्लीज विनम्र अनुरोध है, थैंक यू आभार और सॉरी गलती पर माफी। इन तीनों का अलग समय पर प्रयोग करो।",
+          "exercise": {
+            "prompt": "Word for a polite request? Choose: Please / Thank you",
+            "answer": "Please",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। प्लीज विनम्र अनुरोध है, थैंक यू आभार और सॉरी गलती पर माफी। इन तीनों का अलग समय पर प्रयोग करो।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "थैंक यू कहकर हम किसी की मदद की कद्र करते हैं। पाठ में पात्र का अनुभव पढ़कर देखो कि वह किस बात के लिए आभारी है। What do we say when helped? Thank you कहानी में किसी चुनाव के अच्छे या बुरे परिणाम हो सकते हैं। एक अपना उदाहरण लो: बारिश में छाता मिलने पर दोस्त का आभार जताना। What feeling means being thankful? Gratitude प्लीज विनम्र अनुरोध है, थैंक यू आभार और सॉरी गलती पर माफी। इन तीनों का अलग समय पर प्रयोग करो। Word for a polite request? Please",
+        "sections": [
+          {
+            "title": "Gratitude",
+            "body": "थैंक यू कहकर हम किसी की मदद की कद्र करते हैं। पाठ में पात्र का अनुभव पढ़कर देखो कि वह किस बात के लिए आभारी है। What do we say when helped? Thank you"
+          },
+          {
+            "title": "Think about choices",
+            "body": "कहानी में किसी चुनाव के अच्छे या बुरे परिणाम हो सकते हैं। एक अपना उदाहरण लो: बारिश में छाता मिलने पर दोस्त का आभार जताना। What feeling means being thankful? Gratitude"
+          },
+          {
+            "title": "Polite words",
+            "body": "प्लीज विनम्र अनुरोध है, थैंक यू आभार और सॉरी गलती पर माफी। इन तीनों का अलग समय पर प्रयोग करो। Word for a polite request? Please"
+          }
+        ],
+        "practice": [
+          {
+            "question": "What do we say when helped?",
+            "answer": "Thank you"
+          },
+          {
+            "question": "What do we say when helped? Choose: Thank you / Gratitude",
+            "answer": "Thank you"
+          },
+          {
+            "question": "What feeling means being thankful?",
+            "answer": "Gratitude"
+          },
+          {
+            "question": "What feeling means being thankful? Choose: Gratitude / Please",
+            "answer": "Gratitude"
+          },
+          {
+            "question": "Word for a polite request?",
+            "answer": "Please"
+          },
+          {
+            "question": "Word for a polite request? Choose: Please / Thank you",
+            "answer": "Please"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-Hindi-Veena-रस्साकशी",
+    "grade": 3,
+    "subject": "Hindi",
+    "book": "Veena",
+    "chapter": "रस्साकशी",
+    "topic": "रस्साकशी",
+    "key": "g03-class3-022",
+    "targetSeconds": 330,
+    "story": {
+      "title": "रस्साकशी",
+      "scenes": [
+        {
+          "title": "रस्साकशी",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "रस्साकशी",
+            "detail": "खेल में कितने दल होते हैं?"
+          },
+          "pictures": [
+            "sport",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "रस्साकशी",
+            "खेल में कितने दल होते हैं?"
+          ],
+          "visualExample": "खेल में कितने दल होते हैं?",
+          "narration": "रस्साकशी में दो दल रस्सी को अपनी ओर खींचते हैं। खेल में तालमेल और नियम का पालन जरूरी है।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "खेल में कितने दल होते हैं?",
+            "detail": "दो"
+          },
+          "pictures": [
+            "sport",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "खेल में कितने दल होते हैं?",
+            "दो"
+          ],
+          "visualExample": "दो",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। रस्साकशी में दो दल रस्सी को अपनी ओर खींचते हैं। खेल में तालमेल और नियम का पालन जरूरी है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "सुरक्षित खेल",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "fair-play",
+            "main": "सुरक्षित खेल",
+            "detail": "जीत से भी जरूरी क्या?"
+          },
+          "pictures": [
+            "fair-play",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "सुरक्षित खेल",
+            "जीत से भी जरूरी क्या?"
+          ],
+          "visualExample": "जीत से भी जरूरी क्या?",
+          "narration": "खेल केवल बड़े की निगरानी में सुरक्षित मैदान में खेलो। रस्सी शरीर में मत लपेटो और नियम सुनो। हारने पर भी दोस्त का सम्मान करो।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "fair-play",
+            "main": "जीत से भी जरूरी क्या?",
+            "detail": "सुरक्षा और खेलभावना"
+          },
+          "pictures": [
+            "fair-play",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "जीत से भी जरूरी क्या?",
+            "सुरक्षा और खेलभावना"
+          ],
+          "visualExample": "सुरक्षा और खेलभावना",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। खेल केवल बड़े की निगरानी में सुरक्षित मैदान में खेलो। रस्सी शरीर में मत लपेटो और नियम सुनो। हारने पर भी दोस्त का सम्मान करो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "क्रिया पहचानो",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "क्रिया पहचानो",
+            "detail": "खींचना किस तरह का शब्द है?"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "क्रिया पहचानो",
+            "खींचना किस तरह का शब्द है?"
+          ],
+          "visualExample": "खींचना किस तरह का शब्द है?",
+          "narration": "खींचना, दौड़ना और पकड़ना काम बताने वाले शब्द हैं। एक वाक्य में कर्ता और काम पहचानो।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "खींचना किस तरह का शब्द है?",
+            "detail": "क्रिया"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "खींचना किस तरह का शब्द है?",
+            "क्रिया"
+          ],
+          "visualExample": "क्रिया",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। खींचना, दौड़ना और पकड़ना काम बताने वाले शब्द हैं। एक वाक्य में कर्ता और काम पहचानो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "रस्साकशी",
+            "detail": "दो"
+          },
+          "pictures": [
+            "sport",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "रस्साकशी",
+            "दो"
+          ],
+          "visualExample": "दो",
+          "narration": "रस्साकशी में दो दल रस्सी को अपनी ओर खींचते हैं। खेल में तालमेल और नियम का पालन जरूरी है।",
+          "exercise": {
+            "prompt": "खेल में कितने दल होते हैं?",
+            "answer": "दो",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। रस्साकशी में दो दल रस्सी को अपनी ओर खींचते हैं। खेल में तालमेल और नियम का पालन जरूरी है।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "sport",
+            "main": "रस्साकशी",
+            "detail": "दो"
+          },
+          "pictures": [
+            "sport",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "रस्साकशी",
+            "दो"
+          ],
+          "visualExample": "दो",
+          "narration": "रस्साकशी में दो दल रस्सी को अपनी ओर खींचते हैं। खेल में तालमेल और नियम का पालन जरूरी है।",
+          "exercise": {
+            "prompt": "खेल में कितने दल होते हैं? Choose: दो / सुरक्षा और खेलभावना",
+            "answer": "दो",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। रस्साकशी में दो दल रस्सी को अपनी ओर खींचते हैं। खेल में तालमेल और नियम का पालन जरूरी है।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "fair-play",
+            "main": "सुरक्षित खेल",
+            "detail": "सुरक्षा और खेलभावना"
+          },
+          "pictures": [
+            "fair-play",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "सुरक्षित खेल",
+            "सुरक्षा और खेलभावना"
+          ],
+          "visualExample": "सुरक्षा और खेलभावना",
+          "narration": "खेल केवल बड़े की निगरानी में सुरक्षित मैदान में खेलो। रस्सी शरीर में मत लपेटो और नियम सुनो। हारने पर भी दोस्त का सम्मान करो।",
+          "exercise": {
+            "prompt": "जीत से भी जरूरी क्या?",
+            "answer": "सुरक्षा और खेलभावना",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। खेल केवल बड़े की निगरानी में सुरक्षित मैदान में खेलो। रस्सी शरीर में मत लपेटो और नियम सुनो। हारने पर भी दोस्त का सम्मान करो।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "fair-play",
+            "main": "सुरक्षित खेल",
+            "detail": "सुरक्षा और खेलभावना"
+          },
+          "pictures": [
+            "fair-play",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "सुरक्षित खेल",
+            "सुरक्षा और खेलभावना"
+          ],
+          "visualExample": "सुरक्षा और खेलभावना",
+          "narration": "खेल केवल बड़े की निगरानी में सुरक्षित मैदान में खेलो। रस्सी शरीर में मत लपेटो और नियम सुनो। हारने पर भी दोस्त का सम्मान करो।",
+          "exercise": {
+            "prompt": "जीत से भी जरूरी क्या? Choose: सुरक्षा और खेलभावना / क्रिया",
+            "answer": "सुरक्षा और खेलभावना",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। खेल केवल बड़े की निगरानी में सुरक्षित मैदान में खेलो। रस्सी शरीर में मत लपेटो और नियम सुनो। हारने पर भी दोस्त का सम्मान करो।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "क्रिया पहचानो",
+            "detail": "क्रिया"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "क्रिया पहचानो",
+            "क्रिया"
+          ],
+          "visualExample": "क्रिया",
+          "narration": "खींचना, दौड़ना और पकड़ना काम बताने वाले शब्द हैं। एक वाक्य में कर्ता और काम पहचानो।",
+          "exercise": {
+            "prompt": "खींचना किस तरह का शब्द है?",
+            "answer": "क्रिया",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। खींचना, दौड़ना और पकड़ना काम बताने वाले शब्द हैं। एक वाक्य में कर्ता और काम पहचानो।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "क्रिया पहचानो",
+            "detail": "क्रिया"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "क्रिया पहचानो",
+            "क्रिया"
+          ],
+          "visualExample": "क्रिया",
+          "narration": "खींचना, दौड़ना और पकड़ना काम बताने वाले शब्द हैं। एक वाक्य में कर्ता और काम पहचानो।",
+          "exercise": {
+            "prompt": "खींचना किस तरह का शब्द है? Choose: क्रिया / दो",
+            "answer": "क्रिया",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। खींचना, दौड़ना और पकड़ना काम बताने वाले शब्द हैं। एक वाक्य में कर्ता और काम पहचानो।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "रस्साकशी में दो दल रस्सी को अपनी ओर खींचते हैं। खेल में तालमेल और नियम का पालन जरूरी है। खेल में कितने दल होते हैं? दो खेल केवल बड़े की निगरानी में सुरक्षित मैदान में खेलो। रस्सी शरीर में मत लपेटो और नियम सुनो। हारने पर भी दोस्त का सम्मान करो। जीत से भी जरूरी क्या? सुरक्षा और खेलभावना खींचना, दौड़ना और पकड़ना काम बताने वाले शब्द हैं। एक वाक्य में कर्ता और काम पहचानो। खींचना किस तरह का शब्द है? क्रिया",
+        "sections": [
+          {
+            "title": "रस्साकशी",
+            "body": "रस्साकशी में दो दल रस्सी को अपनी ओर खींचते हैं। खेल में तालमेल और नियम का पालन जरूरी है। खेल में कितने दल होते हैं? दो"
+          },
+          {
+            "title": "सुरक्षित खेल",
+            "body": "खेल केवल बड़े की निगरानी में सुरक्षित मैदान में खेलो। रस्सी शरीर में मत लपेटो और नियम सुनो। हारने पर भी दोस्त का सम्मान करो। जीत से भी जरूरी क्या? सुरक्षा और खेलभावना"
+          },
+          {
+            "title": "क्रिया पहचानो",
+            "body": "खींचना, दौड़ना और पकड़ना काम बताने वाले शब्द हैं। एक वाक्य में कर्ता और काम पहचानो। खींचना किस तरह का शब्द है? क्रिया"
+          }
+        ],
+        "practice": [
+          {
+            "question": "खेल में कितने दल होते हैं?",
+            "answer": "दो"
+          },
+          {
+            "question": "खेल में कितने दल होते हैं? Choose: दो / सुरक्षा और खेलभावना",
+            "answer": "दो"
+          },
+          {
+            "question": "जीत से भी जरूरी क्या?",
+            "answer": "सुरक्षा और खेलभावना"
+          },
+          {
+            "question": "जीत से भी जरूरी क्या? Choose: सुरक्षा और खेलभावना / क्रिया",
+            "answer": "सुरक्षा और खेलभावना"
+          },
+          {
+            "question": "खींचना किस तरह का शब्द है?",
+            "answer": "क्रिया"
+          },
+          {
+            "question": "खींचना किस तरह का शब्द है? Choose: क्रिया / दो",
+            "answer": "क्रिया"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-EVS-Our Wondrous World-Living in Harmony",
+    "grade": 3,
+    "subject": "EVS",
+    "book": "Our Wondrous World",
+    "chapter": "Living in Harmony",
+    "topic": "Living in Harmony",
+    "key": "g03-class3-050",
+    "targetSeconds": 330,
+    "story": {
+      "title": "Living in Harmony",
+      "scenes": [
+        {
+          "title": "Respect differences",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Respect differences",
+            "detail": "What should we show others?"
+          },
+          "pictures": [
+            "friendship",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Respect differences",
+            "What should we show others?"
+          ],
+          "visualExample": "What should we show others?",
+          "narration": "हर व्यक्ति की रुचि, भाषा और क्षमता अलग हो सकती है। किसी को अलग होने पर चिढ़ाना ठीक नहीं।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "What should we show others?",
+            "detail": "Respect"
+          },
+          "pictures": [
+            "friendship",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "What should we show others?",
+            "Respect"
+          ],
+          "visualExample": "Respect",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। हर व्यक्ति की रुचि, भाषा और क्षमता अलग हो सकती है। किसी को अलग होने पर चिढ़ाना ठीक नहीं। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Solve disagreement",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "community",
+            "main": "Solve disagreement",
+            "detail": "How can friends share one toy?"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Solve disagreement",
+            "How can friends share one toy?"
+          ],
+          "visualExample": "How can friends share one toy?",
+          "narration": "दो बच्चों को एक ही खिलौना चाहिए तो बारी तय कर सकते हैं। पहले सुनो, शांत होकर बात करो और जरूरत पर शिक्षक से मदद लो।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "community",
+            "main": "How can friends share one toy?",
+            "detail": "Take turns"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "How can friends share one toy?",
+            "Take turns"
+          ],
+          "visualExample": "Take turns",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। दो बच्चों को एक ही खिलौना चाहिए तो बारी तय कर सकते हैं। पहले सुनो, शांत होकर बात करो और जरूरत पर शिक्षक से मदद लो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Care for animals",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "Care for animals",
+            "detail": "Should we disturb a nest?"
+          },
+          "pictures": [
+            "nature",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Care for animals",
+            "Should we disturb a nest?"
+          ],
+          "visualExample": "Should we disturb a nest?",
+          "narration": "जानवरों के साथ दयालुता रखो लेकिन अजनबी जानवर को पकड़ने की कोशिश मत करो। सुरक्षित दूरी से देखना और उनके घर को बचाना अच्छा है।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "Should we disturb a nest?",
+            "detail": "No"
+          },
+          "pictures": [
+            "nature",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Should we disturb a nest?",
+            "No"
+          ],
+          "visualExample": "No",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। जानवरों के साथ दयालुता रखो लेकिन अजनबी जानवर को पकड़ने की कोशिश मत करो। सुरक्षित दूरी से देखना और उनके घर को बचाना अच्छा है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Respect differences",
+            "detail": "Respect"
+          },
+          "pictures": [
+            "friendship",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Respect differences",
+            "Respect"
+          ],
+          "visualExample": "Respect",
+          "narration": "हर व्यक्ति की रुचि, भाषा और क्षमता अलग हो सकती है। किसी को अलग होने पर चिढ़ाना ठीक नहीं।",
+          "exercise": {
+            "prompt": "What should we show others?",
+            "answer": "Respect",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। हर व्यक्ति की रुचि, भाषा और क्षमता अलग हो सकती है। किसी को अलग होने पर चिढ़ाना ठीक नहीं।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "friendship",
+            "main": "Respect differences",
+            "detail": "Respect"
+          },
+          "pictures": [
+            "friendship",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Respect differences",
+            "Respect"
+          ],
+          "visualExample": "Respect",
+          "narration": "हर व्यक्ति की रुचि, भाषा और क्षमता अलग हो सकती है। किसी को अलग होने पर चिढ़ाना ठीक नहीं।",
+          "exercise": {
+            "prompt": "What should we show others? Choose: Respect / Take turns",
+            "answer": "Respect",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। हर व्यक्ति की रुचि, भाषा और क्षमता अलग हो सकती है। किसी को अलग होने पर चिढ़ाना ठीक नहीं।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "community",
+            "main": "Solve disagreement",
+            "detail": "Take turns"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Solve disagreement",
+            "Take turns"
+          ],
+          "visualExample": "Take turns",
+          "narration": "दो बच्चों को एक ही खिलौना चाहिए तो बारी तय कर सकते हैं। पहले सुनो, शांत होकर बात करो और जरूरत पर शिक्षक से मदद लो।",
+          "exercise": {
+            "prompt": "How can friends share one toy?",
+            "answer": "Take turns",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। दो बच्चों को एक ही खिलौना चाहिए तो बारी तय कर सकते हैं। पहले सुनो, शांत होकर बात करो और जरूरत पर शिक्षक से मदद लो।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "community",
+            "main": "Solve disagreement",
+            "detail": "Take turns"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Solve disagreement",
+            "Take turns"
+          ],
+          "visualExample": "Take turns",
+          "narration": "दो बच्चों को एक ही खिलौना चाहिए तो बारी तय कर सकते हैं। पहले सुनो, शांत होकर बात करो और जरूरत पर शिक्षक से मदद लो।",
+          "exercise": {
+            "prompt": "How can friends share one toy? Choose: Take turns / No",
+            "answer": "Take turns",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। दो बच्चों को एक ही खिलौना चाहिए तो बारी तय कर सकते हैं। पहले सुनो, शांत होकर बात करो और जरूरत पर शिक्षक से मदद लो।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "Care for animals",
+            "detail": "No"
+          },
+          "pictures": [
+            "nature",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Care for animals",
+            "No"
+          ],
+          "visualExample": "No",
+          "narration": "जानवरों के साथ दयालुता रखो लेकिन अजनबी जानवर को पकड़ने की कोशिश मत करो। सुरक्षित दूरी से देखना और उनके घर को बचाना अच्छा है।",
+          "exercise": {
+            "prompt": "Should we disturb a nest?",
+            "answer": "No",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। जानवरों के साथ दयालुता रखो लेकिन अजनबी जानवर को पकड़ने की कोशिश मत करो। सुरक्षित दूरी से देखना और उनके घर को बचाना अच्छा है।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "nature",
+            "main": "Care for animals",
+            "detail": "No"
+          },
+          "pictures": [
+            "nature",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Care for animals",
+            "No"
+          ],
+          "visualExample": "No",
+          "narration": "जानवरों के साथ दयालुता रखो लेकिन अजनबी जानवर को पकड़ने की कोशिश मत करो। सुरक्षित दूरी से देखना और उनके घर को बचाना अच्छा है।",
+          "exercise": {
+            "prompt": "Should we disturb a nest? Choose: No / Respect",
+            "answer": "No",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। जानवरों के साथ दयालुता रखो लेकिन अजनबी जानवर को पकड़ने की कोशिश मत करो। सुरक्षित दूरी से देखना और उनके घर को बचाना अच्छा है।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "हर व्यक्ति की रुचि, भाषा और क्षमता अलग हो सकती है। किसी को अलग होने पर चिढ़ाना ठीक नहीं। What should we show others? Respect दो बच्चों को एक ही खिलौना चाहिए तो बारी तय कर सकते हैं। पहले सुनो, शांत होकर बात करो और जरूरत पर शिक्षक से मदद लो। How can friends share one toy? Take turns जानवरों के साथ दयालुता रखो लेकिन अजनबी जानवर को पकड़ने की कोशिश मत करो। सुरक्षित दूरी से देखना और उनके घर को बचाना अच्छा है। Should we disturb a nest? No",
+        "sections": [
+          {
+            "title": "Respect differences",
+            "body": "हर व्यक्ति की रुचि, भाषा और क्षमता अलग हो सकती है। किसी को अलग होने पर चिढ़ाना ठीक नहीं। What should we show others? Respect"
+          },
+          {
+            "title": "Solve disagreement",
+            "body": "दो बच्चों को एक ही खिलौना चाहिए तो बारी तय कर सकते हैं। पहले सुनो, शांत होकर बात करो और जरूरत पर शिक्षक से मदद लो। How can friends share one toy? Take turns"
+          },
+          {
+            "title": "Care for animals",
+            "body": "जानवरों के साथ दयालुता रखो लेकिन अजनबी जानवर को पकड़ने की कोशिश मत करो। सुरक्षित दूरी से देखना और उनके घर को बचाना अच्छा है। Should we disturb a nest? No"
+          }
+        ],
+        "practice": [
+          {
+            "question": "What should we show others?",
+            "answer": "Respect"
+          },
+          {
+            "question": "What should we show others? Choose: Respect / Take turns",
+            "answer": "Respect"
+          },
+          {
+            "question": "How can friends share one toy?",
+            "answer": "Take turns"
+          },
+          {
+            "question": "How can friends share one toy? Choose: Take turns / No",
+            "answer": "Take turns"
+          },
+          {
+            "question": "Should we disturb a nest?",
+            "answer": "No"
+          },
+          {
+            "question": "Should we disturb a nest? Choose: No / Respect",
+            "answer": "No"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-Hindi-भाषा कौशल-पठन और बोध",
+    "grade": 3,
+    "subject": "Hindi",
+    "book": "भाषा कौशल",
+    "chapter": "पठन और बोध",
+    "topic": "पठन और बोध",
+    "key": "g03-class3-064",
+    "targetSeconds": 330,
+    "story": {
+      "title": "पठन और बोध",
+      "scenes": [
+        {
+          "title": "ध्यान से पढ़ना",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "ध्यान से पढ़ना",
+            "detail": "रवि कहाँ गया?"
+          },
+          "pictures": [
+            "book",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "ध्यान से पढ़ना",
+            "रवि कहाँ गया?"
+          ],
+          "visualExample": "रवि कहाँ गया?",
+          "narration": "छोटे अनुच्छेद को धीरे पढ़कर कौन, क्या और कहाँ का जवाब खोजो। उदाहरण: रवि बगीचे में गया और उसने दो फूल देखे।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "रवि कहाँ गया?",
+            "detail": "बगीचे में"
+          },
+          "pictures": [
+            "book",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "रवि कहाँ गया?",
+            "बगीचे में"
+          ],
+          "visualExample": "बगीचे में",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। छोटे अनुच्छेद को धीरे पढ़कर कौन, क्या और कहाँ का जवाब खोजो। उदाहरण: रवि बगीचे में गया और उसने दो फूल देखे। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "प्रमाण ढूँढ़ना",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnify",
+            "main": "प्रमाण ढूँढ़ना",
+            "detail": "रवि ने क्या देखा?"
+          },
+          "pictures": [
+            "magnify",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "प्रमाण ढूँढ़ना",
+            "रवि ने क्या देखा?"
+          ],
+          "visualExample": "रवि ने क्या देखा?",
+          "narration": "पढ़े हुए वाक्य से पता चलने वाली बात को उत्तर बनाओ। जो जानकारी नहीं दी है उसके बारे में अनुमान मत लगाओ।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnify",
+            "main": "रवि ने क्या देखा?",
+            "detail": "दो फूल"
+          },
+          "pictures": [
+            "magnify",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "रवि ने क्या देखा?",
+            "दो फूल"
+          ],
+          "visualExample": "दो फूल",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। पढ़े हुए वाक्य से पता चलने वाली बात को उत्तर बनाओ। जो जानकारी नहीं दी है उसके बारे में अनुमान मत लगाओ। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "मुख्य विचार",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "paragraph",
+            "main": "मुख्य विचार",
+            "detail": "मुख्य विचार क्या है?"
+          },
+          "pictures": [
+            "paragraph",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "मुख्य विचार",
+            "मुख्य विचार क्या है?"
+          ],
+          "visualExample": "मुख्य विचार क्या है?",
+          "narration": "अनुच्छेद की सबसे खास बात को अपने शब्दों में एक वाक्य में लिखो। शीर्षक से पढ़ने की दिशा समझने में मदद मिलती है।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "paragraph",
+            "main": "मुख्य विचार क्या है?",
+            "detail": "सबसे खास बात"
+          },
+          "pictures": [
+            "paragraph",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "मुख्य विचार क्या है?",
+            "सबसे खास बात"
+          ],
+          "visualExample": "सबसे खास बात",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। अनुच्छेद की सबसे खास बात को अपने शब्दों में एक वाक्य में लिखो। शीर्षक से पढ़ने की दिशा समझने में मदद मिलती है। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "ध्यान से पढ़ना",
+            "detail": "बगीचे में"
+          },
+          "pictures": [
+            "book",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "ध्यान से पढ़ना",
+            "बगीचे में"
+          ],
+          "visualExample": "बगीचे में",
+          "narration": "छोटे अनुच्छेद को धीरे पढ़कर कौन, क्या और कहाँ का जवाब खोजो। उदाहरण: रवि बगीचे में गया और उसने दो फूल देखे।",
+          "exercise": {
+            "prompt": "रवि कहाँ गया?",
+            "answer": "बगीचे में",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। छोटे अनुच्छेद को धीरे पढ़कर कौन, क्या और कहाँ का जवाब खोजो। उदाहरण: रवि बगीचे में गया और उसने दो फूल देखे।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "book",
+            "main": "ध्यान से पढ़ना",
+            "detail": "बगीचे में"
+          },
+          "pictures": [
+            "book",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "ध्यान से पढ़ना",
+            "बगीचे में"
+          ],
+          "visualExample": "बगीचे में",
+          "narration": "छोटे अनुच्छेद को धीरे पढ़कर कौन, क्या और कहाँ का जवाब खोजो। उदाहरण: रवि बगीचे में गया और उसने दो फूल देखे।",
+          "exercise": {
+            "prompt": "रवि कहाँ गया? Choose: बगीचे में / दो फूल",
+            "answer": "बगीचे में",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। छोटे अनुच्छेद को धीरे पढ़कर कौन, क्या और कहाँ का जवाब खोजो। उदाहरण: रवि बगीचे में गया और उसने दो फूल देखे।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnify",
+            "main": "प्रमाण ढूँढ़ना",
+            "detail": "दो फूल"
+          },
+          "pictures": [
+            "magnify",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "प्रमाण ढूँढ़ना",
+            "दो फूल"
+          ],
+          "visualExample": "दो फूल",
+          "narration": "पढ़े हुए वाक्य से पता चलने वाली बात को उत्तर बनाओ। जो जानकारी नहीं दी है उसके बारे में अनुमान मत लगाओ।",
+          "exercise": {
+            "prompt": "रवि ने क्या देखा?",
+            "answer": "दो फूल",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। पढ़े हुए वाक्य से पता चलने वाली बात को उत्तर बनाओ। जो जानकारी नहीं दी है उसके बारे में अनुमान मत लगाओ।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "magnify",
+            "main": "प्रमाण ढूँढ़ना",
+            "detail": "दो फूल"
+          },
+          "pictures": [
+            "magnify",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "प्रमाण ढूँढ़ना",
+            "दो फूल"
+          ],
+          "visualExample": "दो फूल",
+          "narration": "पढ़े हुए वाक्य से पता चलने वाली बात को उत्तर बनाओ। जो जानकारी नहीं दी है उसके बारे में अनुमान मत लगाओ।",
+          "exercise": {
+            "prompt": "रवि ने क्या देखा? Choose: दो फूल / सबसे खास बात",
+            "answer": "दो फूल",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। पढ़े हुए वाक्य से पता चलने वाली बात को उत्तर बनाओ। जो जानकारी नहीं दी है उसके बारे में अनुमान मत लगाओ।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "paragraph",
+            "main": "मुख्य विचार",
+            "detail": "सबसे खास बात"
+          },
+          "pictures": [
+            "paragraph",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "मुख्य विचार",
+            "सबसे खास बात"
+          ],
+          "visualExample": "सबसे खास बात",
+          "narration": "अनुच्छेद की सबसे खास बात को अपने शब्दों में एक वाक्य में लिखो। शीर्षक से पढ़ने की दिशा समझने में मदद मिलती है।",
+          "exercise": {
+            "prompt": "मुख्य विचार क्या है?",
+            "answer": "सबसे खास बात",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। अनुच्छेद की सबसे खास बात को अपने शब्दों में एक वाक्य में लिखो। शीर्षक से पढ़ने की दिशा समझने में मदद मिलती है।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "paragraph",
+            "main": "मुख्य विचार",
+            "detail": "सबसे खास बात"
+          },
+          "pictures": [
+            "paragraph",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "मुख्य विचार",
+            "सबसे खास बात"
+          ],
+          "visualExample": "सबसे खास बात",
+          "narration": "अनुच्छेद की सबसे खास बात को अपने शब्दों में एक वाक्य में लिखो। शीर्षक से पढ़ने की दिशा समझने में मदद मिलती है।",
+          "exercise": {
+            "prompt": "मुख्य विचार क्या है? Choose: सबसे खास बात / बगीचे में",
+            "answer": "सबसे खास बात",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। अनुच्छेद की सबसे खास बात को अपने शब्दों में एक वाक्य में लिखो। शीर्षक से पढ़ने की दिशा समझने में मदद मिलती है।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "छोटे अनुच्छेद को धीरे पढ़कर कौन, क्या और कहाँ का जवाब खोजो। उदाहरण: रवि बगीचे में गया और उसने दो फूल देखे। रवि कहाँ गया? बगीचे में पढ़े हुए वाक्य से पता चलने वाली बात को उत्तर बनाओ। जो जानकारी नहीं दी है उसके बारे में अनुमान मत लगाओ। रवि ने क्या देखा? दो फूल अनुच्छेद की सबसे खास बात को अपने शब्दों में एक वाक्य में लिखो। शीर्षक से पढ़ने की दिशा समझने में मदद मिलती है। मुख्य विचार क्या है? सबसे खास बात",
+        "sections": [
+          {
+            "title": "ध्यान से पढ़ना",
+            "body": "छोटे अनुच्छेद को धीरे पढ़कर कौन, क्या और कहाँ का जवाब खोजो। उदाहरण: रवि बगीचे में गया और उसने दो फूल देखे। रवि कहाँ गया? बगीचे में"
+          },
+          {
+            "title": "प्रमाण ढूँढ़ना",
+            "body": "पढ़े हुए वाक्य से पता चलने वाली बात को उत्तर बनाओ। जो जानकारी नहीं दी है उसके बारे में अनुमान मत लगाओ। रवि ने क्या देखा? दो फूल"
+          },
+          {
+            "title": "मुख्य विचार",
+            "body": "अनुच्छेद की सबसे खास बात को अपने शब्दों में एक वाक्य में लिखो। शीर्षक से पढ़ने की दिशा समझने में मदद मिलती है। मुख्य विचार क्या है? सबसे खास बात"
+          }
+        ],
+        "practice": [
+          {
+            "question": "रवि कहाँ गया?",
+            "answer": "बगीचे में"
+          },
+          {
+            "question": "रवि कहाँ गया? Choose: बगीचे में / दो फूल",
+            "answer": "बगीचे में"
+          },
+          {
+            "question": "रवि ने क्या देखा?",
+            "answer": "दो फूल"
+          },
+          {
+            "question": "रवि ने क्या देखा? Choose: दो फूल / सबसे खास बात",
+            "answer": "दो फूल"
+          },
+          {
+            "question": "मुख्य विचार क्या है?",
+            "answer": "सबसे खास बात"
+          },
+          {
+            "question": "मुख्य विचार क्या है? Choose: सबसे खास बात / बगीचे में",
+            "answer": "सबसे खास बात"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "nova-3-Art Education-NOVA enrichment-Drawing and colour",
+    "grade": 3,
+    "subject": "Art Education",
+    "book": "NOVA enrichment",
+    "chapter": "Drawing and colour",
+    "topic": "Drawing and colour",
+    "key": "g03-class3-078",
+    "targetSeconds": 330,
+    "story": {
+      "title": "Drawing and colour",
+      "scenes": [
+        {
+          "title": "Lines and shapes",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "Lines and shapes",
+            "detail": "Which shape has no corners?"
+          },
+          "pictures": [
+            "craft",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Lines and shapes",
+            "Which shape has no corners?"
+          ],
+          "visualExample": "Which shape has no corners?",
+          "narration": "चित्र में सीधी, मुड़ी और गोल लाइन से अलग रूप बनते हैं। घर, पेड़ या फूल को छोटे आकारों से बनाकर देखो।"
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "Which shape has no corners?",
+            "detail": "Circle"
+          },
+          "pictures": [
+            "craft",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Which shape has no corners?",
+            "Circle"
+          ],
+          "visualExample": "Circle",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। चित्र में सीधी, मुड़ी और गोल लाइन से अलग रूप बनते हैं। घर, पेड़ या फूल को छोटे आकारों से बनाकर देखो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Explore colours",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "Explore colours",
+            "detail": "Yellow plus blue paint often makes?"
+          },
+          "pictures": [
+            "craft",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Explore colours",
+            "Yellow plus blue paint often makes?"
+          ],
+          "visualExample": "Yellow plus blue paint often makes?",
+          "narration": "लाल, पीला और नीला रंग चित्र में अलग भाव दे सकते हैं। पेंट मिलाने पर नया रंग बन सकता है, जैसे पीला और नीला हरा।"
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "Yellow plus blue paint often makes?",
+            "detail": "Green"
+          },
+          "pictures": [
+            "craft",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Yellow plus blue paint often makes?",
+            "Green"
+          ],
+          "visualExample": "Green",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। लाल, पीला और नीला रंग चित्र में अलग भाव दे सकते हैं। पेंट मिलाने पर नया रंग बन सकता है, जैसे पीला और नीला हरा। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Make your own picture",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pencil",
+            "main": "Make your own picture",
+            "detail": "What can we draw first?"
+          },
+          "pictures": [
+            "pencil",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Make your own picture",
+            "What can we draw first?"
+          ],
+          "visualExample": "What can we draw first?",
+          "narration": "पहले हल्की रेखा से आकार बनाओ, फिर रंग भरो। अपने तरीके से डिजाइन बदलो और किसी दूसरे के चित्र का सम्मान करो।"
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pencil",
+            "main": "What can we draw first?",
+            "detail": "Basic shapes"
+          },
+          "pictures": [
+            "pencil",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "What can we draw first?",
+            "Basic shapes"
+          ],
+          "visualExample": "Basic shapes",
+          "narration": "अब चित्र और सवाल ध्यान से देखो। जवाब समझने के लिए पिछली बात याद करो। पहले हल्की रेखा से आकार बनाओ, फिर रंग भरो। अपने तरीके से डिजाइन बदलो और किसी दूसरे के चित्र का सम्मान करो। अब अपने शब्दों में जवाब बताओ।"
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "Lines and shapes",
+            "detail": "Circle"
+          },
+          "pictures": [
+            "craft",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Lines and shapes",
+            "Circle"
+          ],
+          "visualExample": "Circle",
+          "narration": "चित्र में सीधी, मुड़ी और गोल लाइन से अलग रूप बनते हैं। घर, पेड़ या फूल को छोटे आकारों से बनाकर देखो।",
+          "exercise": {
+            "prompt": "Which shape has no corners?",
+            "answer": "Circle",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। चित्र में सीधी, मुड़ी और गोल लाइन से अलग रूप बनते हैं। घर, पेड़ या फूल को छोटे आकारों से बनाकर देखो।"
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "Lines and shapes",
+            "detail": "Circle"
+          },
+          "pictures": [
+            "craft",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Lines and shapes",
+            "Circle"
+          ],
+          "visualExample": "Circle",
+          "narration": "चित्र में सीधी, मुड़ी और गोल लाइन से अलग रूप बनते हैं। घर, पेड़ या फूल को छोटे आकारों से बनाकर देखो।",
+          "exercise": {
+            "prompt": "Which shape has no corners? Choose: Circle / Green",
+            "answer": "Circle",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। चित्र में सीधी, मुड़ी और गोल लाइन से अलग रूप बनते हैं। घर, पेड़ या फूल को छोटे आकारों से बनाकर देखो।"
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "Explore colours",
+            "detail": "Green"
+          },
+          "pictures": [
+            "craft",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Explore colours",
+            "Green"
+          ],
+          "visualExample": "Green",
+          "narration": "लाल, पीला और नीला रंग चित्र में अलग भाव दे सकते हैं। पेंट मिलाने पर नया रंग बन सकता है, जैसे पीला और नीला हरा।",
+          "exercise": {
+            "prompt": "Yellow plus blue paint often makes?",
+            "answer": "Green",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। लाल, पीला और नीला रंग चित्र में अलग भाव दे सकते हैं। पेंट मिलाने पर नया रंग बन सकता है, जैसे पीला और नीला हरा।"
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "craft",
+            "main": "Explore colours",
+            "detail": "Green"
+          },
+          "pictures": [
+            "craft",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Explore colours",
+            "Green"
+          ],
+          "visualExample": "Green",
+          "narration": "लाल, पीला और नीला रंग चित्र में अलग भाव दे सकते हैं। पेंट मिलाने पर नया रंग बन सकता है, जैसे पीला और नीला हरा।",
+          "exercise": {
+            "prompt": "Yellow plus blue paint often makes? Choose: Green / Basic shapes",
+            "answer": "Green",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। लाल, पीला और नीला रंग चित्र में अलग भाव दे सकते हैं। पेंट मिलाने पर नया रंग बन सकता है, जैसे पीला और नीला हरा।"
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pencil",
+            "main": "Make your own picture",
+            "detail": "Basic shapes"
+          },
+          "pictures": [
+            "pencil",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Make your own picture",
+            "Basic shapes"
+          ],
+          "visualExample": "Basic shapes",
+          "narration": "पहले हल्की रेखा से आकार बनाओ, फिर रंग भरो। अपने तरीके से डिजाइन बदलो और किसी दूसरे के चित्र का सम्मान करो।",
+          "exercise": {
+            "prompt": "What can we draw first?",
+            "answer": "Basic shapes",
+            "questionHindi": "स्क्रीन पर दिया सवाल पढ़ो। जवाब सोचो और बोलो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। पहले हल्की रेखा से आकार बनाओ, फिर रंग भरो। अपने तरीके से डिजाइन बदलो और किसी दूसरे के चित्र का सम्मान करो।"
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "pencil",
+            "main": "Make your own picture",
+            "detail": "Basic shapes"
+          },
+          "pictures": [
+            "pencil",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "Make your own picture",
+            "Basic shapes"
+          ],
+          "visualExample": "Basic shapes",
+          "narration": "पहले हल्की रेखा से आकार बनाओ, फिर रंग भरो। अपने तरीके से डिजाइन बदलो और किसी दूसरे के चित्र का सम्मान करो।",
+          "exercise": {
+            "prompt": "What can we draw first? Choose: Basic shapes / Circle",
+            "answer": "Basic shapes",
+            "questionHindi": "विकल्प ध्यान से पढ़ो और सही जवाब चुनो। कारण भी सोचो।",
+            "answerHindi": "सही जवाब स्क्रीन पर देखो। पहले हल्की रेखा से आकार बनाओ, फिर रंग भरो। अपने तरीके से डिजाइन बदलो और किसी दूसरे के चित्र का सम्मान करो।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "चित्र में सीधी, मुड़ी और गोल लाइन से अलग रूप बनते हैं। घर, पेड़ या फूल को छोटे आकारों से बनाकर देखो। Which shape has no corners? Circle लाल, पीला और नीला रंग चित्र में अलग भाव दे सकते हैं। पेंट मिलाने पर नया रंग बन सकता है, जैसे पीला और नीला हरा। Yellow plus blue paint often makes? Green पहले हल्की रेखा से आकार बनाओ, फिर रंग भरो। अपने तरीके से डिजाइन बदलो और किसी दूसरे के चित्र का सम्मान करो। What can we draw first? Basic shapes",
+        "sections": [
+          {
+            "title": "Lines and shapes",
+            "body": "चित्र में सीधी, मुड़ी और गोल लाइन से अलग रूप बनते हैं। घर, पेड़ या फूल को छोटे आकारों से बनाकर देखो। Which shape has no corners? Circle"
+          },
+          {
+            "title": "Explore colours",
+            "body": "लाल, पीला और नीला रंग चित्र में अलग भाव दे सकते हैं। पेंट मिलाने पर नया रंग बन सकता है, जैसे पीला और नीला हरा। Yellow plus blue paint often makes? Green"
+          },
+          {
+            "title": "Make your own picture",
+            "body": "पहले हल्की रेखा से आकार बनाओ, फिर रंग भरो। अपने तरीके से डिजाइन बदलो और किसी दूसरे के चित्र का सम्मान करो। What can we draw first? Basic shapes"
+          }
+        ],
+        "practice": [
+          {
+            "question": "Which shape has no corners?",
+            "answer": "Circle"
+          },
+          {
+            "question": "Which shape has no corners? Choose: Circle / Green",
+            "answer": "Circle"
+          },
+          {
+            "question": "Yellow plus blue paint often makes?",
+            "answer": "Green"
+          },
+          {
+            "question": "Yellow plus blue paint often makes? Choose: Green / Basic shapes",
+            "answer": "Green"
+          },
+          {
+            "question": "What can we draw first?",
+            "answer": "Basic shapes"
+          },
+          {
+            "question": "What can we draw first? Choose: Basic shapes / Circle",
+            "answer": "Basic shapes"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "grammar-gu-03-02",
+    "grade": 3,
+    "subject": "Gujarati",
+    "chapter": "સર્વનામ",
+    "topic": "સર્વનામ",
+    "book": "ગુજરાતી વ્યાકરણ · Vyakaran / Grammar",
+    "board": "NOVA grammar progression (verify prescribed syllabus)",
+    "order": 2,
+    "source": "Original NOVA grammar lesson for Class 3: સર્વનામ. Explain the Gujarati grammar with original examples in the target language, conversational explanation, guided practice, and answers. Verify board and book before claiming prescribed coverage.",
+    "key": "g03-class3-092",
+    "targetSeconds": 330,
+    "story": {
+      "title": "સર્વનામ",
+      "scenes": [
+        {
+          "title": "હું અને અમે",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "હું અને અમે",
+            "detail": "પોતાના સમૂહ માટે શબ્દ?"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "હું અને અમે",
+            "પોતાના સમૂહ માટે શબ્દ?"
+          ],
+          "visualExample": "પોતાના સમૂહ માટે શબ્દ?",
+          "narration": "હું પોતાના માટે અને અમે પોતાના સમૂહ માટે વપરાય છે. નામના સ્થાને વપરાતા શબ્દો સર્વનામ છે."
+        },
+        {
+          "title": "Try it · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "પોતાના સમૂહ માટે શબ્દ?",
+            "detail": "અમે"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "પોતાના સમૂહ માટે શબ્દ?",
+            "અમે"
+          ],
+          "visualExample": "અમે",
+          "narration": "હવે ચિત્ર અને પ્રશ્ન ધ્યાનથી જુઓ. જવાબ સમજવા માટે આપણે પહેલાંનો મુદ્દો યાદ કરીએ. હું પોતાના માટે અને અમે પોતાના સમૂહ માટે વપરાય છે. નામના સ્થાને વપરાતા શબ્દો સર્વનામ છે. હવે તમારા પોતાના શબ્દોમાં જવાબ બોલો."
+        },
+        {
+          "title": "તું અને તમે",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "dialogue",
+            "main": "તું અને તમે",
+            "detail": "આદર દર્શાવતો શબ્દ?"
+          },
+          "pictures": [
+            "dialogue",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "તું અને તમે",
+            "આદર દર્શાવતો શબ્દ?"
+          ],
+          "visualExample": "આદર દર્શાવતો શબ્દ?",
+          "narration": "સામેની વ્યક્તિ માટે તું કે તમે વપરાય છે. તમે આદર દર્શાવી શકે છે. વાત કરતી વખતે સંદર્ભ જુઓ."
+        },
+        {
+          "title": "Try it · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "dialogue",
+            "main": "આદર દર્શાવતો શબ્દ?",
+            "detail": "તમે"
+          },
+          "pictures": [
+            "dialogue",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "આદર દર્શાવતો શબ્દ?",
+            "તમે"
+          ],
+          "visualExample": "તમે",
+          "narration": "હવે ચિત્ર અને પ્રશ્ન ધ્યાનથી જુઓ. જવાબ સમજવા માટે આપણે પહેલાંનો મુદ્દો યાદ કરીએ. સામેની વ્યક્તિ માટે તું કે તમે વપરાય છે. તમે આદર દર્શાવી શકે છે. વાત કરતી વખતે સંદર્ભ જુઓ. હવે તમારા પોતાના શબ્દોમાં જવાબ બોલો."
+        },
+        {
+          "title": "તે અને તેઓ",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "તે અને તેઓ",
+            "detail": "તે કયા શબ્દની જગ્યાએ આવ્યું?"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "તે અને તેઓ",
+            "તે કયા શબ્દની જગ્યાએ આવ્યું?"
+          ],
+          "visualExample": "તે કયા શબ્દની જગ્યાએ આવ્યું?",
+          "narration": "રીના વાંચે છે, તે ખુશ છે. અહીં તે રીનાની જગ્યાએ આવ્યું છે. ઘણા લોકો માટે તેઓ વાપરી શકાય."
+        },
+        {
+          "title": "Try it · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "તે કયા શબ્દની જગ્યાએ આવ્યું?",
+            "detail": "રીના"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "તે કયા શબ્દની જગ્યાએ આવ્યું?",
+            "રીના"
+          ],
+          "visualExample": "રીના",
+          "narration": "હવે ચિત્ર અને પ્રશ્ન ધ્યાનથી જુઓ. જવાબ સમજવા માટે આપણે પહેલાંનો મુદ્દો યાદ કરીએ. રીના વાંચે છે, તે ખુશ છે. અહીં તે રીનાની જગ્યાએ આવ્યું છે. ઘણા લોકો માટે તેઓ વાપરી શકાય. હવે તમારા પોતાના શબ્દોમાં જવાબ બોલો."
+        },
+        {
+          "title": "Recall · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "હું અને અમે",
+            "detail": "અમે"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "હું અને અમે",
+            "અમે"
+          ],
+          "visualExample": "અમે",
+          "narration": "હું પોતાના માટે અને અમે પોતાના સમૂહ માટે વપરાય છે. નામના સ્થાને વપરાતા શબ્દો સર્વનામ છે.",
+          "exercise": {
+            "prompt": "પોતાના સમૂહ માટે શબ્દ?",
+            "answer": "અમે",
+            "questionHindi": "સ્ક્રીન પરનો પ્રશ્ન વાંચો અને સાચો જવાબ વિચારો.",
+            "answerHindi": "જવાબ સ્ક્રીન પર જુઓ. હું પોતાના માટે અને અમે પોતાના સમૂહ માટે વપરાય છે. નામના સ્થાને વપરાતા શબ્દો સર્વનામ છે."
+          }
+        },
+        {
+          "title": "Check your idea · 1",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "grammar-cards",
+            "main": "હું અને અમે",
+            "detail": "અમે"
+          },
+          "pictures": [
+            "grammar-cards",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "હું અને અમે",
+            "અમે"
+          ],
+          "visualExample": "અમે",
+          "narration": "હું પોતાના માટે અને અમે પોતાના સમૂહ માટે વપરાય છે. નામના સ્થાને વપરાતા શબ્દો સર્વનામ છે.",
+          "exercise": {
+            "prompt": "પોતાના સમૂહ માટે શબ્દ? Choose: અમે / તમે",
+            "answer": "અમે",
+            "questionHindi": "બે વિકલ્પ જુઓ અને યોગ્ય જવાબ પસંદ કરો. કારણ પણ વિચારજો.",
+            "answerHindi": "જવાબ સ્ક્રીન પર જુઓ. હું પોતાના માટે અને અમે પોતાના સમૂહ માટે વપરાય છે. નામના સ્થાને વપરાતા શબ્દો સર્વનામ છે."
+          }
+        },
+        {
+          "title": "Recall · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "dialogue",
+            "main": "તું અને તમે",
+            "detail": "તમે"
+          },
+          "pictures": [
+            "dialogue",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "તું અને તમે",
+            "તમે"
+          ],
+          "visualExample": "તમે",
+          "narration": "સામેની વ્યક્તિ માટે તું કે તમે વપરાય છે. તમે આદર દર્શાવી શકે છે. વાત કરતી વખતે સંદર્ભ જુઓ.",
+          "exercise": {
+            "prompt": "આદર દર્શાવતો શબ્દ?",
+            "answer": "તમે",
+            "questionHindi": "સ્ક્રીન પરનો પ્રશ્ન વાંચો અને સાચો જવાબ વિચારો.",
+            "answerHindi": "જવાબ સ્ક્રીન પર જુઓ. સામેની વ્યક્તિ માટે તું કે તમે વપરાય છે. તમે આદર દર્શાવી શકે છે. વાત કરતી વખતે સંદર્ભ જુઓ."
+          }
+        },
+        {
+          "title": "Check your idea · 2",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "dialogue",
+            "main": "તું અને તમે",
+            "detail": "તમે"
+          },
+          "pictures": [
+            "dialogue",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "તું અને તમે",
+            "તમે"
+          ],
+          "visualExample": "તમે",
+          "narration": "સામેની વ્યક્તિ માટે તું કે તમે વપરાય છે. તમે આદર દર્શાવી શકે છે. વાત કરતી વખતે સંદર્ભ જુઓ.",
+          "exercise": {
+            "prompt": "આદર દર્શાવતો શબ્દ? Choose: તમે / રીના",
+            "answer": "તમે",
+            "questionHindi": "બે વિકલ્પ જુઓ અને યોગ્ય જવાબ પસંદ કરો. કારણ પણ વિચારજો.",
+            "answerHindi": "જવાબ સ્ક્રીન પર જુઓ. સામેની વ્યક્તિ માટે તું કે તમે વપરાય છે. તમે આદર દર્શાવી શકે છે. વાત કરતી વખતે સંદર્ભ જુઓ."
+          }
+        },
+        {
+          "title": "Recall · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "તે અને તેઓ",
+            "detail": "રીના"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "તે અને તેઓ",
+            "રીના"
+          ],
+          "visualExample": "રીના",
+          "narration": "રીના વાંચે છે, તે ખુશ છે. અહીં તે રીનાની જગ્યાએ આવ્યું છે. ઘણા લોકો માટે તેઓ વાપરી શકાય.",
+          "exercise": {
+            "prompt": "તે કયા શબ્દની જગ્યાએ આવ્યું?",
+            "answer": "રીના",
+            "questionHindi": "સ્ક્રીન પરનો પ્રશ્ન વાંચો અને સાચો જવાબ વિચારો.",
+            "answerHindi": "જવાબ સ્ક્રીન પર જુઓ. રીના વાંચે છે, તે ખુશ છે. અહીં તે રીનાની જગ્યાએ આવ્યું છે. ઘણા લોકો માટે તેઓ વાપરી શકાય."
+          }
+        },
+        {
+          "title": "Check your idea · 3",
+          "visual": "english-picture",
+          "graphic": {
+            "picture": "word-web",
+            "main": "તે અને તેઓ",
+            "detail": "રીના"
+          },
+          "pictures": [
+            "word-web",
+            "book",
+            "pencil"
+          ],
+          "points": [
+            "તે અને તેઓ",
+            "રીના"
+          ],
+          "visualExample": "રીના",
+          "narration": "રીના વાંચે છે, તે ખુશ છે. અહીં તે રીનાની જગ્યાએ આવ્યું છે. ઘણા લોકો માટે તેઓ વાપરી શકાય.",
+          "exercise": {
+            "prompt": "તે કયા શબ્દની જગ્યાએ આવ્યું? Choose: રીના / અમે",
+            "answer": "રીના",
+            "questionHindi": "બે વિકલ્પ જુઓ અને યોગ્ય જવાબ પસંદ કરો. કારણ પણ વિચારજો.",
+            "answerHindi": "જવાબ સ્ક્રીન પર જુઓ. રીના વાંચે છે, તે ખુશ છે. અહીં તે રીનાની જગ્યાએ આવ્યું છે. ઘણા લોકો માટે તેઓ વાપરી શકાય."
+          }
+        }
+      ],
+      "study": {
+        "summary": "હું પોતાના માટે અને અમે પોતાના સમૂહ માટે વપરાય છે. નામના સ્થાને વપરાતા શબ્દો સર્વનામ છે. પોતાના સમૂહ માટે શબ્દ? અમે સામેની વ્યક્તિ માટે તું કે તમે વપરાય છે. તમે આદર દર્શાવી શકે છે. વાત કરતી વખતે સંદર્ભ જુઓ. આદર દર્શાવતો શબ્દ? તમે રીના વાંચે છે, તે ખુશ છે. અહીં તે રીનાની જગ્યાએ આવ્યું છે. ઘણા લોકો માટે તેઓ વાપરી શકાય. તે કયા શબ્દની જગ્યાએ આવ્યું? રીના",
+        "sections": [
+          {
+            "title": "હું અને અમે",
+            "body": "હું પોતાના માટે અને અમે પોતાના સમૂહ માટે વપરાય છે. નામના સ્થાને વપરાતા શબ્દો સર્વનામ છે. પોતાના સમૂહ માટે શબ્દ? અમે"
+          },
+          {
+            "title": "તું અને તમે",
+            "body": "સામેની વ્યક્તિ માટે તું કે તમે વપરાય છે. તમે આદર દર્શાવી શકે છે. વાત કરતી વખતે સંદર્ભ જુઓ. આદર દર્શાવતો શબ્દ? તમે"
+          },
+          {
+            "title": "તે અને તેઓ",
+            "body": "રીના વાંચે છે, તે ખુશ છે. અહીં તે રીનાની જગ્યાએ આવ્યું છે. ઘણા લોકો માટે તેઓ વાપરી શકાય. તે કયા શબ્દની જગ્યાએ આવ્યું? રીના"
+          }
+        ],
+        "practice": [
+          {
+            "question": "પોતાના સમૂહ માટે શબ્દ?",
+            "answer": "અમે"
+          },
+          {
+            "question": "પોતાના સમૂહ માટે શબ્દ? Choose: અમે / તમે",
+            "answer": "અમે"
+          },
+          {
+            "question": "આદર દર્શાવતો શબ્દ?",
+            "answer": "તમે"
+          },
+          {
+            "question": "આદર દર્શાવતો શબ્દ? Choose: તમે / રીના",
+            "answer": "તમે"
+          },
+          {
+            "question": "તે કયા શબ્દની જગ્યાએ આવ્યું?",
+            "answer": "રીના"
+          },
+          {
+            "question": "તે કયા શબ્દની જગ્યાએ આવ્યું? Choose: રીના / અમે",
+            "answer": "રીના"
+          }
+        ]
+      }
+    }
   }
 ]
