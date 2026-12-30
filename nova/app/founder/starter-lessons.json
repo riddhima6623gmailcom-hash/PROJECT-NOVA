@@ -5917,7 +5917,7 @@
   },
   {
     "id": "nova-6-English-Poorvi-Neem Baba",
-    "key": "g06-auto-eng-02",
+    "key": "g06-ah-v2-eng-07",
     "grade": 6,
     "subject": "English",
     "chapter": "Nurturing Nature",
@@ -5934,10 +5934,16 @@
           "narration": "आज की क्लास में हम नीम बाबा नाम का चैप्टर समझेंगे। सोचो, तुम्हारे स्कूल के पास एक बड़ा पेड़ है। रोज बच्चे उसके नीचे थोड़ी देर रुकते हैं। अगर वह पेड़ इंसानों की तरह बात कर पाता तो तुम उससे क्या पूछते? इस चैप्टर में एम्बर की कल्पना हमें एक नीम के पेड़ से बातचीत का अनुभव कराती है। हम देखेंगे कि इस तरह की क्रिएटिव राइटिंग प्रकृति के बारे में जानकारी और भावना दोनों दिखा सकती है। आज हम पर्सोनिफिकेशन, बातचीत, वर्णन, इन्फरेंस और पर्यावरण से जुड़े शब्द सीखेंगे।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "tree",
             "main": "Meet Neem Baba",
-            "detail": "A tree becomes a speaking character."
-          }
+            "detail": "A tree becomes a speaking character.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "A tree becomes a speaking character."
         },
         {
           "title": "A tree as a character",
@@ -5947,10 +5953,16 @@
           "narration": "पर्सोनिफिकेशन को आसान भाषा में समझो। जब कोई राइटर पेड़, बादल या हवा जैसी चीज को इंसानों की तरह कोई गुण देता है, तो यह एक लिटरेरी टेक्नीक होती है। जैसे अपने उदाहरण में कह सकते हैं कि सुबह की हवा ने मुझे हैलो कहा। असल में हवा बोलती नहीं है, लेकिन इस तरह का वर्णन हवा को एक दोस्त जैसी भावना देता है। नीम बाबा में कल्पना के माध्यम से पेड़ को एक कैरेक्टर जैसा अनुभव मिलता है। इसे वास्तविक पेड़ की बोलने की शक्ति मत समझना। यह राइटिंग का रोचक तरीका है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "tree",
             "main": "A tree as a character",
-            "detail": "Personification gives human qualities to non-human things."
-          }
+            "detail": "Personification gives human qualities to non-human things.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Personification gives human qualities to non-human things."
         },
         {
           "title": "Why the dialogue works",
@@ -5960,10 +5972,16 @@
           "narration": "डायलॉग का मतलब दो या ज्यादा कैरेक्टर्स के बीच बातचीत। राइटर कई बार सीधी जानकारी देने के बजाय सवाल और जवाब का उपयोग करता है। इससे पाठक को भी ऐसा लग सकता है कि वह बातचीत में शामिल है। अपना एक नया उदाहरण लो। एक बच्चा पेड़ से पूछता है कि तुम्हारी छाया में कौन कौन आराम करता है। फिर कल्पना में पेड़ अलग जीवों के बारे में बता सकता है। यह हमारी बनाई हुई एक्टिविटी है, चैप्टर का असली संवाद नहीं। किताब पढ़ते समय पहचानो कि सवाल पूछने से कौन सी जानकारी सामने आती है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "tree",
             "main": "Why the dialogue works",
-            "detail": "Dialogue lets readers follow questions and answers."
-          }
+            "detail": "Dialogue lets readers follow questions and answers.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Dialogue lets readers follow questions and answers."
         },
         {
           "title": "Shade and surroundings",
@@ -5973,10 +5991,16 @@
           "narration": "शेड शब्द का मतलब छाया है। जब धूप में एक पेड़ की शाखाएं और पत्तियां बीच में आती हैं, तो नीचे छाया बन सकती है। तुमने पार्क या स्कूल में पेड़ के नीचे लोगों को बैठे देखा होगा। अलग अलग पेड़ों के आकार, पत्तियों और आसपास के स्थान की वजह से छाया भी अलग हो सकती है। इंग्लिश में शेड और शैडो दोनों शब्द सुनने को मिलते हैं। सामान्य तौर पर शेड ऐसी जगह के लिए बोल सकते हैं जहां सीधी धूप कम पहुंचती है। अच्छे वर्णन में बताओ कि कैसी जगह है और कौन उसका उपयोग करता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "tree",
             "main": "Shade and surroundings",
-            "detail": "Trees can create shaded spaces for living things."
-          }
+            "detail": "Trees can create shaded spaces for living things.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Trees can create shaded spaces for living things."
         },
         {
           "title": "A home for life",
@@ -5986,10 +6010,16 @@
           "narration": "बायोडायवर्सिटी का अर्थ है किसी स्थान पर अलग अलग तरह के जीवों की विविधता। एक पेड़ की शाखा पर पक्षी बैठ सकता है, पत्तियों को कुछ छोटे कीट उपयोग कर सकते हैं, और जमीन के पास दूसरे जीव मिल सकते हैं। हर पेड़ में एक जैसे जीव होंगे, ऐसा जरूरी नहीं। यह जगह और मौसम के अनुसार बदल सकता है। पढ़ते समय यह सोचना सीखो कि प्रकृति की चीजें एक दूसरे से कैसे जुड़ती हैं। इंग्लिश में हैबिटैट शब्द किसी जीव के रहने और जरूरी संसाधन पाने के स्थान के लिए उपयोग किया जाता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "tree",
             "main": "A home for life",
-            "detail": "A tree can support birds, insects and other organisms."
-          }
+            "detail": "A tree can support birds, insects and other organisms.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "A tree can support birds, insects and other organisms."
         },
         {
           "title": "Observe without guessing",
@@ -5999,10 +6029,16 @@
           "narration": "डिस्क्रिप्टिव राइटिंग में हम अपनी ऑब्जरवेशन को शब्दों में बताते हैं। एक पत्ती को देखो और उसके रंग, आकार, किनारों या सतह के बारे में लिखो। जरूरी नहीं कि हर पत्ती एक जैसी हो। तुम्हारा जवाब केवल वही बताए जो तुमने देखा है। अगर कल्पना का इस्तेमाल कर रहे हो तो साफ रखो कि वह कल्पना है। इसी फर्क से हम इंफॉर्मेशन और फिक्शन को अलग समझते हैं। कहानी में नीम बाबा बोल सकता है क्योंकि वह एक क्रिएटिव तरीका है। लेकिन प्रकृति के वास्तविक तथ्यों को समझने के लिए ऑब्जरवेशन और भरोसेमंद जानकारी जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "tree",
             "main": "Observe without guessing",
-            "detail": "Describe what you notice, not what you imagine as fact."
-          }
+            "detail": "Describe what you notice, not what you imagine as fact.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Describe what you notice, not what you imagine as fact."
         },
         {
           "title": "Respect nature",
@@ -6012,10 +6048,16 @@
           "narration": "अपने आसपास के पेड़ को ध्यान से देखना एक छोटा सीखने का अभ्यास हो सकता है। सुरक्षित जगह से उसके तने, शाखाओं और पत्तियों पर ध्यान दो। अगर कोई पक्षी दिखे तो दूर से देखो। जानवरों के घोंसले या पेड़ की शाखाओं को परेशान मत करो। पौधों को पहचानने के लिए कभी किसी अज्ञात पत्ती या बीज को मुंह में न डालो। इस तरह की सावधानी प्रकृति के प्रति सम्मान दिखाती है। इंग्लिश में ऑब्जर्व का मतलब ध्यान से देखना और प्रोटेक्ट का मतलब सुरक्षित रखने में मदद करना है। इन शब्दों से अपने वाक्य बनाओ।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "tree",
             "main": "Respect nature",
-            "detail": "Observe plants without damaging them."
-          }
+            "detail": "Observe plants without damaging them.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Observe plants without damaging them."
         },
         {
           "title": "Evidence and claims",
@@ -6025,10 +6067,16 @@
           "narration": "किसी पेड़ से जुड़े पारंपरिक ज्ञान के बारे में पढ़ते समय एक और रीडिंग स्किल काम आती है। कोई टेक्स्ट यह बताए कि लोग किसी चीज का उपयोग करते आए हैं, तो वह एक परंपरा का वर्णन है। इससे अपने आप यह साबित नहीं होता कि वह हर व्यक्ति के लिए सुरक्षित है या बीमारी का इलाज है। इस क्लास में हम नीम के बारे में कोई चिकित्सा सलाह नहीं दे रहे हैं। हमारा उद्देश्य इंग्लिश का इंफॉर्मेशनल रीडिंग समझना है। जब कोई दावा दिखे तो पूछना कि किस तरह के प्रमाण से वह जांचा जा सकता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "tree",
             "main": "Evidence and claims",
-            "detail": "Traditional uses are not proof of treatment."
-          }
+            "detail": "Traditional uses are not proof of treatment.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Traditional uses are not proof of treatment."
         },
         {
           "title": "Practice: personification",
@@ -6038,9 +6086,9 @@
           "narration": "इसका सही जवाब पर्सोनिफिकेशन है। किसी पेड़ को मानव की तरह बोलने का गुण दिया गया है। यह सचमुच पेड़ की आवाज सुनने का दावा नहीं है। लेखक ऐसा करके पाठक को पेड़ से भावनात्मक रूप से जोड़ सकता है। अगर प्रश्न में वजह भी पूछी जाए, तो लिखो कि नॉन ह्यूमन चीज को ह्यूमन क्वालिटी दी गई है। एक दूसरा अपना उदाहरण सोचो, जैसे बादल को उदास दिखाना। ध्यान रखो कि उदाहरण और टेक्नीक का संबंध साफ होना चाहिए। यही एग्जाम के उत्तर को पूरा बनाता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "tree",
             "main": "Practice: personification",
-            "detail": "A tree speaking is personification."
+            "detail": "A tree speaking is personification.",
+            "picture": "tree"
           },
           "exercise": {
             "questionHindi": "मैंने पेड़ को कहते हुए कल्पना की कि मेरे पास बैठकर आराम करो। यह कौन सी लिटरेरी टेक्नीक है?",
@@ -6051,7 +6099,13 @@
           "quiz": {
             "question": "Which device imagines a tree speaking like a human?",
             "answer": "Personification."
-          }
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "A tree speaking is personification."
         },
         {
           "title": "Practice: habitat",
@@ -6061,9 +6115,9 @@
           "narration": "हैबिटैट वह वातावरण है जहां कोई जीव रहता है और अपनी जरूरतों के लिए संसाधन पाता है। उदाहरण के लिए किसी पक्षी को पेड़ों वाला इलाका घोंसला बनाने, आराम करने और आसपास भोजन खोजने में मदद कर सकता है। अलग पक्षियों की जरूरतें अलग हो सकती हैं। इसलिए हैबिटैट का जवाब केवल घोंसला नहीं, बल्कि रहने का पूरा वातावरण समझाकर देना ज्यादा सही है। इंग्लिश में पहले शब्द की डेफिनिशन लिखो और फिर उसके नीचे अपना छोटा उदाहरण जोड़ो। यह वोकैबुलरी याद रखने का अच्छा तरीका है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "tree",
             "main": "Practice: habitat",
-            "detail": "Habitat means a living thing's home environment."
+            "detail": "Habitat means a living thing's home environment.",
+            "picture": "tree"
           },
           "exercise": {
             "questionHindi": "हैबिटैट का क्या अर्थ है? किसी पक्षी के संदर्भ में बताओ।",
@@ -6074,7 +6128,13 @@
           "quiz": {
             "question": "What is a habitat? Give a bird-related example.",
             "answer": "An environment where a living thing lives and finds resources."
-          }
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Habitat means a living thing's home environment."
         },
         {
           "title": "Practice: fact or imagination",
@@ -6084,9 +6144,9 @@
           "narration": "पेड़ की छाया को हम सही स्थिति में देखकर जांच सकते हैं। इसलिए यह एक ऑब्जरवेशन हो सकती है। कहानी में पेड़ का बातचीत करना अलग बात है, वह लेखक की कल्पना और पर्सोनिफिकेशन का हिस्सा है। दोनों को समझने में गलती तब होती है जब हम क्रिएटिव वर्णन को वास्तविक घटना मान लेते हैं। अच्छे पाठक अपनी कल्पना का आनंद भी लेते हैं और तथ्य के प्रमाण पर भी ध्यान देते हैं। अपने उत्तर में दोनों बातों को अलग अलग एक लाइन में लिखो, ताकि अंतर साफ नजर आए।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "tree",
             "main": "Practice: fact or imagination",
-            "detail": "Separate a creative device from an observation."
+            "detail": "Separate a creative device from an observation.",
+            "picture": "tree"
           },
           "exercise": {
             "questionHindi": "एक पेड़ के नीचे छाया है और एक पेड़ कहानी में बात कर रहा है। दोनों में फर्क बताओ।",
@@ -6097,7 +6157,13 @@
           "quiz": {
             "question": "Distinguish a shaded tree from a talking tree in a story.",
             "answer": "Shade can be observed; the talking tree is imaginative."
-          }
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Separate a creative device from an observation."
         },
         {
           "title": "Recap and notebook",
@@ -6107,10 +6173,16 @@
           "narration": "आज हमने नीम बाबा के जरिए पांच महत्वपूर्ण स्किल सीखी हैं। पर्सोनिफिकेशन से कल्पना, डायलॉग से बातचीत, डिस्क्रिप्शन से ऑब्जरवेशन, हैबिटैट से जीवों का वातावरण और एविडेंस से तथ्य समझना। अपनी नोटबुक में पेड़ का एक छोटा चित्र बनाओ और उसके आसपास जो चीजें सुरक्षित दूरी से देख सकते हो उनके नाम इंग्लिश में लिखो। अब दो वाक्य बनाओ, एक वास्तविक ऑब्जरवेशन का और दूसरा कल्पना का। दोनों को लेबल करना मत भूलना। किताब का चैप्टर फिर से पढ़ो और सोचो कि बातचीत के तरीके से प्रकृति का विषय तुम्हें कैसे समझ आया।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "tree",
             "main": "Recap and notebook",
-            "detail": "Dialogue, description, nature and evidence."
-          }
+            "detail": "Dialogue, description, nature and evidence.",
+            "picture": "tree"
+          },
+          "pictures": [
+            "tree",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Dialogue, description, nature and evidence."
         }
       ],
       "study": {
@@ -9997,7 +10069,7 @@
   },
   {
     "id": "class6-English-Poetry appreciation",
-    "key": "g06-auto-eng-20",
+    "key": "g06-ah-v2-eng-19",
     "grade": 6,
     "subject": "English",
     "chapter": "Poetry appreciation",
@@ -10014,9 +10086,9 @@
           "narration": "पोएट्री पढ़ते समय सबसे पहले देखो कि कौन बोल रहा है। स्पीकर पोएम की आवाज है। जरूरी नहीं कि वह सीधे कवि ही हो। कभी एक बच्चा, प्रकृति की कोई चीज या कल्पना का किरदार बोल सकता है। स्पीकर की भावना शब्दों से समझने की कोशिश करो। अब स्क्रीन पर दिए छोटे उदाहरण को ध्यान से पढ़ो। पहले अपना अनुमान बनाओ कि उसमें कौन सी बात समझाई जा रही है। फिर अभी बताए हुए नियम से उसे मिलाओ। इस तुलना से परिभाषा का वास्तविक उपयोग समझ आता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "kite",
             "main": "Poem and speaker",
-            "detail": "The speaker is the voice of a poem, not necessarily its author."
+            "detail": "The speaker is the voice of a poem, not necessarily its author.",
+            "picture": "kite"
           },
           "pictures": [
             "kite",
@@ -10033,9 +10105,9 @@
           "narration": "किसी पोएम का टॉपिक रेन हो सकता है। थीम नई शुरुआत या प्रकृति की सुंदरता हो सकती है। एक शब्द टॉपिक बताता है लेकिन थीम अक्सर एक पूरा विचार होता है। अपनी थीम पाठ के संकेत से समझाओ, किसी भी कविता पर एक जैसा नैतिक संदेश मत थोपो। अपने नोटबुक में दो अलग उदाहरण लिखकर उनके बीच का फर्क बताओ। सिर्फ शब्द की पहचान नहीं, उसकी वजह भी लिखने की कोशिश करो। यदि उदाहरण बदल जाए तो जांचो कि वही नियम उस नए वाक्य में सही बैठता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "kite",
             "main": "Topic and theme",
-            "detail": "The topic is the subject; theme is a larger idea."
+            "detail": "The topic is the subject; theme is a larger idea.",
+            "picture": "kite"
           },
           "pictures": [
             "poem",
@@ -10052,9 +10124,9 @@
           "narration": "द कूल विंड एंड द सॉफ्ट साउंड ऑफ रेन अपना बनाया उदाहरण है। इसमें हवा का स्पर्श और बारिश की आवाज महसूस हो सकती है। इमेजरी सिर्फ देखने की तस्वीर नहीं है। आवाज, गंध, स्वाद और स्पर्श के शब्द भी अनुभव बना सकते हैं। एक मिनट के लिए सोचो कि तुम्हें यह बात किसी छोटे विद्यार्थी को समझानी है। लंबी परिभाषा की जगह सरल उदाहरण चुनो और बताओ कि कौन सी बात उसे सही बनाती है। अपने उदाहरण को स्क्रीन के उदाहरण से मिलाकर देखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "kite",
             "main": "Imagery",
-            "detail": "Imagery creates a sensory experience."
+            "detail": "Imagery creates a sensory experience.",
+            "picture": "kite"
           },
           "pictures": [
             "landscape",
@@ -10071,9 +10143,9 @@
           "narration": "लाइट और नाइट के अंत में समान आवाज आती है। डे और वे भी राइम कर सकते हैं। राइम केवल समान स्पेलिंग से तय नहीं होती। बोलकर सुनो। कुछ कविताओं में साफ राइम होता है और कुछ में नहीं। दोनों तरह की कविता अर्थपूर्ण हो सकती हैं। इस उदाहरण को पढ़ते हुए पहले पूरे वाक्य का अर्थ समझो। फिर जरूरी शब्दों या हिस्सों पर ध्यान दो। कोई छोटा बदलाव करने पर अर्थ या व्याकरण बदलता है या नहीं, यह जांचने से तुम्हारी समझ और मजबूत होगी।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "kite",
             "main": "Rhyme",
-            "detail": "Rhyme is similarity of sound, often at line endings."
+            "detail": "Rhyme is similarity of sound, often at line endings.",
+            "picture": "kite"
           },
           "pictures": [
             "kite",
@@ -10090,9 +10162,9 @@
           "narration": "रिदम सुनने का पैटर्न है। किसी लाइन को बोलते समय कुछ शब्दों पर जोर और कुछ जगह हल्का विराम आता है। हर कविता का नियमित मीटर होना जरूरी नहीं। अपनी पोएम धीरे पढ़ो और महसूस करो कि उसकी आवाज अर्थ और मूड के साथ कैसे काम करती है। अब अपने आसपास से मिलता हुआ एक नया वाक्य या स्थिति सोचो। उसे पहले बताए नियम से जांचो। किताब के उदाहरण को केवल याद कर लेने की बजाय अपने बनाए उदाहरण के साथ प्रयोग करना अधिक उपयोगी होता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "kite",
             "main": "Rhythm",
-            "detail": "Rhythm is a pattern of sound, stress and movement."
+            "detail": "Rhythm is a pattern of sound, stress and movement.",
+            "picture": "kite"
           },
           "pictures": [
             "poem",
@@ -10109,9 +10181,9 @@
           "narration": "द मून वॉज लाइक अ लैम्प अपना बनाया उदाहरण है। चांद और लैम्प अलग चीजें हैं लेकिन रोशनी देने की समानता है। लाइक तुलना का संकेत है। हर लाइक वाला वाक्य सिमिली नहीं होता। आई लाइक म्यूजिक में लाइक पसंद बताता है, तुलना नहीं। इस अवधारणा का उपयोग करते समय अक्सर दो विकल्प सही जैसे लग सकते हैं। पहले वाक्य का उद्देश्य और संदर्भ समझो। फिर सबसे उपयुक्त विकल्प चुनकर उसकी वजह बताओ। सही उत्तर के साथ स्पष्ट कारण रखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "kite",
             "main": "Simile",
-            "detail": "A simile makes a comparison using like or as."
+            "detail": "A simile makes a comparison using like or as.",
+            "picture": "kite"
           },
           "pictures": [
             "landscape",
@@ -10128,9 +10200,9 @@
           "narration": "द विंड व्हिस्पर्ड एक नया उदाहरण है। हवा असल में इंसान की तरह बात नहीं करती। लेखक उसकी हल्की आवाज को फुसफुसाने से जोड़ रहा है। इससे दृश्य में भावना या गति आ सकती है। ऐसे शब्दों का अर्थ संदर्भ में समझना जरूरी है। स्क्रीन के उदाहरण को नोटबुक में लिखने के बाद उसमें एक छोटा बदलाव करके नया उदाहरण बनाओ। ध्यान दो कि नया उदाहरण पहले जैसा नियम दिखाता है या अलग अवधारणा। यदि गलती आए तो मूल नियम दोबारा पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "kite",
             "main": "Personification",
-            "detail": "Personification attributes human qualities to nonhuman things."
+            "detail": "Personification attributes human qualities to nonhuman things.",
+            "picture": "kite"
           },
           "pictures": [
             "kite",
@@ -10147,9 +10219,9 @@
           "narration": "अगर तुम्हें लगता है पोएम शांत है तो शब्दों से वजह बताओ। धीमी हवा या हल्की आवाज जैसा संकेत हो सकता है। अपने पाठ के उदाहरण देखो। सिर्फ मुझे अच्छी लगी कहना व्यक्तिगत पसंद है, व्याख्या नहीं। एक विचार और उसके समर्थन में सही संकेत देना सीखो। अब आज की इस स्किल का एक छोटा चेक करो। बिना स्क्रीन देखे अपने शब्दों में नियम समझाने की कोशिश करो। फिर स्क्रीन पर वापस देखकर जांचो कि कोई जरूरी बात छूट गई है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "kite",
             "main": "Evidence and interpretation",
-            "detail": "Explain an idea and show what in the poem supports it."
+            "detail": "Explain an idea and show what in the poem supports it.",
+            "picture": "kite"
           },
           "pictures": [
             "poem",
@@ -10166,9 +10238,9 @@
           "narration": "हम अपना छोटा सा नया उदाहरण बनाते हैं। द गार्डन वेक्स इन मॉर्निंग लाइट। अ बर्ड बिगिन्स इट्स डेली फ्लाइट। ये दो लाइन किसी किताब की कविता से नहीं ली गई हैं। लाइट और फ्लाइट राइम करते हैं। गार्डन वेक्स बोलकर गार्डन को जागने की मानव जैसी क्रिया मिली है। सुबह की रोशनी और पक्षी की उड़ान दृश्य बनाते हैं। इससे नई शुरुआत का एहसास आ सकता है। यह संभावित थीम है क्योंकि सुबह और उड़ान के संकेत हैं। अब इसी तरीके से अपनी निर्धारित कविता को पढ़कर एक इमेज, एक साउंड और एक थीम खोजो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "kite",
             "main": "Original two-line poem",
-            "detail": "Analyse an invented couplet for image, sound and feeling."
+            "detail": "Analyse an invented couplet for image, sound and feeling.",
+            "picture": "kite"
           },
           "pictures": [
             "kite",
@@ -10185,9 +10257,9 @@
           "narration": "पर्सोनिफिकेशन। हवा को इंसान जैसी हरकत फुसफुसाना दी गई है। यह भाषा हल्की आवाज का अनुभव बना सकती है। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "kite",
             "main": "Practice 1",
-            "detail": "Personification."
+            "detail": "Personification.",
+            "picture": "kite"
           },
           "pictures": [
             "kite",
@@ -10203,7 +10275,8 @@
           "quiz": {
             "question": "Device: The wind whispered.",
             "answer": "Personification."
-          }
+          },
+          "visualExample": "Personification."
         },
         {
           "title": "Practice 2",
@@ -10213,9 +10286,9 @@
           "narration": "डे और प्ले। दोनों के अंत में समान ध्वनि है। ट्री की अंतिम आवाज अलग है। शब्दों को बोलकर तुलना करो। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "kite",
             "main": "Practice 2",
-            "detail": "Day and play."
+            "detail": "Day and play.",
+            "picture": "kite"
           },
           "pictures": [
             "kite",
@@ -10231,7 +10304,8 @@
           "quiz": {
             "question": "Which words rhyme: day, play, tree?",
             "answer": "Day and play."
-          }
+          },
+          "visualExample": "Day and play."
         },
         {
           "title": "Practice 3",
@@ -10241,9 +10315,9 @@
           "narration": "सिमिली। बोट और लीफ की तुलना लाइक से है। दोनों हवा या पानी में हल्की गति कर सकते हैं। यह एक विशेष समानता बताती है। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "kite",
             "main": "Practice 3",
-            "detail": "Simile."
+            "detail": "Simile.",
+            "picture": "kite"
           },
           "pictures": [
             "kite",
@@ -10259,7 +10333,8 @@
           "quiz": {
             "question": "Device: The boat floated like a leaf.",
             "answer": "Simile."
-          }
+          },
+          "visualExample": "Simile."
         },
         {
           "title": "Practice 4",
@@ -10269,9 +10344,9 @@
           "narration": "टॉपिक बताता है कि पोएम किस विषय पर है। थीम उस विषय से विकसित बड़े विचार को समझाती है। उदाहरण में रेन टॉपिक और नई शुरुआत एक संभावित थीम हो सकती है। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "kite",
             "main": "Practice 4",
-            "detail": "Topic is the subject; theme is a larger idea."
+            "detail": "Topic is the subject; theme is a larger idea.",
+            "picture": "kite"
           },
           "pictures": [
             "kite",
@@ -10287,7 +10362,8 @@
           "quiz": {
             "question": "Difference between topic and theme?",
             "answer": "Topic is the subject; theme is a larger idea."
-          }
+          },
+          "visualExample": "Topic is the subject; theme is a larger idea."
         },
         {
           "title": "Recap and revision",
@@ -10297,9 +10373,9 @@
           "narration": "अब पूरे लेसन का छोटा रिवीजन करो। स्क्रीन पर दिख रहे मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के लिए एक अपना उदाहरण बनाओ और बताओ कि वह उस नियम से कैसे जुड़ा है। आज के नोट्स में मुश्किल शब्दों के अर्थ भी लिखो। प्रैक्टिस सवाल हल करके अपने मुकाबले में खुद की समझ बढ़ाओ। यदि कोई जवाब गलत हुआ है तो सिर्फ सही उत्तर मत रटो, उसका कारण समझो। फिर अपने स्कूल की निर्धारित किताब से संबंधित अभ्यास पढ़कर उन्हें हल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "kite",
             "main": "Revision checklist",
-            "detail": "Recall • Apply • Check"
+            "detail": "Recall • Apply • Check",
+            "picture": "kite"
           },
           "pictures": [
             "kite",
@@ -14417,7 +14493,7 @@
   },
   {
     "id": "class6-Science-Methods of Separation in Everyday Life",
-    "key": "g06-auto-sci-08",
+    "key": "g06-ah-v2-sci-03",
     "grade": 6,
     "subject": "Science",
     "chapter": "Methods of Separation in Everyday Life",
@@ -14434,9 +14510,9 @@
           "narration": "मान लो रेत और छोटे पत्थर एक साथ मिल गए हैं। यदि हमें अलग सामग्री चाहिए तो उनके आकार में फर्क का उपयोग कर सकते हैं। मिक्सचर में एक से ज्यादा पदार्थ साथ होते हैं। अलग करने की विधि चुनने के लिए पहले घटकों और उनके गुणों को पहचानना जरूरी है। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "separation",
             "main": "Why separate mixtures?",
-            "detail": "Separation uses differences in components' properties."
+            "detail": "Separation uses differences in components' properties.",
+            "picture": "separation"
           },
           "pictures": [
             "separation",
@@ -14453,9 +14529,9 @@
           "narration": "किसी मिश्रण में थोड़े बड़े अलग टुकड़े नजर आ रहे हों तो हाथ से अलग करना आसान हो सकता है। इसे हैंडपिकिंग कहते हैं। बहुत छोटे या बहुत ज्यादा कण हों तो यह तरीका मुश्किल हो सकता है। अनजान या खतरनाक चीजों को हाथ नहीं लगाना चाहिए। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "separation",
             "main": "Handpicking",
-            "detail": "Handpicking removes visible pieces manually when suitable."
+            "detail": "Handpicking removes visible pieces manually when suitable.",
+            "picture": "separation"
           },
           "pictures": [
             "sieve",
@@ -14472,9 +14548,9 @@
           "narration": "थ्रेशिंग में कटे हुए अनाज से दानों को अलग किया जाता है। विनोइंग में हवा हल्के भूसे को भारी दानों से अलग करने में उपयोगी हो सकती है। ये प्रक्रियाएं अलग हैं। खेत की मशीनों और भारी उपकरणों का संचालन बच्चों को नहीं करना चाहिए। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "separation",
             "main": "Threshing and winnowing",
-            "detail": "Threshing separates grain from stalks; winnowing uses air and weight differences."
+            "detail": "Threshing separates grain from stalks; winnowing uses air and weight differences.",
+            "picture": "separation"
           },
           "pictures": [
             "filter",
@@ -14491,9 +14567,9 @@
           "narration": "छलनी में छोटे छेद होते हैं। छोटे कण नीचे निकल सकते हैं और बड़े कण ऊपर रह सकते हैं। सिविंग में कणों के आकार का फर्क उपयोग होता है। यदि दोनों पदार्थ के कण समान आकार के हैं तो यह तरीका उतना उपयोगी नहीं होगा। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "separation",
             "main": "Sieving",
-            "detail": "Sieving separates particles by size."
+            "detail": "Sieving separates particles by size.",
+            "picture": "separation"
           },
           "pictures": [
             "separation",
@@ -14510,9 +14586,9 @@
           "narration": "मिट्टी और पानी के मिश्रण को शांत रखने पर कुछ भारी कण नीचे बैठ सकते हैं। इसे सेडिमेंटेशन कहते हैं। ऊपर का पानी सावधानी से अलग करना डिकैन्टेशन है। ऊपर का पानी साफ दिखे फिर भी वह पीने के लिए सुरक्षित हो, ऐसा मानना गलत हो सकता है। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "separation",
             "main": "Sedimentation and decantation",
-            "detail": "Heavy insoluble particles may settle; liquid can be poured off carefully."
+            "detail": "Heavy insoluble particles may settle; liquid can be poured off carefully.",
+            "picture": "separation"
           },
           "pictures": [
             "sieve",
@@ -14529,9 +14605,9 @@
           "narration": "फिल्टर में उचित छोटे छेद होते हैं। चाय की पत्तियों और पानी के उदाहरण में पत्तियां फिल्टर पर रह सकती हैं। घुले हुए पदार्थ सामान्य फिल्टर से अलग नहीं होते। फिल्ट्रेशन के बाद पानी पीने के लिए सुरक्षित होने की गारंटी भी नहीं होती। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "separation",
             "main": "Filtration",
-            "detail": "A filter can retain insoluble particles while liquid passes through."
+            "detail": "A filter can retain insoluble particles while liquid passes through.",
+            "picture": "separation"
           },
           "pictures": [
             "filter",
@@ -14548,9 +14624,9 @@
           "narration": "नमक वाले पानी में नमक घुला होता है। पानी के इवैपोरेशन से सॉलिड नमक पीछे रह सकता है। गर्मी वाले प्रयोग शिक्षक के डेमो तक सीमित रखो। दूसरी तरफ आयरन और रेत के कुछ मिश्रणों में मैग्नेटिक प्रॉपर्टी का उपयोग हो सकता है। तरीका पदार्थ पर निर्भर है। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "separation",
             "main": "Evaporation and magnetic separation",
-            "detail": "Use evaporation for some dissolved solids and magnets for suitable magnetic materials."
+            "detail": "Use evaporation for some dissolved solids and magnets for suitable magnetic materials.",
+            "picture": "separation"
           },
           "pictures": [
             "separation",
@@ -14567,9 +14643,9 @@
           "narration": "अगर फर्क आकार का है तो सिविंग सोचो। अगर अघुलनशील कण लिक्विड में हैं तो फिल्ट्रेशन उपयुक्त हो सकता है। अगर एक पदार्थ मैग्नेटिक है तो मैग्नेट मदद कर सकता है। एक जटिल मिश्रण में कई स्टेप की जरूरत भी हो सकती है। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "separation",
             "main": "Choose a method",
-            "detail": "Use the property that distinguishes the mixture's components."
+            "detail": "Use the property that distinguishes the mixture's components.",
+            "picture": "separation"
           },
           "pictures": [
             "sieve",
@@ -14586,9 +14662,9 @@
           "narration": "कल्पना करो एक मिश्रण में बड़े साफ पत्थर, रेत और आयरन के टुकड़े हैं। सबसे पहले बड़े पत्थरों को उपयुक्त सुरक्षित तरीके से अलग करने की योजना बन सकती है। यदि बाकी रेत और आयरन के टुकड़ों में मैग्नेटिक प्रॉपर्टी का फर्क है तो शिक्षक मैग्नेट से आयरन अलग करने का डेमो दिखा सकते हैं। यहां हमने एक ही तरीका हर चीज के लिए नहीं चुना। पहले मिश्रण की जानकारी देखी और फिर हर घटक के गुण का उपयोग किया। वास्तविक अनजान पदार्थ के साथ खुद प्रयोग करने की जरूरत नहीं है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "separation",
             "main": "Plan a two-step separation",
-            "detail": "Choose suitable methods for an invented mixture."
+            "detail": "Choose suitable methods for an invented mixture.",
+            "picture": "separation"
           },
           "pictures": [
             "separation",
@@ -14605,9 +14681,9 @@
           "narration": "सिविंग। छोटे कण उचित छेद से गुजरते हैं और बड़े ऊपर रह सकते हैं। समान आकार हों तो विधि प्रभावी नहीं होगी। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "separation",
             "main": "Practice 1",
-            "detail": "Sieving, if their sizes differ sufficiently."
+            "detail": "Sieving, if their sizes differ sufficiently.",
+            "picture": "separation"
           },
           "pictures": [
             "separation",
@@ -14623,7 +14699,8 @@
           "quiz": {
             "question": "Which method separates particles of different sizes?",
             "answer": "Sieving, if their sizes differ sufficiently."
-          }
+          },
+          "visualExample": "Sieving, if their sizes differ sufficiently."
         },
         {
           "title": "Practice 2",
@@ -14633,9 +14710,9 @@
           "narration": "फिल्ट्रेशन। पत्तियां फिल्टर पर रुक सकती हैं जबकि लिक्विड निकलता है। गर्म चाय का टेस्ट बच्चों को खुद नहीं करना चाहिए। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "separation",
             "main": "Practice 2",
-            "detail": "Filtration."
+            "detail": "Filtration.",
+            "picture": "separation"
           },
           "pictures": [
             "separation",
@@ -14651,7 +14728,8 @@
           "quiz": {
             "question": "Which method removes insoluble tea leaves from liquid?",
             "answer": "Filtration."
-          }
+          },
+          "visualExample": "Filtration."
         },
         {
           "title": "Practice 3",
@@ -14661,9 +14739,9 @@
           "narration": "नहीं। घुला नमक सामान्य फिल्टर के साथ पानी में गुजर सकता है। किसी घुले पदार्थ के लिए अलग तरीका चाहिए। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "separation",
             "main": "Practice 3",
-            "detail": "No, dissolved salt typically passes with the water."
+            "detail": "No, dissolved salt typically passes with the water.",
+            "picture": "separation"
           },
           "pictures": [
             "separation",
@@ -14679,7 +14757,8 @@
           "quiz": {
             "question": "Can an ordinary filter remove dissolved salt?",
             "answer": "No, dissolved salt typically passes with the water."
-          }
+          },
+          "visualExample": "No, dissolved salt typically passes with the water."
         },
         {
           "title": "Practice 4",
@@ -14689,9 +14768,9 @@
           "narration": "मैग्नेटिक अट्रैक्शन। आयरन को कई साधारण मैग्नेट आकर्षित कर सकते हैं। सुरक्षित उपकरण शिक्षक के साथ इस्तेमाल करें। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "separation",
             "main": "Practice 4",
-            "detail": "Magnetic attraction."
+            "detail": "Magnetic attraction.",
+            "picture": "separation"
           },
           "pictures": [
             "separation",
@@ -14707,7 +14786,8 @@
           "quiz": {
             "question": "Which property helps separate iron from sand?",
             "answer": "Magnetic attraction."
-          }
+          },
+          "visualExample": "Magnetic attraction."
         },
         {
           "title": "Recap and revision",
@@ -14717,9 +14797,9 @@
           "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "separation",
             "main": "Revision checklist",
-            "detail": "Recall • Explain • Check"
+            "detail": "Recall • Explain • Check",
+            "picture": "separation"
           },
           "pictures": [
             "separation",
@@ -32861,12 +32941,12 @@
   },
   {
     "id": "NCERT/CBSE::6::Mathematics::fractions::part5",
-    "key": "g06-auto-math-11",
+    "key": "g06-ah-v2-math-11",
     "grade": 6,
     "subject": "Mathematics",
     "chapter": "Fractions",
     "topic": "Fractions — Part 5: Adding fractions",
-    "targetSeconds": 420,
+    "targetSeconds": 660,
     "story": {
       "title": "Fractions — Part 5: Adding fractions",
       "scenes": [
@@ -32890,6 +32970,46 @@
           "visualExample": "2/7 + 3/7 = 5/7"
         },
         {
+          "title": "Worked example 1A",
+          "points": [
+            "2/7 + 3/7",
+            "5/7"
+          ],
+          "narration": "दोनों फ्रैक्शन एक ही आकार के हिस्से हैं। इसलिए ऊपर की संख्याएँ दो और तीन जोड़ो। नीचे सात वैसा ही रहता है। यदि दोनों में कॉमन फैक्टर मिले तो सरल रूप में बदलो। जवाब पाँच बटा सात है। डिनॉमिनेटर को जोड़ना एक आम गलती है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2/7 + 3/7",
+            "detail": "5/7"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2/7 + 3/7 → 5/7"
+        },
+        {
+          "title": "Worked example 1B",
+          "points": [
+            "3/8 + 3/8",
+            "3/4"
+          ],
+          "narration": "दोनों फ्रैक्शन एक ही आकार के हिस्से हैं। इसलिए ऊपर की संख्याएँ तीन और तीन जोड़ो। नीचे आठ वैसा ही रहता है। यदि दोनों में कॉमन फैक्टर मिले तो सरल रूप में बदलो। जवाब तीन बटा चार है। डिनॉमिनेटर को जोड़ना एक आम गलती है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/8 + 3/8",
+            "detail": "3/4"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/8 + 3/8 → 3/4"
+        },
+        {
           "title": "Unlike denominators",
           "points": [
             "1/2 + 1/3"
@@ -32907,6 +33027,46 @@
             "pencil"
           ],
           "visualExample": "1/2 + 1/3"
+        },
+        {
+          "title": "Worked example 2A",
+          "points": [
+            "1/3 + 1/3",
+            "2/3"
+          ],
+          "narration": "अलग आकार के हिस्से सीधे नहीं जोड़ सकते। एक कॉमन डिनॉमिनेटर नौ बनाओ। पहला न्यूमरेटर तीन और दूसरा तीन होगा। दोनों जोड़ने पर छह मिलता है। नीचे नौ रहता है। इसे सरल करके दो बटा तीन लिखते हैं। अनुमान लगाकर जांचो कि कुल दोनों फ्रैक्शन से बड़ा है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1/3 + 1/3",
+            "detail": "2/3"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1/3 + 1/3 → 2/3"
+        },
+        {
+          "title": "Worked example 2B",
+          "points": [
+            "2/4 + 1/3",
+            "5/6"
+          ],
+          "narration": "अलग आकार के हिस्से सीधे नहीं जोड़ सकते। एक कॉमन डिनॉमिनेटर बारह बनाओ। पहला न्यूमरेटर छह और दूसरा चार होगा। दोनों जोड़ने पर दस मिलता है। नीचे बारह रहता है। इसे सरल करके पाँच बटा छह लिखते हैं। अनुमान लगाकर जांचो कि कुल दोनों फ्रैक्शन से बड़ा है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2/4 + 1/3",
+            "detail": "5/6"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2/4 + 1/3 → 5/6"
         },
         {
           "title": "Worked example",
@@ -32928,6 +33088,46 @@
           "visualExample": "3/6 + 2/6 = 5/6"
         },
         {
+          "title": "Worked example 3A",
+          "points": [
+            "1/3 + 1/4",
+            "7/12"
+          ],
+          "narration": "अलग आकार के हिस्से सीधे नहीं जोड़ सकते। एक कॉमन डिनॉमिनेटर बारह बनाओ। पहला न्यूमरेटर चार और दूसरा तीन होगा। दोनों जोड़ने पर सात मिलता है। नीचे बारह रहता है। इसे सरल करके सात बटा बारह लिखते हैं। अनुमान लगाकर जांचो कि कुल दोनों फ्रैक्शन से बड़ा है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1/3 + 1/4",
+            "detail": "7/12"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1/3 + 1/4 → 7/12"
+        },
+        {
+          "title": "Worked example 3B",
+          "points": [
+            "2/4 + 1/4",
+            "3/4"
+          ],
+          "narration": "अलग आकार के हिस्से सीधे नहीं जोड़ सकते। एक कॉमन डिनॉमिनेटर सोलह बनाओ। पहला न्यूमरेटर आठ और दूसरा चार होगा। दोनों जोड़ने पर बारह मिलता है। नीचे सोलह रहता है। इसे सरल करके तीन बटा चार लिखते हैं। अनुमान लगाकर जांचो कि कुल दोनों फ्रैक्शन से बड़ा है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2/4 + 1/4",
+            "detail": "3/4"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2/4 + 1/4 → 3/4"
+        },
+        {
           "title": "Another example",
           "points": [
             "1/4 + 2/5 = 5/20 + 8/20 = 13/20"
@@ -32945,6 +33145,46 @@
             "pencil"
           ],
           "visualExample": "1/4 + 2/5 = 5/20 + 8/20 = 13/20"
+        },
+        {
+          "title": "Worked example 4A",
+          "points": [
+            "1/3 + 1/2",
+            "5/6"
+          ],
+          "narration": "अलग आकार के हिस्से सीधे नहीं जोड़ सकते। एक कॉमन डिनॉमिनेटर छह बनाओ। पहला न्यूमरेटर दो और दूसरा तीन होगा। दोनों जोड़ने पर पाँच मिलता है। नीचे छह रहता है। इसे सरल करके पाँच बटा छह लिखते हैं। अनुमान लगाकर जांचो कि कुल दोनों फ्रैक्शन से बड़ा है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1/3 + 1/2",
+            "detail": "5/6"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1/3 + 1/2 → 5/6"
+        },
+        {
+          "title": "Worked example 4B",
+          "points": [
+            "2/4 + 1/2",
+            "1/1"
+          ],
+          "narration": "अलग आकार के हिस्से सीधे नहीं जोड़ सकते। एक कॉमन डिनॉमिनेटर आठ बनाओ। पहला न्यूमरेटर चार और दूसरा चार होगा। दोनों जोड़ने पर आठ मिलता है। नीचे आठ रहता है। इसे सरल करके एक बटा एक लिखते हैं। अनुमान लगाकर जांचो कि कुल दोनों फ्रैक्शन से बड़ा है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2/4 + 1/2",
+            "detail": "1/1"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2/4 + 1/2 → 1/1"
         },
         {
           "title": "Mixed number addition",
@@ -32966,6 +33206,46 @@
           "visualExample": "1 1/4 + 2 1/4 = 3 1/2"
         },
         {
+          "title": "Worked example 5A",
+          "points": [
+            "2/7 + 3/7",
+            "5/7"
+          ],
+          "narration": "दोनों फ्रैक्शन एक ही आकार के हिस्से हैं। इसलिए ऊपर की संख्याएँ दो और तीन जोड़ो। नीचे सात वैसा ही रहता है। यदि दोनों में कॉमन फैक्टर मिले तो सरल रूप में बदलो। जवाब पाँच बटा सात है। डिनॉमिनेटर को जोड़ना एक आम गलती है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2/7 + 3/7",
+            "detail": "5/7"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2/7 + 3/7 → 5/7"
+        },
+        {
+          "title": "Worked example 5B",
+          "points": [
+            "3/8 + 3/8",
+            "3/4"
+          ],
+          "narration": "दोनों फ्रैक्शन एक ही आकार के हिस्से हैं। इसलिए ऊपर की संख्याएँ तीन और तीन जोड़ो। नीचे आठ वैसा ही रहता है। यदि दोनों में कॉमन फैक्टर मिले तो सरल रूप में बदलो। जवाब तीन बटा चार है। डिनॉमिनेटर को जोड़ना एक आम गलती है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/8 + 3/8",
+            "detail": "3/4"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/8 + 3/8 → 3/4"
+        },
+        {
           "title": "Check with estimation",
           "points": [
             "3/4 + 1/2 = 1 1/4"
@@ -32983,6 +33263,46 @@
             "pencil"
           ],
           "visualExample": "3/4 + 1/2 = 1 1/4"
+        },
+        {
+          "title": "Worked example 6A",
+          "points": [
+            "1/3 + 1/4",
+            "7/12"
+          ],
+          "narration": "अलग आकार के हिस्से सीधे नहीं जोड़ सकते। एक कॉमन डिनॉमिनेटर बारह बनाओ। पहला न्यूमरेटर चार और दूसरा तीन होगा। दोनों जोड़ने पर सात मिलता है। नीचे बारह रहता है। इसे सरल करके सात बटा बारह लिखते हैं। अनुमान लगाकर जांचो कि कुल दोनों फ्रैक्शन से बड़ा है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1/3 + 1/4",
+            "detail": "7/12"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1/3 + 1/4 → 7/12"
+        },
+        {
+          "title": "Worked example 6B",
+          "points": [
+            "2/4 + 1/4",
+            "3/4"
+          ],
+          "narration": "अलग आकार के हिस्से सीधे नहीं जोड़ सकते। एक कॉमन डिनॉमिनेटर सोलह बनाओ। पहला न्यूमरेटर आठ और दूसरा चार होगा। दोनों जोड़ने पर बारह मिलता है। नीचे सोलह रहता है। इसे सरल करके तीन बटा चार लिखते हैं। अनुमान लगाकर जांचो कि कुल दोनों फ्रैक्शन से बड़ा है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2/4 + 1/4",
+            "detail": "3/4"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2/4 + 1/4 → 3/4"
         },
         {
           "title": "Practice 1",
@@ -33133,6 +33453,162 @@
             "answer": "2 2/3",
             "answerHindi": "दो पूरे और दो तिहाई।"
           }
+        },
+        {
+          "title": "Challenge 1",
+          "points": [
+            "4/9 + 3/9",
+            "7/9"
+          ],
+          "narration": "दोनों फ्रैक्शन एक ही आकार के हिस्से हैं। इसलिए ऊपर की संख्याएँ चार और तीन जोड़ो। नीचे नौ वैसा ही रहता है। यदि दोनों में कॉमन फैक्टर मिले तो सरल रूप में बदलो। जवाब सात बटा नौ है। डिनॉमिनेटर को जोड़ना एक आम गलती है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "4/9 + 3/9",
+            "detail": "7/9"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4/9 + 3/9 → 7/9",
+          "exercise": {
+            "prompt": "4/9 + 3/9",
+            "answer": "7/9",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "दोनों फ्रैक्शन एक ही आकार के हिस्से हैं। इसलिए ऊपर की संख्याएँ चार और तीन जोड़ो। नीचे नौ वैसा ही रहता है। यदि दोनों में कॉमन फैक्टर मिले तो सरल रूप में बदलो। जवाब सात बटा नौ है। डिनॉमिनेटर को जोड़ना एक आम गलती है।"
+          }
+        },
+        {
+          "title": "Challenge 2",
+          "points": [
+            "3/5 + 1/3",
+            "14/15"
+          ],
+          "narration": "अलग आकार के हिस्से सीधे नहीं जोड़ सकते। एक कॉमन डिनॉमिनेटर पंद्रह बनाओ। पहला न्यूमरेटर नौ और दूसरा पाँच होगा। दोनों जोड़ने पर चौदह मिलता है। नीचे पंद्रह रहता है। इसे सरल करके चौदह बटा पंद्रह लिखते हैं। अनुमान लगाकर जांचो कि कुल दोनों फ्रैक्शन से बड़ा है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/5 + 1/3",
+            "detail": "14/15"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/5 + 1/3 → 14/15",
+          "exercise": {
+            "prompt": "3/5 + 1/3",
+            "answer": "14/15",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "अलग आकार के हिस्से सीधे नहीं जोड़ सकते। एक कॉमन डिनॉमिनेटर पंद्रह बनाओ। पहला न्यूमरेटर नौ और दूसरा पाँच होगा। दोनों जोड़ने पर चौदह मिलता है। नीचे पंद्रह रहता है। इसे सरल करके चौदह बटा पंद्रह लिखते हैं। अनुमान लगाकर जांचो कि कुल दोनों फ्रैक्शन से बड़ा है।"
+          }
+        },
+        {
+          "title": "Challenge 3",
+          "points": [
+            "3/5 + 1/4",
+            "17/20"
+          ],
+          "narration": "अलग आकार के हिस्से सीधे नहीं जोड़ सकते। एक कॉमन डिनॉमिनेटर बीस बनाओ। पहला न्यूमरेटर बारह और दूसरा पाँच होगा। दोनों जोड़ने पर सत्रह मिलता है। नीचे बीस रहता है। इसे सरल करके सत्रह बटा बीस लिखते हैं। अनुमान लगाकर जांचो कि कुल दोनों फ्रैक्शन से बड़ा है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/5 + 1/4",
+            "detail": "17/20"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/5 + 1/4 → 17/20",
+          "exercise": {
+            "prompt": "3/5 + 1/4",
+            "answer": "17/20",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "अलग आकार के हिस्से सीधे नहीं जोड़ सकते। एक कॉमन डिनॉमिनेटर बीस बनाओ। पहला न्यूमरेटर बारह और दूसरा पाँच होगा। दोनों जोड़ने पर सत्रह मिलता है। नीचे बीस रहता है। इसे सरल करके सत्रह बटा बीस लिखते हैं। अनुमान लगाकर जांचो कि कुल दोनों फ्रैक्शन से बड़ा है।"
+          }
+        },
+        {
+          "title": "Challenge 4",
+          "points": [
+            "3/5 + 1/2",
+            "11/10"
+          ],
+          "narration": "अलग आकार के हिस्से सीधे नहीं जोड़ सकते। एक कॉमन डिनॉमिनेटर दस बनाओ। पहला न्यूमरेटर छह और दूसरा पाँच होगा। दोनों जोड़ने पर ग्यारह मिलता है। नीचे दस रहता है। इसे सरल करके ग्यारह बटा दस लिखते हैं। अनुमान लगाकर जांचो कि कुल दोनों फ्रैक्शन से बड़ा है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/5 + 1/2",
+            "detail": "11/10"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/5 + 1/2 → 11/10",
+          "exercise": {
+            "prompt": "3/5 + 1/2",
+            "answer": "11/10",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "अलग आकार के हिस्से सीधे नहीं जोड़ सकते। एक कॉमन डिनॉमिनेटर दस बनाओ। पहला न्यूमरेटर छह और दूसरा पाँच होगा। दोनों जोड़ने पर ग्यारह मिलता है। नीचे दस रहता है। इसे सरल करके ग्यारह बटा दस लिखते हैं। अनुमान लगाकर जांचो कि कुल दोनों फ्रैक्शन से बड़ा है।"
+          }
+        },
+        {
+          "title": "Challenge 5",
+          "points": [
+            "4/9 + 3/9",
+            "7/9"
+          ],
+          "narration": "दोनों फ्रैक्शन एक ही आकार के हिस्से हैं। इसलिए ऊपर की संख्याएँ चार और तीन जोड़ो। नीचे नौ वैसा ही रहता है। यदि दोनों में कॉमन फैक्टर मिले तो सरल रूप में बदलो। जवाब सात बटा नौ है। डिनॉमिनेटर को जोड़ना एक आम गलती है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "4/9 + 3/9",
+            "detail": "7/9"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4/9 + 3/9 → 7/9",
+          "exercise": {
+            "prompt": "4/9 + 3/9",
+            "answer": "7/9",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "दोनों फ्रैक्शन एक ही आकार के हिस्से हैं। इसलिए ऊपर की संख्याएँ चार और तीन जोड़ो। नीचे नौ वैसा ही रहता है। यदि दोनों में कॉमन फैक्टर मिले तो सरल रूप में बदलो। जवाब सात बटा नौ है। डिनॉमिनेटर को जोड़ना एक आम गलती है।"
+          }
+        },
+        {
+          "title": "Challenge 6",
+          "points": [
+            "3/5 + 1/4",
+            "17/20"
+          ],
+          "narration": "अलग आकार के हिस्से सीधे नहीं जोड़ सकते। एक कॉमन डिनॉमिनेटर बीस बनाओ। पहला न्यूमरेटर बारह और दूसरा पाँच होगा। दोनों जोड़ने पर सत्रह मिलता है। नीचे बीस रहता है। इसे सरल करके सत्रह बटा बीस लिखते हैं। अनुमान लगाकर जांचो कि कुल दोनों फ्रैक्शन से बड़ा है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/5 + 1/4",
+            "detail": "17/20"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/5 + 1/4 → 17/20",
+          "exercise": {
+            "prompt": "3/5 + 1/4",
+            "answer": "17/20",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "अलग आकार के हिस्से सीधे नहीं जोड़ सकते। एक कॉमन डिनॉमिनेटर बीस बनाओ। पहला न्यूमरेटर बारह और दूसरा पाँच होगा। दोनों जोड़ने पर सत्रह मिलता है। नीचे बीस रहता है। इसे सरल करके सत्रह बटा बीस लिखते हैं। अनुमान लगाकर जांचो कि कुल दोनों फ्रैक्शन से बड़ा है।"
+          }
         }
       ],
       "study": {
@@ -33161,6 +33637,30 @@
           {
             "title": "Check with estimation",
             "body": "3/4 + 1/2 = 1 1/4\nतीन चौथाई लगभग एक और आधा लगभग आधा है, इसलिए जवाब एक से बड़ा होना चाहिए। आधा दो चौथाई है। पाँच चौथाई यानी एक और एक चौथाई मिलता है। नंबर लाइन से भी चेक कर सकते हैं।"
+          },
+          {
+            "title": "Worked example 1A",
+            "body": "2/7 + 3/7 → 5/7 का तरीका: दोनों फ्रैक्शन एक ही आकार के हिस्से हैं। इसलिए ऊपर की संख्याएँ दो और तीन जोड़ो। नीचे सात वैसा ही रहता है। यदि दोनों में कॉमन फैक्टर मिले तो सरल रूप में बदलो। जवाब पाँच बटा सात है। डिनॉमिनेटर को जोड़ना एक आम गलती है।"
+          },
+          {
+            "title": "Worked example 2A",
+            "body": "1/3 + 1/3 → 2/3 का तरीका: अलग आकार के हिस्से सीधे नहीं जोड़ सकते। एक कॉमन डिनॉमिनेटर नौ बनाओ। पहला न्यूमरेटर तीन और दूसरा तीन होगा। दोनों जोड़ने पर छह मिलता है। नीचे नौ रहता है। इसे सरल करके दो बटा तीन लिखते हैं। अनुमान लगाकर जांचो कि कुल दोनों फ्रैक्शन से बड़ा है।"
+          },
+          {
+            "title": "Worked example 3A",
+            "body": "1/3 + 1/4 → 7/12 का तरीका: अलग आकार के हिस्से सीधे नहीं जोड़ सकते। एक कॉमन डिनॉमिनेटर बारह बनाओ। पहला न्यूमरेटर चार और दूसरा तीन होगा। दोनों जोड़ने पर सात मिलता है। नीचे बारह रहता है। इसे सरल करके सात बटा बारह लिखते हैं। अनुमान लगाकर जांचो कि कुल दोनों फ्रैक्शन से बड़ा है।"
+          },
+          {
+            "title": "Worked example 4A",
+            "body": "1/3 + 1/2 → 5/6 का तरीका: अलग आकार के हिस्से सीधे नहीं जोड़ सकते। एक कॉमन डिनॉमिनेटर छह बनाओ। पहला न्यूमरेटर दो और दूसरा तीन होगा। दोनों जोड़ने पर पाँच मिलता है। नीचे छह रहता है। इसे सरल करके पाँच बटा छह लिखते हैं। अनुमान लगाकर जांचो कि कुल दोनों फ्रैक्शन से बड़ा है।"
+          },
+          {
+            "title": "Worked example 5A",
+            "body": "2/7 + 3/7 → 5/7 का तरीका: दोनों फ्रैक्शन एक ही आकार के हिस्से हैं। इसलिए ऊपर की संख्याएँ दो और तीन जोड़ो। नीचे सात वैसा ही रहता है। यदि दोनों में कॉमन फैक्टर मिले तो सरल रूप में बदलो। जवाब पाँच बटा सात है। डिनॉमिनेटर को जोड़ना एक आम गलती है।"
+          },
+          {
+            "title": "Worked example 6A",
+            "body": "1/3 + 1/4 → 7/12 का तरीका: अलग आकार के हिस्से सीधे नहीं जोड़ सकते। एक कॉमन डिनॉमिनेटर बारह बनाओ। पहला न्यूमरेटर चार और दूसरा तीन होगा। दोनों जोड़ने पर सात मिलता है। नीचे बारह रहता है। इसे सरल करके सात बटा बारह लिखते हैं। अनुमान लगाकर जांचो कि कुल दोनों फ्रैक्शन से बड़ा है।"
           }
         ],
         "practice": [
@@ -33187,6 +33687,30 @@
           {
             "question": "1 1/3 + 1 1/3?",
             "answer": "2 2/3 — दो पूरे और दो तिहाई।"
+          },
+          {
+            "question": "4/9 + 3/9",
+            "answer": "7/9"
+          },
+          {
+            "question": "3/5 + 1/3",
+            "answer": "14/15"
+          },
+          {
+            "question": "3/5 + 1/4",
+            "answer": "17/20"
+          },
+          {
+            "question": "3/5 + 1/2",
+            "answer": "11/10"
+          },
+          {
+            "question": "4/9 + 3/9",
+            "answer": "7/9"
+          },
+          {
+            "question": "3/5 + 1/4",
+            "answer": "17/20"
           }
         ]
       }
