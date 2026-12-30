@@ -7209,7 +7209,7 @@
   },
   {
     "id": "nova-6-English-Poorvi-Change of Heart",
-    "key": "g06-auto-eng-05",
+    "key": "g06-ah-v2-eng-11",
     "grade": 6,
     "subject": "English",
     "chapter": "Sports and Wellness",
@@ -7226,15 +7226,16 @@
           "narration": "प्रभात जीतने को इतना जरूरी समझता है कि खेल की खुशी पीछे छूट जाती है। सूर्य का नजरिया अलग है। वह खेल को सीखने और आनंद लेने का मौका समझता है। दोनों की तुलना से कहानी का मुख्य सवाल निकलता है। जीत हासिल करने का तरीका भी उतना ही जरूरी है जितना परिणाम। प्रभात की सोच को समझने के लिए पहले एक ऐसा लक्ष्य याद करो जो तुम पाना चाहते हो। क्या उसके लिए हर तरीका सही होगा? लक्ष्य अच्छा हो सकता है लेकिन उसे पाने के लिए सही तरीका चुनना भी जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Winning and playing",
-            "detail": "Winning matters less than playing honestly."
+            "detail": "Winning matters less than playing honestly.",
+            "picture": "sport"
           },
           "pictures": [
             "court",
             "shuttle",
             "fair-play"
-          ]
+          ],
+          "visualExample": "Winning matters less than playing honestly."
         },
         {
           "title": "Fair play",
@@ -7244,15 +7245,16 @@
           "narration": "सोचो बैडमिंटन में तुम्हारा शटल लाइन के बाहर गिरा। अगर कोई नहीं देख रहा तो गलत पॉइंट लेना आसान लग सकता है। लेकिन ईमानदारी का मतलब है सही बात बताना। एक गलत पॉइंट से मैच का स्कोर बदल सकता है और दूसरे खिलाड़ी का भरोसा टूट सकता है। खेल में लाइन का फैसला करना मुश्किल हो तो किसी निष्पक्ष व्यक्ति की मदद ले सकते हो। दोनों खिलाड़ी पहले से नियम तय करें तो बहस कम हो सकती है। यह उदाहरण कहानी की नैतिकता को अपने जीवन से जोड़ता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Fair play",
-            "detail": "Follow the same rules even when losing."
+            "detail": "Follow the same rules even when losing.",
+            "picture": "sport"
           },
           "pictures": [
             "shuttle",
             "fair-play",
             "sport"
-          ]
+          ],
+          "visualExample": "Follow the same rules even when losing."
         },
         {
           "title": "Character motivation",
@@ -7262,15 +7264,16 @@
           "narration": "प्रभात के व्यवहार को समझने के लिए उसके लक्ष्य को देखो। वह जीत चाहता है। सूर्य खेल का आनंद चाहता है। जब हम किसी किरदार की हरकत और उसके कारण को साथ पढ़ते हैं तो मोटिवेशन समझ आता है। किसी को सिर्फ अच्छा या बुरा कहना पूरी कहानी नहीं बताता। यदि किसी किरदार का उद्देश्य जीत है, तो हर फैसला उसी लक्ष्य से प्रभावित हो सकता है। लेकिन उसके इरादे और उसके काम को अलग अलग देखना चाहिए। क्या वह परिणाम के लिए गलत व्यवहार चुनता है?",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Character motivation",
-            "detail": "Motivation explains why a character acts."
+            "detail": "Motivation explains why a character acts.",
+            "picture": "sport"
           },
           "pictures": [
             "fair-play",
             "sport",
             "court"
-          ]
+          ],
+          "visualExample": "Motivation explains why a character acts."
         },
         {
           "title": "Cause and effect",
@@ -7280,15 +7283,16 @@
           "narration": "अगर कोई खिलाड़ी बेईमानी करता है तो उसके साथी फिर उसके साथ खेलना पसंद नहीं करेंगे। यह कॉज और इफेक्ट का उदाहरण है। कारण है गलत फैसला। असर है भरोसे का कम होना। कहानी में भी किसी फैसले के बाद क्या बदलता है, इस पर ध्यान दो। मान लो एक खिलाड़ी सच बताता है और एक पॉइंट खो देता है। तुरंत असर स्कोर पर होगा लेकिन आगे साथी उसे भरोसेमंद मान सकते हैं। कहानी का कारण और असर इसी तरह एक से ज्यादा स्तर पर देखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Cause and effect",
-            "detail": "Actions affect trust and learning."
+            "detail": "Actions affect trust and learning.",
+            "picture": "sport"
           },
           "pictures": [
             "sport",
             "court",
             "shuttle"
-          ]
+          ],
+          "visualExample": "Actions affect trust and learning."
         },
         {
           "title": "A new attitude",
@@ -7298,15 +7302,16 @@
           "narration": "चेंज ऑफ हार्ट का मतलब दिल का सचमुच बदलना नहीं है। यहां सोच और व्यवहार बदलने की बात है। अगर पहले कोई हार से डरता था और फिर सीखने को अहम समझने लगे, तो उसका नजरिया बदला है। असली बदलाव अगले फैसले में दिखाई देता है। पहले और बाद का एक छोटा चार्ट बनाओ। पहले में जीत के प्रति प्रभात का नजरिया लिखो। बाद में सीखने और निष्पक्ष खेल से जुड़ी समझ लिखो। तुलना में फर्क स्पष्ट दिखना चाहिए।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "A new attitude",
-            "detail": "A change of heart means changed feelings and choices."
+            "detail": "A change of heart means changed feelings and choices.",
+            "picture": "sport"
           },
           "pictures": [
             "court",
             "shuttle",
             "fair-play"
-          ]
+          ],
+          "visualExample": "A change of heart means changed feelings and choices."
         },
         {
           "title": "Sportsmanship",
@@ -7316,15 +7321,16 @@
           "narration": "स्पोर्ट्समैनशिप में नियम, दूसरे खिलाड़ी का सम्मान और अपनी गलतियों को स्वीकार करना शामिल है। जीतने वाला हाथ मिला सकता है और हारने वाला अच्छे खेल की तारीफ कर सकता है। इससे मुकाबला कम नहीं होता। खेल का माहौल बेहतर होता है और दोनों खिलाड़ी सीखते हैं। अगर विपक्षी अच्छा शॉट खेले तो उसकी तारीफ करना अपने खेल को कम नहीं करता। हम विरोधी के कौशल का सम्मान कर सकते हैं। अगली बार खेलने की इच्छा भी इसी सम्मान से बनी रहती है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Sportsmanship",
-            "detail": "Respect opponents and accept results."
+            "detail": "Respect opponents and accept results.",
+            "picture": "sport"
           },
           "pictures": [
             "shuttle",
             "fair-play",
             "sport"
-          ]
+          ],
+          "visualExample": "Respect opponents and accept results."
         },
         {
           "title": "Growth mindset",
@@ -7334,15 +7340,16 @@
           "narration": "अगर सर्विस बार बार गलत जा रही है तो खुद को बेकार खिलाड़ी मत कहो। सोचो कि किस चीज की प्रैक्टिस चाहिए। अगले मैच के लिए छोटा सा लक्ष्य बनाओ। स्कोर के अलावा सुधार पर नजर रखने से हार भी सीखने का मौका बन सकती है। नया कौशल सीखते समय अपनी पिछली कोशिश से तुलना करो। क्या आज की सर्विस कल से थोड़ी बेहतर थी? यह सुधार का छोटा प्रमाण है। दूसरे खिलाड़ी की जीत से तुम्हारा सीखना बंद नहीं होता।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Growth mindset",
-            "detail": "Use setbacks as feedback."
+            "detail": "Use setbacks as feedback.",
+            "picture": "sport"
           },
           "pictures": [
             "fair-play",
             "sport",
             "court"
-          ]
+          ],
+          "visualExample": "Use setbacks as feedback."
         },
         {
           "title": "Reading the title",
@@ -7352,15 +7359,16 @@
           "narration": "कहानी का टाइटल लिखते समय पहले उसका अर्थ बताओ। फिर प्रभात के पहले और बाद के व्यवहार की तुलना करो। जवाब में सूर्य के नजरिए का जिक्र भी कर सकते हो। आखिर में समझाओ कि बदलाव से खेल और दोस्ती दोनों के बारे में क्या सीख मिलती है। टाइटल के उत्तर को तीन हिस्सों में बांटो। शुरुआत में अर्थ, बीच में किरदार के व्यवहार का संकेत, और अंत में सीख। सिर्फ कहानी का नाम दोहराना व्याख्या नहीं है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Reading the title",
-            "detail": "Connect the title to the character's behaviour."
+            "detail": "Connect the title to the character's behaviour.",
+            "picture": "sport"
           },
           "pictures": [
             "sport",
             "court",
             "shuttle"
-          ]
+          ],
+          "visualExample": "Connect the title to the character's behaviour."
         },
         {
           "title": "A fair match",
@@ -7370,15 +7378,16 @@
           "narration": "सोचो स्कूल में दो टीमों का मैच चल रहा है। एक खिलाड़ी की गेंद लाइन के बाहर जाती है, लेकिन रेफरी ने नहीं देखा। उसके पास दो रास्ते हैं। वह चुप रहकर पॉइंट ले सकता है या खुद सही बात बता सकता है। अगर वह सच बताता है तो एक पॉइंट कम हो सकता है, लेकिन मैच निष्पक्ष रहता है। अगर वह गलती छुपाता है तो दूसरे खिलाड़ी को गलत नुकसान होता है। अब अपने शब्दों में बताओ कि इस स्थिति में स्पोर्ट्समैनशिप कौन सी है। एक जवाब हो सकता है कि सही फैसला स्कोर से ज्यादा महत्वपूर्ण है। यह कहानी के मुख्य विचार को वास्तविक खेल से जोड़ता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "A fair match",
-            "detail": "Make an honest decision even when nobody notices."
+            "detail": "Make an honest decision even when nobody notices.",
+            "picture": "sport"
           },
           "pictures": [
             "court",
             "shuttle",
             "fair-play"
-          ]
+          ],
+          "visualExample": "Make an honest decision even when nobody notices."
         },
         {
           "title": "Practice 1",
@@ -7388,9 +7397,9 @@
           "narration": "नियम सबके लिए समान हों तो हर खिलाड़ी को सही मौका मिलता है। बेईमानी से स्कोर जीतने पर भी भरोसा खो सकता है। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Practice 1",
-            "detail": "It protects trust and gives each player an equal chance."
+            "detail": "It protects trust and gives each player an equal chance.",
+            "picture": "sport"
           },
           "pictures": [
             "court",
@@ -7406,7 +7415,8 @@
           "quiz": {
             "question": "Why is fair play important?",
             "answer": "It protects trust and gives each player an equal chance."
-          }
+          },
+          "visualExample": "It protects trust and gives each player an equal chance."
         },
         {
           "title": "Practice 2",
@@ -7416,9 +7426,9 @@
           "narration": "इसका मतलब सोच और व्यवहार में असली बदलाव है। सिर्फ बोलना काफी नहीं, अगली हरकत से बदलाव दिखना चाहिए। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Practice 2",
-            "detail": "A meaningful change in attitude and behaviour."
+            "detail": "A meaningful change in attitude and behaviour.",
+            "picture": "sport"
           },
           "pictures": [
             "shuttle",
@@ -7434,7 +7444,8 @@
           "quiz": {
             "question": "What is a change of heart?",
             "answer": "A meaningful change in attitude and behaviour."
-          }
+          },
+          "visualExample": "A meaningful change in attitude and behaviour."
         },
         {
           "title": "Practice 3",
@@ -7444,9 +7455,9 @@
           "narration": "प्रभात परिणाम पर ज्यादा ध्यान देता है। सूर्य खेल की खुशी को समझता है। तुलना में दोनों किरदारों का नजरिया बताना जरूरी है। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Practice 3",
-            "detail": "Prabhat focuses on winning; Surya values enjoyment and fair play."
+            "detail": "Prabhat focuses on winning; Surya values enjoyment and fair play.",
+            "picture": "sport"
           },
           "pictures": [
             "fair-play",
@@ -7462,7 +7473,8 @@
           "quiz": {
             "question": "Compare Prabhat and Surya.",
             "answer": "Prabhat focuses on winning; Surya values enjoyment and fair play."
-          }
+          },
+          "visualExample": "Prabhat focuses on winning; Surya values enjoyment and fair play."
         },
         {
           "title": "Recap and revision",
@@ -7472,15 +7484,16 @@
           "narration": "आज हमने प्रभात और सूर्य की अलग सोच की तुलना की। मोटिवेशन, ईमानदारी, फेयर प्ले और स्पोर्ट्समैनशिप के अर्थ समझे। कोई खिलाड़ी हार से सीखकर अगली बार सुधार कर सकता है। टाइटल हमें सोच और व्यवहार में बदलाव का संकेत देता है। अब स्क्रीन के मुख्य बिंदुओं को देखकर अपनी नोटबुक में तीन जरूरी शब्द और उनके अर्थ लिखो। फिर आज के पाठ से एक ऐसा विचार चुनो जिसे तुम किसी दोस्त को समझा सकते हो। बिना वीडियो देखे दो वाक्य बोलकर अपनी समझ जांचो। अगर किसी शब्द का अर्थ साफ नहीं है तो नोट्स खोलकर उसे फिर पढ़ो। पाठ के अभ्यास सवाल अपने शब्दों में हल करो। मूल पाठ को साथ में पढ़ना मत भूलना।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "sport",
             "main": "Recap and revision",
-            "detail": "Recall the key ideas and complete the practice."
+            "detail": "Recall the key ideas and complete the practice.",
+            "picture": "sport"
           },
           "pictures": [
             "court",
             "shuttle",
             "fair-play"
-          ]
+          ],
+          "visualExample": "Recall the key ideas and complete the practice."
         }
       ],
       "study": {
@@ -11465,7 +11478,7 @@
   },
   {
     "id": "class6-English-Verbs and tenses",
-    "key": "g06-auto-eng-14",
+    "key": "g06-ah-v2-eng-23",
     "grade": 6,
     "subject": "English",
     "chapter": "Verbs and tenses",
@@ -11482,9 +11495,9 @@
           "narration": "रन, रीड और राइट एक्शन वर्ब हैं। नो, लाइक और बी अक्सर किसी स्थिति या भाव को बताते हैं। जैसे आई लाइक म्यूजिक में लाइक किसी पसंद को बताता है। वर्ब को केवल शारीरिक हरकत समझना गलत है। वाक्य का मुख्य काम या स्थिति पहचानो। अब स्क्रीन पर दिए छोटे उदाहरण को ध्यान से पढ़ो। पहले अपना अनुमान बनाओ कि उसमें कौन सी बात समझाई जा रही है। फिर अभी बताए हुए नियम से उसे मिलाओ। इस तुलना से परिभाषा का वास्तविक उपयोग समझ आता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "clock",
             "main": "Action and state verbs",
-            "detail": "Verbs express actions or states."
+            "detail": "Verbs express actions or states.",
+            "picture": "clock"
           },
           "pictures": [
             "timeline",
@@ -11501,9 +11514,9 @@
           "narration": "आई रीड एवरी डे का मतलब मैं रोज पढ़ता हूं। शी रीड्स एवरी डे में रीड्स पर ध्यान दो। ही, शी और इट के साथ सामान्य प्रेजेंट में अक्सर वर्ब में एस या ई एस जुड़ता है। दे रीड में एस नहीं लगता। अपने नोटबुक में दो अलग उदाहरण लिखकर उनके बीच का फर्क बताओ। सिर्फ शब्द की पहचान नहीं, उसकी वजह भी लिखने की कोशिश करो। यदि उदाहरण बदल जाए तो जांचो कि वही नियम उस नए वाक्य में सही बैठता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "clock",
             "main": "Simple present",
-            "detail": "Use simple present for regular habits and general facts."
+            "detail": "Use simple present for regular habits and general facts.",
+            "picture": "clock"
           },
           "pictures": [
             "clock",
@@ -11520,9 +11533,9 @@
           "narration": "वी प्लेड येस्टरडे में काम बीते समय में हुआ। प्ले से प्लेड बना। कई वर्ब में ई डी लगती है, लेकिन सभी में नहीं। गो का पास्ट वेंट और ईट का पास्ट एट है। ऐसे रूप अलग से सीखने पड़ते हैं। एक मिनट के लिए सोचो कि तुम्हें यह बात किसी छोटे विद्यार्थी को समझानी है। लंबी परिभाषा की जगह सरल उदाहरण चुनो और बताओ कि कौन सी बात उसे सही बनाती है। अपने उदाहरण को स्क्रीन के उदाहरण से मिलाकर देखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "clock",
             "main": "Simple past",
-            "detail": "Use the simple past for completed past events."
+            "detail": "Use the simple past for completed past events.",
+            "picture": "clock"
           },
           "pictures": [
             "grammar-cards",
@@ -11539,9 +11552,9 @@
           "narration": "आई विल रीड टुमॉरो। विल के बाद वर्ब का बेस फॉर्म रीड है। शी विल रीड में भी रीड्स नहीं आएगा। भविष्य बताने के और तरीके भी हैं। इस लेसन में विल वाले आसान पैटर्न का अभ्यास कर रहे हैं। इस उदाहरण को पढ़ते हुए पहले पूरे वाक्य का अर्थ समझो। फिर जरूरी शब्दों या हिस्सों पर ध्यान दो। कोई छोटा बदलाव करने पर अर्थ या व्याकरण बदलता है या नहीं, यह जांचने से तुम्हारी समझ और मजबूत होगी।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "clock",
             "main": "Future",
-            "detail": "Will + base verb can express a future action."
+            "detail": "Will + base verb can express a future action.",
+            "picture": "clock"
           },
           "pictures": [
             "timeline",
@@ -11558,9 +11571,9 @@
           "narration": "आई ऐम रीडिंग, शी इज रीडिंग, दे आर रीडिंग। तीनों वाक्यों में काम अभी चल रहा है। सही हेल्पिंग वर्ब सब्जेक्ट से तय होती है। रीडिंग के साथ आई के लिए ऐम, शी के लिए इज और दे के लिए आर आएगा। अब अपने आसपास से मिलता हुआ एक नया वाक्य या स्थिति सोचो। उसे पहले बताए नियम से जांचो। किताब के उदाहरण को केवल याद कर लेने की बजाय अपने बनाए उदाहरण के साथ प्रयोग करना अधिक उपयोगी होता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "clock",
             "main": "Present continuous",
-            "detail": "Am, is or are + -ing describes an action in progress."
+            "detail": "Am, is or are + -ing describes an action in progress.",
+            "picture": "clock"
           },
           "pictures": [
             "clock",
@@ -11577,9 +11590,9 @@
           "narration": "आई वॉज स्टडीइंग व्हेन द फोन रैंग। यहां पढ़ना कुछ समय से चल रहा था और फोन बजना एक घटना है। दे वर प्लेइंग में वर आया। एक ही वाक्य में अलग कामों का समय और रूप अलग हो सकता है। इस अवधारणा का उपयोग करते समय अक्सर दो विकल्प सही जैसे लग सकते हैं। पहले वाक्य का उद्देश्य और संदर्भ समझो। फिर सबसे उपयुक्त विकल्प चुनकर उसकी वजह बताओ। सही उत्तर के साथ स्पष्ट कारण रखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "clock",
             "main": "Past continuous",
-            "detail": "Was or were + -ing describes an action continuing in the past."
+            "detail": "Was or were + -ing describes an action continuing in the past.",
+            "picture": "clock"
           },
           "pictures": [
             "grammar-cards",
@@ -11596,9 +11609,9 @@
           "narration": "डिड यू गो सही है। डिड यू वेंट गलत है क्योंकि डिड पहले ही पास्ट दिखाता है। डज शी रीड में रीड्स की जरूरत नहीं। ही डज नॉट प्ले भी इसी नियम का उदाहरण है। हेल्पिंग वर्ब और मुख्य वर्ब दोनों देखो। स्क्रीन के उदाहरण को नोटबुक में लिखने के बाद उसमें एक छोटा बदलाव करके नया उदाहरण बनाओ। ध्यान दो कि नया उदाहरण पहले जैसा नियम दिखाता है या अलग अवधारणा। यदि गलती आए तो मूल नियम दोबारा पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "clock",
             "main": "Questions and negatives",
-            "detail": "After do, does and did, use the base form."
+            "detail": "After do, does and did, use the base form.",
+            "picture": "clock"
           },
           "pictures": [
             "timeline",
@@ -11615,9 +11628,9 @@
           "narration": "टुडे, एवरी डे, येस्टरडे और टुमॉरो समय के संकेत हैं। लेकिन केवल एक शब्द देखकर टेंस तय मत करो। पूरे अर्थ को देखो। शी प्लेज एवरी डे और शी इज प्लेइंग नाउ में समय और वर्ब का रूप अलग है। अब आज की इस स्किल का एक छोटा चेक करो। बिना स्क्रीन देखे अपने शब्दों में नियम समझाने की कोशिश करो। फिर स्क्रीन पर वापस देखकर जांचो कि कोई जरूरी बात छूट गई है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "clock",
             "main": "Time clues and agreement",
-            "detail": "Use time clues and check the subject–verb pair."
+            "detail": "Use time clues and check the subject–verb pair.",
+            "picture": "clock"
           },
           "pictures": [
             "clock",
@@ -11634,9 +11647,9 @@
           "narration": "अपना एक दिन चार वाक्यों में सोचो। आई रीड एवरी मॉर्निंग, यह आदत है। आई रीड अ स्टोरी येस्टरडे, यहां रीड की स्पेलिंग वही है लेकिन पास्ट में उच्चारण रेड है। आई ऐम रीडिंग नाउ, काम जारी है। आई विल रीड टुमॉरो, भविष्य है। चारों में एक ही काम है लेकिन उसका समय और स्थिति बदलती है। अब प्ले वर्ब के साथ अपने चार वाक्य बनाओ। हर वाक्य में सही हेल्पिंग वर्ब और वर्ब फॉर्म का उपयोग करो। इससे टेंस याद करने के बजाय उनका अर्थ समझ आएगा।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "clock",
             "main": "One day, four tenses",
-            "detail": "Describe a habit, a completed action, a current action and a future plan."
+            "detail": "Describe a habit, a completed action, a current action and a future plan.",
+            "picture": "clock"
           },
           "pictures": [
             "timeline",
@@ -11653,9 +11666,9 @@
           "narration": "वॉक एक रेगुलर वर्ब है। पास्ट में वॉक्ड बनेगा। दे वॉक्ड होम सही जवाब है। अगर येस्टरडे जोड़ो तो बीते समय का संकेत और साफ हो जाता है। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "clock",
             "main": "Practice 1",
-            "detail": "They walked home."
+            "detail": "They walked home.",
+            "picture": "clock"
           },
           "pictures": [
             "timeline",
@@ -11671,7 +11684,8 @@
           "quiz": {
             "question": "Change to past: They walk home.",
             "answer": "They walked home."
-          }
+          },
+          "visualExample": "They walked home."
         },
         {
           "title": "Practice 2",
@@ -11681,9 +11695,9 @@
           "narration": "डिड पहले से पास्ट टेंस दिखाता है। इसलिए वेंट का बेस फॉर्म गो इस्तेमाल करेंगे। डिड शी गो सही है। वेंट बिना डिड के स्टेटमेंट में आ सकता है, शी वेंट होम। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "clock",
             "main": "Practice 2",
-            "detail": "Did she go?"
+            "detail": "Did she go?",
+            "picture": "clock"
           },
           "pictures": [
             "timeline",
@@ -11699,7 +11713,8 @@
           "quiz": {
             "question": "Correct: Did she went?",
             "answer": "Did she go?"
-          }
+          },
+          "visualExample": "Did she go?"
         },
         {
           "title": "Practice 3",
@@ -11709,9 +11724,9 @@
           "narration": "ही थर्ड पर्सन सिंगुलर है। सिंपल प्रेजेंट में प्लेज आता है। दे प्ले डेली में दे के साथ प्ले होगा। यह सब्जेक्ट वर्ब एग्रीमेंट है। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "clock",
             "main": "Practice 3",
-            "detail": "He plays daily."
+            "detail": "He plays daily.",
+            "picture": "clock"
           },
           "pictures": [
             "timeline",
@@ -11727,7 +11742,8 @@
           "quiz": {
             "question": "Choose: He play / plays daily.",
             "answer": "He plays daily."
-          }
+          },
+          "visualExample": "He plays daily."
         },
         {
           "title": "Practice 4",
@@ -11737,9 +11753,9 @@
           "narration": "आर के साथ स्टडीइंग आया है और काम चल रहा है। इसलिए प्रेजेंट कंटीन्यूअस है। वी स्टडी एवरी डे सामान्य आदत बताता, इसलिए सिंपल प्रेजेंट होता। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "clock",
             "main": "Practice 4",
-            "detail": "Present continuous."
+            "detail": "Present continuous.",
+            "picture": "clock"
           },
           "pictures": [
             "timeline",
@@ -11755,7 +11771,8 @@
           "quiz": {
             "question": "Identify: We are studying.",
             "answer": "Present continuous."
-          }
+          },
+          "visualExample": "Present continuous."
         },
         {
           "title": "Recap and revision",
@@ -11765,9 +11782,9 @@
           "narration": "अब पूरे लेसन का छोटा रिवीजन करो। स्क्रीन पर दिख रहे मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के लिए एक अपना उदाहरण बनाओ और बताओ कि वह उस नियम से कैसे जुड़ा है। आज के नोट्स में मुश्किल शब्दों के अर्थ भी लिखो। प्रैक्टिस सवाल हल करके अपने मुकाबले में खुद की समझ बढ़ाओ। यदि कोई जवाब गलत हुआ है तो सिर्फ सही उत्तर मत रटो, उसका कारण समझो। फिर अपने स्कूल की निर्धारित किताब से संबंधित अभ्यास पढ़कर उन्हें हल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "clock",
             "main": "Revision checklist",
-            "detail": "Recall • Apply • Check"
+            "detail": "Recall • Apply • Check",
+            "picture": "clock"
           },
           "pictures": [
             "timeline",
@@ -15917,7 +15934,7 @@
   },
   {
     "id": "nova-6-Science-Curiosity-Living Creatures: Exploring their Characteristics",
-    "key": "g06-auto-sci-09",
+    "key": "g06-ah-v2-sci-07",
     "grade": 6,
     "subject": "Science",
     "chapter": "Living Creatures: Exploring their Characteristics",
@@ -15934,9 +15951,9 @@
           "narration": "पौधे, जानवर और दूसरे जीव कई लाइफ प्रोसेस दिखाते हैं। वे ऊर्जा और सामग्री का उपयोग करते हैं, बढ़ सकते हैं और अपने पर्यावरण के प्रति प्रतिक्रिया दे सकते हैं। केवल एक फीचर देखकर जीवित और निर्जीव तय करना हमेशा सही नहीं होता। पूरी विशेषताओं को साथ देखना जरूरी है। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Characteristics of life",
-            "detail": "Living organisms show a set of life processes."
+            "detail": "Living organisms show a set of life processes.",
+            "picture": "life"
           },
           "pictures": [
             "life",
@@ -15953,9 +15970,9 @@
           "narration": "बीज से पौधे का विकसित होना ग्रोथ और डेवलपमेंट का उदाहरण है। किसी गुब्बारे में हवा भरने से उसका आकार बढ़ता है लेकिन वह जीवित नहीं हो जाता। दोनों में आकार बदल सकता है, पर कारण अलग है। जीवों में वृद्धि आंतरिक जीव प्रक्रियाओं से जुड़ी होती है। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Growth and development",
-            "detail": "Living organisms grow and develop through internal processes."
+            "detail": "Living organisms grow and develop through internal processes.",
+            "picture": "life"
           },
           "pictures": [
             "life-cycle",
@@ -15972,9 +15989,9 @@
           "narration": "जानवर स्थान बदल सकते हैं, लेकिन पौधे आम तौर पर एक ही जगह रहते हुए भी रोशनी या अन्य परिस्थितियों के प्रति प्रतिक्रिया दिखा सकते हैं। गति का मतलब केवल चलना नहीं है। हवा से उड़ता कागज गति करता है, पर वह जीवित नहीं है। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Movement and responses",
-            "detail": "Living organisms can respond to stimuli; some movement is not locomotion."
+            "detail": "Living organisms can respond to stimuli; some movement is not locomotion.",
+            "picture": "life"
           },
           "pictures": [
             "germination",
@@ -15991,9 +16008,9 @@
           "narration": "जीवों को अपने शरीर के काम के लिए सामग्री और ऊर्जा की आवश्यकता होती है। हरे पौधे रोशनी की मदद से भोजन बनाने की प्रक्रिया कर सकते हैं। जीव कोशिकाओं में ऊर्जा उपयोग से जुड़ी रेस्पिरेशन प्रक्रिया करते हैं। सांस लेना और कोशिकीय रेस्पिरेशन बिल्कुल एक ही प्रक्रिया नहीं हैं। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Nutrition and respiration",
-            "detail": "Organisms obtain and use materials and energy."
+            "detail": "Organisms obtain and use materials and energy.",
+            "picture": "life"
           },
           "pictures": [
             "life",
@@ -16010,9 +16027,9 @@
           "narration": "जीवित शरीर की प्रक्रियाओं से कुछ अपशिष्ट पदार्थ बनते हैं। एक्सक्रीशन उन्हें हटाने या प्रबंधित करने से जुड़ी प्रक्रिया है। अलग जीवों में अलग तरीके हो सकते हैं। इसे केवल ठोस खाना बाहर निकालने की प्रक्रिया समझना पूरी तरह सही नहीं है। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Excretion and waste",
-            "detail": "Organisms manage waste products from their life processes."
+            "detail": "Organisms manage waste products from their life processes.",
+            "picture": "life"
           },
           "pictures": [
             "life-cycle",
@@ -16029,9 +16046,9 @@
           "narration": "जीवों की आबादी में नए जीवों के बनने की प्रक्रिया रिप्रोडक्शन है। हर व्यक्तिगत जीव का रिप्रोड्यूस करना जरूरी नहीं है ताकि उसे जीवित माना जाए। जीवन चक्र में अलग चरण हो सकते हैं। पौधे में बीज, अंकुर और परिपक्व पौधे के चरण उदाहरण हैं। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Reproduction and life cycles",
-            "detail": "Reproduction continues populations; individuals may not reproduce."
+            "detail": "Reproduction continues populations; individuals may not reproduce.",
+            "picture": "life"
           },
           "pictures": [
             "germination",
@@ -16048,9 +16065,9 @@
           "narration": "बीज के जर्मिनेशन में पानी, उपयुक्त तापमान और आम तौर पर हवा से ऑक्सीजन की जरूरत होती है। हर किस्म की जरूरत बिल्कुल समान नहीं होती। बीज तुरंत नहीं उगे तो वह जरूरी नहीं कि निर्जीव हो। कई बीज उचित स्थितियों तक डॉर्मेंट रह सकते हैं। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Germination",
-            "detail": "Seeds need suitable conditions to germinate."
+            "detail": "Seeds need suitable conditions to germinate.",
+            "picture": "life"
           },
           "pictures": [
             "life",
@@ -16067,9 +16084,9 @@
           "narration": "पौधों को देखने के लिए उन्हें उखाड़ना जरूरी नहीं है। अंकुर की ऊंचाई चित्र या सुरक्षित निरीक्षण से नोट कर सकते हैं। जानवरों और कीड़ों को पकड़ने से बचो। जीव विज्ञान में अवलोकन के साथ जीव की सुरक्षा और उसके पर्यावरण का सम्मान भी महत्वपूर्ण है। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Observe life responsibly",
-            "detail": "Use comparisons without harming organisms."
+            "detail": "Use comparisons without harming organisms.",
+            "picture": "life"
           },
           "pictures": [
             "life-cycle",
@@ -16086,9 +16103,9 @@
           "narration": "सोचो एक बीज, एक खिलौना कार और हवा से हिलता पत्ता। खिलौना कार बैटरी से चल सकती है लेकिन जीवित शरीर की प्रक्रियाएं नहीं दिखाती। बीज बाहर से शांत दिख सकता है और फिर उचित परिस्थितियों में अंकुर विकसित कर सकता है। पेड़ पर लगा पत्ता जीवित पौधे का हिस्सा है और हवा में हिल सकता है। केवल गति या आकार देखकर निष्कर्ष नहीं बनाना चाहिए। तुलना में आंतरिक वृद्धि, ऊर्जा उपयोग, पर्यावरण की प्रतिक्रिया और जीवन चक्र जैसे विचार साथ देखो। यह एक कॉन्सेप्ट तुलना है, किसी जीव को नुकसान पहुंचाने वाला प्रयोग नहीं है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Living or nonliving?",
-            "detail": "Compare life processes rather than one visible feature."
+            "detail": "Compare life processes rather than one visible feature.",
+            "picture": "life"
           },
           "pictures": [
             "life",
@@ -16105,9 +16122,9 @@
           "narration": "नहीं। हवा कागज को भी हिला सकती है। कई लाइफ प्रोसेस एक साथ देखकर जीवित चीजों की पहचान बेहतर होती है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Practice 1",
-            "detail": "No; wind can move nonliving objects."
+            "detail": "No; wind can move nonliving objects.",
+            "picture": "life"
           },
           "pictures": [
             "life",
@@ -16123,7 +16140,8 @@
           "quiz": {
             "question": "Does movement alone prove that something is alive?",
             "answer": "No; wind can move nonliving objects."
-          }
+          },
+          "visualExample": "No; wind can move nonliving objects."
         },
         {
           "title": "Practice 2",
@@ -16133,9 +16151,9 @@
           "narration": "उचित परिस्थितियों में बीज से अंकुर विकसित होने की शुरुआत। पौधे की वृद्धि के शुरुआती चरणों में यह महत्वपूर्ण है। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Practice 2",
-            "detail": "The beginning of seed growth into a seedling under suitable conditions."
+            "detail": "The beginning of seed growth into a seedling under suitable conditions.",
+            "picture": "life"
           },
           "pictures": [
             "life",
@@ -16151,7 +16169,8 @@
           "quiz": {
             "question": "What is germination?",
             "answer": "The beginning of seed growth into a seedling under suitable conditions."
-          }
+          },
+          "visualExample": "The beginning of seed growth into a seedling under suitable conditions."
         },
         {
           "title": "Practice 3",
@@ -16161,9 +16180,9 @@
           "narration": "नहीं। हर व्यक्ति रिप्रोड्यूस नहीं करता। फिर भी उसमें अन्य लाइफ प्रोसेस हो सकते हैं। आबादी के स्तर पर रिप्रोडक्शन महत्वपूर्ण है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Practice 3",
-            "detail": "No; reproduction is a population-level life characteristic."
+            "detail": "No; reproduction is a population-level life characteristic.",
+            "picture": "life"
           },
           "pictures": [
             "life",
@@ -16179,7 +16198,8 @@
           "quiz": {
             "question": "Must every individual reproduce to be considered alive?",
             "answer": "No; reproduction is a population-level life characteristic."
-          }
+          },
+          "visualExample": "No; reproduction is a population-level life characteristic."
         },
         {
           "title": "Practice 4",
@@ -16189,9 +16209,9 @@
           "narration": "हां। रोशनी जैसी परिस्थितियों के प्रति पौधों की प्रतिक्रियाएं हो सकती हैं। स्थान बदलना ही प्रतिक्रिया का एकमात्र तरीका नहीं है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Practice 4",
-            "detail": "Yes, plants can respond to stimuli such as light."
+            "detail": "Yes, plants can respond to stimuli such as light.",
+            "picture": "life"
           },
           "pictures": [
             "life",
@@ -16207,7 +16227,8 @@
           "quiz": {
             "question": "Can plants respond to their surroundings?",
             "answer": "Yes, plants can respond to stimuli such as light."
-          }
+          },
+          "visualExample": "Yes, plants can respond to stimuli such as light."
         },
         {
           "title": "Recap and revision",
@@ -16217,9 +16238,9 @@
           "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "life",
             "main": "Revision checklist",
-            "detail": "Recall • Explain • Check"
+            "detail": "Recall • Explain • Check",
+            "picture": "life"
           },
           "pictures": [
             "life",
@@ -29198,12 +29219,12 @@
   },
   {
     "id": "class6-Mathematics-Number Play",
-    "key": "g06-auto-math-03",
+    "key": "g06-ah-v2-math-03",
     "grade": 6,
     "subject": "Mathematics",
     "chapter": "Number Play",
     "topic": "Number Play",
-    "targetSeconds": 420,
+    "targetSeconds": 660,
     "story": {
       "title": "Number Play",
       "scenes": [
@@ -29227,6 +29248,46 @@
           "visualExample": "3,507 = 3000 + 500 + 7"
         },
         {
+          "title": "Worked example 1A",
+          "points": [
+            "4207 expanded form",
+            "4000 + 200 + 00 + 7"
+          ],
+          "narration": "अंकों की जगह देखो। हजार वाले अंक का मूल्य उसके अंक का एक हजार गुना है। सेकंड डिजिट सैकड़ों की जगह पर है। तीसरा दहाई और चौथा इकाई में है। हर स्थान का मूल्य अलग लिखकर जोड़ो। इस तरह बड़ी संख्या का एक्सपैंडेड फॉर्म बनता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "place",
+            "main": "4207 expanded form",
+            "detail": "4000 + 200 + 00 + 7"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4207 expanded form → 4000 + 200 + 00 + 7"
+        },
+        {
+          "title": "Worked example 1B",
+          "points": [
+            "5317 expanded form",
+            "5000 + 300 + 10 + 7"
+          ],
+          "narration": "अंकों की जगह देखो। हजार वाले अंक का मूल्य उसके अंक का एक हजार गुना है। सेकंड डिजिट सैकड़ों की जगह पर है। तीसरा दहाई और चौथा इकाई में है। हर स्थान का मूल्य अलग लिखकर जोड़ो। इस तरह बड़ी संख्या का एक्सपैंडेड फॉर्म बनता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "place",
+            "main": "5317 expanded form",
+            "detail": "5000 + 300 + 10 + 7"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "5317 expanded form → 5000 + 300 + 10 + 7"
+        },
+        {
           "title": "Rearranging digits",
           "points": [
             "Digits 4, 0, 8, 2: 8420"
@@ -29244,6 +29305,46 @@
             "pencil"
           ],
           "visualExample": "Digits 4, 0, 8, 2: 8420"
+        },
+        {
+          "title": "Worked example 2A",
+          "points": [
+            "Largest using 0, 2, 5, 9",
+            "9520"
+          ],
+          "narration": "सबसे बड़ी संख्या बनाने के लिए सबसे बड़ा अंक हजार की जगह पर रखो। उसके बाद बाकी अंक घटते क्रम में रखो। शून्य सबसे आखिर में आएगा। छोटी संख्या में शून्य पहले नहीं आ सकता। दोनों नियमों से अंक वही रहते हैं लेकिन उनका प्लेस वैल्यू बदलता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "place",
+            "main": "Largest using 0, 2, 5, 9",
+            "detail": "9520"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Largest using 0, 2, 5, 9 → 9520"
+        },
+        {
+          "title": "Worked example 2B",
+          "points": [
+            "Largest using 0, 3, 6, 9",
+            "9630"
+          ],
+          "narration": "सबसे बड़ी संख्या बनाने के लिए सबसे बड़ा अंक हजार की जगह पर रखो। उसके बाद बाकी अंक घटते क्रम में रखो। शून्य सबसे आखिर में आएगा। छोटी संख्या में शून्य पहले नहीं आ सकता। दोनों नियमों से अंक वही रहते हैं लेकिन उनका प्लेस वैल्यू बदलता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "place",
+            "main": "Largest using 0, 3, 6, 9",
+            "detail": "9630"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Largest using 0, 3, 6, 9 → 9630"
         },
         {
           "title": "Palindromes",
@@ -29265,6 +29366,46 @@
           "visualExample": "121, 1331, 2002"
         },
         {
+          "title": "Worked example 3A",
+          "points": [
+            "1221 palindrome?",
+            "Yes"
+          ],
+          "narration": "संख्या को बाएं से दाएं पढ़ो और अब दाएं से बाएं पढ़ो। दोनों क्रम एक जैसे हैं। इसलिए यह पैलिंड्रोम है। उदाहरण के लिए यदि बीच के अंकों में से सिर्फ एक बदल दो तो बराबरी टूट सकती है। पैलिंड्रोम जांचने के लिए पहले और आखिरी अंक को मिलाना शुरू करो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "place",
+            "main": "1221 palindrome?",
+            "detail": "Yes"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1221 palindrome? → Yes"
+        },
+        {
+          "title": "Worked example 3B",
+          "points": [
+            "1331 palindrome?",
+            "Yes"
+          ],
+          "narration": "संख्या को बाएं से दाएं पढ़ो और अब दाएं से बाएं पढ़ो। दोनों क्रम एक जैसे हैं। इसलिए यह पैलिंड्रोम है। उदाहरण के लिए यदि बीच के अंकों में से सिर्फ एक बदल दो तो बराबरी टूट सकती है। पैलिंड्रोम जांचने के लिए पहले और आखिरी अंक को मिलाना शुरू करो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "place",
+            "main": "1331 palindrome?",
+            "detail": "Yes"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1331 palindrome? → Yes"
+        },
+        {
           "title": "Digit sum",
           "points": [
             "582 → 5 + 8 + 2 = 15"
@@ -29282,6 +29423,46 @@
             "pencil"
           ],
           "visualExample": "582 → 5 + 8 + 2 = 15"
+        },
+        {
+          "title": "Worked example 4A",
+          "points": [
+            "256 digit sum",
+            "13"
+          ],
+          "narration": "डिजिट सम में पूरी संख्या का प्लेस वैल्यू इस्तेमाल नहीं करते। सिर्फ हर अंक जोड़ते हैं। दो और पाँच और छह का जोड़ तेरह है। इस योग को फिर से गिनकर जांचो। कई डिविजिबिलिटी नियमों में डिजिट सम काम आता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "place",
+            "main": "256 digit sum",
+            "detail": "13"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "256 digit sum → 13"
+        },
+        {
+          "title": "Worked example 4B",
+          "points": [
+            "355 digit sum",
+            "13"
+          ],
+          "narration": "डिजिट सम में पूरी संख्या का प्लेस वैल्यू इस्तेमाल नहीं करते। सिर्फ हर अंक जोड़ते हैं। तीन और पाँच और पाँच का जोड़ तेरह है। इस योग को फिर से गिनकर जांचो। कई डिविजिबिलिटी नियमों में डिजिट सम काम आता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "place",
+            "main": "355 digit sum",
+            "detail": "13"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "355 digit sum → 13"
         },
         {
           "title": "Estimation",
@@ -29303,6 +29484,46 @@
           "visualExample": "398 + 203 ≈ 400 + 200 = 600"
         },
         {
+          "title": "Worked example 5A",
+          "points": [
+            "Estimate 380 + 203",
+            "About 600"
+          ],
+          "narration": "पहली संख्या चार सौ के करीब है और दूसरी दो सौ के करीब। इसलिए अनुमान छह सौ है। राउंडिंग करने से जल्दी अंदाजा आता है। एक्सैक्ट आंसर थोड़ा अलग हो सकता है। यदि असली कुल अनुमान से बहुत दूर है तो कैलकुलेशन फिर जांचना चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "place",
+            "main": "Estimate 380 + 203",
+            "detail": "About 600"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Estimate 380 + 203 → About 600"
+        },
+        {
+          "title": "Worked example 5B",
+          "points": [
+            "Estimate 384 + 204",
+            "About 600"
+          ],
+          "narration": "पहली संख्या चार सौ के करीब है और दूसरी दो सौ के करीब। इसलिए अनुमान छह सौ है। राउंडिंग करने से जल्दी अंदाजा आता है। एक्सैक्ट आंसर थोड़ा अलग हो सकता है। यदि असली कुल अनुमान से बहुत दूर है तो कैलकुलेशन फिर जांचना चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "place",
+            "main": "Estimate 384 + 204",
+            "detail": "About 600"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Estimate 384 + 204 → About 600"
+        },
+        {
           "title": "Number puzzle",
           "points": [
             "A 3-digit number: 2, 5, 7"
@@ -29320,6 +29541,46 @@
             "pencil"
           ],
           "visualExample": "A 3-digit number: 2, 5, 7"
+        },
+        {
+          "title": "Worked example 6A",
+          "points": [
+            "Smallest using 2, 4, 8",
+            "248"
+          ],
+          "narration": "तीन डिजिट में सैकड़ों वाला स्थान सबसे ज्यादा महत्वपूर्ण है। इसलिए सबसे छोटा अंक पहले, अगला छोटा अंक बीच में और बड़ा अंक अंत में आता है। हर अंक एक ही बार इस्तेमाल करो। अब उल्टा क्रम बनाकर देखो कि सबसे बड़ी संख्या कैसे मिलेगी।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "place",
+            "main": "Smallest using 2, 4, 8",
+            "detail": "248"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Smallest using 2, 4, 8 → 248"
+        },
+        {
+          "title": "Worked example 6B",
+          "points": [
+            "Smallest using 3, 5, 8",
+            "358"
+          ],
+          "narration": "तीन डिजिट में सैकड़ों वाला स्थान सबसे ज्यादा महत्वपूर्ण है। इसलिए सबसे छोटा अंक पहले, अगला छोटा अंक बीच में और बड़ा अंक अंत में आता है। हर अंक एक ही बार इस्तेमाल करो। अब उल्टा क्रम बनाकर देखो कि सबसे बड़ी संख्या कैसे मिलेगी।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "place",
+            "main": "Smallest using 3, 5, 8",
+            "detail": "358"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Smallest using 3, 5, 8 → 358"
         },
         {
           "title": "Practice 1",
@@ -29470,6 +29731,162 @@
             "answer": "About 500",
             "answerHindi": "दो सौ और तीन सौ का जोड़ पाँच सौ।"
           }
+        },
+        {
+          "title": "Challenge 1",
+          "points": [
+            "6427 expanded form",
+            "6000 + 400 + 20 + 7"
+          ],
+          "narration": "अंकों की जगह देखो। हजार वाले अंक का मूल्य उसके अंक का एक हजार गुना है। सेकंड डिजिट सैकड़ों की जगह पर है। तीसरा दहाई और चौथा इकाई में है। हर स्थान का मूल्य अलग लिखकर जोड़ो। इस तरह बड़ी संख्या का एक्सपैंडेड फॉर्म बनता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "place",
+            "main": "6427 expanded form",
+            "detail": "6000 + 400 + 20 + 7"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "6427 expanded form → 6000 + 400 + 20 + 7",
+          "exercise": {
+            "prompt": "6427 expanded form",
+            "answer": "6000 + 400 + 20 + 7",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "अंकों की जगह देखो। हजार वाले अंक का मूल्य उसके अंक का एक हजार गुना है। सेकंड डिजिट सैकड़ों की जगह पर है। तीसरा दहाई और चौथा इकाई में है। हर स्थान का मूल्य अलग लिखकर जोड़ो। इस तरह बड़ी संख्या का एक्सपैंडेड फॉर्म बनता है।"
+          }
+        },
+        {
+          "title": "Challenge 2",
+          "points": [
+            "Largest using 0, 4, 7, 9",
+            "9740"
+          ],
+          "narration": "सबसे बड़ी संख्या बनाने के लिए सबसे बड़ा अंक हजार की जगह पर रखो। उसके बाद बाकी अंक घटते क्रम में रखो। शून्य सबसे आखिर में आएगा। छोटी संख्या में शून्य पहले नहीं आ सकता। दोनों नियमों से अंक वही रहते हैं लेकिन उनका प्लेस वैल्यू बदलता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "place",
+            "main": "Largest using 0, 4, 7, 9",
+            "detail": "9740"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Largest using 0, 4, 7, 9 → 9740",
+          "exercise": {
+            "prompt": "Largest using 0, 4, 7, 9",
+            "answer": "9740",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "सबसे बड़ी संख्या बनाने के लिए सबसे बड़ा अंक हजार की जगह पर रखो। उसके बाद बाकी अंक घटते क्रम में रखो। शून्य सबसे आखिर में आएगा। छोटी संख्या में शून्य पहले नहीं आ सकता। दोनों नियमों से अंक वही रहते हैं लेकिन उनका प्लेस वैल्यू बदलता है।"
+          }
+        },
+        {
+          "title": "Challenge 3",
+          "points": [
+            "1441 palindrome?",
+            "Yes"
+          ],
+          "narration": "संख्या को बाएं से दाएं पढ़ो और अब दाएं से बाएं पढ़ो। दोनों क्रम एक जैसे हैं। इसलिए यह पैलिंड्रोम है। उदाहरण के लिए यदि बीच के अंकों में से सिर्फ एक बदल दो तो बराबरी टूट सकती है। पैलिंड्रोम जांचने के लिए पहले और आखिरी अंक को मिलाना शुरू करो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "place",
+            "main": "1441 palindrome?",
+            "detail": "Yes"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1441 palindrome? → Yes",
+          "exercise": {
+            "prompt": "1441 palindrome?",
+            "answer": "Yes",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "संख्या को बाएं से दाएं पढ़ो और अब दाएं से बाएं पढ़ो। दोनों क्रम एक जैसे हैं। इसलिए यह पैलिंड्रोम है। उदाहरण के लिए यदि बीच के अंकों में से सिर्फ एक बदल दो तो बराबरी टूट सकती है। पैलिंड्रोम जांचने के लिए पहले और आखिरी अंक को मिलाना शुरू करो।"
+          }
+        },
+        {
+          "title": "Challenge 4",
+          "points": [
+            "454 digit sum",
+            "13"
+          ],
+          "narration": "डिजिट सम में पूरी संख्या का प्लेस वैल्यू इस्तेमाल नहीं करते। सिर्फ हर अंक जोड़ते हैं। चार और पाँच और चार का जोड़ तेरह है। इस योग को फिर से गिनकर जांचो। कई डिविजिबिलिटी नियमों में डिजिट सम काम आता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "place",
+            "main": "454 digit sum",
+            "detail": "13"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "454 digit sum → 13",
+          "exercise": {
+            "prompt": "454 digit sum",
+            "answer": "13",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "डिजिट सम में पूरी संख्या का प्लेस वैल्यू इस्तेमाल नहीं करते। सिर्फ हर अंक जोड़ते हैं। चार और पाँच और चार का जोड़ तेरह है। इस योग को फिर से गिनकर जांचो। कई डिविजिबिलिटी नियमों में डिजिट सम काम आता है।"
+          }
+        },
+        {
+          "title": "Challenge 5",
+          "points": [
+            "Estimate 388 + 205",
+            "About 600"
+          ],
+          "narration": "पहली संख्या चार सौ के करीब है और दूसरी दो सौ के करीब। इसलिए अनुमान छह सौ है। राउंडिंग करने से जल्दी अंदाजा आता है। एक्सैक्ट आंसर थोड़ा अलग हो सकता है। यदि असली कुल अनुमान से बहुत दूर है तो कैलकुलेशन फिर जांचना चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "place",
+            "main": "Estimate 388 + 205",
+            "detail": "About 600"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Estimate 388 + 205 → About 600",
+          "exercise": {
+            "prompt": "Estimate 388 + 205",
+            "answer": "About 600",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "पहली संख्या चार सौ के करीब है और दूसरी दो सौ के करीब। इसलिए अनुमान छह सौ है। राउंडिंग करने से जल्दी अंदाजा आता है। एक्सैक्ट आंसर थोड़ा अलग हो सकता है। यदि असली कुल अनुमान से बहुत दूर है तो कैलकुलेशन फिर जांचना चाहिए।"
+          }
+        },
+        {
+          "title": "Challenge 6",
+          "points": [
+            "Smallest using 4, 6, 8",
+            "468"
+          ],
+          "narration": "तीन डिजिट में सैकड़ों वाला स्थान सबसे ज्यादा महत्वपूर्ण है। इसलिए सबसे छोटा अंक पहले, अगला छोटा अंक बीच में और बड़ा अंक अंत में आता है। हर अंक एक ही बार इस्तेमाल करो। अब उल्टा क्रम बनाकर देखो कि सबसे बड़ी संख्या कैसे मिलेगी।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "place",
+            "main": "Smallest using 4, 6, 8",
+            "detail": "468"
+          },
+          "pictures": [
+            "place",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Smallest using 4, 6, 8 → 468",
+          "exercise": {
+            "prompt": "Smallest using 4, 6, 8",
+            "answer": "468",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "तीन डिजिट में सैकड़ों वाला स्थान सबसे ज्यादा महत्वपूर्ण है। इसलिए सबसे छोटा अंक पहले, अगला छोटा अंक बीच में और बड़ा अंक अंत में आता है। हर अंक एक ही बार इस्तेमाल करो। अब उल्टा क्रम बनाकर देखो कि सबसे बड़ी संख्या कैसे मिलेगी।"
+          }
         }
       ],
       "study": {
@@ -29498,6 +29915,30 @@
           {
             "title": "Number puzzle",
             "body": "A 3-digit number: 2, 5, 7\nमान लो तीन डिजिट दो, पाँच और सात हैं। इनसे अलग अलग तीन अंकों के नंबर बनाओ। सात सौ बावन सबसे बड़ा और दो सौ सत्तावन सबसे छोटा होगा। अब उनके अंतर का अंदाजा लगाकर असली घटाव करो।"
+          },
+          {
+            "title": "Worked example 1A",
+            "body": "4207 expanded form → 4000 + 200 + 00 + 7 का तरीका: अंकों की जगह देखो। हजार वाले अंक का मूल्य उसके अंक का एक हजार गुना है। सेकंड डिजिट सैकड़ों की जगह पर है। तीसरा दहाई और चौथा इकाई में है। हर स्थान का मूल्य अलग लिखकर जोड़ो। इस तरह बड़ी संख्या का एक्सपैंडेड फॉर्म बनता है।"
+          },
+          {
+            "title": "Worked example 2A",
+            "body": "Largest using 0, 2, 5, 9 → 9520 का तरीका: सबसे बड़ी संख्या बनाने के लिए सबसे बड़ा अंक हजार की जगह पर रखो। उसके बाद बाकी अंक घटते क्रम में रखो। शून्य सबसे आखिर में आएगा। छोटी संख्या में शून्य पहले नहीं आ सकता। दोनों नियमों से अंक वही रहते हैं लेकिन उनका प्लेस वैल्यू बदलता है।"
+          },
+          {
+            "title": "Worked example 3A",
+            "body": "1221 palindrome? → Yes का तरीका: संख्या को बाएं से दाएं पढ़ो और अब दाएं से बाएं पढ़ो। दोनों क्रम एक जैसे हैं। इसलिए यह पैलिंड्रोम है। उदाहरण के लिए यदि बीच के अंकों में से सिर्फ एक बदल दो तो बराबरी टूट सकती है। पैलिंड्रोम जांचने के लिए पहले और आखिरी अंक को मिलाना शुरू करो।"
+          },
+          {
+            "title": "Worked example 4A",
+            "body": "256 digit sum → 13 का तरीका: डिजिट सम में पूरी संख्या का प्लेस वैल्यू इस्तेमाल नहीं करते। सिर्फ हर अंक जोड़ते हैं। दो और पाँच और छह का जोड़ तेरह है। इस योग को फिर से गिनकर जांचो। कई डिविजिबिलिटी नियमों में डिजिट सम काम आता है।"
+          },
+          {
+            "title": "Worked example 5A",
+            "body": "Estimate 380 + 203 → About 600 का तरीका: पहली संख्या चार सौ के करीब है और दूसरी दो सौ के करीब। इसलिए अनुमान छह सौ है। राउंडिंग करने से जल्दी अंदाजा आता है। एक्सैक्ट आंसर थोड़ा अलग हो सकता है। यदि असली कुल अनुमान से बहुत दूर है तो कैलकुलेशन फिर जांचना चाहिए।"
+          },
+          {
+            "title": "Worked example 6A",
+            "body": "Smallest using 2, 4, 8 → 248 का तरीका: तीन डिजिट में सैकड़ों वाला स्थान सबसे ज्यादा महत्वपूर्ण है। इसलिए सबसे छोटा अंक पहले, अगला छोटा अंक बीच में और बड़ा अंक अंत में आता है। हर अंक एक ही बार इस्तेमाल करो। अब उल्टा क्रम बनाकर देखो कि सबसे बड़ी संख्या कैसे मिलेगी।"
           }
         ],
         "practice": [
@@ -29524,6 +29965,30 @@
           {
             "question": "Estimate 198 + 301.",
             "answer": "About 500 — दो सौ और तीन सौ का जोड़ पाँच सौ।"
+          },
+          {
+            "question": "6427 expanded form",
+            "answer": "6000 + 400 + 20 + 7"
+          },
+          {
+            "question": "Largest using 0, 4, 7, 9",
+            "answer": "9740"
+          },
+          {
+            "question": "1441 palindrome?",
+            "answer": "Yes"
+          },
+          {
+            "question": "454 digit sum",
+            "answer": "13"
+          },
+          {
+            "question": "Estimate 388 + 205",
+            "answer": "About 600"
+          },
+          {
+            "question": "Smallest using 4, 6, 8",
+            "answer": "468"
           }
         ]
       }
@@ -29864,12 +30329,12 @@
   },
   {
     "id": "class6-Mathematics-Symmetry",
-    "key": "g06-auto-math-15",
+    "key": "g06-ah-v2-math-15",
     "grade": 6,
     "subject": "Mathematics",
     "chapter": "Symmetry",
     "topic": "Symmetry",
-    "targetSeconds": 420,
+    "targetSeconds": 660,
     "story": {
       "title": "Symmetry",
       "scenes": [
@@ -29893,6 +30358,46 @@
           "visualExample": "Two halves match after folding"
         },
         {
+          "title": "Worked example 1A",
+          "points": [
+            "Square · mirror lines?",
+            "4"
+          ],
+          "narration": "एक लाइन ऐसी बनाओ जिसके दोनों तरफ आकृति की बिल्कुल समान मिरर इमेज हो। कागज मोड़ने पर दोनों हिस्से मिलने चाहिए। स्क्वेयर में दो बीच की और दो डायगनल लाइनें हैं। केवल बराबर एरिया पर्याप्त नहीं, आकार और स्थान भी मिलना चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "symmetry",
+            "main": "Square · mirror lines?",
+            "detail": "4"
+          },
+          "pictures": [
+            "symmetry",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Square · mirror lines? → 4"
+        },
+        {
+          "title": "Worked example 1B",
+          "points": [
+            "Rectangle (not square) · mirror lines?",
+            "2"
+          ],
+          "narration": "एक लाइन ऐसी बनाओ जिसके दोनों तरफ आकृति की बिल्कुल समान मिरर इमेज हो। कागज मोड़ने पर दोनों हिस्से मिलने चाहिए। रेक्टैंगल में बीच की दो लाइनें मिलती हैं, डायगनल सामान्य तौर पर नहीं। केवल बराबर एरिया पर्याप्त नहीं, आकार और स्थान भी मिलना चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "symmetry",
+            "main": "Rectangle (not square) · mirror lines?",
+            "detail": "2"
+          },
+          "pictures": [
+            "symmetry",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Rectangle (not square) · mirror lines? → 2"
+        },
+        {
           "title": "Lines of symmetry",
           "points": [
             "Square: four lines"
@@ -29910,6 +30415,46 @@
             "pencil"
           ],
           "visualExample": "Square: four lines"
+        },
+        {
+          "title": "Worked example 2A",
+          "points": [
+            "Square · mirror lines?",
+            "4"
+          ],
+          "narration": "एक लाइन ऐसी बनाओ जिसके दोनों तरफ आकृति की बिल्कुल समान मिरर इमेज हो। कागज मोड़ने पर दोनों हिस्से मिलने चाहिए। स्क्वेयर में दो बीच की और दो डायगनल लाइनें हैं। केवल बराबर एरिया पर्याप्त नहीं, आकार और स्थान भी मिलना चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "symmetry",
+            "main": "Square · mirror lines?",
+            "detail": "4"
+          },
+          "pictures": [
+            "symmetry",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Square · mirror lines? → 4"
+        },
+        {
+          "title": "Worked example 2B",
+          "points": [
+            "Rectangle (not square) · mirror lines?",
+            "2"
+          ],
+          "narration": "एक लाइन ऐसी बनाओ जिसके दोनों तरफ आकृति की बिल्कुल समान मिरर इमेज हो। कागज मोड़ने पर दोनों हिस्से मिलने चाहिए। रेक्टैंगल में बीच की दो लाइनें मिलती हैं, डायगनल सामान्य तौर पर नहीं। केवल बराबर एरिया पर्याप्त नहीं, आकार और स्थान भी मिलना चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "symmetry",
+            "main": "Rectangle (not square) · mirror lines?",
+            "detail": "2"
+          },
+          "pictures": [
+            "symmetry",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Rectangle (not square) · mirror lines? → 2"
         },
         {
           "title": "Triangles",
@@ -29931,6 +30476,46 @@
           "visualExample": "Equilateral 3, isosceles 1, scalene 0"
         },
         {
+          "title": "Worked example 3A",
+          "points": [
+            "Equilateral triangle symmetry",
+            "3"
+          ],
+          "narration": "त्रिभुज के किसी कोने से विपरीत भुजा की तरफ मोड़ने वाली लाइन सोचो। तीनों बराबर भुजाओं की वजह से तीन लाइनें मिलती हैं। कागज पर बनाकर दोनों हिस्सों की तुलना करो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "symmetry",
+            "main": "Equilateral triangle symmetry",
+            "detail": "3"
+          },
+          "pictures": [
+            "symmetry",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Equilateral triangle symmetry → 3"
+        },
+        {
+          "title": "Worked example 3B",
+          "points": [
+            "Isosceles (not equilateral) triangle symmetry",
+            "1"
+          ],
+          "narration": "त्रिभुज के किसी कोने से विपरीत भुजा की तरफ मोड़ने वाली लाइन सोचो। समान दो भुजाओं के बीच वाले कोने से आधार के मध्य तक एक लाइन मिलती है। कागज पर बनाकर दोनों हिस्सों की तुलना करो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "symmetry",
+            "main": "Isosceles (not equilateral) triangle symmetry",
+            "detail": "1"
+          },
+          "pictures": [
+            "symmetry",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Isosceles (not equilateral) triangle symmetry → 1"
+        },
+        {
           "title": "Rotational symmetry",
           "points": [
             "Square matches after 90° turns"
@@ -29948,6 +30533,46 @@
             "pencil"
           ],
           "visualExample": "Square matches after 90° turns"
+        },
+        {
+          "title": "Worked example 4A",
+          "points": [
+            "Square · smallest rotation",
+            "90°"
+          ],
+          "narration": "रोटेशनल सिमेट्री के लिए आकृति को उसके केंद्र के चारों ओर घुमाते हैं। पहली बार जब आकृति ठीक अपनी पुरानी जगह और दिशा के आकार में मिलती है तो सबसे छोटा टर्न मिलता है। स्क्वेयर चौथाई टर्न पर मिलता है। मिरर फोल्ड और रोटेशन दो अलग जांच हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "symmetry",
+            "main": "Square · smallest rotation",
+            "detail": "90°"
+          },
+          "pictures": [
+            "symmetry",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Square · smallest rotation → 90°"
+        },
+        {
+          "title": "Worked example 4B",
+          "points": [
+            "Rectangle (not square) · smallest rotation",
+            "180°"
+          ],
+          "narration": "रोटेशनल सिमेट्री के लिए आकृति को उसके केंद्र के चारों ओर घुमाते हैं। पहली बार जब आकृति ठीक अपनी पुरानी जगह और दिशा के आकार में मिलती है तो सबसे छोटा टर्न मिलता है। रेक्टैंगल आधे टर्न पर मिलता है। मिरर फोल्ड और रोटेशन दो अलग जांच हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "symmetry",
+            "main": "Rectangle (not square) · smallest rotation",
+            "detail": "180°"
+          },
+          "pictures": [
+            "symmetry",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Rectangle (not square) · smallest rotation → 180°"
         },
         {
           "title": "Complete a figure",
@@ -29969,6 +30594,46 @@
           "visualExample": "Reflect points across a mirror line"
         },
         {
+          "title": "Worked example 5A",
+          "points": [
+            "Point 2 units from mirror",
+            "Image 2 units on other side"
+          ],
+          "narration": "मिरर लाइन से पॉइंट तक पर्पेंडिकुलर दूरी मापो। दो यूनिट दूरी है। उसी पर्पेंडिकुलर पर दूसरी तरफ दो यूनिट चलकर इमेज पॉइंट बनाओ। कई बिंदुओं के लिए यही नियम लागू करो और बिंदुओं को जोड़ो। इससे आकृति की सही मिरर इमेज बनेगी।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "symmetry",
+            "main": "Point 2 units from mirror",
+            "detail": "Image 2 units on other side"
+          },
+          "pictures": [
+            "symmetry",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Point 2 units from mirror → Image 2 units on other side"
+        },
+        {
+          "title": "Worked example 5B",
+          "points": [
+            "Point 3 units from mirror",
+            "Image 3 units on other side"
+          ],
+          "narration": "मिरर लाइन से पॉइंट तक पर्पेंडिकुलर दूरी मापो। तीन यूनिट दूरी है। उसी पर्पेंडिकुलर पर दूसरी तरफ तीन यूनिट चलकर इमेज पॉइंट बनाओ। कई बिंदुओं के लिए यही नियम लागू करो और बिंदुओं को जोड़ो। इससे आकृति की सही मिरर इमेज बनेगी।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "symmetry",
+            "main": "Point 3 units from mirror",
+            "detail": "Image 3 units on other side"
+          },
+          "pictures": [
+            "symmetry",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Point 3 units from mirror → Image 3 units on other side"
+        },
+        {
           "title": "Symmetry in designs",
           "points": [
             "A repeating balanced pattern"
@@ -29986,6 +30651,46 @@
             "pencil"
           ],
           "visualExample": "A repeating balanced pattern"
+        },
+        {
+          "title": "Worked example 6A",
+          "points": [
+            "Square · smallest rotation",
+            "90°"
+          ],
+          "narration": "रोटेशनल सिमेट्री के लिए आकृति को उसके केंद्र के चारों ओर घुमाते हैं। पहली बार जब आकृति ठीक अपनी पुरानी जगह और दिशा के आकार में मिलती है तो सबसे छोटा टर्न मिलता है। स्क्वेयर चौथाई टर्न पर मिलता है। मिरर फोल्ड और रोटेशन दो अलग जांच हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "symmetry",
+            "main": "Square · smallest rotation",
+            "detail": "90°"
+          },
+          "pictures": [
+            "symmetry",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Square · smallest rotation → 90°"
+        },
+        {
+          "title": "Worked example 6B",
+          "points": [
+            "Rectangle (not square) · smallest rotation",
+            "180°"
+          ],
+          "narration": "रोटेशनल सिमेट्री के लिए आकृति को उसके केंद्र के चारों ओर घुमाते हैं। पहली बार जब आकृति ठीक अपनी पुरानी जगह और दिशा के आकार में मिलती है तो सबसे छोटा टर्न मिलता है। रेक्टैंगल आधे टर्न पर मिलता है। मिरर फोल्ड और रोटेशन दो अलग जांच हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "symmetry",
+            "main": "Rectangle (not square) · smallest rotation",
+            "detail": "180°"
+          },
+          "pictures": [
+            "symmetry",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Rectangle (not square) · smallest rotation → 180°"
         },
         {
           "title": "Practice 1",
@@ -30136,6 +30841,162 @@
             "answer": "3 units",
             "answerHindi": "दूसरी तरफ समान दूरी होनी चाहिए।"
           }
+        },
+        {
+          "title": "Challenge 1",
+          "points": [
+            "Circle · mirror lines?",
+            "Infinitely many"
+          ],
+          "narration": "एक लाइन ऐसी बनाओ जिसके दोनों तरफ आकृति की बिल्कुल समान मिरर इमेज हो। कागज मोड़ने पर दोनों हिस्से मिलने चाहिए। सर्कल में केंद्र से गुजरने वाली हर सीधी लाइन मिरर लाइन हो सकती है। केवल बराबर एरिया पर्याप्त नहीं, आकार और स्थान भी मिलना चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "symmetry",
+            "main": "Circle · mirror lines?",
+            "detail": "Infinitely many"
+          },
+          "pictures": [
+            "symmetry",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Circle · mirror lines? → Infinitely many",
+          "exercise": {
+            "prompt": "Circle · mirror lines?",
+            "answer": "Infinitely many",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "एक लाइन ऐसी बनाओ जिसके दोनों तरफ आकृति की बिल्कुल समान मिरर इमेज हो। कागज मोड़ने पर दोनों हिस्से मिलने चाहिए। सर्कल में केंद्र से गुजरने वाली हर सीधी लाइन मिरर लाइन हो सकती है। केवल बराबर एरिया पर्याप्त नहीं, आकार और स्थान भी मिलना चाहिए।"
+          }
+        },
+        {
+          "title": "Challenge 2",
+          "points": [
+            "Circle · mirror lines?",
+            "Infinitely many"
+          ],
+          "narration": "एक लाइन ऐसी बनाओ जिसके दोनों तरफ आकृति की बिल्कुल समान मिरर इमेज हो। कागज मोड़ने पर दोनों हिस्से मिलने चाहिए। सर्कल में केंद्र से गुजरने वाली हर सीधी लाइन मिरर लाइन हो सकती है। केवल बराबर एरिया पर्याप्त नहीं, आकार और स्थान भी मिलना चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "symmetry",
+            "main": "Circle · mirror lines?",
+            "detail": "Infinitely many"
+          },
+          "pictures": [
+            "symmetry",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Circle · mirror lines? → Infinitely many",
+          "exercise": {
+            "prompt": "Circle · mirror lines?",
+            "answer": "Infinitely many",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "एक लाइन ऐसी बनाओ जिसके दोनों तरफ आकृति की बिल्कुल समान मिरर इमेज हो। कागज मोड़ने पर दोनों हिस्से मिलने चाहिए। सर्कल में केंद्र से गुजरने वाली हर सीधी लाइन मिरर लाइन हो सकती है। केवल बराबर एरिया पर्याप्त नहीं, आकार और स्थान भी मिलना चाहिए।"
+          }
+        },
+        {
+          "title": "Challenge 3",
+          "points": [
+            "Scalene triangle symmetry",
+            "0"
+          ],
+          "narration": "त्रिभुज के किसी कोने से विपरीत भुजा की तरफ मोड़ने वाली लाइन सोचो। तीनों भुजाएँ अलग हैं इसलिए कोई मिरर लाइन नहीं मिलती। कागज पर बनाकर दोनों हिस्सों की तुलना करो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "symmetry",
+            "main": "Scalene triangle symmetry",
+            "detail": "0"
+          },
+          "pictures": [
+            "symmetry",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Scalene triangle symmetry → 0",
+          "exercise": {
+            "prompt": "Scalene triangle symmetry",
+            "answer": "0",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "त्रिभुज के किसी कोने से विपरीत भुजा की तरफ मोड़ने वाली लाइन सोचो। तीनों भुजाएँ अलग हैं इसलिए कोई मिरर लाइन नहीं मिलती। कागज पर बनाकर दोनों हिस्सों की तुलना करो।"
+          }
+        },
+        {
+          "title": "Challenge 4",
+          "points": [
+            "Equilateral triangle · smallest rotation",
+            "120°"
+          ],
+          "narration": "रोटेशनल सिमेट्री के लिए आकृति को उसके केंद्र के चारों ओर घुमाते हैं। पहली बार जब आकृति ठीक अपनी पुरानी जगह और दिशा के आकार में मिलती है तो सबसे छोटा टर्न मिलता है। इक्विलैटरल ट्रायंगल एक तिहाई टर्न पर मिलता है। मिरर फोल्ड और रोटेशन दो अलग जांच हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "symmetry",
+            "main": "Equilateral triangle · smallest rotation",
+            "detail": "120°"
+          },
+          "pictures": [
+            "symmetry",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Equilateral triangle · smallest rotation → 120°",
+          "exercise": {
+            "prompt": "Equilateral triangle · smallest rotation",
+            "answer": "120°",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "रोटेशनल सिमेट्री के लिए आकृति को उसके केंद्र के चारों ओर घुमाते हैं। पहली बार जब आकृति ठीक अपनी पुरानी जगह और दिशा के आकार में मिलती है तो सबसे छोटा टर्न मिलता है। इक्विलैटरल ट्रायंगल एक तिहाई टर्न पर मिलता है। मिरर फोल्ड और रोटेशन दो अलग जांच हैं।"
+          }
+        },
+        {
+          "title": "Challenge 5",
+          "points": [
+            "Point 4 units from mirror",
+            "Image 4 units on other side"
+          ],
+          "narration": "मिरर लाइन से पॉइंट तक पर्पेंडिकुलर दूरी मापो। चार यूनिट दूरी है। उसी पर्पेंडिकुलर पर दूसरी तरफ चार यूनिट चलकर इमेज पॉइंट बनाओ। कई बिंदुओं के लिए यही नियम लागू करो और बिंदुओं को जोड़ो। इससे आकृति की सही मिरर इमेज बनेगी।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "symmetry",
+            "main": "Point 4 units from mirror",
+            "detail": "Image 4 units on other side"
+          },
+          "pictures": [
+            "symmetry",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Point 4 units from mirror → Image 4 units on other side",
+          "exercise": {
+            "prompt": "Point 4 units from mirror",
+            "answer": "Image 4 units on other side",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "मिरर लाइन से पॉइंट तक पर्पेंडिकुलर दूरी मापो। चार यूनिट दूरी है। उसी पर्पेंडिकुलर पर दूसरी तरफ चार यूनिट चलकर इमेज पॉइंट बनाओ। कई बिंदुओं के लिए यही नियम लागू करो और बिंदुओं को जोड़ो। इससे आकृति की सही मिरर इमेज बनेगी।"
+          }
+        },
+        {
+          "title": "Challenge 6",
+          "points": [
+            "Equilateral triangle · smallest rotation",
+            "120°"
+          ],
+          "narration": "रोटेशनल सिमेट्री के लिए आकृति को उसके केंद्र के चारों ओर घुमाते हैं। पहली बार जब आकृति ठीक अपनी पुरानी जगह और दिशा के आकार में मिलती है तो सबसे छोटा टर्न मिलता है। इक्विलैटरल ट्रायंगल एक तिहाई टर्न पर मिलता है। मिरर फोल्ड और रोटेशन दो अलग जांच हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "symmetry",
+            "main": "Equilateral triangle · smallest rotation",
+            "detail": "120°"
+          },
+          "pictures": [
+            "symmetry",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Equilateral triangle · smallest rotation → 120°",
+          "exercise": {
+            "prompt": "Equilateral triangle · smallest rotation",
+            "answer": "120°",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "रोटेशनल सिमेट्री के लिए आकृति को उसके केंद्र के चारों ओर घुमाते हैं। पहली बार जब आकृति ठीक अपनी पुरानी जगह और दिशा के आकार में मिलती है तो सबसे छोटा टर्न मिलता है। इक्विलैटरल ट्रायंगल एक तिहाई टर्न पर मिलता है। मिरर फोल्ड और रोटेशन दो अलग जांच हैं।"
+          }
         }
       ],
       "study": {
@@ -30164,6 +31025,30 @@
           {
             "title": "Symmetry in designs",
             "body": "A repeating balanced pattern\nफर्श की टाइल, पत्ते और डिजाइन में सिमेट्री दिख सकती है। प्रकृति में हर चीज पूरी तरह मैथमेटिकल सिमेट्री नहीं रखती। चित्र देखकर जाँचो कि फोल्ड या रोटेशन पर सच में सारे हिस्से मैच होते हैं।"
+          },
+          {
+            "title": "Worked example 1A",
+            "body": "Square · mirror lines? → 4 का तरीका: एक लाइन ऐसी बनाओ जिसके दोनों तरफ आकृति की बिल्कुल समान मिरर इमेज हो। कागज मोड़ने पर दोनों हिस्से मिलने चाहिए। स्क्वेयर में दो बीच की और दो डायगनल लाइनें हैं। केवल बराबर एरिया पर्याप्त नहीं, आकार और स्थान भी मिलना चाहिए।"
+          },
+          {
+            "title": "Worked example 2A",
+            "body": "Square · mirror lines? → 4 का तरीका: एक लाइन ऐसी बनाओ जिसके दोनों तरफ आकृति की बिल्कुल समान मिरर इमेज हो। कागज मोड़ने पर दोनों हिस्से मिलने चाहिए। स्क्वेयर में दो बीच की और दो डायगनल लाइनें हैं। केवल बराबर एरिया पर्याप्त नहीं, आकार और स्थान भी मिलना चाहिए।"
+          },
+          {
+            "title": "Worked example 3A",
+            "body": "Equilateral triangle symmetry → 3 का तरीका: त्रिभुज के किसी कोने से विपरीत भुजा की तरफ मोड़ने वाली लाइन सोचो। तीनों बराबर भुजाओं की वजह से तीन लाइनें मिलती हैं। कागज पर बनाकर दोनों हिस्सों की तुलना करो।"
+          },
+          {
+            "title": "Worked example 4A",
+            "body": "Square · smallest rotation → 90° का तरीका: रोटेशनल सिमेट्री के लिए आकृति को उसके केंद्र के चारों ओर घुमाते हैं। पहली बार जब आकृति ठीक अपनी पुरानी जगह और दिशा के आकार में मिलती है तो सबसे छोटा टर्न मिलता है। स्क्वेयर चौथाई टर्न पर मिलता है। मिरर फोल्ड और रोटेशन दो अलग जांच हैं।"
+          },
+          {
+            "title": "Worked example 5A",
+            "body": "Point 2 units from mirror → Image 2 units on other side का तरीका: मिरर लाइन से पॉइंट तक पर्पेंडिकुलर दूरी मापो। दो यूनिट दूरी है। उसी पर्पेंडिकुलर पर दूसरी तरफ दो यूनिट चलकर इमेज पॉइंट बनाओ। कई बिंदुओं के लिए यही नियम लागू करो और बिंदुओं को जोड़ो। इससे आकृति की सही मिरर इमेज बनेगी।"
+          },
+          {
+            "title": "Worked example 6A",
+            "body": "Square · smallest rotation → 90° का तरीका: रोटेशनल सिमेट्री के लिए आकृति को उसके केंद्र के चारों ओर घुमाते हैं। पहली बार जब आकृति ठीक अपनी पुरानी जगह और दिशा के आकार में मिलती है तो सबसे छोटा टर्न मिलता है। स्क्वेयर चौथाई टर्न पर मिलता है। मिरर फोल्ड और रोटेशन दो अलग जांच हैं।"
           }
         ],
         "practice": [
@@ -30190,6 +31075,30 @@
           {
             "question": "Point 3 units from mirror: reflected distance?",
             "answer": "3 units — दूसरी तरफ समान दूरी होनी चाहिए।"
+          },
+          {
+            "question": "Circle · mirror lines?",
+            "answer": "Infinitely many"
+          },
+          {
+            "question": "Circle · mirror lines?",
+            "answer": "Infinitely many"
+          },
+          {
+            "question": "Scalene triangle symmetry",
+            "answer": "0"
+          },
+          {
+            "question": "Equilateral triangle · smallest rotation",
+            "answer": "120°"
+          },
+          {
+            "question": "Point 4 units from mirror",
+            "answer": "Image 4 units on other side"
+          },
+          {
+            "question": "Equilateral triangle · smallest rotation",
+            "answer": "120°"
           }
         ]
       }

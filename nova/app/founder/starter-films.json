@@ -637,35 +637,30 @@
     ]
   },
   "nova-6-English-Poorvi-Change of Heart": {
-    "revision": "hinglish-female-v4-natural",
-    "durationSeconds": 560.533333,
-    "bytes": 6678800,
-    "sha256": "4ce656c95b140004ea7b56d2f6d9d9d464b0af9b27b6f5ffd927f4d8ff3696ed",
+    "revision": "mithi-v2-ahana-class6-expanded-v2",
+    "durationSeconds": 499.133333,
+    "bytes": 6029928,
+    "sha256": "51a82b1de4f8dd4a405f2a51e8a034d519cd3a66d84976459d26ce1f2260f832",
     "parts": [
       {
-        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/72c8087b9c3b32f70d647c566bf384d9bfa03bea/nova/public/cinema/grade-packs/g06-auto-eng-05/film-00.part",
+        "path": "/cinema/grade-packs/g06-ah-v2-eng-11/film-00.part",
         "bytes": 1572864,
-        "sha256": "4c25be49514d75a5614b506975343344b4ba031814ff0dedd6ff9474feb2ce72"
+        "sha256": "0765c8ad0a80b347dbc1ddee885638813cf9d1a03914b2f8485ad02519cafb5c"
       },
       {
-        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/72c8087b9c3b32f70d647c566bf384d9bfa03bea/nova/public/cinema/grade-packs/g06-auto-eng-05/film-01.part",
+        "path": "/cinema/grade-packs/g06-ah-v2-eng-11/film-01.part",
         "bytes": 1572864,
-        "sha256": "e151831e5e4ffaa63f37b4155f85e57f791c77fb81cd4ccc41aee8a14c34605c"
+        "sha256": "c7f6bf4ebaa7cdd270f4c6f4578a104a0dcfbba720c985319d63827f31458aae"
       },
       {
-        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/72c8087b9c3b32f70d647c566bf384d9bfa03bea/nova/public/cinema/grade-packs/g06-auto-eng-05/film-02.part",
+        "path": "/cinema/grade-packs/g06-ah-v2-eng-11/film-02.part",
         "bytes": 1572864,
-        "sha256": "6f78f295f8bced50731899030518c52ffcf404b0cd912c413d6371c9fe8343b0"
+        "sha256": "f79ba6c92b8e6e4782b5f38de9bb38bfea97ab608d855dbc5678037d68692c38"
       },
       {
-        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/72c8087b9c3b32f70d647c566bf384d9bfa03bea/nova/public/cinema/grade-packs/g06-auto-eng-05/film-03.part",
-        "bytes": 1572864,
-        "sha256": "b824c327975530132394e1e20571b284ae65a631b6657e62b67156c48c235061"
-      },
-      {
-        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/72c8087b9c3b32f70d647c566bf384d9bfa03bea/nova/public/cinema/grade-packs/g06-auto-eng-05/film-04.part",
-        "bytes": 387344,
-        "sha256": "7e884e4ca49d4eda12870ef8c89679f6114bc9b3cfa660c07fd215e457ec49b3"
+        "path": "/cinema/grade-packs/g06-ah-v2-eng-11/film-03.part",
+        "bytes": 1311336,
+        "sha256": "57221f530f435388dfc1ada240cd39d407b09c8c4bb73d71262e36e1d3c52412"
       }
     ]
   },
@@ -1033,35 +1028,30 @@
     ]
   },
   "class6-English-Verbs and tenses": {
-    "revision": "hinglish-female-v4-natural",
-    "durationSeconds": 571.4,
-    "bytes": 6479557,
-    "sha256": "c2898a08aeb6277f4686781885f34499197abed18e0b3d7b623bb10cc2bb80b5",
+    "revision": "mithi-v2-ahana-class6-expanded-v2",
+    "durationSeconds": 521.0,
+    "bytes": 5802035,
+    "sha256": "641cdc603ab89967c307fc88dbb895ccb63c9682d1d68f7940b1742e27d67af1",
     "parts": [
       {
-        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f2ed155bc0e9c764a16ef7db19b9ee64e7f57d3b/nova/public/cinema/grade-packs/g06-auto-eng-14/film-00.part",
+        "path": "/cinema/grade-packs/g06-ah-v2-eng-23/film-00.part",
         "bytes": 1572864,
-        "sha256": "2fbc0008afbc894031b91f5179dff5215bf28c90b2e33420b988182f6e940367"
+        "sha256": "6f969b95206e3b5865a67bf7b1b44da68d9f93c9c86ba636d74f2bf6a2023bed"
       },
       {
-        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f2ed155bc0e9c764a16ef7db19b9ee64e7f57d3b/nova/public/cinema/grade-packs/g06-auto-eng-14/film-01.part",
+        "path": "/cinema/grade-packs/g06-ah-v2-eng-23/film-01.part",
         "bytes": 1572864,
-        "sha256": "f4ea1c717a812358f50d36362b3a365b611ea37c1a31ac13457090ff654f1e2c"
+        "sha256": "5804f095e6dd0e43f591dec0a6e826cbb06fb53dfc7385da14e67c69093a1f07"
       },
       {
-        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f2ed155bc0e9c764a16ef7db19b9ee64e7f57d3b/nova/public/cinema/grade-packs/g06-auto-eng-14/film-02.part",
+        "path": "/cinema/grade-packs/g06-ah-v2-eng-23/film-02.part",
         "bytes": 1572864,
-        "sha256": "a1a44417dfffb0fff8c47a59869aaf14bcda08e60bd238a3bd0aca9f808db494"
+        "sha256": "ee7554ab7f39b32e975c1ce0692be0a76b75ab8d3a02f162d6d667da30e74c6b"
       },
       {
-        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f2ed155bc0e9c764a16ef7db19b9ee64e7f57d3b/nova/public/cinema/grade-packs/g06-auto-eng-14/film-03.part",
-        "bytes": 1572864,
-        "sha256": "fed38ec6b8e12badefd35813e8f72394813f344e57e0080324524144c039dc20"
-      },
-      {
-        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/f2ed155bc0e9c764a16ef7db19b9ee64e7f57d3b/nova/public/cinema/grade-packs/g06-auto-eng-14/film-04.part",
-        "bytes": 188101,
-        "sha256": "7a58e2bffbfa4af48ef46602aa155e7eb2cce669a82808ad8d20badc41fb712d"
+        "path": "/cinema/grade-packs/g06-ah-v2-eng-23/film-03.part",
+        "bytes": 1083443,
+        "sha256": "cdbf64792180badc632db47ef377433cd4048eefe46581d30c913196e3e15b6e"
       }
     ]
   },
@@ -1429,35 +1419,35 @@
     ]
   },
   "nova-6-Science-Curiosity-Living Creatures: Exploring their Characteristics": {
-    "revision": "science-hinglish-female-v5-clear",
-    "durationSeconds": 600.867,
-    "bytes": 7398547,
-    "sha256": "1c289144cf80b06ffa997f26d03aa4057822214c17d3559360c4386e876a8e5a",
+    "revision": "mithi-v2-ahana-class6-expanded-v2",
+    "durationSeconds": 549.867,
+    "bytes": 6763358,
+    "sha256": "87f33f3295d295c5d4ef1b1364d0944d82cb88a29e9dcdb7f2ed3c48550465a4",
     "parts": [
       {
-        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/628b065010a15f27595d07102131f3fecf2b16b6/nova/public/cinema/grade-packs/g06-auto-sci-09/film-00.part",
+        "path": "/cinema/grade-packs/g06-ah-v2-sci-07/film-00.part",
         "bytes": 1572864,
-        "sha256": "fbc94761890c371451d558842562a616e97a0c4d720f19262637c6df6179f5fd"
+        "sha256": "acc85ecc2e7883e4e5e4a36ef67432e36929eff63d2f917ef5b7da5f8fc5261f"
       },
       {
-        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/628b065010a15f27595d07102131f3fecf2b16b6/nova/public/cinema/grade-packs/g06-auto-sci-09/film-01.part",
+        "path": "/cinema/grade-packs/g06-ah-v2-sci-07/film-01.part",
         "bytes": 1572864,
-        "sha256": "9493d3a7cdbf10a51ddfc3617285cac8a748718c8b9b71f5bedd0ba978c52d70"
+        "sha256": "7924b4644436d729092588724d958d6c04cb100c97d9076cb3bc4d39b2706f7c"
       },
       {
-        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/628b065010a15f27595d07102131f3fecf2b16b6/nova/public/cinema/grade-packs/g06-auto-sci-09/film-02.part",
+        "path": "/cinema/grade-packs/g06-ah-v2-sci-07/film-02.part",
         "bytes": 1572864,
-        "sha256": "e46c342e00b6517a2250f4a338dcc0fb063f9d39121d7abe64f602e898e9a34a"
+        "sha256": "9d4620ab31568284ebe79b2856ba75997731e1fa4bc4eef7c7437af946069c6b"
       },
       {
-        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/628b065010a15f27595d07102131f3fecf2b16b6/nova/public/cinema/grade-packs/g06-auto-sci-09/film-03.part",
+        "path": "/cinema/grade-packs/g06-ah-v2-sci-07/film-03.part",
         "bytes": 1572864,
-        "sha256": "90344ffb19466e9173e08c54881c8228df3a133d174aeaa46eb006812d753f97"
+        "sha256": "899c8381c487a372c0475bd905463c160f88e7b99a4fa18c0e0c9ae25f66e6f3"
       },
       {
-        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/628b065010a15f27595d07102131f3fecf2b16b6/nova/public/cinema/grade-packs/g06-auto-sci-09/film-04.part",
-        "bytes": 1107091,
-        "sha256": "edb63c84069b218d59d9762999a9e0190aafd463e4e2a0bd1e78cb6d02bb7d0b"
+        "path": "/cinema/grade-packs/g06-ah-v2-sci-07/film-04.part",
+        "bytes": 471902,
+        "sha256": "322652f56fca27527ecf8cd7db89b2fd2d3387e2bc5ab3932029ea1003fca8df"
       }
     ]
   },
@@ -2236,20 +2226,35 @@
     ]
   },
   "class6-Mathematics-Number Play": {
-    "revision": "mithi-v2-ahana-hinglish-paced-v1",
-    "durationSeconds": 273.6,
-    "bytes": 2300534,
-    "sha256": "a0e8bc350c80ed9830e54960508aa49f8c9ac31ab796d87ae933225c21a6521a",
+    "revision": "mithi-v2-ahana-class6-expanded-v2",
+    "durationSeconds": 661.333333,
+    "bytes": 7091662,
+    "sha256": "e2b41ab1beb194ba553d7e31cf567d914e88ebc901e844a8dd3dc694575c995a",
     "parts": [
       {
-        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/8d6aec31875cf69150fa833139c42c0ea90827ed/nova/public/cinema/grade-packs/g06-auto-math-03/film-00.part",
+        "path": "/cinema/grade-packs/g06-ah-v2-math-03/film-00.part",
         "bytes": 1572864,
-        "sha256": "be5923a6012d5262f82ef3b8b317831e2f3c6a3be14b8e5d3c2ea70595fe94ec"
+        "sha256": "86b919b9a62c0769997454a55f923e9ad58c7965bd3e41cb6f5c4e86790429c1"
       },
       {
-        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/8d6aec31875cf69150fa833139c42c0ea90827ed/nova/public/cinema/grade-packs/g06-auto-math-03/film-01.part",
-        "bytes": 727670,
-        "sha256": "c1ce10924e0590ab43ddc23d4b7fab230b7a3e49547779af7bc51a5626de892e"
+        "path": "/cinema/grade-packs/g06-ah-v2-math-03/film-01.part",
+        "bytes": 1572864,
+        "sha256": "d70908c8abf6dcb755022bee64ebafc5e2b56640c8c2c017211ce7bbf98aa29e"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-ah-v2-math-03/film-02.part",
+        "bytes": 1572864,
+        "sha256": "9dd34d84ff225193f1fe1bc3f7dcddd4233655b0682bed6521eca64a93045981"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-ah-v2-math-03/film-03.part",
+        "bytes": 1572864,
+        "sha256": "1636f9b6b78eaf59adea20c9c7cb5804645d4e3326cd21dca4f6901a626ce32e"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-ah-v2-math-03/film-04.part",
+        "bytes": 800206,
+        "sha256": "d0523c9b9cb6c0e7d0a9e5baded61f58c18f876f5aec5ea45d3adaf747729a9b"
       }
     ]
   },
@@ -2272,20 +2277,35 @@
     ]
   },
   "class6-Mathematics-Symmetry": {
-    "revision": "mithi-v2-ahana-hinglish-paced-v1",
-    "durationSeconds": 258.333333,
-    "bytes": 2201236,
-    "sha256": "9c170dced4d187436f854f7ba7d2956ed46b227b63372b9718f85c7f2dfbde95",
+    "revision": "mithi-v2-ahana-class6-expanded-v2",
+    "durationSeconds": 661.667,
+    "bytes": 7156386,
+    "sha256": "a80c8be14ce3ec412ba7ef39d37458fbe2fbbd1aa4ea84ae1be6b5414b8aeee8",
     "parts": [
       {
-        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/8d6aec31875cf69150fa833139c42c0ea90827ed/nova/public/cinema/grade-packs/g06-auto-math-15/film-00.part",
+        "path": "/cinema/grade-packs/g06-ah-v2-math-15/film-00.part",
         "bytes": 1572864,
-        "sha256": "a69b635f034d51df147b19a34f9a77735042e1ed2fcf46a2c31b74a64296f5d4"
+        "sha256": "774f01e95001093333ce748236b85983c527d887f0f46ce8164d4bab76713e9c"
       },
       {
-        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/8d6aec31875cf69150fa833139c42c0ea90827ed/nova/public/cinema/grade-packs/g06-auto-math-15/film-01.part",
-        "bytes": 628372,
-        "sha256": "fcbbf6bb56ae7d5754fb6e0b2773a7b5e18404c95cab8e5476cb08b6c38dd645"
+        "path": "/cinema/grade-packs/g06-ah-v2-math-15/film-01.part",
+        "bytes": 1572864,
+        "sha256": "5e25cd86e2f70864879de9fe905bbf0c2b25497cd3de28eecf0132700e3e9570"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-ah-v2-math-15/film-02.part",
+        "bytes": 1572864,
+        "sha256": "d18cca5fa75ff712018a21e43d6ae95e3d7c872a32a243e338a8c095ac6fadc9"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-ah-v2-math-15/film-03.part",
+        "bytes": 1572864,
+        "sha256": "880ea55c794c27ed0e8718b5933ac561a565c48c6ea83564a65cb27e0ecb6a7f"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-ah-v2-math-15/film-04.part",
+        "bytes": 864930,
+        "sha256": "279c7cfc020ffca072aa5961df423d7f382103016bc3fef9b027cc144a711a60"
       }
     ]
   },
