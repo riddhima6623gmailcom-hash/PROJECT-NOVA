@@ -25865,5 +25865,1670 @@
         ]
       }
     }
+  },
+  {
+    "id": "class6-Mathematics-Patterns in Mathematics",
+    "key": "g06-auto-math-01",
+    "grade": 6,
+    "subject": "Mathematics",
+    "chapter": "Patterns in Mathematics",
+    "topic": "Patterns in Mathematics",
+    "targetSeconds": 420,
+    "story": {
+      "title": "Patterns in Mathematics",
+      "scenes": [
+        {
+          "title": "Spot the rule",
+          "points": [
+            "2, 4, 6, 8, 10"
+          ],
+          "narration": "दो से शुरू करो। हर बार दो जोड़ने पर अगली संख्या आती है। इसे सम संख्याओं का पैटर्न कहते हैं। केवल अगले नंबर का अंदाजा मत लगाओ, नियम बोलो। चार के बाद छह और आठ के बाद दस आता है। इसी नियम से बारह और चौदह मिलेंगे।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "Spot the rule",
+            "detail": "2, 4, 6, 8, 10"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2, 4, 6, 8, 10"
+        },
+        {
+          "title": "Odd numbers",
+          "points": [
+            "1, 3, 5, 7, 9"
+          ],
+          "narration": "अब एक से शुरू करके हर बार दो जोड़ो। तीन, पाँच, सात और नौ मिलते हैं। ये विषम संख्याएँ हैं। किसी भी विषम संख्या में दो जोड़ने पर फिर विषम संख्या आती है। जो नियम हमने चुना है उससे पैटर्न आगे बढ़ता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "Odd numbers",
+            "detail": "1, 3, 5, 7, 9"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1, 3, 5, 7, 9"
+        },
+        {
+          "title": "Triangular numbers",
+          "points": [
+            "1, 3, 6, 10, 15"
+          ],
+          "narration": "डॉट्स की पहली लाइन में एक, दूसरी में दो और तीसरी में तीन डॉट्स रखो। कुल छह डॉट्स का त्रिकोण बनता है। अगली लाइन में चार डॉट्स जोड़ो तो दस मिलते हैं। यहाँ अंतर हर बार एक से बढ़ता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "Triangular numbers",
+            "detail": "1, 3, 6, 10, 15"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1, 3, 6, 10, 15"
+        },
+        {
+          "title": "Square numbers",
+          "points": [
+            "1, 4, 9, 16, 25"
+          ],
+          "narration": "दो गुणा दो का स्क्वेयर चार यूनिट रखता है। तीन गुणा तीन में नौ और चार गुणा चार में सोलह। लगातार स्क्वेयर संख्याओं का अंतर तीन, पाँच, सात और नौ जैसे विषम नंबर हैं। चित्र बनाकर इस संबंध को समझो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "Square numbers",
+            "detail": "1, 4, 9, 16, 25"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1, 4, 9, 16, 25"
+        },
+        {
+          "title": "Growing patterns",
+          "points": [
+            "1, 2, 4, 8, 16"
+          ],
+          "narration": "इस बार हर संख्या को दो से गुणा कर रहे हैं। दो को दो से गुणा करने पर चार मिलता है। चार को दो से गुणा करने पर आठ। इस नियम से सोलह के बाद बत्तीस आएगा। पैटर्न में जोड़ और गुणा में फर्क पहचानो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "Growing patterns",
+            "detail": "1, 2, 4, 8, 16"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1, 2, 4, 8, 16"
+        },
+        {
+          "title": "Connect shapes and numbers",
+          "points": [
+            "3, 6, 9, 12"
+          ],
+          "narration": "यदि हर त्रिकोण को अलग तीन स्टिक से बनाओ तो एक में तीन, दो में छह और तीन में नौ स्टिक लगेंगी। अगर त्रिकोण एक भुजा साझा करें तो नियम बदल सकता है। इसलिए पैटर्न के पीछे बनाई गई आकृति भी समझना जरूरी है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "Connect shapes and numbers",
+            "detail": "3, 6, 9, 12"
+          },
+          "pictures": [
+            "pattern",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3, 6, 9, 12"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "10"
+          ],
+          "narration": "हर बार दो जोड़ते हैं। आठ और दो बराबर दस।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "10",
+            "detail": "2, 4, 6, 8, ?"
+          },
+          "pictures": [
+            "pattern",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "10",
+          "exercise": {
+            "prompt": "2, 4, 6, 8, ?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "10",
+            "answerHindi": "हर बार दो जोड़ते हैं। आठ और दो बराबर दस।"
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "15"
+          ],
+          "narration": "अगला अंतर पाँच है। दस और पाँच पंद्रह।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "15",
+            "detail": "1, 3, 6, 10, ?"
+          },
+          "pictures": [
+            "pattern",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "15",
+          "exercise": {
+            "prompt": "1, 3, 6, 10, ?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "15",
+            "answerHindi": "अगला अंतर पाँच है। दस और पाँच पंद्रह।"
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "16"
+          ],
+          "narration": "चार पंक्तियों में चार डॉट्स रखो। कुल सोलह।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "16",
+            "detail": "4 × 4 = ?"
+          },
+          "pictures": [
+            "pattern",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "16",
+          "exercise": {
+            "prompt": "4 × 4 = ?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "16",
+            "answerHindi": "चार पंक्तियों में चार डॉट्स रखो। कुल सोलह।"
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "16"
+          ],
+          "narration": "हर बार दो से गुणा किया जाता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "16",
+            "detail": "1, 2, 4, 8, ?"
+          },
+          "pictures": [
+            "pattern",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "16",
+          "exercise": {
+            "prompt": "1, 2, 4, 8, ?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "16",
+            "answerHindi": "हर बार दो से गुणा किया जाता है।"
+          }
+        },
+        {
+          "title": "Practice 5",
+          "points": [
+            "15"
+          ],
+          "narration": "बारह में तीन जोड़ने से पंद्रह।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "15",
+            "detail": "3, 6, 9, 12, ?"
+          },
+          "pictures": [
+            "pattern",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "15",
+          "exercise": {
+            "prompt": "3, 6, 9, 12, ?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "15",
+            "answerHindi": "बारह में तीन जोड़ने से पंद्रह।"
+          }
+        },
+        {
+          "title": "Practice 6",
+          "points": [
+            "36"
+          ],
+          "narration": "पाँच गुणा पाँच पच्चीस और छह गुणा छह छत्तीस होता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "pattern",
+            "main": "36",
+            "detail": "Next square after 25?"
+          },
+          "pictures": [
+            "pattern",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "36",
+          "exercise": {
+            "prompt": "Next square after 25?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "36",
+            "answerHindi": "पाँच गुणा पाँच पच्चीस और छह गुणा छह छत्तीस होता है।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "Original NOVA Class 6 Mathematics lesson with concepts, examples and guided practice.",
+        "sections": [
+          {
+            "title": "Spot the rule",
+            "body": "2, 4, 6, 8, 10\nदो से शुरू करो। हर बार दो जोड़ने पर अगली संख्या आती है। इसे सम संख्याओं का पैटर्न कहते हैं। केवल अगले नंबर का अंदाजा मत लगाओ, नियम बोलो। चार के बाद छह और आठ के बाद दस आता है। इसी नियम से बारह और चौदह मिलेंगे।"
+          },
+          {
+            "title": "Odd numbers",
+            "body": "1, 3, 5, 7, 9\nअब एक से शुरू करके हर बार दो जोड़ो। तीन, पाँच, सात और नौ मिलते हैं। ये विषम संख्याएँ हैं। किसी भी विषम संख्या में दो जोड़ने पर फिर विषम संख्या आती है। जो नियम हमने चुना है उससे पैटर्न आगे बढ़ता है।"
+          },
+          {
+            "title": "Triangular numbers",
+            "body": "1, 3, 6, 10, 15\nडॉट्स की पहली लाइन में एक, दूसरी में दो और तीसरी में तीन डॉट्स रखो। कुल छह डॉट्स का त्रिकोण बनता है। अगली लाइन में चार डॉट्स जोड़ो तो दस मिलते हैं। यहाँ अंतर हर बार एक से बढ़ता है।"
+          },
+          {
+            "title": "Square numbers",
+            "body": "1, 4, 9, 16, 25\nदो गुणा दो का स्क्वेयर चार यूनिट रखता है। तीन गुणा तीन में नौ और चार गुणा चार में सोलह। लगातार स्क्वेयर संख्याओं का अंतर तीन, पाँच, सात और नौ जैसे विषम नंबर हैं। चित्र बनाकर इस संबंध को समझो।"
+          },
+          {
+            "title": "Growing patterns",
+            "body": "1, 2, 4, 8, 16\nइस बार हर संख्या को दो से गुणा कर रहे हैं। दो को दो से गुणा करने पर चार मिलता है। चार को दो से गुणा करने पर आठ। इस नियम से सोलह के बाद बत्तीस आएगा। पैटर्न में जोड़ और गुणा में फर्क पहचानो।"
+          },
+          {
+            "title": "Connect shapes and numbers",
+            "body": "3, 6, 9, 12\nयदि हर त्रिकोण को अलग तीन स्टिक से बनाओ तो एक में तीन, दो में छह और तीन में नौ स्टिक लगेंगी। अगर त्रिकोण एक भुजा साझा करें तो नियम बदल सकता है। इसलिए पैटर्न के पीछे बनाई गई आकृति भी समझना जरूरी है।"
+          }
+        ],
+        "practice": [
+          {
+            "question": "2, 4, 6, 8, ?",
+            "answer": "10 — हर बार दो जोड़ते हैं। आठ और दो बराबर दस।"
+          },
+          {
+            "question": "1, 3, 6, 10, ?",
+            "answer": "15 — अगला अंतर पाँच है। दस और पाँच पंद्रह।"
+          },
+          {
+            "question": "4 × 4 = ?",
+            "answer": "16 — चार पंक्तियों में चार डॉट्स रखो। कुल सोलह।"
+          },
+          {
+            "question": "1, 2, 4, 8, ?",
+            "answer": "16 — हर बार दो से गुणा किया जाता है।"
+          },
+          {
+            "question": "3, 6, 9, 12, ?",
+            "answer": "15 — बारह में तीन जोड़ने से पंद्रह।"
+          },
+          {
+            "question": "Next square after 25?",
+            "answer": "36 — पाँच गुणा पाँच पच्चीस और छह गुणा छह छत्तीस होता है।"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "NCERT/CBSE::6::Mathematics::fractions::part1",
+    "key": "g06-auto-math-07",
+    "grade": 6,
+    "subject": "Mathematics",
+    "chapter": "Fractions",
+    "topic": "Fractions — Part 1: Equal parts and types",
+    "targetSeconds": 420,
+    "story": {
+      "title": "Fractions — Part 1: Equal parts and types",
+      "scenes": [
+        {
+          "title": "Equal parts",
+          "points": [
+            "3/4: three of four equal parts"
+          ],
+          "narration": "एक रोटी को चार बराबर हिस्सों में बाँटो। तीन हिस्से लेने का मतलब तीन बटा चार है। अगर हिस्से बराबर नहीं हैं, तो केवल तीन हिस्से गिनकर तीन बटा चार कहना सही नहीं। हर भाग समान आकार का होना चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Equal parts",
+            "detail": "3/4: three of four equal parts"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/4: three of four equal parts"
+        },
+        {
+          "title": "Numerator and denominator",
+          "points": [
+            "3/4: numerator 3, denominator 4"
+          ],
+          "narration": "ऊपर के नंबर को न्यूमरेटर कहते हैं। नीचे का नंबर डिनॉमिनेटर है। डिनॉमिनेटर बताता है कि पूरे को कितने बराबर हिस्सों में बाँटा गया है। न्यूमरेटर बताता है कितने हिस्से गिने गए। डिनॉमिनेटर जीरो नहीं हो सकता।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Numerator and denominator",
+            "detail": "3/4: numerator 3, denominator 4"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/4: numerator 3, denominator 4"
+        },
+        {
+          "title": "Proper and improper",
+          "points": [
+            "2/5 < 1; 7/5 > 1"
+          ],
+          "narration": "दो बटा पाँच में ऊपर का नंबर छोटा है, इसलिए यह प्रॉपर फ्रैक्शन है। सात बटा पाँच एक पूरे और दो पाँचवें हिस्से के बराबर है। जब न्यूमरेटर डिनॉमिनेटर के बराबर या उससे बड़ा हो तो इंप्रॉपर फ्रैक्शन होता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Proper and improper",
+            "detail": "2/5 < 1; 7/5 > 1"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2/5 < 1; 7/5 > 1"
+        },
+        {
+          "title": "Mixed numbers",
+          "points": [
+            "7/5 = 1 2/5"
+          ],
+          "narration": "सात हिस्से हैं और एक पूरा पाँच हिस्सों का है। पाँच हिस्से मिलकर एक पूरा बनाते हैं। दो हिस्से बचते हैं। इसलिए सात बटा पाँच को एक पूरा और दो बटा पाँच के रूप में लिखते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Mixed numbers",
+            "detail": "7/5 = 1 2/5"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "7/5 = 1 2/5"
+        },
+        {
+          "title": "Whole and zero",
+          "points": [
+            "4/4 = 1; 0/4 = 0"
+          ],
+          "narration": "चार बराबर हिस्सों में से चारों चुनो तो एक पूरा मिलता है। कोई हिस्सा ना चुनो तो जीरो मिलता है। चार बटा चार एक है और जीरो बटा चार जीरो है। लेकिन नीचे जीरो लिखना मान्य नहीं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Whole and zero",
+            "detail": "4/4 = 1; 0/4 = 0"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "4/4 = 1; 0/4 = 0"
+        },
+        {
+          "title": "Represent in different ways",
+          "points": [
+            "2/3: draw 3 equal boxes; shade 2"
+          ],
+          "narration": "एक रेक्टेंगल को तीन बराबर बॉक्स में बाँटो और दो रंग भरो। वही फ्रैक्शन तीन बराबर लंबाई के हिस्सों, तीन बराबर क्षेत्रों या तीन समूहों में दिख सकता है। चित्र देखकर पूरे और चुने हिस्से अलग पहचानो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Represent in different ways",
+            "detail": "2/3: draw 3 equal boxes; shade 2"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "2/3: draw 3 equal boxes; shade 2"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "2/5"
+          ],
+          "narration": "दो चुने हुए, पाँच कुल बराबर हिस्से।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2/5",
+            "detail": "Shade 2 of 5 equal parts."
+          },
+          "pictures": [
+            "fraction",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "2/5",
+          "exercise": {
+            "prompt": "Shade 2 of 5 equal parts.",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "2/5",
+            "answerHindi": "दो चुने हुए, पाँच कुल बराबर हिस्से।"
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "8"
+          ],
+          "narration": "आठ बराबर हिस्से पूरे में हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "8",
+            "detail": "Denominator of 7/8?"
+          },
+          "pictures": [
+            "fraction",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "8",
+          "exercise": {
+            "prompt": "Denominator of 7/8?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "8",
+            "answerHindi": "आठ बराबर हिस्से पूरे में हैं।"
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "Yes"
+          ],
+          "narration": "नौ चार से बड़ा है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Yes",
+            "detail": "Is 9/4 improper?"
+          },
+          "pictures": [
+            "fraction",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Yes",
+          "exercise": {
+            "prompt": "Is 9/4 improper?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "Yes",
+            "answerHindi": "नौ चार से बड़ा है।"
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "2 1/3"
+          ],
+          "narration": "छह हिस्से दो पूरे, एक हिस्सा बचा।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2 1/3",
+            "detail": "7/3 as a mixed number?"
+          },
+          "pictures": [
+            "fraction",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "2 1/3",
+          "exercise": {
+            "prompt": "7/3 as a mixed number?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "2 1/3",
+            "answerHindi": "छह हिस्से दो पूरे, एक हिस्सा बचा।"
+          }
+        },
+        {
+          "title": "Practice 5",
+          "points": [
+            "1"
+          ],
+          "narration": "सभी बराबर हिस्से मिलकर पूरा बनाते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1",
+            "detail": "5/5 equals?"
+          },
+          "pictures": [
+            "fraction",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "1",
+          "exercise": {
+            "prompt": "5/5 equals?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "1",
+            "answerHindi": "सभी बराबर हिस्से मिलकर पूरा बनाते हैं।"
+          }
+        },
+        {
+          "title": "Practice 6",
+          "points": [
+            "No"
+          ],
+          "narration": "जीरो बराबर हिस्सों में विभाजन परिभाषित नहीं है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "No",
+            "detail": "Can denominator be 0?"
+          },
+          "pictures": [
+            "fraction",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "No",
+          "exercise": {
+            "prompt": "Can denominator be 0?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "No",
+            "answerHindi": "जीरो बराबर हिस्सों में विभाजन परिभाषित नहीं है।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "Original NOVA Class 6 Mathematics lesson with concepts, examples and guided practice.",
+        "sections": [
+          {
+            "title": "Equal parts",
+            "body": "3/4: three of four equal parts\nएक रोटी को चार बराबर हिस्सों में बाँटो। तीन हिस्से लेने का मतलब तीन बटा चार है। अगर हिस्से बराबर नहीं हैं, तो केवल तीन हिस्से गिनकर तीन बटा चार कहना सही नहीं। हर भाग समान आकार का होना चाहिए।"
+          },
+          {
+            "title": "Numerator and denominator",
+            "body": "3/4: numerator 3, denominator 4\nऊपर के नंबर को न्यूमरेटर कहते हैं। नीचे का नंबर डिनॉमिनेटर है। डिनॉमिनेटर बताता है कि पूरे को कितने बराबर हिस्सों में बाँटा गया है। न्यूमरेटर बताता है कितने हिस्से गिने गए। डिनॉमिनेटर जीरो नहीं हो सकता।"
+          },
+          {
+            "title": "Proper and improper",
+            "body": "2/5 < 1; 7/5 > 1\nदो बटा पाँच में ऊपर का नंबर छोटा है, इसलिए यह प्रॉपर फ्रैक्शन है। सात बटा पाँच एक पूरे और दो पाँचवें हिस्से के बराबर है। जब न्यूमरेटर डिनॉमिनेटर के बराबर या उससे बड़ा हो तो इंप्रॉपर फ्रैक्शन होता है।"
+          },
+          {
+            "title": "Mixed numbers",
+            "body": "7/5 = 1 2/5\nसात हिस्से हैं और एक पूरा पाँच हिस्सों का है। पाँच हिस्से मिलकर एक पूरा बनाते हैं। दो हिस्से बचते हैं। इसलिए सात बटा पाँच को एक पूरा और दो बटा पाँच के रूप में लिखते हैं।"
+          },
+          {
+            "title": "Whole and zero",
+            "body": "4/4 = 1; 0/4 = 0\nचार बराबर हिस्सों में से चारों चुनो तो एक पूरा मिलता है। कोई हिस्सा ना चुनो तो जीरो मिलता है। चार बटा चार एक है और जीरो बटा चार जीरो है। लेकिन नीचे जीरो लिखना मान्य नहीं।"
+          },
+          {
+            "title": "Represent in different ways",
+            "body": "2/3: draw 3 equal boxes; shade 2\nएक रेक्टेंगल को तीन बराबर बॉक्स में बाँटो और दो रंग भरो। वही फ्रैक्शन तीन बराबर लंबाई के हिस्सों, तीन बराबर क्षेत्रों या तीन समूहों में दिख सकता है। चित्र देखकर पूरे और चुने हिस्से अलग पहचानो।"
+          }
+        ],
+        "practice": [
+          {
+            "question": "Shade 2 of 5 equal parts.",
+            "answer": "2/5 — दो चुने हुए, पाँच कुल बराबर हिस्से।"
+          },
+          {
+            "question": "Denominator of 7/8?",
+            "answer": "8 — आठ बराबर हिस्से पूरे में हैं।"
+          },
+          {
+            "question": "Is 9/4 improper?",
+            "answer": "Yes — नौ चार से बड़ा है।"
+          },
+          {
+            "question": "7/3 as a mixed number?",
+            "answer": "2 1/3 — छह हिस्से दो पूरे, एक हिस्सा बचा।"
+          },
+          {
+            "question": "5/5 equals?",
+            "answer": "1 — सभी बराबर हिस्से मिलकर पूरा बनाते हैं।"
+          },
+          {
+            "question": "Can denominator be 0?",
+            "answer": "No — जीरो बराबर हिस्सों में विभाजन परिभाषित नहीं है।"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "NCERT/CBSE::6::Mathematics::fractions::part7",
+    "key": "g06-auto-math-13",
+    "grade": 6,
+    "subject": "Mathematics",
+    "chapter": "Fractions",
+    "topic": "Fractions — Part 7: Mixed practice",
+    "targetSeconds": 420,
+    "story": {
+      "title": "Fractions — Part 7: Mixed practice",
+      "scenes": [
+        {
+          "title": "Identify operations",
+          "points": [
+            "Compare, add, subtract or simplify?"
+          ],
+          "narration": "सवाल ध्यान से पढ़ो। कुल पूछा जाए तो जोड़ने की जरूरत हो सकती है। बची मात्रा पूछी जाए तो घटाना होगा। कौन ज्यादा पूछा जाए तो तुलना करनी होगी। सरल रूप में लिखना अलग काम है। पहले ऑपरेशन तय करो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Identify operations",
+            "detail": "Compare, add, subtract or simplify?"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Compare, add, subtract or simplify?"
+        },
+        {
+          "title": "Find common units",
+          "points": [
+            "1/3 + 1/4 = 4/12 + 3/12"
+          ],
+          "narration": "तीन और चार के बराबर हिस्सों को बारहवें हिस्सों में बदलो। चार बारहवें और तीन बारहवें बराबर सात बारहवें। चित्र बनाकर भी समझ सकते हो कि कुल अभी एक से कम है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Find common units",
+            "detail": "1/3 + 1/4 = 4/12 + 3/12"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1/3 + 1/4 = 4/12 + 3/12"
+        },
+        {
+          "title": "Story problem",
+          "points": [
+            "3/4 L − 1/3 L = 5/12 L"
+          ],
+          "narration": "एक बोतल में तीन चौथाई लीटर पानी था। एक तिहाई लीटर निकाल लिया। बारह कॉमन डिनॉमिनेटर है। नौ बारहवें में से चार बारहवें घटाकर पाँच बारहवें लीटर बचते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Story problem",
+            "detail": "3/4 L − 1/3 L = 5/12 L"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/4 L − 1/3 L = 5/12 L"
+        },
+        {
+          "title": "Mixed practice",
+          "points": [
+            "1 1/2 + 3/4 = 2 1/4"
+          ],
+          "narration": "डेढ़ को छः चौथाई में बदल सकते हैं। तीन चौथाई जोड़ो तो नौ चौथाई। आठ चौथाई दो पूरे हैं और एक चौथाई बचा। कुल दो और एक चौथाई।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Mixed practice",
+            "detail": "1 1/2 + 3/4 = 2 1/4"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1 1/2 + 3/4 = 2 1/4"
+        },
+        {
+          "title": "Common mistakes",
+          "points": [
+            "1/2 + 1/2 = 1, not 2/4"
+          ],
+          "narration": "दो बराबर आधे मिलकर पूरा एक बनाते हैं। ऊपर और नीचे दोनों सीधे जोड़ना गलत है। डिनॉमिनेटर हिस्से का आकार बताता है। इसे सिर्फ समान यूनिट बनाने के लिए बदलना चाहिए।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Common mistakes",
+            "detail": "1/2 + 1/2 = 1, not 2/4"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1/2 + 1/2 = 1, not 2/4"
+        },
+        {
+          "title": "Estimate and verify",
+          "points": [
+            "3/5 + 1/5 = 4/5 < 1"
+          ],
+          "narration": "तीन पाँचवें और एक पाँचवाँ कुल चार पाँचवें। कुल पाँच हिस्सों से कम है इसलिए एक से कम। उत्तर को चित्र, नंबर लाइन या उलटे ऑपरेशन से जाँचो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "Estimate and verify",
+            "detail": "3/5 + 1/5 = 4/5 < 1"
+          },
+          "pictures": [
+            "fraction",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "3/5 + 1/5 = 4/5 < 1"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "3/4"
+          ],
+          "narration": "एक चौथाई और दो चौथाई।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/4",
+            "detail": "1/4 + 1/2?"
+          },
+          "pictures": [
+            "fraction",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "3/4",
+          "exercise": {
+            "prompt": "1/4 + 1/2?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "3/4",
+            "answerHindi": "एक चौथाई और दो चौथाई।"
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "1/3"
+          ],
+          "narration": "पाँच छठे में से तीन छठे, दो छठे।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1/3",
+            "detail": "5/6 − 1/2?"
+          },
+          "pictures": [
+            "fraction",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "1/3",
+          "exercise": {
+            "prompt": "5/6 − 1/2?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "1/3",
+            "answerHindi": "पाँच छठे में से तीन छठे, दो छठे।"
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "2/3 is larger"
+          ],
+          "narration": "दस पंद्रहवें नौ पंद्रहवें से ज्यादा।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "2/3 is larger",
+            "detail": "Compare 2/3 and 3/5."
+          },
+          "pictures": [
+            "fraction",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "2/3 is larger",
+          "exercise": {
+            "prompt": "Compare 2/3 and 3/5.",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "2/3 is larger",
+            "answerHindi": "दस पंद्रहवें नौ पंद्रहवें से ज्यादा।"
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "3/4"
+          ],
+          "narration": "तीन से दोनों को भाग दो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "3/4",
+            "detail": "Simplify 9/12."
+          },
+          "pictures": [
+            "fraction",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "3/4",
+          "exercise": {
+            "prompt": "Simplify 9/12.",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "3/4",
+            "answerHindi": "तीन से दोनों को भाग दो।"
+          }
+        },
+        {
+          "title": "Practice 5",
+          "points": [
+            "1 1/4"
+          ],
+          "narration": "दो पूरे यानी आठ चौथाई, तीन निकालो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1 1/4",
+            "detail": "2 pizzas minus 3/4 pizza?"
+          },
+          "pictures": [
+            "fraction",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "1 1/4",
+          "exercise": {
+            "prompt": "2 pizzas minus 3/4 pizza?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "1 1/4",
+            "answerHindi": "दो पूरे यानी आठ चौथाई, तीन निकालो।"
+          }
+        },
+        {
+          "title": "Practice 6",
+          "points": [
+            "1/2 m"
+          ],
+          "narration": "दो छठे और एक छठा, तीन छठे।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "fraction",
+            "main": "1/2 m",
+            "detail": "A ribbon: 1/3 m + 1/6 m?"
+          },
+          "pictures": [
+            "fraction",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "1/2 m",
+          "exercise": {
+            "prompt": "A ribbon: 1/3 m + 1/6 m?",
+            "questionHindi": "स्क्रीन पर दिया गया सवाल ध्यान से पढ़ो। अपने तरीके से हल करो।",
+            "answer": "1/2 m",
+            "answerHindi": "दो छठे और एक छठा, तीन छठे।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "Original NOVA Class 6 Mathematics lesson with concepts, examples and guided practice.",
+        "sections": [
+          {
+            "title": "Identify operations",
+            "body": "Compare, add, subtract or simplify?\nसवाल ध्यान से पढ़ो। कुल पूछा जाए तो जोड़ने की जरूरत हो सकती है। बची मात्रा पूछी जाए तो घटाना होगा। कौन ज्यादा पूछा जाए तो तुलना करनी होगी। सरल रूप में लिखना अलग काम है। पहले ऑपरेशन तय करो।"
+          },
+          {
+            "title": "Find common units",
+            "body": "1/3 + 1/4 = 4/12 + 3/12\nतीन और चार के बराबर हिस्सों को बारहवें हिस्सों में बदलो। चार बारहवें और तीन बारहवें बराबर सात बारहवें। चित्र बनाकर भी समझ सकते हो कि कुल अभी एक से कम है।"
+          },
+          {
+            "title": "Story problem",
+            "body": "3/4 L − 1/3 L = 5/12 L\nएक बोतल में तीन चौथाई लीटर पानी था। एक तिहाई लीटर निकाल लिया। बारह कॉमन डिनॉमिनेटर है। नौ बारहवें में से चार बारहवें घटाकर पाँच बारहवें लीटर बचते हैं।"
+          },
+          {
+            "title": "Mixed practice",
+            "body": "1 1/2 + 3/4 = 2 1/4\nडेढ़ को छः चौथाई में बदल सकते हैं। तीन चौथाई जोड़ो तो नौ चौथाई। आठ चौथाई दो पूरे हैं और एक चौथाई बचा। कुल दो और एक चौथाई।"
+          },
+          {
+            "title": "Common mistakes",
+            "body": "1/2 + 1/2 = 1, not 2/4\nदो बराबर आधे मिलकर पूरा एक बनाते हैं। ऊपर और नीचे दोनों सीधे जोड़ना गलत है। डिनॉमिनेटर हिस्से का आकार बताता है। इसे सिर्फ समान यूनिट बनाने के लिए बदलना चाहिए।"
+          },
+          {
+            "title": "Estimate and verify",
+            "body": "3/5 + 1/5 = 4/5 < 1\nतीन पाँचवें और एक पाँचवाँ कुल चार पाँचवें। कुल पाँच हिस्सों से कम है इसलिए एक से कम। उत्तर को चित्र, नंबर लाइन या उलटे ऑपरेशन से जाँचो।"
+          }
+        ],
+        "practice": [
+          {
+            "question": "1/4 + 1/2?",
+            "answer": "3/4 — एक चौथाई और दो चौथाई।"
+          },
+          {
+            "question": "5/6 − 1/2?",
+            "answer": "1/3 — पाँच छठे में से तीन छठे, दो छठे।"
+          },
+          {
+            "question": "Compare 2/3 and 3/5.",
+            "answer": "2/3 is larger — दस पंद्रहवें नौ पंद्रहवें से ज्यादा।"
+          },
+          {
+            "question": "Simplify 9/12.",
+            "answer": "3/4 — तीन से दोनों को भाग दो।"
+          },
+          {
+            "question": "2 pizzas minus 3/4 pizza?",
+            "answer": "1 1/4 — दो पूरे यानी आठ चौथाई, तीन निकालो।"
+          },
+          {
+            "question": "A ribbon: 1/3 m + 1/6 m?",
+            "answer": "1/2 m — दो छठे और एक छठा, तीन छठे।"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "class6-Social Science-Landforms and Life",
+    "key": "g06-auto-ss-03",
+    "grade": 6,
+    "subject": "Social Science",
+    "chapter": "Landforms and Life",
+    "topic": "Landforms and Life",
+    "targetSeconds": 420,
+    "story": {
+      "title": "Landforms and Life",
+      "scenes": [
+        {
+          "title": "Landforms",
+          "points": [
+            "Mountains, plateaus, plains"
+          ],
+          "narration": "धरती की सतह एक समान नहीं है। ऊँची चोटियों और ढलान वाले क्षेत्र माउंटेन, ऊँचे अपेक्षाकृत समतल भाग प्लेटो और कम ऊँचाई के बड़े समतल क्षेत्र प्लेन कहे जाते हैं। कई प्राकृतिक प्रक्रियाएँ इन्हें बनाती और बदलती हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "landscape",
+            "main": "Landforms",
+            "detail": "Mountains, plateaus, plains"
+          },
+          "pictures": [
+            "landscape",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Mountains, plateaus, plains"
+        },
+        {
+          "title": "Mountains",
+          "points": [
+            "High relief and steep slopes"
+          ],
+          "narration": "माउंटेन क्षेत्र में ऊँचाई और ढलान की वजह से मौसम, यात्रा और खेती अलग हो सकती है। कुछ क्षेत्रों में सीढ़ीनुमा खेती होती है। पहाड़ नदियों के स्रोत और विभिन्न जीवों के आवास भी हो सकते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "landscape",
+            "main": "Mountains",
+            "detail": "High relief and steep slopes"
+          },
+          "pictures": [
+            "landscape",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "High relief and steep slopes"
+        },
+        {
+          "title": "Plateaus",
+          "points": [
+            "Raised land with a relatively flat top"
+          ],
+          "narration": "प्लेटो ऊँची जमीन है जिसकी ऊपर की सतह तुलनात्मक रूप से समतल हो सकती है। कुछ प्लेटो में खनिज या खेती के क्षेत्र होते हैं। हर प्लेटो एक जैसा नहीं होता। मिट्टी, बारिश, ढलान और चट्टानें जीवन के तरीके को प्रभावित करती हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "landscape",
+            "main": "Plateaus",
+            "detail": "Raised land with a relatively flat top"
+          },
+          "pictures": [
+            "landscape",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Raised land with a relatively flat top"
+        },
+        {
+          "title": "Plains",
+          "points": [
+            "Broad low-relief surfaces"
+          ],
+          "narration": "प्लेन में कम ढलान और बड़ी समतल जमीन होती है। कई नदी वाले मैदानों में उपजाऊ मिट्टी मिलती है। सड़क, शहर और खेती के लिए आसानी हो सकती है। लेकिन बाढ़ या जलभराव जैसी चुनौतियाँ भी हो सकती हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "landscape",
+            "main": "Plains",
+            "detail": "Broad low-relief surfaces"
+          },
+          "pictures": [
+            "landscape",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Broad low-relief surfaces"
+        },
+        {
+          "title": "Deserts and coasts",
+          "points": [
+            "Life adapts to local conditions"
+          ],
+          "narration": "डेजर्ट में कम बारिश होती है, चाहे वह गर्म हो या ठंडा। कोस्ट समुद्र और जमीन के मिलने का क्षेत्र है। वहाँ मछली पालन, व्यापार और पर्यटन हो सकते हैं। रहने का तरीका पानी और मौसम के अनुसार बदल सकता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "landscape",
+            "main": "Deserts and coasts",
+            "detail": "Life adapts to local conditions"
+          },
+          "pictures": [
+            "landscape",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Life adapts to local conditions"
+        },
+        {
+          "title": "People and environment",
+          "points": [
+            "Adaptation and responsible use"
+          ],
+          "narration": "लोग स्थानीय मिट्टी, पानी, जलवायु और उपलब्ध साधनों के आधार पर जीवन के तरीके चुनते हैं। यह संबंध दोनों दिशाओं में है। मनुष्य भी निर्माण और खेती से जमीन बदलते हैं। जिम्मेदारी से संसाधन उपयोग करना जरूरी है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "landscape",
+            "main": "People and environment",
+            "detail": "Adaptation and responsible use"
+          },
+          "pictures": [
+            "landscape",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Adaptation and responsible use"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "Plateau"
+          ],
+          "narration": "ऊँची और तुलनात्मक समतल सतह।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "landscape",
+            "main": "Plateau",
+            "detail": "Raised flat-topped land?"
+          },
+          "pictures": [
+            "landscape",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Plateau",
+          "exercise": {
+            "prompt": "Raised flat-topped land?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Plateau",
+            "answerHindi": "ऊँची और तुलनात्मक समतल सतह।"
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "Mountain"
+          ],
+          "narration": "पहाड़ों में ऊँचाई और ढलान होती है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "landscape",
+            "main": "Mountain",
+            "detail": "Steep high relief?"
+          },
+          "pictures": [
+            "landscape",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Mountain",
+          "exercise": {
+            "prompt": "Steep high relief?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Mountain",
+            "answerHindi": "पहाड़ों में ऊँचाई और ढलान होती है।"
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "Plain"
+          ],
+          "narration": "मैदान अपेक्षाकृत समतल होते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "landscape",
+            "main": "Plain",
+            "detail": "Broad low-relief land?"
+          },
+          "pictures": [
+            "landscape",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Plain",
+          "exercise": {
+            "prompt": "Broad low-relief land?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Plain",
+            "answerHindi": "मैदान अपेक्षाकृत समतल होते हैं।"
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "Very low precipitation"
+          ],
+          "narration": "डेजर्ट का मतलब सिर्फ गर्म जगह नहीं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "landscape",
+            "main": "Very low precipitation",
+            "detail": "What defines a desert?"
+          },
+          "pictures": [
+            "landscape",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Very low precipitation",
+          "exercise": {
+            "prompt": "What defines a desert?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Very low precipitation",
+            "answerHindi": "डेजर्ट का मतलब सिर्फ गर्म जगह नहीं।"
+          }
+        },
+        {
+          "title": "Practice 5",
+          "points": [
+            "Creates level growing surfaces"
+          ],
+          "narration": "सीढ़ीनुमा खेत ढलान पर खेती में मदद करते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "landscape",
+            "main": "Creates level growing surfaces",
+            "detail": "Why terrace farming on slopes?"
+          },
+          "pictures": [
+            "landscape",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Creates level growing surfaces",
+          "exercise": {
+            "prompt": "Why terrace farming on slopes?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Creates level growing surfaces",
+            "answerHindi": "सीढ़ीनुमा खेत ढलान पर खेती में मदद करते हैं।"
+          }
+        },
+        {
+          "title": "Practice 6",
+          "points": [
+            "Land meets sea"
+          ],
+          "narration": "समुद्र और भूमि का संपर्क क्षेत्र।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "landscape",
+            "main": "Land meets sea",
+            "detail": "Coast is where?"
+          },
+          "pictures": [
+            "landscape",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Land meets sea",
+          "exercise": {
+            "prompt": "Coast is where?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Land meets sea",
+            "answerHindi": "समुद्र और भूमि का संपर्क क्षेत्र।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "Original NOVA Class 6 Social Science lesson with concepts, examples and guided practice.",
+        "sections": [
+          {
+            "title": "Landforms",
+            "body": "Mountains, plateaus, plains\nधरती की सतह एक समान नहीं है। ऊँची चोटियों और ढलान वाले क्षेत्र माउंटेन, ऊँचे अपेक्षाकृत समतल भाग प्लेटो और कम ऊँचाई के बड़े समतल क्षेत्र प्लेन कहे जाते हैं। कई प्राकृतिक प्रक्रियाएँ इन्हें बनाती और बदलती हैं।"
+          },
+          {
+            "title": "Mountains",
+            "body": "High relief and steep slopes\nमाउंटेन क्षेत्र में ऊँचाई और ढलान की वजह से मौसम, यात्रा और खेती अलग हो सकती है। कुछ क्षेत्रों में सीढ़ीनुमा खेती होती है। पहाड़ नदियों के स्रोत और विभिन्न जीवों के आवास भी हो सकते हैं।"
+          },
+          {
+            "title": "Plateaus",
+            "body": "Raised land with a relatively flat top\nप्लेटो ऊँची जमीन है जिसकी ऊपर की सतह तुलनात्मक रूप से समतल हो सकती है। कुछ प्लेटो में खनिज या खेती के क्षेत्र होते हैं। हर प्लेटो एक जैसा नहीं होता। मिट्टी, बारिश, ढलान और चट्टानें जीवन के तरीके को प्रभावित करती हैं।"
+          },
+          {
+            "title": "Plains",
+            "body": "Broad low-relief surfaces\nप्लेन में कम ढलान और बड़ी समतल जमीन होती है। कई नदी वाले मैदानों में उपजाऊ मिट्टी मिलती है। सड़क, शहर और खेती के लिए आसानी हो सकती है। लेकिन बाढ़ या जलभराव जैसी चुनौतियाँ भी हो सकती हैं।"
+          },
+          {
+            "title": "Deserts and coasts",
+            "body": "Life adapts to local conditions\nडेजर्ट में कम बारिश होती है, चाहे वह गर्म हो या ठंडा। कोस्ट समुद्र और जमीन के मिलने का क्षेत्र है। वहाँ मछली पालन, व्यापार और पर्यटन हो सकते हैं। रहने का तरीका पानी और मौसम के अनुसार बदल सकता है।"
+          },
+          {
+            "title": "People and environment",
+            "body": "Adaptation and responsible use\nलोग स्थानीय मिट्टी, पानी, जलवायु और उपलब्ध साधनों के आधार पर जीवन के तरीके चुनते हैं। यह संबंध दोनों दिशाओं में है। मनुष्य भी निर्माण और खेती से जमीन बदलते हैं। जिम्मेदारी से संसाधन उपयोग करना जरूरी है।"
+          }
+        ],
+        "practice": [
+          {
+            "question": "Raised flat-topped land?",
+            "answer": "Plateau — ऊँची और तुलनात्मक समतल सतह।"
+          },
+          {
+            "question": "Steep high relief?",
+            "answer": "Mountain — पहाड़ों में ऊँचाई और ढलान होती है।"
+          },
+          {
+            "question": "Broad low-relief land?",
+            "answer": "Plain — मैदान अपेक्षाकृत समतल होते हैं।"
+          },
+          {
+            "question": "What defines a desert?",
+            "answer": "Very low precipitation — डेजर्ट का मतलब सिर्फ गर्म जगह नहीं।"
+          },
+          {
+            "question": "Why terrace farming on slopes?",
+            "answer": "Creates level growing surfaces — सीढ़ीनुमा खेत ढलान पर खेती में मदद करते हैं।"
+          },
+          {
+            "question": "Coast is where?",
+            "answer": "Land meets sea — समुद्र और भूमि का संपर्क क्षेत्र।"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "class6-Social Science-Family and Community",
+    "key": "g06-auto-ss-09",
+    "grade": 6,
+    "subject": "Social Science",
+    "chapter": "Family and Community",
+    "topic": "Family and Community",
+    "targetSeconds": 420,
+    "story": {
+      "title": "Family and Community",
+      "scenes": [
+        {
+          "title": "Families can be different",
+          "points": [
+            "Nuclear, extended and other family structures"
+          ],
+          "narration": "फैमिली में लोग देखभाल, सहयोग और जिम्मेदारी के संबंधों से जुड़े हो सकते हैं। परिवारों का आकार और बनावट अलग अलग होती है। कोई छोटा परिवार है, कोई बड़ा और कोई अन्य व्यवस्था में रहता है। एक ही रूप को सही मानना जरूरी नहीं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "community",
+            "main": "Families can be different",
+            "detail": "Nuclear, extended and other family structures"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Nuclear, extended and other family structures"
+        },
+        {
+          "title": "Roles and responsibilities",
+          "points": [
+            "Care, chores, decisions, support"
+          ],
+          "narration": "घर में खाना, सफाई, देखभाल, काम और पढ़ाई जैसी जिम्मेदारियाँ होती हैं। सभी काम महत्वपूर्ण हैं। काम उम्र, क्षमता और परिस्थिति के अनुसार बाँट सकते हैं। किसी काम को केवल लड़के या लड़की का काम मानना जरूरी नहीं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "community",
+            "main": "Roles and responsibilities",
+            "detail": "Care, chores, decisions, support"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Care, chores, decisions, support"
+        },
+        {
+          "title": "Community",
+          "points": [
+            "Neighbours, school, local groups"
+          ],
+          "narration": "कम्युनिटी ऐसे लोगों का समूह हो सकती है जो किसी जगह, रुचि, काम या उद्देश्य से जुड़े हों। पड़ोस, स्कूल और खेल की टीम उदाहरण हैं। लोग जरूरत में एक दूसरे की मदद कर सकते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "community",
+            "main": "Community",
+            "detail": "Neighbours, school, local groups"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Neighbours, school, local groups"
+        },
+        {
+          "title": "Shared resources",
+          "points": [
+            "Parks, roads, water, libraries"
+          ],
+          "narration": "सड़क, पार्क और लाइब्रेरी जैसे कई संसाधन समुदाय के लोगों के लिए होते हैं। इन्हें साफ और सुरक्षित रखना साझी जिम्मेदारी है। समस्याएँ मिलकर बातचीत और उचित संस्थाओं की मदद से हल की जा सकती हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "community",
+            "main": "Shared resources",
+            "detail": "Parks, roads, water, libraries"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Parks, roads, water, libraries"
+        },
+        {
+          "title": "Resolving disagreements",
+          "points": [
+            "Listen, discuss, find fair solutions"
+          ],
+          "narration": "लोगों की पसंद और जरूरत अलग हो सकती है। किसी समस्या पर पहले सबकी बात सुनो। फिर नियम, सुरक्षा और सबके हित को ध्यान में रखकर समाधान खोजो। गंभीर समस्या हो तो भरोसेमंद बड़े या संबंधित संस्था की मदद लो।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "community",
+            "main": "Resolving disagreements",
+            "detail": "Listen, discuss, find fair solutions"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Listen, discuss, find fair solutions"
+        },
+        {
+          "title": "Belonging and inclusion",
+          "points": [
+            "Every person deserves dignity"
+          ],
+          "narration": "समुदाय में नए या अलग अनुभव वाले लोगों को शामिल करना महत्वपूर्ण है। किसी की आर्थिक स्थिति या परिवार के कारण उसे कम नहीं समझना चाहिए। अच्छा समुदाय आपसी सम्मान, सहयोग और जिम्मेदारी से मजबूत होता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "community",
+            "main": "Belonging and inclusion",
+            "detail": "Every person deserves dignity"
+          },
+          "pictures": [
+            "community",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Every person deserves dignity"
+        },
+        {
+          "title": "Practice 1",
+          "points": [
+            "No"
+          ],
+          "narration": "परिवारों के कई रूप होते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "community",
+            "main": "No",
+            "detail": "Are all families structured alike?"
+          },
+          "pictures": [
+            "community",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "No",
+          "exercise": {
+            "prompt": "Are all families structured alike?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "No",
+            "answerHindi": "परिवारों के कई रूप होते हैं।"
+          }
+        },
+        {
+          "title": "Practice 2",
+          "points": [
+            "Park or library"
+          ],
+          "narration": "साझे संसाधनों का ध्यान रखें।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "community",
+            "main": "Park or library",
+            "detail": "One shared community resource?"
+          },
+          "pictures": [
+            "community",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Park or library",
+          "exercise": {
+            "prompt": "One shared community resource?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Park or library",
+            "answerHindi": "साझे संसाधनों का ध्यान रखें।"
+          }
+        },
+        {
+          "title": "Practice 3",
+          "points": [
+            "No"
+          ],
+          "narration": "क्षमता और परिस्थिति के अनुसार बाँटें।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "community",
+            "main": "No",
+            "detail": "Should chores be limited by gender?"
+          },
+          "pictures": [
+            "community",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "No",
+          "exercise": {
+            "prompt": "Should chores be limited by gender?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "No",
+            "answerHindi": "क्षमता और परिस्थिति के अनुसार बाँटें।"
+          }
+        },
+        {
+          "title": "Practice 4",
+          "points": [
+            "Listen"
+          ],
+          "narration": "सबकी बात समझना जरूरी है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "community",
+            "main": "Listen",
+            "detail": "First step in disagreement?"
+          },
+          "pictures": [
+            "community",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Listen",
+          "exercise": {
+            "prompt": "First step in disagreement?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Listen",
+            "answerHindi": "सबकी बात समझना जरूरी है।"
+          }
+        },
+        {
+          "title": "Practice 5",
+          "points": [
+            "School or neighbourhood"
+          ],
+          "narration": "साझे स्थान या उद्देश्य से लोग जुड़ते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "community",
+            "main": "School or neighbourhood",
+            "detail": "Example of community?"
+          },
+          "pictures": [
+            "community",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "School or neighbourhood",
+          "exercise": {
+            "prompt": "Example of community?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "School or neighbourhood",
+            "answerHindi": "साझे स्थान या उद्देश्य से लोग जुड़ते हैं।"
+          }
+        },
+        {
+          "title": "Practice 6",
+          "points": [
+            "Dignity and belonging"
+          ],
+          "narration": "हर व्यक्ति सम्मान का हकदार है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "community",
+            "main": "Dignity and belonging",
+            "detail": "Why include newcomers?"
+          },
+          "pictures": [
+            "community",
+            "pencil",
+            "book"
+          ],
+          "visualExample": "Dignity and belonging",
+          "exercise": {
+            "prompt": "Why include newcomers?",
+            "questionHindi": "स्क्रीन पर दिए सवाल को पढ़ो। अपने शब्दों में जवाब सोचो।",
+            "answer": "Dignity and belonging",
+            "answerHindi": "हर व्यक्ति सम्मान का हकदार है।"
+          }
+        }
+      ],
+      "study": {
+        "summary": "Original NOVA Class 6 Social Science lesson with concepts, examples and guided practice.",
+        "sections": [
+          {
+            "title": "Families can be different",
+            "body": "Nuclear, extended and other family structures\nफैमिली में लोग देखभाल, सहयोग और जिम्मेदारी के संबंधों से जुड़े हो सकते हैं। परिवारों का आकार और बनावट अलग अलग होती है। कोई छोटा परिवार है, कोई बड़ा और कोई अन्य व्यवस्था में रहता है। एक ही रूप को सही मानना जरूरी नहीं।"
+          },
+          {
+            "title": "Roles and responsibilities",
+            "body": "Care, chores, decisions, support\nघर में खाना, सफाई, देखभाल, काम और पढ़ाई जैसी जिम्मेदारियाँ होती हैं। सभी काम महत्वपूर्ण हैं। काम उम्र, क्षमता और परिस्थिति के अनुसार बाँट सकते हैं। किसी काम को केवल लड़के या लड़की का काम मानना जरूरी नहीं।"
+          },
+          {
+            "title": "Community",
+            "body": "Neighbours, school, local groups\nकम्युनिटी ऐसे लोगों का समूह हो सकती है जो किसी जगह, रुचि, काम या उद्देश्य से जुड़े हों। पड़ोस, स्कूल और खेल की टीम उदाहरण हैं। लोग जरूरत में एक दूसरे की मदद कर सकते हैं।"
+          },
+          {
+            "title": "Shared resources",
+            "body": "Parks, roads, water, libraries\nसड़क, पार्क और लाइब्रेरी जैसे कई संसाधन समुदाय के लोगों के लिए होते हैं। इन्हें साफ और सुरक्षित रखना साझी जिम्मेदारी है। समस्याएँ मिलकर बातचीत और उचित संस्थाओं की मदद से हल की जा सकती हैं।"
+          },
+          {
+            "title": "Resolving disagreements",
+            "body": "Listen, discuss, find fair solutions\nलोगों की पसंद और जरूरत अलग हो सकती है। किसी समस्या पर पहले सबकी बात सुनो। फिर नियम, सुरक्षा और सबके हित को ध्यान में रखकर समाधान खोजो। गंभीर समस्या हो तो भरोसेमंद बड़े या संबंधित संस्था की मदद लो।"
+          },
+          {
+            "title": "Belonging and inclusion",
+            "body": "Every person deserves dignity\nसमुदाय में नए या अलग अनुभव वाले लोगों को शामिल करना महत्वपूर्ण है। किसी की आर्थिक स्थिति या परिवार के कारण उसे कम नहीं समझना चाहिए। अच्छा समुदाय आपसी सम्मान, सहयोग और जिम्मेदारी से मजबूत होता है।"
+          }
+        ],
+        "practice": [
+          {
+            "question": "Are all families structured alike?",
+            "answer": "No — परिवारों के कई रूप होते हैं।"
+          },
+          {
+            "question": "One shared community resource?",
+            "answer": "Park or library — साझे संसाधनों का ध्यान रखें।"
+          },
+          {
+            "question": "Should chores be limited by gender?",
+            "answer": "No — क्षमता और परिस्थिति के अनुसार बाँटें।"
+          },
+          {
+            "question": "First step in disagreement?",
+            "answer": "Listen — सबकी बात समझना जरूरी है।"
+          },
+          {
+            "question": "Example of community?",
+            "answer": "School or neighbourhood — साझे स्थान या उद्देश्य से लोग जुड़ते हैं।"
+          },
+          {
+            "question": "Why include newcomers?",
+            "answer": "Dignity and belonging — हर व्यक्ति सम्मान का हकदार है।"
+          }
+        ]
+      }
+    }
   }
 ]

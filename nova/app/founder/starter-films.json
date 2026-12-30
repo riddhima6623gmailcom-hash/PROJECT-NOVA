@@ -2054,5 +2054,95 @@
         "sha256": "e5e976759d199e3d5cf8784853fcafd4c16fa4e34196388c2d007a7e54d856ef"
       }
     ]
+  },
+  "class6-Mathematics-Patterns in Mathematics": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 279.667,
+    "bytes": 2272214,
+    "sha256": "2561faace7a8e16f9ff5419bd565962ca92d527ce4594989eabfaa54649fbcdf",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-01/film-00.part",
+        "bytes": 1572864,
+        "sha256": "34e3e7d31c3f95fab5be238f1105043a8afad361f5b4fd216d537b6fe73ce67c"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-01/film-01.part",
+        "bytes": 699350,
+        "sha256": "3e8ab03b05ff858818e8b0621fbe9d029448c693655793e52445bfd61e73746c"
+      }
+    ]
+  },
+  "NCERT/CBSE::6::Mathematics::fractions::part1": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 268.0,
+    "bytes": 2251303,
+    "sha256": "0ea59488e586a6c8c28058c9039071f554d9fad4949c1af9642fb268b41eb13c",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-07/film-00.part",
+        "bytes": 1572864,
+        "sha256": "f15b1a754157bbce4a9c659d1306bd256a612eb422f3b857b1cf52f2616c1dcd"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-07/film-01.part",
+        "bytes": 678439,
+        "sha256": "95f4a0a5999cc3280101b610fdaf98e238609272b0afffecffb0310f7dd41736"
+      }
+    ]
+  },
+  "NCERT/CBSE::6::Mathematics::fractions::part7": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 256.8,
+    "bytes": 2090759,
+    "sha256": "fa238513183c923494fb6920875ad7ca133a9097ac72fd316b90cfd85cedee6e",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-13/film-00.part",
+        "bytes": 1572864,
+        "sha256": "da8acd3e7e8cba75ebc5d949e4c97aa0736734b88238cd3c8e81ed46d02a386b"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-13/film-01.part",
+        "bytes": 517895,
+        "sha256": "237555d5ee124c6644b1c9a0d02b9bf9a1ed385201587953a745d56ece5d56b5"
+      }
+    ]
+  },
+  "class6-Social Science-Landforms and Life": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 270.733333,
+    "bytes": 2268110,
+    "sha256": "0592a73a8a894b2f7ecc3cd2a59ac54d7b68fb23017c39235260d1bf95e7423e",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-03/film-00.part",
+        "bytes": 1572864,
+        "sha256": "73239a5ed583c40c37062669dc02e6c0755906860729e3de5690823b36ed3861"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-03/film-01.part",
+        "bytes": 695246,
+        "sha256": "6105e2d8286e01bb620f89f00d03f6c9f796818eb1b6d36ccb4c9bc0e0a69705"
+      }
+    ]
+  },
+  "class6-Social Science-Family and Community": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 266.133333,
+    "bytes": 2363811,
+    "sha256": "cbe97022e262cd62a138121b319e4d2dd9e82d2b6f62d3aeb560bbac281ec298",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-09/film-00.part",
+        "bytes": 1572864,
+        "sha256": "ebdfba38277f9873659dd0a22164b234af2e86182e9e58ce3295e2d103ee543e"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-09/film-01.part",
+        "bytes": 790947,
+        "sha256": "376c04d67f0c7c24ef4338f5f8b274254b12dbbea945ddd5caab486f60438c06"
+      }
+    ]
   }
 }
