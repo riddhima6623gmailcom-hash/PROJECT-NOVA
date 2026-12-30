@@ -2054,5 +2054,95 @@
         "sha256": "e5e976759d199e3d5cf8784853fcafd4c16fa4e34196388c2d007a7e54d856ef"
       }
     ]
+  },
+  "class6-Mathematics-Number Play": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 273.6,
+    "bytes": 2300534,
+    "sha256": "a0e8bc350c80ed9830e54960508aa49f8c9ac31ab796d87ae933225c21a6521a",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-03/film-00.part",
+        "bytes": 1572864,
+        "sha256": "be5923a6012d5262f82ef3b8b317831e2f3c6a3be14b8e5d3c2ea70595fe94ec"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-03/film-01.part",
+        "bytes": 727670,
+        "sha256": "c1ce10924e0590ab43ddc23d4b7fab230b7a3e49547779af7bc51a5626de892e"
+      }
+    ]
+  },
+  "NCERT/CBSE::6::Mathematics::fractions::part3": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 257.867,
+    "bytes": 2116967,
+    "sha256": "34766e7c5af0b1cd8986d7d81f53e1136d5ef7520433bb17fc1d72222329cf11",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-09/film-00.part",
+        "bytes": 1572864,
+        "sha256": "f61eeaa8bc3380e15df219c8b9fb358e8d97d1f91675f704db9f635b05c1e6e7"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-09/film-01.part",
+        "bytes": 544103,
+        "sha256": "aca12b7b9f7f0a588359ede87f26134be8533ba670f5638729a813df9f37e63b"
+      }
+    ]
+  },
+  "class6-Mathematics-Symmetry": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 258.333333,
+    "bytes": 2201236,
+    "sha256": "9c170dced4d187436f854f7ba7d2956ed46b227b63372b9718f85c7f2dfbde95",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-15/film-00.part",
+        "bytes": 1572864,
+        "sha256": "a69b635f034d51df147b19a34f9a77735042e1ed2fcf46a2c31b74a64296f5d4"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-math-15/film-01.part",
+        "bytes": 628372,
+        "sha256": "fcbbf6bb56ae7d5754fb6e0b2773a7b5e18404c95cab8e5476cb08b6c38dd645"
+      }
+    ]
+  },
+  "nova-6-Social Science-Exploring Society: India and Beyond-India, That Is Bharat": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 270.6,
+    "bytes": 2397314,
+    "sha256": "9440906c60b35024ca6710d0b70af269aa4e949f9664d41bae8d4f0156f97568",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-05/film-00.part",
+        "bytes": 1572864,
+        "sha256": "2c0e730c9aa11f248a878aa6d497626d51330b13dff4d05ca4fa1d5e78a6c48d"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-05/film-01.part",
+        "bytes": 824450,
+        "sha256": "c187f323e65922587d6aeabea3ffe453a30296d9376b4fc05189919626febeed"
+      }
+    ]
+  },
+  "nova-6-Social Science-Exploring Society: India and Beyond-Grassroots Democracy — Part 2: Local Government in Rural Areas": {
+    "revision": "mithi-v2-ahana-hinglish-paced-v1",
+    "durationSeconds": 270.4,
+    "bytes": 2545216,
+    "sha256": "d156c78710a57b097f4a6858c0f0e5bd8a5272180df60b2993d21ce8d24d0bdb",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-11/film-00.part",
+        "bytes": 1572864,
+        "sha256": "1bfeda92046e77a78e3c076d75ae2af3b03570c815b587a878fd11bbb4ce65b7"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-ss-11/film-01.part",
+        "bytes": 972352,
+        "sha256": "34a04a43e61ef704626890c5298f1b5f06789b34bd6aeda21852b9c1215be64d"
+      }
+    ]
   }
 }
