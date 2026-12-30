@@ -3950,5 +3950,51 @@
         "sha256": "0391c39f64e2ad33de2f056f83d19f1b4d0e3e961667cc9ab16883af73aa9e87"
       }
     ]
+  },
+  "class6-Hindi-संज्ञा और सर्वनाम": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 382.733333,
+    "bytes": 3553696,
+    "sha256": "11e1fc3d013d7111a781cb5856f399e9e7054acdedef34483394e666bb160d96",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ac1854bc4bd87ec243119c18f8bb45c65223a5c5/nova/public/cinema/grade-packs/g06-auto-rem-071/film-00.part",
+        "bytes": 1572864,
+        "sha256": "a62e4738e804ca0038d556f3ef2085df8099992c591ee0cd859cea71835dcef5"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ac1854bc4bd87ec243119c18f8bb45c65223a5c5/nova/public/cinema/grade-packs/g06-auto-rem-071/film-01.part",
+        "bytes": 1572864,
+        "sha256": "90fc83a0aa3094a5a64a0b109b9b2fbc69b8780d7513048255d833e740df81eb"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/ac1854bc4bd87ec243119c18f8bb45c65223a5c5/nova/public/cinema/grade-packs/g06-auto-rem-071/film-02.part",
+        "bytes": 407968,
+        "sha256": "b4a8501e08f9c4773320f21cf4293c54e22a0fbf3388e92db96f562b9c940cec"
+      }
+    ]
+  },
+  "class6-Sanskrit-संज्ञा और लिंग": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 373.667,
+    "bytes": 3473360,
+    "sha256": "1c9c8ebb66f032f583219c35e7a9564963e9e335684688f71b478f9f65389b6f",
+    "parts": [
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/b23907d2919a32436dc1c97d7ef2e6d1c1f76ab5/nova/public/cinema/grade-packs/g06-auto-rem-077/film-00.part",
+        "bytes": 1572864,
+        "sha256": "7e5d9784627b593d4d6ff7f4bd5bda4ab215feb7377b6d77baec991ec2cbd02a"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/b23907d2919a32436dc1c97d7ef2e6d1c1f76ab5/nova/public/cinema/grade-packs/g06-auto-rem-077/film-01.part",
+        "bytes": 1572864,
+        "sha256": "2cd45aa551eb5b6530a2777c10488add094cb3560864e398e423f786b426e87c"
+      },
+      {
+        "path": "https://raw.githubusercontent.com/riddhima6623gmailcom-hash/PROJECT-NOVA/b23907d2919a32436dc1c97d7ef2e6d1c1f76ab5/nova/public/cinema/grade-packs/g06-auto-rem-077/film-02.part",
+        "bytes": 327632,
+        "sha256": "de784688fb5866ca7daf487a42d037c489df98541b7febc25e1a11e70126a30f"
+      }
+    ]
   }
 }
