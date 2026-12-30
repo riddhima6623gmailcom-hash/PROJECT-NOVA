@@ -5110,7 +5110,7 @@
   },
   {
     "id": "nova-6-English-Poorvi-The Unlikely Best Friends",
-    "key": "g06-english-friends",
+    "key": "g06-ah-v2-eng-04",
     "grade": 6,
     "subject": "English",
     "chapter": "Friendship",
@@ -5128,8 +5128,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Different but connected",
-            "detail": "Friendship is built on care."
-          }
+            "detail": "Friendship is built on care.",
+            "picture": "story-path"
+          },
+          "pictures": [
+            "story-path",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Friends need not be alike"
         },
         {
           "title": "Meet Gajaraj and Buntee",
@@ -5140,8 +5147,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Gajaraj • Buntee",
-            "detail": "Size does not define a friendship."
-          }
+            "detail": "Size does not define a friendship.",
+            "picture": "book"
+          },
+          "pictures": [
+            "book",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "An elephant and a dog form a bond"
         },
         {
           "title": "Care and companionship",
@@ -5152,8 +5166,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Caretaker ≠ companion",
-            "detail": "Both kinds of care matter."
-          }
+            "detail": "Both kinds of care matter.",
+            "picture": "pencil"
+          },
+          "pictures": [
+            "pencil",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Looking after someone is not the same as friendship"
         },
         {
           "title": "Notice the feelings",
@@ -5164,8 +5185,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Emotion → action → clue",
-            "detail": "Infer from observable behaviour."
-          }
+            "detail": "Infer from observable behaviour.",
+            "picture": "story-path"
+          },
+          "pictures": [
+            "story-path",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Actions can reveal emotions"
         },
         {
           "title": "Separation and reunion",
@@ -5176,8 +5204,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Together → apart → together",
-            "detail": "A change reveals what matters."
-          }
+            "detail": "A change reveals what matters.",
+            "picture": "book"
+          },
+          "pictures": [
+            "book",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "The story tests the bond"
         },
         {
           "title": "Empathy in action",
@@ -5188,8 +5223,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Empathy = understand + care",
-            "detail": "Notice feelings without judging."
-          }
+            "detail": "Notice feelings without judging.",
+            "picture": "pencil"
+          },
+          "pictures": [
+            "pencil",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Understand how another feels"
         },
         {
           "title": "Vocabulary and prefixes",
@@ -5200,8 +5242,15 @@
           "visual": "concept",
           "graphic": {
             "main": "unhappy • unfair • unusual",
-            "detail": "A prefix changes a word's meaning."
-          }
+            "detail": "A prefix changes a word's meaning.",
+            "picture": "story-path"
+          },
+          "pictures": [
+            "story-path",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Unlikely = un + likely"
         },
         {
           "title": "Compare two characters",
@@ -5212,8 +5261,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Same: care | Different: species",
-            "detail": "A comparison has two sides."
-          }
+            "detail": "A comparison has two sides.",
+            "picture": "book"
+          },
+          "pictures": [
+            "book",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Describe likeness and difference"
         },
         {
           "title": "Write a friendship paragraph",
@@ -5224,8 +5280,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Friendship → examples → conclusion",
-            "detail": "A paragraph stays on one idea."
-          }
+            "detail": "A paragraph stays on one idea.",
+            "picture": "pencil"
+          },
+          "pictures": [
+            "pencil",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Use a topic sentence and examples"
         },
         {
           "title": "Quick recall",
@@ -5236,8 +5299,15 @@
           "visual": "concept",
           "graphic": {
             "main": "Recall the four reading skills",
-            "detail": "Use your own words in answers."
-          }
+            "detail": "Use your own words in answers.",
+            "picture": "story-path"
+          },
+          "pictures": [
+            "story-path",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Name, compare, infer and apply"
         },
         {
           "title": "Character check",
@@ -5249,14 +5319,21 @@
           "visual": "concept",
           "graphic": {
             "main": "Gajaraj the elephant and Buntee the dog.",
-            "detail": "Explain in your own words"
+            "detail": "Explain in your own words",
+            "picture": "book"
           },
           "exercise": {
             "prompt": "Who are the unlikely friends?",
             "answer": "Gajaraj the elephant and Buntee the dog.",
             "questionHindi": "इस कहानी के दो अनलाइकली फ्रेंड्स कौन हैं?",
             "answerHindi": "गजराज हाथी और बंटी कुत्ता। दोनों अलग तरह के जानवर हैं, लेकिन कहानी में उनके बीच खास दोस्ती दिखाई गई है।"
-          }
+          },
+          "pictures": [
+            "book",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Gajaraj the elephant and Buntee the dog."
         },
         {
           "title": "Inference",
@@ -5268,14 +5345,21 @@
           "visual": "concept",
           "graphic": {
             "main": "A character's feelings or needs.",
-            "detail": "Explain in your own words"
+            "detail": "Explain in your own words",
+            "picture": "pencil"
           },
           "exercise": {
             "prompt": "What can behaviour reveal?",
             "answer": "A character's feelings or needs.",
             "questionHindi": "किसी कैरेक्टर के काम और व्यवहार से हमें क्या पता चल सकता है?",
             "answerHindi": "उसकी भावनाओं या जरूरतों का अनुमान लग सकता है। सही अनुमान के लिए कहानी के एक से ज्यादा क्लू देखना अच्छा रहता है।"
-          }
+          },
+          "pictures": [
+            "pencil",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "A character's feelings or needs."
         },
         {
           "title": "Prefix practice",
@@ -5287,14 +5371,21 @@
           "visual": "concept",
           "graphic": {
             "main": "Unlikely.",
-            "detail": "Explain in your own words"
+            "detail": "Explain in your own words",
+            "picture": "story-path"
           },
           "exercise": {
             "prompt": "What is the opposite of likely using a prefix?",
             "answer": "Unlikely.",
             "questionHindi": "लाइकली के साथ कौन सा प्रीफिक्स जोड़कर उसका उलटा मीनिंग बना सकते हैं?",
             "answerHindi": "अन जोड़ने से अनलाइकली बनता है। इसका मीनिंग है ऐसी बात जिसके होने की संभावना कम लगती है।"
-          }
+          },
+          "pictures": [
+            "story-path",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Unlikely."
         },
         {
           "title": "Personal response",
@@ -5306,14 +5397,21 @@
           "visual": "concept",
           "graphic": {
             "main": "Care, respect, trust or empathy.",
-            "detail": "Explain in your own words"
+            "detail": "Explain in your own words",
+            "picture": "book"
           },
           "exercise": {
             "prompt": "Name one quality of a good friend.",
             "answer": "Care, respect, trust or empathy.",
             "questionHindi": "अपने हिसाब से एक अच्छे दोस्त की एक क्वालिटी बताओ और उसका कारण समझाओ।",
             "answerHindi": "एक अच्छा जवाब हो सकता है केयर। क्योंकि अच्छा दोस्त हमारी जरूरत और भावनाओं का ध्यान रखता है। तुम अपनी पसंद की कोई और सही क्वालिटी भी बता सकते हो।"
-          }
+          },
+          "pictures": [
+            "book",
+            "story-path",
+            "book"
+          ],
+          "visualExample": "Care, respect, trust or empathy."
         }
       ],
       "study": {
@@ -8932,7 +9030,7 @@
   },
   {
     "id": "nova-6-English-Poorvi-Yoga—A Way of Life",
-    "key": "g06-auto-eng-07",
+    "key": "g06-ah-v2-eng-16",
     "grade": 6,
     "subject": "English",
     "chapter": "Sports and Wellness",
@@ -8949,15 +9047,16 @@
           "narration": "योग को कई लोग केवल एक आसन के नाम से जोड़ते हैं। लेकिन इस पाठ में हमें योग के व्यापक विचार पर ध्यान देना है। इसमें शरीर की गतिविधि, सांस और ध्यान से जुड़े शब्द आ सकते हैं। अंग्रेजी का पाठ समझना हमारा लक्ष्य है, कोई मेडिकल इलाज सीखना नहीं। किसी नए शब्द को लेकर पहले पाठ का संदर्भ पढ़ना जरूरी है। शब्द के सामान्य अर्थ और पाठ में उसके इस्तेमाल में अंतर हो सकता है। अपनी नोटबुक में दोनों को जोड़कर लिखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "yoga",
             "main": "More than a word",
-            "detail": "Yoga is presented as a practice involving movement, breathing and awareness."
+            "detail": "Yoga is presented as a practice involving movement, breathing and awareness.",
+            "picture": "yoga"
           },
           "pictures": [
             "yoga",
             "book",
             "clock"
-          ]
+          ],
+          "visualExample": "Yoga is presented as a practice involving movement, breathing and awareness."
         },
         {
           "title": "Informational text",
@@ -8967,15 +9066,16 @@
           "narration": "कहानी में आम तौर पर किरदार और घटनाएं होती हैं। इन्फॉर्मेशनल टेक्स्ट का उद्देश्य किसी विषय के बारे में जानकारी देना होता है। इसमें परिभाषा, अलग हिस्से, उदाहरण और कारण मिल सकते हैं। शीर्षक पढ़कर अनुमान लगाओ कि आगे किस विषय की जानकारी मिलेगी। किसी इन्फॉर्मेशनल टेक्स्ट की शुरुआत अक्सर विषय का परिचय देती है। आगे के पैराग्राफ उसकी अलग बातें स्पष्ट करते हैं। पढ़ते समय हर हिस्से को एक सवाल के रूप में देख सकते हो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "yoga",
             "main": "Informational text",
-            "detail": "Informational texts explain ideas and may use headings."
+            "detail": "Informational texts explain ideas and may use headings.",
+            "picture": "yoga"
           },
           "pictures": [
             "book",
             "clock",
             "yoga"
-          ]
+          ],
+          "visualExample": "Informational texts explain ideas and may use headings."
         },
         {
           "title": "Key vocabulary",
@@ -8985,15 +9085,16 @@
           "narration": "अवेयरनेस का मतलब किसी चीज पर ध्यान या समझ होना है। बैलेंस का मतलब संतुलन हो सकता है। रूटीन वह काम है जो नियमित ढंग से होता है। प्रैक्टिस का अर्थ अभ्यास है। इन शब्दों का अर्थ वाक्य के अनुसार समझो, सिर्फ एक अनुवाद याद मत करो। शब्द को वाक्य में उपयोग करके देखो। जैसे एक नियमित पढ़ने की रूटीन है। यहां रूटीन का अर्थ कोई एक काम नहीं बल्कि नियमित ढंग से होने वाले कामों का क्रम है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "yoga",
             "main": "Key vocabulary",
-            "detail": "Awareness, balance, routine and practice have distinct meanings."
+            "detail": "Awareness, balance, routine and practice have distinct meanings.",
+            "picture": "yoga"
           },
           "pictures": [
             "clock",
             "yoga",
             "book"
-          ]
+          ],
+          "visualExample": "Awareness, balance, routine and practice have distinct meanings."
         },
         {
           "title": "A way of life",
@@ -9003,15 +9104,16 @@
           "narration": "अ वे ऑफ लाइफ का अर्थ जीवन जीने का एक तरीका है। कोई व्यक्ति अगर समय पर पढ़ना, आराम करना और दूसरों से सम्मान से बात करना अपना सामान्य व्यवहार बनाता है तो यह उसकी दिनचर्या का हिस्सा है। टाइटल के शब्द इसी तरह बड़े विचार की ओर इशारा करते हैं। जीवन का तरीका केवल एक बार किया गया काम नहीं है। किसी काम को नियमित रूप से करने और उसे महत्व देने में फर्क है। टाइटल की व्याख्या में इस फर्क पर ध्यान दो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "yoga",
             "main": "A way of life",
-            "detail": "A phrase can describe regular choices and attitudes."
+            "detail": "A phrase can describe regular choices and attitudes.",
+            "picture": "yoga"
           },
           "pictures": [
             "yoga",
             "book",
             "clock"
-          ]
+          ],
+          "visualExample": "A phrase can describe regular choices and attitudes."
         },
         {
           "title": "Claim and evidence",
@@ -9021,15 +9123,16 @@
           "narration": "अगर किसी लेख में कोई दावा हो तो पूछो कि उसके समर्थन में क्या जानकारी है। कोई परंपरा महत्वपूर्ण हो सकती है लेकिन वह अपने आप किसी इलाज को साबित नहीं करती। इस पाठ का उत्तर लिखते समय लेखक की बात और अपनी राय में फर्क रखना सीखो। अगर कोई लेखक अनुभव बताता है, यह उसके अनुभव की जानकारी है। इससे सभी लोगों के लिए एक ही परिणाम तय नहीं होता। तथ्य और राय में यह अंतर पढ़ाई में काम आता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "yoga",
             "main": "Claim and evidence",
-            "detail": "Separate a statement from reliable supporting evidence."
+            "detail": "Separate a statement from reliable supporting evidence.",
+            "picture": "yoga"
           },
           "pictures": [
             "book",
             "clock",
             "yoga"
-          ]
+          ],
+          "visualExample": "Separate a statement from reliable supporting evidence."
         },
         {
           "title": "Main idea",
@@ -9039,15 +9142,16 @@
           "narration": "किसी पैराग्राफ में पांच उदाहरण हो सकते हैं, लेकिन उसका मुख्य विचार एक होता है। योग के बारे में पढ़ते समय पहले देखो कि पैराग्राफ किस बात को समझा रहा है। फिर एक या दो उदाहरण चुनो जो उस मुख्य विचार को साफ करते हैं। हर पैराग्राफ के बाद किताब बंद करके बताओ कि उसमें मुख्य बात क्या थी। अगर जवाब में कई असंबंधित बातें आ रही हैं तो फिर से पढ़ो और एक मुख्य विचार चुनो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "yoga",
             "main": "Main idea",
-            "detail": "Identify the central message rather than listing details."
+            "detail": "Identify the central message rather than listing details.",
+            "picture": "yoga"
           },
           "pictures": [
             "clock",
             "yoga",
             "book"
-          ]
+          ],
+          "visualExample": "Identify the central message rather than listing details."
         },
         {
           "title": "Sequence and connectors",
@@ -9057,15 +9161,16 @@
           "narration": "फर्स्ट, नेक्स्ट और ऑल्सो जैसे शब्द लेख में जानकारी का क्रम बताते हैं। देरफोर कारण और निष्कर्ष को जोड़ सकता है। इन्हें पहचानने से लंबा लेख छोटे हिस्सों में समझ आता है। अपने नोट्स में हर पैराग्राफ के लिए एक छोटा शीर्षक लिख सकते हो। कनेक्टर शब्द हटाने पर कभी कभी वाक्यों के बीच का रिश्ता समझ नहीं आता। उन्हें देखकर पहचानो कि लेखक दूसरा उदाहरण दे रहा है, क्रम बता रहा है या निष्कर्ष निकाल रहा है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "yoga",
             "main": "Sequence and connectors",
-            "detail": "Words such as first, also and therefore connect ideas."
+            "detail": "Words such as first, also and therefore connect ideas.",
+            "picture": "yoga"
           },
           "pictures": [
             "yoga",
             "book",
             "clock"
-          ]
+          ],
+          "visualExample": "Words such as first, also and therefore connect ideas."
         },
         {
           "title": "Summarise responsibly",
@@ -9075,15 +9180,16 @@
           "narration": "सारांश लिखते समय अपने शब्द इस्तेमाल करो। विषय बताओ, फिर पाठ के दो या तीन मुख्य विचार लिखो। कोई नई बीमारी या इलाज का दावा मत जोड़ो। जिस बात का आधार पाठ में न हो उसे तथ्य की तरह लिखने से जवाब गलत हो सकता है। सारांश में नई जानकारी बनाना जरूरी नहीं। जो बात पाठ में महत्वपूर्ण है उसे सरल शब्दों में रखना ही अच्छा सारांश है। यह स्किल हर विषय की पढ़ाई में उपयोगी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "yoga",
             "main": "Summarise responsibly",
-            "detail": "Summarise the text without adding unsupported benefits."
+            "detail": "Summarise the text without adding unsupported benefits.",
+            "picture": "yoga"
           },
           "pictures": [
             "book",
             "clock",
             "yoga"
-          ]
+          ],
+          "visualExample": "Summarise the text without adding unsupported benefits."
         },
         {
           "title": "Read a short example",
@@ -9093,15 +9199,16 @@
           "narration": "मान लो किसी स्कूल की सूचना में लिखा है कि बच्चों को पढ़ाई और आराम के लिए एक नियमित समय बनाने के बारे में चर्चा हुई। शिक्षक ने कहा कि हर व्यक्ति की जरूरत अलग हो सकती है। यह एक नया उदाहरण है। इसका मुख्य विचार नियमित दिनचर्या पर चर्चा करना है। शिक्षक का वाक्य बताता है कि सभी की जरूरत एक जैसी नहीं है। अगर कोई विद्यार्थी इसका सारांश बनाकर लिखे कि एक ही रूटीन सबके लिए सही है, तो वह जानकारी बदल देगा। सही सारांश में मूल बात और उसकी सीमा दोनों रखना जरूरी है। यही सावधानी किसी इन्फॉर्मेशनल लेख को पढ़ने में मदद करती है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "yoga",
             "main": "Read a short example",
-            "detail": "Identify topic, detail and claim in an invented paragraph."
+            "detail": "Identify topic, detail and claim in an invented paragraph.",
+            "picture": "yoga"
           },
           "pictures": [
             "yoga",
             "book",
             "clock"
-          ]
+          ],
+          "visualExample": "Identify topic, detail and claim in an invented paragraph."
         },
         {
           "title": "Practice 1",
@@ -9111,9 +9218,9 @@
           "narration": "ऐसे कामों का क्रम जो नियमित रूप से होते हैं। उदाहरण के लिए पढ़ाई और आराम के लिए तय समय। अगर तुम्हारा जवाब दूसरे शब्दों में है तो अर्थ की जांच करो। सही अंग्रेजी जवाब स्क्रीन पर है। उसे एक बार ध्यान से पढ़ो और फिर बिना देखे अपने शब्दों में बोलो। अपने जवाब में विषय का सही शब्द रखना जरूरी है। अब सोचो कि इस विचार को समझाने वाला एक छोटा उदाहरण तुम खुद कैसे बना सकते हो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "yoga",
             "main": "Practice 1",
-            "detail": "A regular pattern of activities."
+            "detail": "A regular pattern of activities.",
+            "picture": "yoga"
           },
           "pictures": [
             "yoga",
@@ -9129,7 +9236,8 @@
           "quiz": {
             "question": "What does routine mean?",
             "answer": "A regular pattern of activities."
-          }
+          },
+          "visualExample": "A regular pattern of activities."
         },
         {
           "title": "Practice 2",
@@ -9139,9 +9247,9 @@
           "narration": "किसी विषय के बारे में साफ जानकारी देना। इसमें शीर्षक, परिभाषा और उदाहरण उपयोगी होते हैं। यह सवाल केवल याददाश्त का नहीं बल्कि समझ का है। अपने उत्तर में पहले सीधा जवाब दो। फिर एक वजह या पाठ का उपयुक्त संकेत लिखो। अपने जवाब को स्क्रीन पर दिख रहे मॉडल उत्तर से मिलाओ। यदि कोई जरूरी बात छूटी है तो उसे जोड़कर पूरा वाक्य बनाओ। अब अगला सवाल पढ़ने से पहले पिछले विचार को याद कर लो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "yoga",
             "main": "Practice 2",
-            "detail": "To explain a topic clearly with organised information."
+            "detail": "To explain a topic clearly with organised information.",
+            "picture": "yoga"
           },
           "pictures": [
             "book",
@@ -9157,7 +9265,8 @@
           "quiz": {
             "question": "What is the purpose of informational writing?",
             "answer": "To explain a topic clearly with organised information."
-          }
+          },
+          "visualExample": "To explain a topic clearly with organised information."
         },
         {
           "title": "Practice 3",
@@ -9167,9 +9276,9 @@
           "narration": "दावे और सबूत में फर्क समझो। बिना सही विश्वसनीय जानकारी के किसी इलाज की गारंटी मत मानो। इस जवाब को अपने शब्दों में लिखना सीखो। यदि सवाल में दो बातें पूछी गई हैं तो दोनों का उल्लेख करो। यदि कारण पूछा गया है तो कारण को स्पष्ट करो। मॉडल उत्तर को देखकर स्पेलिंग और जरूरी शब्द जांचो। फिर किताब या नोटबुक में अपने उत्तर को एक बार फिर पढ़कर देखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "yoga",
             "main": "Practice 3",
-            "detail": "Check reliable evidence; do not assume a tradition proves a treatment."
+            "detail": "Check reliable evidence; do not assume a tradition proves a treatment.",
+            "picture": "yoga"
           },
           "pictures": [
             "clock",
@@ -9185,7 +9294,8 @@
           "quiz": {
             "question": "How should you handle a health claim?",
             "answer": "Check reliable evidence; do not assume a tradition proves a treatment."
-          }
+          },
+          "visualExample": "Check reliable evidence; do not assume a tradition proves a treatment."
         },
         {
           "title": "Recap and revision",
@@ -9195,15 +9305,16 @@
           "narration": "आज हमने योग को इन्फॉर्मेशनल टेक्स्ट की तरह पढ़ा। मुख्य विचार, शब्दों के अर्थ, कनेक्टर और दावा तथा प्रमाण का अंतर समझा। वे ऑफ लाइफ नियमित व्यवहार के व्यापक विचार से जुड़ता है। पाठ का सारांश बनाते वक्त नई स्वास्थ्य संबंधी बातें मत जोड़ना। अब स्क्रीन के मुख्य बिंदुओं को देखकर अपनी नोटबुक में तीन जरूरी शब्द और उनके अर्थ लिखो। फिर आज के पाठ से एक ऐसा विचार चुनो जिसे तुम किसी दोस्त को समझा सकते हो। बिना वीडियो देखे दो वाक्य बोलकर अपनी समझ जांचो। अगर किसी शब्द का अर्थ साफ नहीं है तो नोट्स खोलकर उसे फिर पढ़ो। पाठ के अभ्यास सवाल अपने शब्दों में हल करो। मूल पाठ को साथ में पढ़ना मत भूलना।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "yoga",
             "main": "Recap and revision",
-            "detail": "Recall the key ideas and complete the practice."
+            "detail": "Recall the key ideas and complete the practice.",
+            "picture": "yoga"
           },
           "pictures": [
             "yoga",
             "book",
             "clock"
-          ]
+          ],
+          "visualExample": "Recall the key ideas and complete the practice."
         }
       ],
       "study": {
@@ -13300,7 +13411,7 @@
   },
   {
     "id": "class6-English-Letter writing",
-    "key": "g06-auto-eng-23",
+    "key": "g06-ah-v2-eng-28",
     "grade": 6,
     "subject": "English",
     "chapter": "Letter writing",
@@ -13317,9 +13428,9 @@
           "narration": "लेटर लिखने से पहले दो सवाल पूछो। किसको लिख रहे हो और क्यों लिख रहे हो? दोस्त को जन्मदिन की शुभकामना देना और प्रिंसिपल से स्कूल सुविधा की रिक्वेस्ट करना अलग उद्देश्य हैं। इन दोनों में भाषा का तरीका और फॉर्मेट भी अलग हो सकता है। अब स्क्रीन पर दिए छोटे उदाहरण को ध्यान से पढ़ो। पहले अपना अनुमान बनाओ कि उसमें कौन सी बात समझाई जा रही है। फिर अभी बताए हुए नियम से उसे मिलाओ। इस तुलना से परिभाषा का वास्तविक उपयोग समझ आता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Purpose and reader",
-            "detail": "A letter communicates a specific message to a specific reader."
+            "detail": "A letter communicates a specific message to a specific reader.",
+            "picture": "letter"
           },
           "pictures": [
             "letter",
@@ -13336,9 +13447,9 @@
           "narration": "फॉर्मल लेटर की भाषा नम्र और स्पष्ट होती है। इन्फॉर्मल लेटर में अपने दोस्त से स्वाभाविक बात कर सकते हो। दोनों में सही ग्रामर और सम्मान जरूरी है। फॉर्मल का मतलब बहुत कठिन शब्द नहीं, और इन्फॉर्मल का मतलब लापरवाह या अस्पष्ट भाषा नहीं है। अपने नोटबुक में दो अलग उदाहरण लिखकर उनके बीच का फर्क बताओ। सिर्फ शब्द की पहचान नहीं, उसकी वजह भी लिखने की कोशिश करो। यदि उदाहरण बदल जाए तो जांचो कि वही नियम उस नए वाक्य में सही बैठता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Formal and informal",
-            "detail": "Formal letters use respectful, direct language; informal letters sound friendly."
+            "detail": "Formal letters use respectful, direct language; informal letters sound friendly.",
+            "picture": "letter"
           },
           "pictures": [
             "paragraph",
@@ -13355,9 +13466,9 @@
           "narration": "स्कूल के सिखाए फॉर्मेट में अपना एड्रेस, डेट, रिसीवर का एड्रेस और सब्जेक्ट लिखना पड़ सकता है। फिर सैल्यूटेशन और बॉडी। उपयुक्त क्लोजिंग के साथ नाम लिखो। स्कूल या परीक्षा के निर्देश अलग हों तो उसी दिए हुए फॉर्मेट को प्राथमिकता दो। एक मिनट के लिए सोचो कि तुम्हें यह बात किसी छोटे विद्यार्थी को समझानी है। लंबी परिभाषा की जगह सरल उदाहरण चुनो और बताओ कि कौन सी बात उसे सही बनाती है। अपने उदाहरण को स्क्रीन के उदाहरण से मिलाकर देखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Formal format",
-            "detail": "Address, date, recipient, subject, greeting, body and closing."
+            "detail": "Address, date, recipient, subject, greeting, body and closing.",
+            "picture": "letter"
           },
           "pictures": [
             "proofread",
@@ -13374,9 +13485,9 @@
           "narration": "रिक्वेस्ट फॉर न्यू लाइब्रेरी बुक्स एक स्पष्ट सब्जेक्ट है। यह पढ़ने वाले को पहले ही कारण बता देता है। रिसीवर के अनुसार सैल्यूटेशन लिखो, जैसे डियर लाइब्रेरियन। नाम पता नहीं है तो अपने स्कूल के मानक संबोधन का उपयोग करो। इस उदाहरण को पढ़ते हुए पहले पूरे वाक्य का अर्थ समझो। फिर जरूरी शब्दों या हिस्सों पर ध्यान दो। कोई छोटा बदलाव करने पर अर्थ या व्याकरण बदलता है या नहीं, यह जांचने से तुम्हारी समझ और मजबूत होगी।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Subject and greeting",
-            "detail": "State the purpose briefly and greet the recipient respectfully."
+            "detail": "State the purpose briefly and greet the recipient respectfully.",
+            "picture": "letter"
           },
           "pictures": [
             "letter",
@@ -13393,9 +13504,9 @@
           "narration": "पहले वाक्य में बताओ कि तुम क्यों लिख रहे हो। दूसरे हिस्से में संबंधित जानकारी या कारण दो। आखिर में साफ और विनम्र रिक्वेस्ट लिखो। रीडर को समझ आना चाहिए कि तुम क्या चाहते हो। अनावश्यक कहानी या बहुत सारे अलग विषय मत जोड़ो। अब अपने आसपास से मिलता हुआ एक नया वाक्य या स्थिति सोचो। उसे पहले बताए नियम से जांचो। किताब के उदाहरण को केवल याद कर लेने की बजाय अपने बनाए उदाहरण के साथ प्रयोग करना अधिक उपयोगी होता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Body structure",
-            "detail": "State the purpose, supporting reason and polite request."
+            "detail": "State the purpose, supporting reason and polite request.",
+            "picture": "letter"
           },
           "pictures": [
             "paragraph",
@@ -13412,9 +13523,9 @@
           "narration": "डियर फ्रेंड से शुरू कर सकते हो। उसके बाद आशा है कि तुम ठीक हो जैसा स्वाभाविक ओपनिंग हो सकता है। फिर अपना अनुभव या समाचार लिखो। अंत में जवाब का इंतजार या बेस्ट विशेज लिख सकते हो। आवश्यक एड्रेस और डेट स्कूल के फॉर्मेट के अनुसार लिखो। इस अवधारणा का उपयोग करते समय अक्सर दो विकल्प सही जैसे लग सकते हैं। पहले वाक्य का उद्देश्य और संदर्भ समझो। फिर सबसे उपयुक्त विकल्प चुनकर उसकी वजह बताओ। सही उत्तर के साथ स्पष्ट कारण रखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Informal structure",
-            "detail": "Use a friendly opening, relevant personal details and closing."
+            "detail": "Use a friendly opening, relevant personal details and closing.",
+            "picture": "letter"
           },
           "pictures": [
             "proofread",
@@ -13431,9 +13542,9 @@
           "narration": "थैंक यू फॉर कंसिडरिंग माय रिक्वेस्ट फॉर्मल लेटर में अच्छा विनम्र समापन हो सकता है। योर्स सिंसियरली या स्कूल द्वारा सिखाया क्लोजिंग रूप चुनो। दोस्त के लिए बेस्ट विशेज या योर्स फ्रेंडली की जगह कोई प्रचलित दोस्ताना समापन चुन सकते हो। स्क्रीन के उदाहरण को नोटबुक में लिखने के बाद उसमें एक छोटा बदलाव करके नया उदाहरण बनाओ। ध्यान दो कि नया उदाहरण पहले जैसा नियम दिखाता है या अलग अवधारणा। यदि गलती आए तो मूल नियम दोबारा पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Closing and tone",
-            "detail": "Choose a closing appropriate to the relationship."
+            "detail": "Choose a closing appropriate to the relationship.",
+            "picture": "letter"
           },
           "pictures": [
             "letter",
@@ -13450,9 +13561,9 @@
           "narration": "लेटर पूरा होने पर देखो कि डेट, एड्रेस और ग्रीटिंग सही हैं। क्या सब्जेक्ट और बॉडी में उद्देश्य समान है? क्या रिक्वेस्ट साफ लिखी है? स्पेलिंग, विराम चिन्ह और हस्ताक्षर या नाम जांचो। अभ्यास में काल्पनिक विवरण उपयोग कर सकते हो, वास्तविक लोगों की निजी जानकारी नहीं। अब आज की इस स्किल का एक छोटा चेक करो। बिना स्क्रीन देखे अपने शब्दों में नियम समझाने की कोशिश करो। फिर स्क्रीन पर वापस देखकर जांचो कि कोई जरूरी बात छूट गई है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Check before sending",
-            "detail": "Verify purpose, audience, format and accuracy."
+            "detail": "Verify purpose, audience, format and accuracy.",
+            "picture": "letter"
           },
           "pictures": [
             "paragraph",
@@ -13469,9 +13580,9 @@
           "narration": "एक नई मिसाल लेते हैं। तुम स्कूल लाइब्रेरियन से ज्यादा स्टोरी बुक्स चाहते हो। सब्जेक्ट रख सकते हो रिक्वेस्ट फॉर एडिशनल स्टोरी बुक्स। बॉडी की शुरुआत आई वुड लाइक टू रिक्वेस्ट मोर स्टोरी बुक्स फॉर आवर स्कूल लाइब्रेरी। अगला विचार दे वुड हेल्प स्टूडेंट्स डेवलप रीडिंग हैबिट्स। समापन थैंक यू फॉर कंसिडरिंग माय रिक्वेस्ट। यह उदाहरण छोटा है लेकिन उद्देश्य, कारण और सम्मान तीनों साफ हैं। अब अपनी स्कूल की फॉर्मेट की जानकारी के अनुसार ऊपर एड्रेस और डेट और आखिर में क्लोजिंग और नाम जोड़ो। इसी स्ट्रक्चर को किसी और उचित स्कूल रिक्वेस्ट पर भी इस्तेमाल कर सकते हो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Model library request",
-            "detail": "Write a concise, polite formal body."
+            "detail": "Write a concise, polite formal body.",
+            "picture": "letter"
           },
           "pictures": [
             "letter",
@@ -13488,9 +13599,9 @@
           "narration": "पोलाइट और फॉर्मल। सीधे उद्देश्य बताओ और विनम्र निवेदन करो। सम्मानजनक भाषा जरूरी है, बहुत कठिन शब्द नहीं। अब अपना जवाब स्क्रीन से मिलाओ। अगर तुम्हारा जवाब अलग शब्दों में है लेकिन अर्थ ठीक है, तो वह भी सही हो सकता है। एक छोटा कारण लिखना मत भूलो। फिर यही सवाल किसी दूसरे उदाहरण के साथ बनाकर खुद हल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Practice 1",
-            "detail": "Polite and formal."
+            "detail": "Polite and formal.",
+            "picture": "letter"
           },
           "pictures": [
             "letter",
@@ -13506,7 +13617,8 @@
           "quiz": {
             "question": "Tone for a letter to the principal?",
             "answer": "Polite and formal."
-          }
+          },
+          "visualExample": "Polite and formal."
         },
         {
           "title": "Practice 2",
@@ -13516,9 +13628,9 @@
           "narration": "लेटर का मुख्य उद्देश्य छोटे रूप में बताना। जैसे रिक्वेस्ट फॉर लाइब्रेरी बुक्स। इससे रिसीवर को जल्दी पता चलता है कि लेटर किस विषय का है। गलत विकल्प को केवल काटना नहीं है। समझो कि वह इस संदर्भ में क्यों फिट नहीं बैठता। यही फर्क याद रखने से आगे इसी प्रकार के सवाल में मदद मिलेगी। सही उदाहरण को एक बार बिना देखे फिर बोलने की कोशिश करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Practice 2",
-            "detail": "To state the letter's main purpose briefly."
+            "detail": "To state the letter's main purpose briefly.",
+            "picture": "letter"
           },
           "pictures": [
             "letter",
@@ -13534,7 +13646,8 @@
           "quiz": {
             "question": "What is the purpose of a subject line?",
             "answer": "To state the letter's main purpose briefly."
-          }
+          },
+          "visualExample": "To state the letter's main purpose briefly."
         },
         {
           "title": "Practice 3",
@@ -13544,9 +13657,9 @@
           "narration": "मुख्य उद्देश्य, संबंधित जानकारी और साफ मैसेज या रिक्वेस्ट। यदि फॉर्मल लेटर है तो विनम्र भाषा में अनुरोध पूरा करो। इस उत्तर को अपने शब्दों में लिखो। पहले सीधी बात, फिर छोटा कारण या उदाहरण। यदि तुम्हें जवाब याद नहीं था, तो लेसन के संबंधित हिस्से पर लौटकर नियम समझो। दोबारा कोशिश करने से पता चलेगा कि समझ में सुधार हुआ या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Practice 3",
-            "detail": "Purpose, relevant details and the message or request."
+            "detail": "Purpose, relevant details and the message or request.",
+            "picture": "letter"
           },
           "pictures": [
             "letter",
@@ -13562,7 +13675,8 @@
           "quiz": {
             "question": "What belongs in the body?",
             "answer": "Purpose, relevant details and the message or request."
-          }
+          },
+          "visualExample": "Purpose, relevant details and the message or request."
         },
         {
           "title": "Practice 4",
@@ -13572,9 +13686,9 @@
           "narration": "इन्फॉर्मल लेटर। दोस्ताना ग्रीटिंग, खबर या अनुभव और गर्मजोशी वाला समापन लिख सकते हो। स्कूल का दिया फॉर्मेट जरूर फॉलो करो। यह आखिरी प्रैक्टिस तुम्हें अपने नोट्स की तैयारी जांचने में मदद करेगी। सही जवाब देखने से पहले तुमने क्या सोचा था, उसे याद करो। अगर अंतर है तो कारण ढूंढो। अब अपने नोटबुक में एक नया उदाहरण और उसका पूरा जवाब लिखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Practice 4",
-            "detail": "Informal letter."
+            "detail": "Informal letter.",
+            "picture": "letter"
           },
           "pictures": [
             "letter",
@@ -13590,7 +13704,8 @@
           "quiz": {
             "question": "Choose a form for sharing holiday news with a friend.",
             "answer": "Informal letter."
-          }
+          },
+          "visualExample": "Informal letter."
         },
         {
           "title": "Recap and revision",
@@ -13600,9 +13715,9 @@
           "narration": "अब पूरे लेसन का छोटा रिवीजन करो। स्क्रीन पर दिख रहे मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के लिए एक अपना उदाहरण बनाओ और बताओ कि वह उस नियम से कैसे जुड़ा है। आज के नोट्स में मुश्किल शब्दों के अर्थ भी लिखो। प्रैक्टिस सवाल हल करके अपने मुकाबले में खुद की समझ बढ़ाओ। यदि कोई जवाब गलत हुआ है तो सिर्फ सही उत्तर मत रटो, उसका कारण समझो। फिर अपने स्कूल की निर्धारित किताब से संबंधित अभ्यास पढ़कर उन्हें हल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "letter",
             "main": "Revision checklist",
-            "detail": "Recall • Apply • Check"
+            "detail": "Recall • Apply • Check",
+            "picture": "letter"
           },
           "pictures": [
             "letter",
@@ -17792,7 +17907,7 @@
   },
   {
     "id": "class6-Science-A Journey through States of Water",
-    "key": "g06-auto-sci-07",
+    "key": "g06-ah-v2-sci-12",
     "grade": 6,
     "subject": "Science",
     "chapter": "A Journey through States of Water",
@@ -17809,9 +17924,9 @@
           "narration": "पानी को हम रोज लिक्विड रूप में देखते हैं। बर्फ उसका सॉलिड रूप है और वॉटर वेपर गैस रूप है। तीनों में पदार्थ पानी ही है, लेकिन उसकी स्थिति और व्यवहार अलग हो सकता है। स्थिति का बदलाव तापमान और आसपास की परिस्थितियों से जुड़ा होता है। अब स्क्रीन पर दिखाई गई चीजों को देखकर एक सवाल बनाओ। क्या इनमें कोई समानता है या कोई फर्क? अपनी बात पहले के कॉन्सेप्ट से जोड़ो। साइंस में सवाल ऐसा होना अच्छा है जिसे अवलोकन या जानकारी से जांचा जा सके।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "water",
             "main": "Three states",
-            "detail": "Water can exist as solid ice, liquid water or gaseous water vapour."
+            "detail": "Water can exist as solid ice, liquid water or gaseous water vapour.",
+            "picture": "water"
           },
           "pictures": [
             "water",
@@ -17828,9 +17943,9 @@
           "narration": "बर्फ पिघलकर पानी बन सकती है। इसे मेल्टिंग कहते हैं। पानी ठंडा होकर बर्फ बने तो फ्रीजिंग कहते हैं। सामान्य वायुमंडलीय दबाव में शुद्ध पानी करीब जीरो डिग्री सेल्सियस पर जमता या पिघलता है। अशुद्धि और परिस्थितियां इस माप को प्रभावित कर सकती हैं। अपने नोटबुक में इस विचार के लिए एक छोटा उदाहरण और एक अलग उदाहरण बनाओ। दोनों की तुलना करके बताओ कि सही वर्गीकरण क्यों किया। केवल नाम याद करने के बजाय उसके पीछे का कारण सीखना जरूरी है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "water",
             "main": "Melting and freezing",
-            "detail": "Melting changes solid to liquid; freezing changes liquid to solid."
+            "detail": "Melting changes solid to liquid; freezing changes liquid to solid.",
+            "picture": "water"
           },
           "pictures": [
             "water-cycle",
@@ -17847,9 +17962,9 @@
           "narration": "गीले कपड़े सूखते हैं क्योंकि पानी का कुछ हिस्सा हवा में वेपर के रूप में चला जाता है। यह इवैपोरेशन है। पानी को उबालना जरूरी नहीं है। सतह पर होने वाली इस प्रक्रिया का असर तापमान, हवा और नमी जैसे फैक्टर से जुड़ सकता है। अब इस उदाहरण का मतलब अपने शब्दों में बताओ। कोई चित्र या चार्ट देखकर पहले उसमें दिए लेबल पढ़ो। फिर उनका संबंध समझो। अगर चित्र सामान्य उदाहरण है तो उसे हर वास्तविक परिस्थिति का बिल्कुल सही चित्र मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "water",
             "main": "Evaporation",
-            "detail": "Evaporation occurs at the surface and can occur below boiling point."
+            "detail": "Evaporation occurs at the surface and can occur below boiling point.",
+            "picture": "water"
           },
           "pictures": [
             "condensation",
@@ -17866,9 +17981,9 @@
           "narration": "ठंडे गिलास के बाहर बूंदें बनती दिखाई दे सकती हैं। बाहर की हवा में मौजूद पानी की वेपर ठंडी सतह के पास लिक्विड बूंद बन सकती है। यह कन्डेन्सेशन है। बूंदें हमेशा गिलास के अंदर से बाहर रिसकर नहीं आई होतीं। यहां एक छोटा सोचने का काम है। यदि परिस्थिति बदलती है तो नतीजा भी बदल सकता है या नहीं, इसका अनुमान बनाओ। फिर उपलब्ध जानकारी से उस अनुमान को जांचो। अगर सुरक्षित वास्तविक जांच उपलब्ध नहीं है तो शिक्षक से सवाल करो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "water",
             "main": "Condensation",
-            "detail": "Water vapour can change into liquid droplets as it cools."
+            "detail": "Water vapour can change into liquid droplets as it cools.",
+            "picture": "water"
           },
           "pictures": [
             "water",
@@ -17885,9 +18000,9 @@
           "narration": "इवैपोरेशन सतह पर होता है और कई तापमान पर हो सकता है। बॉइलिंग में लिक्विड के भीतर भी वेपर की बुलबुले बनते हैं। सामान्य दबाव पर शुद्ध पानी करीब सौ डिग्री सेल्सियस पर उबलता है। गर्म पानी या उबलते बर्तन से बच्चों को खुद प्रयोग नहीं करना चाहिए। इस कॉन्सेप्ट के साथ एक शब्द याद करना और उसकी परिभाषा समझना दोनों अलग बातें हैं। स्क्रीन का शब्द पढ़कर उसका सरल अर्थ बोलो। फिर बताओ कि वह शब्द इस उदाहरण में सही क्यों बैठता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "water",
             "main": "Boiling and evaporation",
-            "detail": "Boiling occurs throughout a liquid at its boiling point."
+            "detail": "Boiling occurs throughout a liquid at its boiling point.",
+            "picture": "water"
           },
           "pictures": [
             "water-cycle",
@@ -17904,9 +18019,9 @@
           "narration": "पानी सतह से इवैपोरेट हो सकता है। हवा में वेपर ठंडी स्थितियों में बूंदों या बर्फ के कणों में बदलकर बादल बना सकती है। उचित परिस्थितियों में बारिश या दूसरे रूप में पानी वापस धरती पर आता है। पानी का यह लगातार मूवमेंट वॉटर साइकल का हिस्सा है। अब सोचो कि पहले बताए गए दो विचारों में क्या संबंध है। अपनी बात एक पूरा वाक्य बनाकर लिखो, जिसमें उचित साइंस का शब्द और उसकी वजह दोनों हों। इस तरह परीक्षा में भी अधिक स्पष्ट जवाब दे पाओगे।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "water",
             "main": "Water cycle",
-            "detail": "Evaporation, condensation and precipitation connect water movement."
+            "detail": "Evaporation, condensation and precipitation connect water movement.",
+            "picture": "water"
           },
           "pictures": [
             "condensation",
@@ -17923,9 +18038,9 @@
           "narration": "एक गीले कपड़े को फैला देने से ज्यादा सतह हवा के संपर्क में आ सकती है। हवा की गति और आसपास की नमी भी सुखने की दर को प्रभावित करती है। एक साथ कई फैक्टर बदलें तो यह तय करना मुश्किल होगा कि किसका कितना असर था। इस उदाहरण को रोजमर्रा की किसी स्थिति से जोड़ने की कोशिश करो। लेकिन याद रखो कि वास्तविक वस्तुएं और परिस्थितियां अलग हो सकती हैं। कोई बड़ा निष्कर्ष सिर्फ एक उदाहरण से मत बनाओ। सुरक्षित तरीके से जानकारी जांचना सीखो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "water",
             "main": "Factors affecting drying",
-            "detail": "Air movement, warmth and exposed surface can influence evaporation."
+            "detail": "Air movement, warmth and exposed surface can influence evaporation.",
+            "picture": "water"
           },
           "pictures": [
             "water",
@@ -17942,9 +18057,9 @@
           "narration": "वॉटर साइकल होने का मतलब यह नहीं है कि साफ और उपयोग करने योग्य पानी हर जगह हमेशा उपलब्ध रहता है। पानी की बर्बादी से बचना, रिसाव की सूचना देना और पानी का स्रोत साफ रखना उपयोगी कदम हैं। प्राकृतिक साइकल और स्थानीय पानी की उपलब्धता अलग मुद्दे हैं। अब अपने नोट्स के लिए इस सेक्शन का एक छोटा सार लिखो। मुख्य शब्द, अर्थ और एक उदाहरण रखो। इस बात को अपने शब्दों में समझाना सीखो। अगर कोई कारण साफ नहीं है तो संबंधित पाठ फिर से पढ़ो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "water",
             "main": "Save water",
-            "detail": "Understand water movement and use water responsibly."
+            "detail": "Understand water movement and use water responsibly.",
+            "picture": "water"
           },
           "pictures": [
             "water-cycle",
@@ -17961,9 +18076,9 @@
           "narration": "एक काल्पनिक पानी की बूंद तालाब में है। धूप और हवा की परिस्थितियों में पानी का कुछ हिस्सा वेपर बनकर हवा में जा सकता है। ऊपर की ठंडी स्थितियों में पानी के छोटे लिक्विड ड्रॉपलेट या बर्फ के कण बन सकते हैं। जब परिस्थितियां सही होती हैं तो बारिश या अन्य रूप में पानी वापस गिरता है। कुछ पानी जमीन में जा सकता है और कुछ नदियों या तालाबों तक पहुंच सकता है। हर बूंद का रास्ता बिल्कुल एक जैसा नहीं होता। यह उदाहरण हमें वॉटर साइकल के मुख्य प्रोसेस समझने में मदद करता है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "water",
             "main": "Follow a water droplet",
-            "detail": "Connect evaporation, condensation and precipitation."
+            "detail": "Connect evaporation, condensation and precipitation.",
+            "picture": "water"
           },
           "pictures": [
             "water",
@@ -17980,9 +18095,9 @@
           "narration": "मेल्टिंग। पदार्थ पानी ही रहता है लेकिन उसकी स्थिति सॉलिड से लिक्विड होती है। अब अपना जवाब स्क्रीन पर दिख रहे उत्तर से मिलाओ। अगर तुम्हारे शब्द अलग हैं लेकिन अर्थ सही है तो वह भी ठीक हो सकता है। कारण समझना जरूरी है। इसके बाद एक नया उदाहरण सोचकर देखो कि वही विचार वहां भी लागू होता है या नहीं।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "water",
             "main": "Practice 1",
-            "detail": "Melting."
+            "detail": "Melting.",
+            "picture": "water"
           },
           "pictures": [
             "water",
@@ -17998,7 +18113,8 @@
           "quiz": {
             "question": "Ice to liquid water is called what?",
             "answer": "Melting."
-          }
+          },
+          "visualExample": "Melting."
         },
         {
           "title": "Practice 2",
@@ -18008,9 +18124,9 @@
           "narration": "हां। गीले कपड़े सामान्य तापमान पर भी सूख सकते हैं। इवैपोरेशन सतह पर होता है। गलत उत्तर आने पर चिंता मत करो। पहले उस शब्द का अर्थ याद करो जो सवाल में पूछा गया है। फिर अपने जवाब में सही विज्ञान का विचार और एक उपयुक्त कारण रखो। केवल जवाब याद करने की बजाय उसे अपने तरीके से समझाओ।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "water",
             "main": "Practice 2",
-            "detail": "Yes."
+            "detail": "Yes.",
+            "picture": "water"
           },
           "pictures": [
             "water",
@@ -18026,7 +18142,8 @@
           "quiz": {
             "question": "Can evaporation occur without boiling?",
             "answer": "Yes."
-          }
+          },
+          "visualExample": "Yes."
         },
         {
           "title": "Practice 3",
@@ -18036,9 +18153,9 @@
           "narration": "आसपास की हवा में मौजूद वॉटर वेपर ठंडी सतह के पास कन्डेन्स होकर लिक्विड बूंद बन सकती है। इस सवाल के लिए एक छोटा डायग्राम या दो शब्दों का चार्ट अपनी नोटबुक में बना सकते हो। फिर पूरा वाक्य लिखकर समझाओ कि उदाहरण किस कॉन्सेप्ट से जुड़ा है। बिना असली जांच के किसी अनिश्चित परिणाम को निश्चित मत मानो।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "water",
             "main": "Practice 3",
-            "detail": "Water vapour in surrounding air condenses on the cool surface."
+            "detail": "Water vapour in surrounding air condenses on the cool surface.",
+            "picture": "water"
           },
           "pictures": [
             "water",
@@ -18054,7 +18171,8 @@
           "quiz": {
             "question": "Why can droplets form outside a cold glass?",
             "answer": "Water vapour in surrounding air condenses on the cool surface."
-          }
+          },
+          "visualExample": "Water vapour in surrounding air condenses on the cool surface."
         },
         {
           "title": "Practice 4",
@@ -18064,9 +18182,9 @@
           "narration": "फ्रीजिंग। पानी की स्थिति लिक्विड से सॉलिड बदलती है। अब आखिरी सवाल का सही उत्तर और उसका कारण देखो। अपने जवाब को दोबारा पढ़कर कोई जरूरी शब्द छूट गया हो तो जोड़ो। यही तरीका अगले साइंस चैप्टर में भी काम आएगा। अपने शब्दों में समझाना सबसे अच्छा रिवीजन है।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "water",
             "main": "Practice 4",
-            "detail": "Freezing."
+            "detail": "Freezing.",
+            "picture": "water"
           },
           "pictures": [
             "water",
@@ -18082,7 +18200,8 @@
           "quiz": {
             "question": "Which process changes liquid water to ice?",
             "answer": "Freezing."
-          }
+          },
+          "visualExample": "Freezing."
         },
         {
           "title": "Recap and revision",
@@ -18092,9 +18211,9 @@
           "narration": "अब पूरे चैप्टर का रिवीजन करते हैं। स्क्रीन के मुख्य विचारों में से तीन को बिना देखे याद करने की कोशिश करो। हर विचार के साथ एक उदाहरण और एक कारण लिखो। अगर डायग्राम है तो उसके लेबल ध्यान से समझो। सुरक्षा के नियमों को याद रखो और कोई अनजान पदार्थ या उपकरण लेकर खुद प्रयोग मत करो। प्रैक्टिस सवाल के जवाब पहले अपनी नोटबुक में लिखो, फिर मॉडल उत्तर से मिलाओ। अपने निर्धारित पाठ को भी साथ पढ़ो ताकि स्कूल में पूछे जाने वाले शब्द और उदाहरण स्पष्ट रहें।",
           "visual": "english-picture",
           "graphic": {
-            "picture": "water",
             "main": "Revision checklist",
-            "detail": "Recall • Explain • Check"
+            "detail": "Recall • Explain • Check",
+            "picture": "water"
           },
           "pictures": [
             "water",
@@ -27866,12 +27985,12 @@
   },
   {
     "id": "NCERT/CBSE::6::Mathematics::fractions::part2",
-    "key": "g06-auto-math-08",
+    "key": "g06-ah-v2-math-08",
     "grade": 6,
     "subject": "Mathematics",
     "chapter": "Fractions",
     "topic": "Fractions — Part 2: Number line",
-    "targetSeconds": 420,
+    "targetSeconds": 660,
     "story": {
       "title": "Fractions — Part 2: Number line",
       "scenes": [
@@ -27895,6 +28014,46 @@
           "visualExample": "0 ───── 1"
         },
         {
+          "title": "Worked example 1A",
+          "points": [
+            "Locate 2/5",
+            "दो intervals (from 0)"
+          ],
+          "narration": "शून्य से एक तक एक यूनिट तय करो। उसे पाँच बराबर इंटरवल में बाँटो। शून्य से दो इंटरवल दाएं चलो। यही दो बटा पाँच है। निशानों की जगह गैप गिनना है। यदि शुरुआती और आखिरी बिंदु भी गिन लिए तो जवाब एक अधिक हो जाएगा।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "numberline",
+            "main": "Locate 2/5",
+            "detail": "दो intervals (from 0)"
+          },
+          "pictures": [
+            "numberline",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Locate 2/5 → दो intervals (from 0)"
+        },
+        {
+          "title": "Worked example 1B",
+          "points": [
+            "Locate 2/6",
+            "दो intervals (from 0)"
+          ],
+          "narration": "शून्य से एक तक एक यूनिट तय करो। उसे छह बराबर इंटरवल में बाँटो। शून्य से दो इंटरवल दाएं चलो। यही दो बटा छह है। निशानों की जगह गैप गिनना है। यदि शुरुआती और आखिरी बिंदु भी गिन लिए तो जवाब एक अधिक हो जाएगा।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "numberline",
+            "main": "Locate 2/6",
+            "detail": "दो intervals (from 0)"
+          },
+          "pictures": [
+            "numberline",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Locate 2/6 → दो intervals (from 0)"
+        },
+        {
           "title": "Locate fractions",
           "points": [
             "0, 1/4, 2/4, 3/4, 1"
@@ -27912,6 +28071,46 @@
             "pencil"
           ],
           "visualExample": "0, 1/4, 2/4, 3/4, 1"
+        },
+        {
+          "title": "Worked example 2A",
+          "points": [
+            "Locate 3/5",
+            "तीन intervals (from 0)"
+          ],
+          "narration": "शून्य से एक तक एक यूनिट तय करो। उसे पाँच बराबर इंटरवल में बाँटो। शून्य से तीन इंटरवल दाएं चलो। यही तीन बटा पाँच है। निशानों की जगह गैप गिनना है। यदि शुरुआती और आखिरी बिंदु भी गिन लिए तो जवाब एक अधिक हो जाएगा।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "numberline",
+            "main": "Locate 3/5",
+            "detail": "तीन intervals (from 0)"
+          },
+          "pictures": [
+            "numberline",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Locate 3/5 → तीन intervals (from 0)"
+        },
+        {
+          "title": "Worked example 2B",
+          "points": [
+            "Locate 3/6",
+            "तीन intervals (from 0)"
+          ],
+          "narration": "शून्य से एक तक एक यूनिट तय करो। उसे छह बराबर इंटरवल में बाँटो। शून्य से तीन इंटरवल दाएं चलो। यही तीन बटा छह है। निशानों की जगह गैप गिनना है। यदि शुरुआती और आखिरी बिंदु भी गिन लिए तो जवाब एक अधिक हो जाएगा।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "numberline",
+            "main": "Locate 3/6",
+            "detail": "तीन intervals (from 0)"
+          },
+          "pictures": [
+            "numberline",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Locate 3/6 → तीन intervals (from 0)"
         },
         {
           "title": "Beyond one",
@@ -27933,6 +28132,46 @@
           "visualExample": "5/4 = 1 1/4"
         },
         {
+          "title": "Worked example 3A",
+          "points": [
+            "7/5 on number line",
+            "Between 1 and 2"
+          ],
+          "narration": "पहले शून्य और एक के बीच पाँच बराबर इंटरवल बनाओ। एक के बाद भी उतनी ही दूरी वाले निशान बनाओ। सात कदम शून्य से आगे गिनो। तुम एक के आगे दो छोटे कदम पर पहुँचते हो। इस तरह इम्प्रॉपर फ्रैक्शन भी नंबर लाइन पर दिखता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "numberline",
+            "main": "7/5 on number line",
+            "detail": "Between 1 and 2"
+          },
+          "pictures": [
+            "numberline",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "7/5 on number line → Between 1 and 2"
+        },
+        {
+          "title": "Worked example 3B",
+          "points": [
+            "8/6 on number line",
+            "Between 1 and 2"
+          ],
+          "narration": "पहले शून्य और एक के बीच छह बराबर इंटरवल बनाओ। एक के बाद भी उतनी ही दूरी वाले निशान बनाओ। आठ कदम शून्य से आगे गिनो। तुम एक के आगे दो छोटे कदम पर पहुँचते हो। इस तरह इम्प्रॉपर फ्रैक्शन भी नंबर लाइन पर दिखता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "numberline",
+            "main": "8/6 on number line",
+            "detail": "Between 1 and 2"
+          },
+          "pictures": [
+            "numberline",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "8/6 on number line → Between 1 and 2"
+        },
+        {
           "title": "Equivalent points",
           "points": [
             "1/2 and 2/4 at same point"
@@ -27950,6 +28189,46 @@
             "pencil"
           ],
           "visualExample": "1/2 and 2/4 at same point"
+        },
+        {
+          "title": "Worked example 4A",
+          "points": [
+            "1/5 = 2/10?",
+            "Same point"
+          ],
+          "narration": "एक ही यूनिट लो। पहली बार उसे पाँच हिस्सों में बाँटकर एक कदम चलो। दूसरी बार दुगुने बराबर हिस्से बनाकर दो कदम चलो। दोनों की कुल दूरी बराबर है। इसलिए अलग लिखे फ्रैक्शन भी नंबर लाइन पर एक ही पॉइंट पर हो सकते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "numberline",
+            "main": "1/5 = 2/10?",
+            "detail": "Same point"
+          },
+          "pictures": [
+            "numberline",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1/5 = 2/10? → Same point"
+        },
+        {
+          "title": "Worked example 4B",
+          "points": [
+            "1/6 = 2/12?",
+            "Same point"
+          ],
+          "narration": "एक ही यूनिट लो। पहली बार उसे छह हिस्सों में बाँटकर एक कदम चलो। दूसरी बार दुगुने बराबर हिस्से बनाकर दो कदम चलो। दोनों की कुल दूरी बराबर है। इसलिए अलग लिखे फ्रैक्शन भी नंबर लाइन पर एक ही पॉइंट पर हो सकते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "numberline",
+            "main": "1/6 = 2/12?",
+            "detail": "Same point"
+          },
+          "pictures": [
+            "numberline",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1/6 = 2/12? → Same point"
         },
         {
           "title": "Compare on a line",
@@ -27971,6 +28250,46 @@
           "visualExample": "1/4 < 3/4"
         },
         {
+          "title": "Worked example 5A",
+          "points": [
+            "1/5 vs 4/5",
+            "4/5 is rightmost"
+          ],
+          "narration": "दोनों फ्रैक्शन के डिनॉमिनेटर बराबर हैं। पहला एक इंटरवल चलता है और दूसरा चार इंटरवल। दाएं वाला बिंदु बड़ा है। नंबर लाइन में सभी इंटरवल समान चौड़ाई के हों ताकि तुलना सही रहे।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "numberline",
+            "main": "1/5 vs 4/5",
+            "detail": "4/5 is rightmost"
+          },
+          "pictures": [
+            "numberline",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1/5 vs 4/5 → 4/5 is rightmost"
+        },
+        {
+          "title": "Worked example 5B",
+          "points": [
+            "1/6 vs 5/6",
+            "5/6 is rightmost"
+          ],
+          "narration": "दोनों फ्रैक्शन के डिनॉमिनेटर बराबर हैं। पहला एक इंटरवल चलता है और दूसरा पाँच इंटरवल। दाएं वाला बिंदु बड़ा है। नंबर लाइन में सभी इंटरवल समान चौड़ाई के हों ताकि तुलना सही रहे।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "numberline",
+            "main": "1/6 vs 5/6",
+            "detail": "5/6 is rightmost"
+          },
+          "pictures": [
+            "numberline",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1/6 vs 5/6 → 5/6 is rightmost"
+        },
+        {
           "title": "Make your own number line",
           "points": [
             "Six equal intervals between 0 and 1"
@@ -27988,6 +28307,46 @@
             "pencil"
           ],
           "visualExample": "Six equal intervals between 0 and 1"
+        },
+        {
+          "title": "Worked example 6A",
+          "points": [
+            "Locate 4/5",
+            "चार intervals (from 0)"
+          ],
+          "narration": "शून्य से एक तक एक यूनिट तय करो। उसे पाँच बराबर इंटरवल में बाँटो। शून्य से चार इंटरवल दाएं चलो। यही चार बटा पाँच है। निशानों की जगह गैप गिनना है। यदि शुरुआती और आखिरी बिंदु भी गिन लिए तो जवाब एक अधिक हो जाएगा।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "numberline",
+            "main": "Locate 4/5",
+            "detail": "चार intervals (from 0)"
+          },
+          "pictures": [
+            "numberline",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Locate 4/5 → चार intervals (from 0)"
+        },
+        {
+          "title": "Worked example 6B",
+          "points": [
+            "Locate 4/6",
+            "चार intervals (from 0)"
+          ],
+          "narration": "शून्य से एक तक एक यूनिट तय करो। उसे छह बराबर इंटरवल में बाँटो। शून्य से चार इंटरवल दाएं चलो। यही चार बटा छह है। निशानों की जगह गैप गिनना है। यदि शुरुआती और आखिरी बिंदु भी गिन लिए तो जवाब एक अधिक हो जाएगा।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "numberline",
+            "main": "Locate 4/6",
+            "detail": "चार intervals (from 0)"
+          },
+          "pictures": [
+            "numberline",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Locate 4/6 → चार intervals (from 0)"
         },
         {
           "title": "Practice 1",
@@ -28138,6 +28497,162 @@
             "answer": "1",
             "answerHindi": "तीन तिहाई एक पूरा है।"
           }
+        },
+        {
+          "title": "Challenge 1",
+          "points": [
+            "Locate 2/7",
+            "दो intervals (from 0)"
+          ],
+          "narration": "शून्य से एक तक एक यूनिट तय करो। उसे सात बराबर इंटरवल में बाँटो। शून्य से दो इंटरवल दाएं चलो। यही दो बटा सात है। निशानों की जगह गैप गिनना है। यदि शुरुआती और आखिरी बिंदु भी गिन लिए तो जवाब एक अधिक हो जाएगा।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "numberline",
+            "main": "Locate 2/7",
+            "detail": "दो intervals (from 0)"
+          },
+          "pictures": [
+            "numberline",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Locate 2/7 → दो intervals (from 0)",
+          "exercise": {
+            "prompt": "Locate 2/7",
+            "answer": "दो intervals (from 0)",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "शून्य से एक तक एक यूनिट तय करो। उसे सात बराबर इंटरवल में बाँटो। शून्य से दो इंटरवल दाएं चलो। यही दो बटा सात है। निशानों की जगह गैप गिनना है। यदि शुरुआती और आखिरी बिंदु भी गिन लिए तो जवाब एक अधिक हो जाएगा।"
+          }
+        },
+        {
+          "title": "Challenge 2",
+          "points": [
+            "Locate 3/7",
+            "तीन intervals (from 0)"
+          ],
+          "narration": "शून्य से एक तक एक यूनिट तय करो। उसे सात बराबर इंटरवल में बाँटो। शून्य से तीन इंटरवल दाएं चलो। यही तीन बटा सात है। निशानों की जगह गैप गिनना है। यदि शुरुआती और आखिरी बिंदु भी गिन लिए तो जवाब एक अधिक हो जाएगा।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "numberline",
+            "main": "Locate 3/7",
+            "detail": "तीन intervals (from 0)"
+          },
+          "pictures": [
+            "numberline",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Locate 3/7 → तीन intervals (from 0)",
+          "exercise": {
+            "prompt": "Locate 3/7",
+            "answer": "तीन intervals (from 0)",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "शून्य से एक तक एक यूनिट तय करो। उसे सात बराबर इंटरवल में बाँटो। शून्य से तीन इंटरवल दाएं चलो। यही तीन बटा सात है। निशानों की जगह गैप गिनना है। यदि शुरुआती और आखिरी बिंदु भी गिन लिए तो जवाब एक अधिक हो जाएगा।"
+          }
+        },
+        {
+          "title": "Challenge 3",
+          "points": [
+            "9/7 on number line",
+            "Between 1 and 2"
+          ],
+          "narration": "पहले शून्य और एक के बीच सात बराबर इंटरवल बनाओ। एक के बाद भी उतनी ही दूरी वाले निशान बनाओ। नौ कदम शून्य से आगे गिनो। तुम एक के आगे दो छोटे कदम पर पहुँचते हो। इस तरह इम्प्रॉपर फ्रैक्शन भी नंबर लाइन पर दिखता है।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "numberline",
+            "main": "9/7 on number line",
+            "detail": "Between 1 and 2"
+          },
+          "pictures": [
+            "numberline",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "9/7 on number line → Between 1 and 2",
+          "exercise": {
+            "prompt": "9/7 on number line",
+            "answer": "Between 1 and 2",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "पहले शून्य और एक के बीच सात बराबर इंटरवल बनाओ। एक के बाद भी उतनी ही दूरी वाले निशान बनाओ। नौ कदम शून्य से आगे गिनो। तुम एक के आगे दो छोटे कदम पर पहुँचते हो। इस तरह इम्प्रॉपर फ्रैक्शन भी नंबर लाइन पर दिखता है।"
+          }
+        },
+        {
+          "title": "Challenge 4",
+          "points": [
+            "1/7 = 2/14?",
+            "Same point"
+          ],
+          "narration": "एक ही यूनिट लो। पहली बार उसे सात हिस्सों में बाँटकर एक कदम चलो। दूसरी बार दुगुने बराबर हिस्से बनाकर दो कदम चलो। दोनों की कुल दूरी बराबर है। इसलिए अलग लिखे फ्रैक्शन भी नंबर लाइन पर एक ही पॉइंट पर हो सकते हैं।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "numberline",
+            "main": "1/7 = 2/14?",
+            "detail": "Same point"
+          },
+          "pictures": [
+            "numberline",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1/7 = 2/14? → Same point",
+          "exercise": {
+            "prompt": "1/7 = 2/14?",
+            "answer": "Same point",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "एक ही यूनिट लो। पहली बार उसे सात हिस्सों में बाँटकर एक कदम चलो। दूसरी बार दुगुने बराबर हिस्से बनाकर दो कदम चलो। दोनों की कुल दूरी बराबर है। इसलिए अलग लिखे फ्रैक्शन भी नंबर लाइन पर एक ही पॉइंट पर हो सकते हैं।"
+          }
+        },
+        {
+          "title": "Challenge 5",
+          "points": [
+            "1/7 vs 6/7",
+            "6/7 is rightmost"
+          ],
+          "narration": "दोनों फ्रैक्शन के डिनॉमिनेटर बराबर हैं। पहला एक इंटरवल चलता है और दूसरा छह इंटरवल। दाएं वाला बिंदु बड़ा है। नंबर लाइन में सभी इंटरवल समान चौड़ाई के हों ताकि तुलना सही रहे।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "numberline",
+            "main": "1/7 vs 6/7",
+            "detail": "6/7 is rightmost"
+          },
+          "pictures": [
+            "numberline",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "1/7 vs 6/7 → 6/7 is rightmost",
+          "exercise": {
+            "prompt": "1/7 vs 6/7",
+            "answer": "6/7 is rightmost",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "दोनों फ्रैक्शन के डिनॉमिनेटर बराबर हैं। पहला एक इंटरवल चलता है और दूसरा छह इंटरवल। दाएं वाला बिंदु बड़ा है। नंबर लाइन में सभी इंटरवल समान चौड़ाई के हों ताकि तुलना सही रहे।"
+          }
+        },
+        {
+          "title": "Challenge 6",
+          "points": [
+            "Locate 4/7",
+            "चार intervals (from 0)"
+          ],
+          "narration": "शून्य से एक तक एक यूनिट तय करो। उसे सात बराबर इंटरवल में बाँटो। शून्य से चार इंटरवल दाएं चलो। यही चार बटा सात है। निशानों की जगह गैप गिनना है। यदि शुरुआती और आखिरी बिंदु भी गिन लिए तो जवाब एक अधिक हो जाएगा।",
+          "visual": "lesson-diagram",
+          "graphic": {
+            "picture": "numberline",
+            "main": "Locate 4/7",
+            "detail": "चार intervals (from 0)"
+          },
+          "pictures": [
+            "numberline",
+            "book",
+            "pencil"
+          ],
+          "visualExample": "Locate 4/7 → चार intervals (from 0)",
+          "exercise": {
+            "prompt": "Locate 4/7",
+            "answer": "चार intervals (from 0)",
+            "questionHindi": "स्क्रीन पर नया सवाल पढ़ो। अपनी कॉपी में स्टेप लिखकर जवाब निकालो। फिर हम हल को साथ में चेक करेंगे।",
+            "answerHindi": "शून्य से एक तक एक यूनिट तय करो। उसे सात बराबर इंटरवल में बाँटो। शून्य से चार इंटरवल दाएं चलो। यही चार बटा सात है। निशानों की जगह गैप गिनना है। यदि शुरुआती और आखिरी बिंदु भी गिन लिए तो जवाब एक अधिक हो जाएगा।"
+          }
         }
       ],
       "study": {
@@ -28166,6 +28681,30 @@
           {
             "title": "Make your own number line",
             "body": "Six equal intervals between 0 and 1\nएक स्ट्रेट लाइन पर जीरो और एक मार्क करो। बीच में छह बराबर अंतर बनाओ, पाँच अंदर के निशान चाहिए। तीसरे निशान पर तीन बटा छह है। वह आधे के बराबर है। छह बटा छह एक पूरा।"
+          },
+          {
+            "title": "Worked example 1A",
+            "body": "Locate 2/5 → दो intervals (from 0) का तरीका: शून्य से एक तक एक यूनिट तय करो। उसे पाँच बराबर इंटरवल में बाँटो। शून्य से दो इंटरवल दाएं चलो। यही दो बटा पाँच है। निशानों की जगह गैप गिनना है। यदि शुरुआती और आखिरी बिंदु भी गिन लिए तो जवाब एक अधिक हो जाएगा।"
+          },
+          {
+            "title": "Worked example 2A",
+            "body": "Locate 3/5 → तीन intervals (from 0) का तरीका: शून्य से एक तक एक यूनिट तय करो। उसे पाँच बराबर इंटरवल में बाँटो। शून्य से तीन इंटरवल दाएं चलो। यही तीन बटा पाँच है। निशानों की जगह गैप गिनना है। यदि शुरुआती और आखिरी बिंदु भी गिन लिए तो जवाब एक अधिक हो जाएगा।"
+          },
+          {
+            "title": "Worked example 3A",
+            "body": "7/5 on number line → Between 1 and 2 का तरीका: पहले शून्य और एक के बीच पाँच बराबर इंटरवल बनाओ। एक के बाद भी उतनी ही दूरी वाले निशान बनाओ। सात कदम शून्य से आगे गिनो। तुम एक के आगे दो छोटे कदम पर पहुँचते हो। इस तरह इम्प्रॉपर फ्रैक्शन भी नंबर लाइन पर दिखता है।"
+          },
+          {
+            "title": "Worked example 4A",
+            "body": "1/5 = 2/10? → Same point का तरीका: एक ही यूनिट लो। पहली बार उसे पाँच हिस्सों में बाँटकर एक कदम चलो। दूसरी बार दुगुने बराबर हिस्से बनाकर दो कदम चलो। दोनों की कुल दूरी बराबर है। इसलिए अलग लिखे फ्रैक्शन भी नंबर लाइन पर एक ही पॉइंट पर हो सकते हैं।"
+          },
+          {
+            "title": "Worked example 5A",
+            "body": "1/5 vs 4/5 → 4/5 is rightmost का तरीका: दोनों फ्रैक्शन के डिनॉमिनेटर बराबर हैं। पहला एक इंटरवल चलता है और दूसरा चार इंटरवल। दाएं वाला बिंदु बड़ा है। नंबर लाइन में सभी इंटरवल समान चौड़ाई के हों ताकि तुलना सही रहे।"
+          },
+          {
+            "title": "Worked example 6A",
+            "body": "Locate 4/5 → चार intervals (from 0) का तरीका: शून्य से एक तक एक यूनिट तय करो। उसे पाँच बराबर इंटरवल में बाँटो। शून्य से चार इंटरवल दाएं चलो। यही चार बटा पाँच है। निशानों की जगह गैप गिनना है। यदि शुरुआती और आखिरी बिंदु भी गिन लिए तो जवाब एक अधिक हो जाएगा।"
           }
         ],
         "practice": [
@@ -28192,6 +28731,30 @@
           {
             "question": "3/3 at what point?",
             "answer": "1 — तीन तिहाई एक पूरा है।"
+          },
+          {
+            "question": "Locate 2/7",
+            "answer": "दो intervals (from 0)"
+          },
+          {
+            "question": "Locate 3/7",
+            "answer": "तीन intervals (from 0)"
+          },
+          {
+            "question": "9/7 on number line",
+            "answer": "Between 1 and 2"
+          },
+          {
+            "question": "1/7 = 2/14?",
+            "answer": "Same point"
+          },
+          {
+            "question": "1/7 vs 6/7",
+            "answer": "6/7 is rightmost"
+          },
+          {
+            "question": "Locate 4/7",
+            "answer": "चार intervals (from 0)"
           }
         ]
       }
