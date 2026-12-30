@@ -2594,5 +2594,147 @@
         "sha256": "38799133d4e80c9b317809d7a81479bd2eb76baa062ab2abfd9808072ccf6d49"
       }
     ]
+  },
+  "nova-6-Hindi-Malhar-हार की जीत (कहानी)": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 222.733333,
+    "bytes": 1644633,
+    "sha256": "8f8652cde0ce79bf5541de780e8ead56f7aba3833ecd9da2f03627752c1b8e0b",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-004/film-00.part",
+        "bytes": 1572864,
+        "sha256": "4ab40b175ae602c02fb845e75c12f224cd2fa8df5b436a966189fe687ebe5d11"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-004/film-01.part",
+        "bytes": 71769,
+        "sha256": "aa06d41fc648d4b364e73a49bf54fa680c167c0d55cdd2ed33b67b70f6046edb"
+      }
+    ]
+  },
+  "nova-6-Sanskrit-Deepakam-वयं वर्णमालां पठामः": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 216.533333,
+    "bytes": 1486150,
+    "sha256": "9c55b450ec82f02daf137b4d3aa6550f0b4913e1a471981afcf474c44430e82b",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-014/film-00.part",
+        "bytes": 1486150,
+        "sha256": "9c55b450ec82f02daf137b4d3aa6550f0b4913e1a471981afcf474c44430e82b"
+      }
+    ]
+  },
+  "nova-6-Sanskrit-Deepakam-यः जानाति सः पण्डितः": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 219.133333,
+    "bytes": 1498635,
+    "sha256": "96e8758a8dd4ab7a4392d238a18874676b3e3b77bcaf6b9fff9144a9d3048a40",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-024/film-00.part",
+        "bytes": 1498635,
+        "sha256": "96e8758a8dd4ab7a4392d238a18874676b3e3b77bcaf6b9fff9144a9d3048a40"
+      }
+    ]
+  },
+  "class6-Computer Science-Digital presentations": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 291.8,
+    "bytes": 2508548,
+    "sha256": "37ecc655ae622fc1f3bb29a7b7ec2504069cbcdf2483b6fc6b29b8dc7d9eb73d",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-034/film-00.part",
+        "bytes": 1572864,
+        "sha256": "5f66e52411c47d30bfe0af44665e1393a163fcfe739e54e1b48ce3e88c3643b1"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-034/film-01.part",
+        "bytes": 935684,
+        "sha256": "d4b137a225ea8da9dc003b4da9aec06db63b2a5be2fedfd01884b72fd4ab90b2"
+      }
+    ]
+  },
+  "class6-Gujarati-અનુચ્છેદ લેખન": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 210.133333,
+    "bytes": 1457737,
+    "sha256": "bcc88e76642c4498d6d9501a1e58b5911ec9beb1d6e93a99a4a6aec9dc9f3b99",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-044/film-00.part",
+        "bytes": 1457737,
+        "sha256": "bcc88e76642c4498d6d9501a1e58b5911ec9beb1d6e93a99a4a6aec9dc9f3b99"
+      }
+    ]
+  },
+  "grammar-sa-06-11": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 214.133333,
+    "bytes": 1517555,
+    "sha256": "281e512f43cb5ff404131fd1a1e431acdf3eafe010edbad1d714fe79887d4d35",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-054/film-00.part",
+        "bytes": 1517555,
+        "sha256": "281e512f43cb5ff404131fd1a1e431acdf3eafe010edbad1d714fe79887d4d35"
+      }
+    ]
+  },
+  "nova-6-Vocational Education-NOVA enrichment-Design and problem solving": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 261.267,
+    "bytes": 2161783,
+    "sha256": "72f3094e7f6db7f4967066d6ffa46804d759faa163e8cfdf5752c0d044cca64d",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-064/film-00.part",
+        "bytes": 1572864,
+        "sha256": "098fea972b6f7a5cf4483e00d577302ac89484806ba6146fe6b586cee4892d4a"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-064/film-01.part",
+        "bytes": 588919,
+        "sha256": "c20d0313dc8f6d35b800198885f98206db6aad954c3eaff70c441a209767eebc"
+      }
+    ]
+  },
+  "class6-Hindi-वचन और लिंग": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 274.4,
+    "bytes": 2271226,
+    "sha256": "2833120172fae7452dc32d5cdc0a17476a53fc4fd99b7003a1cea4f5be9b646d",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-074/film-00.part",
+        "bytes": 1572864,
+        "sha256": "5ee0912b3e0d7da845f9a20c95758cc844c9ab256453c4b49afcc135eab31b60"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-074/film-01.part",
+        "bytes": 698362,
+        "sha256": "8e135e3b9300ae37d1e38bd575215fe8fc425bb9a2220ee96c295dc140e9cf1c"
+      }
+    ]
+  },
+  "class6-Social Science-India and its Heritage": {
+    "revision": "mithi-v2-ahana-vasant-class6-paced-v1",
+    "durationSeconds": 269.333333,
+    "bytes": 2413431,
+    "sha256": "96b0ab6f51c897d6acf3bf7a410e7d4948bb2978b501515b0e3ba4b76c5f14a7",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-084/film-00.part",
+        "bytes": 1572864,
+        "sha256": "f317d5d99ba981f752d217f0e73102f929faac64467478017f91c0e7a96f4e79"
+      },
+      {
+        "path": "/cinema/grade-packs/g06-auto-rem-084/film-01.part",
+        "bytes": 840567,
+        "sha256": "2c7c563cce85d0b2d31eb17f828526691d2477125bbbc310db04736642acdaca"
+      }
+    ]
   }
 }
