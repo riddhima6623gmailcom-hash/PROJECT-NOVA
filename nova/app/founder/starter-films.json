@@ -4111,5 +4111,169 @@
         "sha256": "de784688fb5866ca7daf487a42d037c489df98541b7febc25e1a11e70126a30f"
       }
     ]
+  },
+  "nova-3-Mathematics-Maths Mela-Vacation with My Nani Maa": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 794.867,
+    "bytes": 8839442,
+    "sha256": "d52c8585c26e6d4e54481cb67a4b1e3866a3bfdd19b5b88401266d1108118e57",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-034/film-00.part",
+        "bytes": 1572864,
+        "sha256": "b308df63db4f07fbd6725e6e6c5a10dfd92f6e2fa5cb60c850353540776c9701"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-034/film-01.part",
+        "bytes": 1572864,
+        "sha256": "9025bec5caa4051fbbdca22315efaca65072a653feeb094e7d3bd64ef4ba7837"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-034/film-02.part",
+        "bytes": 1572864,
+        "sha256": "27528b031d1a28a1e22062d760481a2beb2de334da0a971ffb9e1af2ec42adf6"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-034/film-03.part",
+        "bytes": 1572864,
+        "sha256": "a0ada787f5774015e769d944e61c8e75fb39158837b48604da4d805241d7977e"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-034/film-04.part",
+        "bytes": 1572864,
+        "sha256": "1fb0e042b366fda96a4edaf41d408394bd90de0d4f08561a196ea88bd7490e3e"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-034/film-05.part",
+        "bytes": 975122,
+        "sha256": "3be49b029ff90a5b8d69ddc758930a8eca555d6707cdfcbd4a47bc9f95fcdd43"
+      }
+    ]
+  },
+  "nova-3-English-Santoor-Out in the Garden": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 323.267,
+    "bytes": 2700338,
+    "sha256": "c08ede1d8ae985b2cb6725c100d22e97c2e4646ee812192ba1350709d046b873",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-004/film-00.part",
+        "bytes": 1572864,
+        "sha256": "3c9c25b875f9eac6785224a99fd8671299cfa04b010b10fcdb7159adad91d96b"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-004/film-01.part",
+        "bytes": 1127474,
+        "sha256": "0356d56eb30e45a70aad509a8d423518e4e5341964aa5d995ebb5e7ba5682d95"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-बीरबल की खिचड़ी": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 316.267,
+    "bytes": 2558959,
+    "sha256": "6d080cfec78e01ad9219379f44c14018c332b18cc63782dd60749f9f844bdf5e",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-018/film-00.part",
+        "bytes": 1572864,
+        "sha256": "3bc59e600832fbb0c9964982beea5038069de24b982e9a4586537dc3756767c6"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-018/film-01.part",
+        "bytes": 986095,
+        "sha256": "dc9fd7eb2ad972d1cdee7f2e6ba1f81462216119f34f4d6d0bd313e711b449c9"
+      }
+    ]
+  },
+  "nova-3-EVS-Our Wondrous World-Going to the Mela": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 309.2,
+    "bytes": 2518404,
+    "sha256": "9dcbbc5e16b3d3bdc85a87f189bb3c645d075fd41d929f13959ed248400628c2",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-046/film-00.part",
+        "bytes": 1572864,
+        "sha256": "9b599fc7978f2f18782c81ff7dfc5e47dec91b97f7fd2c97a998d030f64f7292"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-046/film-01.part",
+        "bytes": 945540,
+        "sha256": "be2132e37aad452cb0d0dd4e608ee784eeb20775ce95bb1442ddc6ef3eb0d281"
+      }
+    ]
+  },
+  "nova-3-English-Language skills-Adjectives and adverbs": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 313.733333,
+    "bytes": 2565293,
+    "sha256": "820681ca2be8d5c1e56b0d1590a5b1a04f3c78e3ec8d71a5a372ee1135c849bb",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-060/film-00.part",
+        "bytes": 1572864,
+        "sha256": "d7ff4770fef5621ad951b3d947100cfc10b89a60f437580152314c21bdebe22c"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-060/film-01.part",
+        "bytes": 992429,
+        "sha256": "e9ca136146ba36ecce33405d437c8ff1f94f1075fa8f7ef8688293ab2c7ddef2"
+      }
+    ]
+  },
+  "nova-3-Computer Science-NOVA enrichment-Drawing with a computer": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 317.0,
+    "bytes": 2679980,
+    "sha256": "0d430d060006bf84234d767805d0ea978764ff61ef4d7563fb4457387b86ac2e",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-074/film-00.part",
+        "bytes": 1572864,
+        "sha256": "bfbc3cd2331d9449ce2af4c542160a210c8b7cbbb3cf9cddcfcf182e5dc804c2"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-074/film-01.part",
+        "bytes": 1107116,
+        "sha256": "a47fc11fadb3aaf57eb3d4d6b17e88cf53b8a24abddbe4b8e444ee48fc38f234"
+      }
+    ]
+  },
+  "grammar-hi-03-05": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 307.8,
+    "bytes": 2334405,
+    "sha256": "64810965363198d58bd9848da356e43dd2f85b21fd82c80f97c78b774f39c308",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-088/film-00.part",
+        "bytes": 1572864,
+        "sha256": "b1758ffde2b4a72cfc67fc713c62262cac9ccbc5da4e1915002870d91f889c56"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-088/film-01.part",
+        "bytes": 761541,
+        "sha256": "5009ba9aeee9aa6914b63a0b19706f90654361378e3a51922e9be31209bc356b"
+      }
+    ]
+  },
+  "grammar-sa-03-05": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 301.4,
+    "bytes": 2385836,
+    "sha256": "5662594cc8256c53592ec4036b1b62d88d5600bcd7cc2cffe9cebd738e22c0d9",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-102/film-00.part",
+        "bytes": 1572864,
+        "sha256": "9fbf986f3e611c691b6f2d04dd8c39ab51324d6d75fbc53a99f296f9a249880d"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-102/film-01.part",
+        "bytes": 812972,
+        "sha256": "b215100a7ada3d4db9849d999100850525504131df5feb2adc98431590be8ca7"
+      }
+    ]
   }
 }
