@@ -4111,5 +4111,156 @@
         "sha256": "de784688fb5866ca7daf487a42d037c489df98541b7febc25e1a11e70126a30f"
       }
     ]
+  },
+  "nova-3-Mathematics-Maths Mela-Raksha Bandhan": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 803.533333,
+    "bytes": 9531175,
+    "sha256": "0fd563aefcf518f9f345f6490f31dde230fc3994f2a625fb575832aaf6b67f38",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-037/film-00.part",
+        "bytes": 1572864,
+        "sha256": "ec941c69d3911884a23269c17703719034da5ccc7b87360b7b3a418d51f03d32"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-037/film-01.part",
+        "bytes": 1572864,
+        "sha256": "db778efcd352227ccb4424d1da0c9765c8afbe7ec41bfdecbe0165f144bcae83"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-037/film-02.part",
+        "bytes": 1572864,
+        "sha256": "4e7d1749b682c03656204354926246142ed5c750b2804a4d1c46a25c089950c1"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-037/film-03.part",
+        "bytes": 1572864,
+        "sha256": "317679add9cc635645c5be88029b5905b4455e48ba73afd994c652e3116fc2ec"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-037/film-04.part",
+        "bytes": 1572864,
+        "sha256": "7938075b6a514e68f64002e11e2e658db925dc32a858aad03cc948713bf57ce2"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-037/film-05.part",
+        "bytes": 1572864,
+        "sha256": "677b21f581b86c60e6026c518ddeedcb848b3df52ff4cec2766d680520088d8f"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-037/film-06.part",
+        "bytes": 93991,
+        "sha256": "3bf492f7b83093298fd16c80af00cd2dc62c5c6988c73d72361748ddc8a63c44"
+      }
+    ]
+  },
+  "nova-3-English-Santoor-The Big Laddoo": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 328.733333,
+    "bytes": 2789624,
+    "sha256": "8c727fb0024427ab61f9e7dfb0ce70991bbef3bfcb5f86fe7487c90380272871",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-007/film-00.part",
+        "bytes": 1572864,
+        "sha256": "55dcb208a940dfc58316cdadcdc5f093fe80545aaa540d5ed873b81dc4e51d0c"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-007/film-01.part",
+        "bytes": 1216760,
+        "sha256": "41b9e73d27a6e0d005d747002064c502094477901caf766a0e7edfb4f9aac9a6"
+      }
+    ]
+  },
+  "nova-3-Hindi-Veena-प्रकृति पर्व — फूलदेई": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 316.733333,
+    "bytes": 2526886,
+    "sha256": "07af8cf810e46ed02503b0b9de625c7e0e5fabc403f40704fce8508354905261",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-021/film-00.part",
+        "bytes": 1572864,
+        "sha256": "78da3e5c7c9451c25f44f2333c24e1eec1719e51c050a27316b1d30c196f0156"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-021/film-01.part",
+        "bytes": 954022,
+        "sha256": "cc89f1ef2ed3a1395a7c646d4516e6968b3cb467e6c58235b735b01aa401350f"
+      }
+    ]
+  },
+  "nova-3-EVS-Our Wondrous World-Plants and Animals Live Together": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 308.933333,
+    "bytes": 2548527,
+    "sha256": "a184ca59d2beb86885579d2943f6ec8137c404c221363f3d07c0ef718003b7f7",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-049/film-00.part",
+        "bytes": 1572864,
+        "sha256": "cf75b2c4bc7ff90f479ffc3dfc70902b0a510ae01b9dd63f767df284d2f27643"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-049/film-01.part",
+        "bytes": 975663,
+        "sha256": "9696dd8bbe339e5acfeb89e8d7f92066c6f33ab4968d048e9493444f2fb3d361"
+      }
+    ]
+  },
+  "nova-3-English-Language skills-Paragraph and letter writing": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 313.4,
+    "bytes": 2653201,
+    "sha256": "7647ce8b1b8c714fd2cbafc94f225568a9b170a76bc918913cdfda3e63dae097",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-063/film-00.part",
+        "bytes": 1572864,
+        "sha256": "2ba4fb54948851b3bb6c372ba15af6375a68f9d8623c648fb985ead8e6452d33"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-063/film-01.part",
+        "bytes": 1080337,
+        "sha256": "89884a0b1d078fb69cc3d241ab19eec54744ce3905561cbcbbc60fbed2ae06d4"
+      }
+    ]
+  },
+  "nova-3-Gujarati-NOVA language enrichment-વાર્તા સમજ": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 309.933333,
+    "bytes": 2480112,
+    "sha256": "35089ccb8b3a0c26da4872aa9152559561544acd6cbe71e1e678df493f8b99b9",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-077/film-00.part",
+        "bytes": 1572864,
+        "sha256": "71ec29a20b86339fc9fa5b48b5e24ac1e47603a8528ea15129f7f551eba4322e"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-077/film-01.part",
+        "bytes": 907248,
+        "sha256": "d8d50be4c055731ca4177ad2d35a485b5999afd701d7086dcd70d1a9a9aabb7c"
+      }
+    ]
+  },
+  "grammar-gu-03-01": {
+    "revision": "mithi-v2-ahana-class3-paced-v1",
+    "durationSeconds": 309.2,
+    "bytes": 2373936,
+    "sha256": "c9e5595e420373cbc04bef16d1a1b891661d2f4f2e119185eaefc20d08c62f95",
+    "parts": [
+      {
+        "path": "/cinema/grade-packs/g03-class3-091/film-00.part",
+        "bytes": 1572864,
+        "sha256": "de143ac94444b9da9350095b47657fc109e22144fd88596af2017b4ef9011a49"
+      },
+      {
+        "path": "/cinema/grade-packs/g03-class3-091/film-01.part",
+        "bytes": 801072,
+        "sha256": "7b86e40aa46616ecf8f8cbd3f2e6047d118c7148dcfb0fccbb26696762f90d5c"
+      }
+    ]
   }
 }
